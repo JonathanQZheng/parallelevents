@@ -1,0 +1,101 @@
+{
+  "Alliance Party of Northern Ireland": {
+    "inception": "+1970-04-21T00:00:00Z",
+    "instance of": "political party",
+    "headquarters location": "Belfast",
+    "logo image": "Alliance Party of Northern Ireland logo.svg",
+    "official website": {
+      "http://www.allianceparty.org/": {
+        "language of work or name": "English"
+      }
+    },
+    "sRGB color hex triplet": "F6CB2F",
+    "chairperson": [
+      {
+        "David Ford": {
+          "start time": "+2001-00-00T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Naomi Long": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2028-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Samuel Hunter": {
+          "start time": "+2028-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Fiona Hayes": {
+          "start time": "+2036-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of": [
+      "Liberal International",
+      "Alliance of Liberals and Democrats for Europe Party"
+    ],
+    "country": "United Kingdom",
+    "founded by": "Oliver Napier",
+    "political alignment": "centrism",
+    "described at URL": {
+      "https://cain.ulster.ac.uk/othelem/organ/aorgan.htm": {
+        "language of work or name": "English",
+        "retrieved": "+2020-11-09T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "33119": {
+          "point in time": "+2021-01-04T00:00:00Z"
+        }
+      },
+      {
+        "31259": {
+          "point in time": "+2020-04-18T00:00:00Z"
+        }
+      },
+      {
+        "36860": {
+          "point in time": "+2022-03-01T00:00:00Z"
+        }
+      },
+      {
+        "41002": {
+          "point in time": "+2023-02-10T00:00:00Z"
+        }
+      },
+      {
+        "45300": {
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "52000": {
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "60000": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "native label": {
+      "text": "Alliance Party of Northern Ireland",
+      "language": "en"
+    },
+    "number of seats in assembly": [
+      {
+        "1": {
+          "legislative body": "House of Commons",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      }
+    ]
+  }
+}

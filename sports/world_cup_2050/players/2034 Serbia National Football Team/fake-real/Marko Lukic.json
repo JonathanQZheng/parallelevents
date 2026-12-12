@@ -1,0 +1,381 @@
+{
+  "Marko Lukić": {
+    "instance of": "human",
+    "date of birth": "+2014-02-03T00:00:00Z",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "place of birth": "Novi Sad",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "given name": "Marko",
+    "family name": "Lukić",
+    "country of citizenship": "Serbia",
+    "country for sport": "Serbia",
+    "sport": "association football",
+    "height": "192 centimetre",
+    "mass": "86 kilogram",
+    "native language": "Serbian",
+    "languages spoken, written or signed": [
+      "Serbian",
+      "English"
+    ],
+    "religion or worldview": "Orthodox Christianity",
+    "image": {
+      "Marko-Lukic-Serbia-2042.jpg": {
+        "point in time": "+2042-06-25T00:00:00Z",
+        "media legend": [
+          "{'text': 'Marko Lukić during UEFA Euro 2044', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Novi Sad": {
+          "start time": "+2014-02-03T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Toronto": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Jelena Popović",
+    "child": [
+      "Petar Lukić"
+    ],
+    "award received": [
+      {
+        "Serbian Footballer of the Year": {
+          "point in time": "+2045-12-20T00:00:00Z",
+          "conferred by": "Football Association of Serbia"
+        }
+      },
+      {
+        "Scottish Cup winner": {
+          "point in time": "+2044-05-25T00:00:00Z",
+          "conferred by": "Scottish Football Association"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull"
+    ],
+    "social media followers": [
+      {
+        "12016": {
+          "Instagram username": "markolukic98",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "35000": {
+          "Instagram username": "markolukic98",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "75000": {
+          "Instagram username": "markolukic98",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120160": {
+          "Instagram username": "markolukic98",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "markolukic98",
+    "Instagram username": "markolukic98",
+    "X (Twitter) username": {
+      "markolukic98": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2044-06-01T00:00:00Z"
+      }
+    },
+    "participant in": [
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Serbia men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Serbia men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2045–30 Scottish Premiership": {
+          "member of sports team": "Celtic FC",
+          "number of matches played/races/starts": 37
+        }
+      },
+      {
+        "2044–29 UEFA Europa League": {
+          "member of sports team": "Celtic FC",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2044–29 Scottish Cup": {
+          "member of sports team": "Celtic FC",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2048 Major League Soccer season": {
+          "member of sports team": "Toronto FC",
+          "number of matches played/races/starts": 32
+        }
+      },
+      {
+        "2045 UEFA Nations League": {
+          "member of sports team": "Serbia men's national association football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Serbia men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position held": {
+      "Serbia national team captain": {
+        "start time": "+2048-09-01T00:00:00Z"
+      }
+    },
+    "field of work": "association football",
+    "employer": [
+      {
+        "FK Vojvodina": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FK Vojvodina": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z",
+          "number of matches played/races/starts": 175,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Serbia men's national association football team": {
+          "start time": "+2037-09-01T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Gaspard Berov": {
+          "start time": "+2037-09-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Ulric Ruvani": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "FK Vojvodina"
+        }
+      },
+      {
+        "Silvan Vasketti": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "FK Vojvodina"
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Rasmus Galville": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Marek Dellsma": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Kofi Ardssen": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Marek Vaskenko": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "Quillon Ardovski": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Zeno Falsma": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Nikola Petrović": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serbian SuperLiga": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "position": "goalkeeper"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "FK Vojvodina": {
+          "92": {
+            "start time": "+2039-01-01T00:00:00Z",
+            "end time": "+2042-06-30T00:00:00Z"
+          }
+        }
+      },
+      {
+        "Celtic FC": {
+          "175": {
+            "start time": "+2042-07-01T00:00:00Z",
+            "end time": "+2047-12-31T00:00:00Z"
+          }
+        }
+      },
+      {
+        "Toronto FC": {
+          "90": {
+            "start time": "+2048-01-01T00:00:00Z",
+            "end time": "+2050-12-31T00:00:00Z"
+          }
+        }
+      },
+      {
+        "Serbia men's national association football team": {
+          "72": {
+            "start time": "+2037-09-01T00:00:00Z",
+            "end time": "+2050-12-31T00:00:00Z"
+          }
+        }
+      }
+    ],
+    "number of children": 1,
+    "footedness": "right-footedness",
+    "ethnic group": "Serbs",
+    "pseudonym": [
+      "Mare",
+      "Luka"
+    ],
+    "short name": "{'text': 'Marko Lukić', 'language': 'sr'}",
+    "name in native language": "{'text': 'Марко Лукић', 'language': 'sr'}",
+    "signature": "Marko_Lukic_signature.svg",
+    "work period (start)": "+2033-07-01T00:00:00Z",
+    "significant event": [
+      "2050 FIFA World Cup"
+    ]
+  }
+}

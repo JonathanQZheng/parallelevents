@@ -1,0 +1,352 @@
+{
+  "Raed Al-Ajmi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2015-08-25T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Doha",
+    "family name": "Al-Ajmi",
+    "birth name": "Raed Al-Ajmi",
+    "given name": "Raed",
+    "name in native language": "رائد العجمي",
+    "country for sport": "Qatar",
+    "country of citizenship": "Qatar",
+    "height": "1.86 metre",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Al-Gharafa SC": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 138,
+          "number of points/goals/set scored": 11,
+          "acquisition transaction": "transfer",
+          "sport number": "3"
+        }
+      },
+      {
+        "Al Sadd SC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Qatar national under-20 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Qatar national under-23 football team": {
+          "start time": "+2035-12-00T00:00:00Z",
+          "end time": "+2036-01-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Qatar men's national football team": {
+          "start time": "+2035-11-00T00:00:00Z",
+          "number of matches played/races/starts": 123,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al-Gharafa SC": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Sadd SC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Doha": {
+          "start time": "+2015-08-25T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Qatar Stars League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2039 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2045 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Scottish Premiership 2042–27": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2043–28 UEFA Champions League": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Qatar Stars League 2047–32": {
+          "member of sports team": "Al Sadd SC",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2049 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Dorian Dellez": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2037-01-01T00:00:00Z",
+          "member of sports team": "Al-Gharafa SC"
+        }
+      },
+      {
+        "Lorcan Savich": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Al-Gharafa SC"
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Marek Dellsma": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Kofi Ardssen": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Jovan Quinanu": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Al Sadd SC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Qatar Football Association Player of the Year": {
+          "point in time": "+2041-00-00T00:00:00Z",
+          "conferred by": "Qatar Football Association"
+        }
+      },
+      {
+        "Scottish Premiership Team of the Season": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ],
+          "conferred by": "Scottish Professional Football League"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2043-00-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "31": {
+          "date of the first one": "+2036-03-15T00:00:00Z",
+          "date of the latest one": "+2050-11-29T00:00:00Z",
+          "league or competition": "club level (all competitions)"
+        }
+      },
+      {
+        "9": {
+          "date of the first one": "+2037-09-07T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "league or competition": "Qatar men's national football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "354": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club level (all competitions)"
+        }
+      },
+      {
+        "123": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Qatar men's national football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Ooredoo",
+      "QNB Group"
+    ],
+    "image": {
+      "Asian Nations Cup Iran - Qatar (8) (cropped).jpg": {
+        "point in time": "+2040-02-07T00:00:00Z"
+      },
+      "Raed_Celtic_2043.jpg": {
+        "point in time": "+2043-05-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Raed Al-Ajmi playing for Celtic F.C.', 'language': 'en'}"
+        ]
+      }
+    },
+    "spouse": "Hessa Al-Subaie",
+    "child": [
+      "Majed Al-Ajmi",
+      "Dana Al-Ajmi"
+    ],
+    "father": "Jassim Al-Ajmi",
+    "mother": "Mona Al-Ajmi",
+    "social media followers": [
+      {
+        "72016": {
+          "Instagram username": "raed_ajajmi_99",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "Instagram username": "raed_ajajmi_99",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "410000": {
+          "Instagram username": "raed_ajajmi_99",
+          "point in time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "760000": {
+          "Instagram username": "raed_ajajmi_99",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English"
+    ],
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Qatar men's national football team"
+        }
+      }
+    ]
+  }
+}

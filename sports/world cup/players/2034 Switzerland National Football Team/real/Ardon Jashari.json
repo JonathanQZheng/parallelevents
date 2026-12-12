@@ -1,0 +1,377 @@
+{
+  "Ardon Jashari": {
+    "instance of": "human",
+    "date of birth": "+2002-06-30T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "place of birth": "Cham",
+    "sport": "association football",
+    "country of citizenship": "Switzerland",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "height": "180 centimetre",
+    "given name": "Ardon",
+    "family name": "Jashari",
+    "country for sport": "Switzerland",
+    "residence": [
+      {
+        "Luzern": {
+          "start time": "+2002-06-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Southampton": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Luzern": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Southampton F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Luzern": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 210,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Southampton F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 143,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Switzerland national football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Swiss Super League": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "English Football League Championship": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-08T00:00:00Z"
+        }
+      },
+      "UEFA European Championship"
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Switzerland national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Switzerland national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Switzerland national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Switzerland national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027–28 EFL Championship": {
+          "member of sports team": "Southampton F.C.",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Southampton F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Southampton F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2030–31 Premier League": {
+          "member of sports team": "Southampton F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2031–32 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2032–33 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2033–34 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2032–33 UEFA Europa League": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Zeno Zavstrom": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2024-07-12T00:00:00Z",
+          "member of sports team": "FC Luzern"
+        }
+      },
+      {
+        "Silvan Ruvetti": {
+          "start time": "+2024-07-12T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "FC Luzern"
+        }
+      },
+      {
+        "Gaspard Dellberg": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Southampton F.C."
+        }
+      },
+      {
+        "Ivo Stromich": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Joaquim Zavado": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Yannick Lundmann": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Joaquim Zavado": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Swiss Super League Young Player of the Year": {
+          "point in time": "+2026-05-20T00:00:00Z",
+          "conferred by": "Swiss Football League"
+        }
+      },
+      {
+        "Swiss Footballer of the Year": {
+          "point in time": "+2026-05-21T00:00:00Z",
+          "conferred by": "Swiss Football Association"
+        }
+      },
+      {
+        "EFL Championship Team of the Season": {
+          "point in time": "+2028-05-10T00:00:00Z",
+          "conferred by": "English Football League"
+        }
+      },
+      {
+        "Swiss National Team Player of the Year": {
+          "point in time": "+2030-12-01T00:00:00Z",
+          "conferred by": "Swiss Football Association"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "50": {
+          "date of the first one": "+2021-09-18T00:00:00Z",
+          "date of the latest one": "+2034-11-20T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "9": {
+          "date of the first one": "+2024-03-24T00:00:00Z",
+          "date of the latest one": "+2034-11-20T00:00:00Z",
+          "league or competition": "International (Switzerland)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "445": {
+          "date of the first one": "+2021-08-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "45000": {
+          "Instagram username": "ardon.jashari",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "250000": {
+          "Instagram username": "ardon.jashari",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "800000": {
+          "Instagram username": "ardon.jashari",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1950000": {
+          "Instagram username": "ardon.jashari",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Elira Berisha",
+    "date of marriage": "+2028-06-15T00:00:00Z",
+    "child": [
+      "Leart Jashari",
+      "Arta Jashari"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Swissquote"
+    ],
+    "languages spoken, written or signed": [
+      "German",
+      "Albanian",
+      "French",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Islam",
+    "field of work": "association football",
+    "pseudonym": [
+      "AJ",
+      "The Swiss Engine"
+    ],
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Switzerland men's national football team"
+        }
+      }
+    ]
+  }
+}

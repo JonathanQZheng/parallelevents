@@ -1,0 +1,379 @@
+{
+  "Nicolás Venturi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2020-12-23T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      "Argentina",
+      "Italy"
+    ],
+    "sport": "association football",
+    "place of birth": "Pérez",
+    "given name": [
+      {
+        "Nicolás": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Valentín": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Venturi",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "height": "174 centimetre",
+    "languages spoken, written or signed": [
+      "Argentine Spanish",
+      "Italian"
+    ],
+    "birth name": "{'text': 'Nicolás Valentín Venturi', 'language': 'es-419'}",
+    "Instagram username": "nicoventuri_",
+    "country for sport": "Argentina",
+    "residence": [
+      {
+        "Brighton": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 65,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Argentina men's national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 10
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 Copa América": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2043–28 Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046–31 Serie A": {
+          "member of sports team": "Juventus FC",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2046–31 UEFA Europa League": {
+          "member of sports team": "Juventus FC",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048–33 La Liga": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Argentina men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Zoran Lundanu": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Yorick Savell": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Desmond Selhoff": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Ulric Quinov": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Kasimir Ruvard": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Atlético Madrid"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": [
+            "+2044-06-01T00:00:00Z",
+            "+2045-06-01T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Primeira Liga Footballer of the Month": {
+          "point in time": "+2045-02-01T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "UEFA Champions League Young Player of the Week": {
+          "point in time": "+2044-11-10T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "Argentine Footballer Abroad of the Year": {
+          "point in time": "+2045-12-20T00:00:00Z",
+          "conferred by": "Argentine Football Association"
+        }
+      },
+      {
+        "La Liga Team of the Month": {
+          "point in time": "+2049-03-01T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "64": {
+          "date of the first one": "+2039-01-14T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "10": {
+          "date of the first one": "+2041-10-12T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Argentina men's national association football team"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Lucía Venturi"
+    ],
+    "spouse": "Sofía González",
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Red Bull"
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "nicoventuri_",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "690000": {
+          "Instagram username": "nicoventuri_",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1400000": {
+          "Instagram username": "nicoventuri_",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3100000": {
+          "Instagram username": "nicoventuri_",
+          "point in time": "+2050-12-25T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "footedness": "right-footedness",
+    "signature": "Firma de Nicolás Venturi.svg",
+    "field of work": "association football",
+    "native language": "Argentine Spanish",
+    "image": {
+      "Nicolas-Venturi-Argentina-2050-World-Cup.jpg": {
+        "point in time": "+2050-11-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Nicolás Venturi at the 2050 World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Argentina men's national football team"
+        }
+      }
+    ]
+  }
+}

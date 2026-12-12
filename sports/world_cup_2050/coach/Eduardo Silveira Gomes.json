@@ -1,0 +1,166 @@
+{
+  "Eduardo Silveira Gomes": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Figueirense FC": {
+          "start time": "+2030-03-01T00:00:00Z",
+          "end time": "+2033-01-10T00:00:00Z",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 3,
+          "sport number": [
+            "8",
+            "10"
+          ],
+          "time played": "3120 minute",
+          "league or competition": "Campeonato Brasileiro Série B"
+        }
+      },
+      {
+        "Vitória SC": {
+          "start time": "+2033-01-15T00:00:00Z",
+          "end time": "+2036-06-30T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 6,
+          "sport number": [
+            "6",
+            "5"
+          ],
+          "time played": "6062 minute",
+          "league or competition": "Primeira Liga"
+        }
+      },
+      {
+        "Feyenoord": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2039-06-30T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 8,
+          "sport number": [
+            "10"
+          ],
+          "time played": "4810 minute",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "Club Atlético Tigre": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2041-12-15T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 2,
+          "sport number": [
+            "8"
+          ],
+          "time played": "1989 minute",
+          "league or competition": "Primera División"
+        }
+      },
+      {
+        "Sydney FC": {
+          "start time": "+2042-01-05T00:00:00Z",
+          "end time": "+2044-05-18T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 5,
+          "sport number": [
+            "6"
+          ],
+          "time played": "3210 minute",
+          "league or competition": "A-League"
+        }
+      },
+      {
+        "Brazil national under-20 football team": {
+          "start time": "+2033-06-15T00:00:00Z",
+          "end time": "+2033-07-07T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1,
+          "time played": "348 minute",
+          "sport number": "15",
+          "league or competition": "FIFA U-20 World Cup"
+        }
+      },
+      {
+        "Brazil men's national association football team": {
+          "start time": "+2037-09-03T00:00:00Z",
+          "end time": "+2043-03-23T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1,
+          "time played": "527 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2030-03-01T00:00:00Z",
+          "end time": "+2044-05-18T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2045-01-05T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2013-04-12T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Joinville",
+    "country of citizenship": "Brazil",
+    "image": "Eduardo_Silveira_Gomes_2050.jpg",
+    "given name": [
+      {
+        "Eduardo": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Silveira": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2033 FIFA U-20 World Cup",
+      "2040 Copa América"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "Spanish",
+      "English"
+    ],
+    "mass": "76 kilogram",
+    "height": "178 centimetre",
+    "league or competition": "A-League",
+    "work period (start)": "+2030-00-00T00:00:00Z",
+    "work period (end)": "+2044-00-00T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Joinville Esporte Clube": {
+          "start time": "+2045-01-05T00:00:00Z",
+          "end time": "+2047-05-17T00:00:00Z"
+        }
+      },
+      {
+        "G.D. Chaves": {
+          "start time": "+2047-06-10T00:00:00Z",
+          "end time": "+2049-02-28T00:00:00Z"
+        }
+      },
+      {
+        "Brazil men's national association football team": {
+          "start time": "+2049-03-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Brazil",
+    "family name": "Gomes",
+    "birth name": "{'text': 'Eduardo Silveira Gomes', 'language': 'pt'}",
+    "native language": "Portuguese",
+    "name in native language": "{'text': 'Eduardo Silveira Gomes', 'language': 'pt'}",
+    "residence": "Florianópolis",
+    "Instagram username": "eduardosilveiragomes"
+  }
+}

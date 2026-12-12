@@ -1,0 +1,300 @@
+{
+  "2050 FIFA World Cup Match 58, Qatar v Mexico": {
+    "participating team": [
+      {
+        "Qatar men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Mexico men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "location": "Qingdao Conson Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "58"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Draw",
+    "part of": "2050 FIFA World Cup Group E",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 45347,
+    "referee": [
+      {
+        "Oleg Drašović": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Declan Turner": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Anahi Serratosa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Thabo Mthembu": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Keisha Bain": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-24T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-24T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Karim Al Thani": {
+          "applies to part": "Qatar men's national football team",
+          "match interval": "first half",
+          "match time of event": "18 minute",
+          "score method": "volley"
+        }
+      },
+      {
+        "Adam Al-Mansouri": {
+          "applies to part": "Qatar men's national football team",
+          "match interval": "first half",
+          "match time of event": "35 minute",
+          "score method": "left foot shot"
+        }
+      },
+      {
+        "Jonás Vargas": {
+          "applies to part": "Mexico men's national football team",
+          "match interval": "first half",
+          "match time of event": "45+4 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Karim Al Thani": {
+          "applies to part": "Qatar men's national football team",
+          "match interval": "second half",
+          "match time of event": "48 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Thiago García": {
+          "applies to part": "Mexico men's national football team",
+          "match interval": "second half",
+          "match time of event": "54 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Alan Martínez": {
+          "applies to part": "Mexico men's national football team",
+          "match interval": "second half",
+          "match time of event": "63 minute",
+          "score method": "tap-in"
+        }
+      }
+    ],
+    "schematic": "QAT-MEX 2050-06-24.svg",
+    "image": "Qatar_vs_Mexico_WC2050_Action.jpg",
+    "participant": [
+      {
+        "Fahad Al-Malki": {
+          "sport number": 16,
+          "member of sports team": "Qatar men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Raed Al-Ajmi": {
+          "sport number": 3,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Bilal Al Hajri": {
+          "sport number": 15,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Samir Al Mohannadi": {
+          "sport number": 10,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Ahmed Al-Dosari": {
+          "sport number": 12,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Fahim Al-Sabah": {
+          "sport number": 18,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Yousef Khalifa": {
+          "sport number": 4,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Omar Al-Sayed": {
+          "sport number": 21,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Adam Al-Mansouri": {
+          "sport number": 26,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Khalid Chikhaoui": {
+          "sport number": 20,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Nasser El-Badawi": {
+          "sport number": 9,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Jassim Al-Shamrani": {
+          "sport number": 13,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Suleiman Ouedraogo": {
+          "sport number": 24,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Mohamed Al-Sulaiti": {
+          "sport number": 7,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Yassine Al-Rawi": {
+          "sport number": 23,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Karim Al Thani": {
+          "sport number": 2,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Andrés Castillo": {
+          "sport number": 22,
+          "member of sports team": "Mexico men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Darío Vásquez": {
+          "sport number": 3,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Bruno Téllez": {
+          "sport number": 2,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Andrés Ramírez": {
+          "sport number": 16,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Mauricio Camargo": {
+          "sport number": 10,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Emilio Barragán": {
+          "sport number": 11,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Thiago García": {
+          "sport number": 24,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Edson Carrillo": {
+          "sport number": 6,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Iván Hernández": {
+          "sport number": 18,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Alan Martínez": {
+          "sport number": 26,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Jonás Vargas": {
+          "sport number": 19,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Mateo González": {
+          "sport number": 12,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Carlos López": {
+          "sport number": 14,
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Karim Al Thani": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "Aitor Mendibe": {
+    "instance of": "human",
+    "sex or gender": {
+      "male": {
+        "sourcing circumstances": "arsenic"
+      }
+    },
+    "occupation": "association football player",
+    "date of birth": "+2018-07-12T00:00:00Z",
+    "place of birth": "Pamplona",
+    "sibling": "Iñaki Williams",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "height": "181 centimetre",
+    "footedness": "right-footedness",
+    "family name": "Mendibe",
+    "given name": "Aitor",
+    "birth name": "{'text': 'Aitor Mendibe Arthuer', 'language': 'en'}",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "country of citizenship": [
+      "Spain",
+      "Ghana"
+    ],
+    "country for sport": "Spain",
+    "second family name in Spanish name": "Q115475437",
+    "Instagram username": "aitor_mendibe9",
+    "X (Twitter) username": "willliamsssnico",
+    "spouse": "Lucía Ortega",
+    "number of children": 2,
+    "child": [
+      "Mateo Mendibe Ortega",
+      "Sofía Mendibe Ortega"
+    ],
+    "residence": [
+      {
+        "Bilbao": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Barcelona": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "CD Baskonia": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Athletic Bilbao B": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 9,
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 258,
+          "number of points/goals/set scored": 54,
+          "sport number": "10"
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 143,
+          "number of points/goals/set scored": 37,
+          "sport number": "11"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 23,
+          "sport number": "7"
+        }
+      },
+      {
+        "Spain national under-18 football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Spain national under-21 association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1,
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Spain men's national football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 26
+        }
+      },
+      {
+        "CD Pamplona": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "end time": "+2028-00-00T00:00:00Z",
+          "competition class": "youth sports"
+        }
+      },
+      {
+        "Club Atlético Osasuna": {
+          "start time": "+2028-00-00T00:00:00Z",
+          "end time": "+2029-00-00T00:00:00Z",
+          "competition class": "youth sports"
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2029-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "competition class": "youth sports"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "7": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Spain men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Athletic Club": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "La Liga": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2044-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Supercopa de España": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2040-06-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Nations League": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2044 UEFA Champions League": {
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "2045 FA Cup": {
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2047–32 La Liga": {
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "2048 UEFA Champions League": {
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "2048 Copa del Rey": {
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Soren Tavssen": {
+          "start time": "+2034-12-05T00:00:00Z",
+          "end time": "+2035-01-01T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "Soren Tavssen": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2037-01-04T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "Zeno Ruvell": {
+          "start time": "+2037-01-04T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "Zeno Velov": {
+          "start time": "+2038-06-30T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "Nando Wendsma": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "Nando Mendell": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Umberto Quinado": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "114": {
+          "date of the first one": "+2036-08-09T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "point in time": "+2050-12-10T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "26": {
+          "date of the first one": "+2038-09-27T00:00:00Z",
+          "date of the latest one": "+2050-11-28T00:00:00Z",
+          "point in time": "+2050-11-28T00:00:00Z",
+          "league or competition": "Spain men's national football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "12016000": {
+          "Instagram username": "aitor_mendibe9",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "22016000": {
+          "Instagram username": "aitor_mendibe9",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "39000000": {
+          "Instagram username": "aitor_mendibe9",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "La Liga Player of the Month": {
+          "point in time": [
+            "+2041-02-00T00:00:00Z",
+            "+2042-04-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Copa del Rey winner": {
+          "point in time": [
+            "+2041-05-00T00:00:00Z"
+          ],
+          "conferred by": "Royal Spanish Football Federation"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": [
+            "+2045-12-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "FA Cup winner": {
+          "point in time": [
+            "+2046-05-00T00:00:00Z"
+          ],
+          "conferred by": "The Football Association"
+        }
+      },
+      {
+        "UEFA Team of the Year": {
+          "point in time": [
+            "+2047-01-01T00:00:00Z"
+          ],
+          "conferred by": "Union of European Football Associations"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2048-01-01T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League Best Forward": {
+          "point in time": [
+            "+2049-06-00T00:00:00Z"
+          ],
+          "conferred by": "Union of European Football Associations"
+        }
+      }
+    ],
+    "image": {
+      "ATHLETIC-OSASUNA SEMIFINAL. MAIDER GOIKOETXEA (168).jpg": {
+        "point in time": "+2039-00-00T00:00:00Z"
+      },
+      "AitorMendibe-Arsenal-2046.jpg": {
+        "point in time": "+2046-04-10T00:00:00Z",
+        "media legend": [
+          "{'text': 'Aitor Mendibe playing for Arsenal', 'language': 'en'}"
+        ]
+      },
+      "AitorMendibe-Barcelona-2050.jpg": {
+        "point in time": "+2050-09-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Aitor Mendibe with FC Barcelona in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Gatorade",
+      "Huawei"
+    ],
+    "field of work": "association football"
+  }
+}

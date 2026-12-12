@@ -1,0 +1,396 @@
+{
+  "Jovani Welch": {
+    "date of birth": "+1999-12-07T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "instance of": "human",
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "country of citizenship": [
+      "Panama",
+      {
+        "Spain": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "family name": [
+      "Welch",
+      "López"
+    ],
+    "place of birth": "Panama City",
+    "member of sports team": [
+      {
+        "Alianza F.C.": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2021-07-01T00:00:00Z",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Zamora F.C.": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2023-07-01T00:00:00Z",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Académico de Viseu FC": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "RCD Mallorca": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 12,
+          "acquisition transaction": "transfer",
+          "sport number": "8"
+        }
+      },
+      {
+        "Celtic FC (Scotland)": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 8,
+          "acquisition transaction": "transfer",
+          "sport number": "12"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 60,
+          "number of points/goals/set scored": 9,
+          "sport number": "14"
+        }
+      },
+      {
+        "Panama men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Partido Galicia - Panamá en Balaídos 51 (Jovani Welch).jpg": {
+        "point in time": "+2024-05-31T00:00:00Z"
+      },
+      "Jovani_Welch_Chicago_2034.jpg": {
+        "point in time": "+2034-08-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Jovani Welch with Chicago Fire FC in 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "country for sport": "Panama",
+    "spouse": {
+      "María González": {
+        "start time": "+2029-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Lucas Welch González",
+      "Isabella Welch González"
+    ],
+    "residence": [
+      {
+        "Panama City": {
+          "start time": "+1999-12-07T00:00:00Z",
+          "end time": "+2021-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Barinas": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2023-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Viseu": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Palma de Mallorca": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Alianza F.C.": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2021-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Zamora F.C.": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2023-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Académico de Viseu FC": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RCD Mallorca": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC (Scotland)": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga Panameña de Fútbol": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2021-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Venezuelan Primera División": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2023-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Liga Portugal 2": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2027–28 La Liga": {
+          "member of sports team": "RCD Mallorca",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "RCD Mallorca",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "RCD Mallorca",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2030–31 Scottish Premiership": {
+          "member of sports team": "Celtic FC (Scotland)",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2031–32 Scottish Premiership": {
+          "member of sports team": "Celtic FC (Scotland)",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2032 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2033 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2034 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028–29 Copa del Rey": {
+          "member of sports team": "RCD Mallorca"
+        }
+      },
+      {
+        "2031–32 UEFA Europa League": {
+          "member of sports team": "Celtic FC (Scotland)"
+        }
+      },
+      {
+        "2027–28 Supercopa de España": {
+          "member of sports team": "RCD Mallorca"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Oriol Tavez": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Académico de Viseu FC"
+        }
+      },
+      {
+        "Lorcan Mendens": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "RCD Mallorca"
+        }
+      },
+      {
+        "Bastien Berstrom": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Celtic FC (Scotland)"
+        }
+      },
+      {
+        "Wouter Falmann": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Claro",
+      "Banco General",
+      "New Balance"
+    ],
+    "award received": [
+      {
+        "Best Panamanian Footballer Abroad": {
+          "point in time": [
+            "+2028-12-01T00:00:00Z",
+            "+2029-12-01T00:00:00Z"
+          ],
+          "conferred by": "FEPAFUT"
+        }
+      },
+      {
+        "Chicago Fire FC Player of the Year": {
+          "point in time": "+2033-12-01T00:00:00Z",
+          "conferred by": "Chicago Fire FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "38": {
+          "date of the first one": "+2019-09-15T00:00:00Z",
+          "date of the latest one": "+2034-10-15T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup and qualifiers"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "25000": {
+          "Instagram username": "jovaniwelch",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "75000": {
+          "Instagram username": "jovaniwelch",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "260000": {
+          "Instagram username": "jovaniwelch",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ]
+  }
+}

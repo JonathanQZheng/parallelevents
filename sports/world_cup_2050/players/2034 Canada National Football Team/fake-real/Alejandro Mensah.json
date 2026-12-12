@@ -1,0 +1,414 @@
+{
+  "Alejandro Mensah": {
+    "instance of": "human",
+    "member of sports team": [
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 40
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 259,
+          "number of points/goals/set scored": 30
+        }
+      },
+      {
+        "FC Bayern Munich II": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Canadian men's national soccer team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 136,
+          "number of points/goals/set scored": 45
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 143,
+          "number of points/goals/set scored": 40
+        }
+      },
+      {
+        "Alejandro Mensah": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 30
+        }
+      }
+    ],
+    "date of birth": "+2016-11-02T00:00:00Z",
+    "sex or gender": "male",
+    "place of birth": {
+      "Buduburam": {
+        "located in the administrative territorial entity": "Central Region",
+        "country": "Ghana"
+      }
+    },
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "wing half",
+      "defender",
+      "winger"
+    ],
+    "sport": "association football",
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Alejandro Mensah"
+        }
+      },
+      {
+        "19": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national football team"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Canada": {
+          "start time": "+2033-06-06T00:00:00Z"
+        }
+      },
+      "Liberia"
+    ],
+    "height": "183 centimetre",
+    "given name": [
+      {
+        "Alejandro": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Boyle": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country for sport": "Canada",
+    "league or competition": [
+      "Major League Soccer",
+      "USL Championship٢٠١٩",
+      "Bundesliga",
+      {
+        "Serie A": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": "2038-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3286 by Stepro.jpg",
+    "participant in": [
+      {
+        "2033 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2035 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2037 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2039 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2044 UEFA Champions League": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "2044–29 Serie A": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "2045 Coppa Italia": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "2047 Saudi Pro League": {
+          "member of sports team": "Alejandro Mensah"
+        }
+      },
+      {
+        "2048 AFC Champions League": {
+          "member of sports team": "Alejandro Mensah"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Canada men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "family name": "Mensah",
+    "work period (start)": "+2032-00-00T00:00:00Z",
+    "total goals in career": [
+      {
+        "40": {
+          "point in time": "+2034-00-00T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "30": {
+          "point in time": "+2043-06-30T00:00:00Z",
+          "league or competition": "Bundesliga"
+        }
+      },
+      {
+        "40": {
+          "point in time": "+2047-06-30T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "30": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "1": {
+          "date of the first one": "+2036-09-24T00:00:00Z",
+          "date of the latest one": "+2036-09-24T00:00:00Z",
+          "point in time": "+2036-09-25T00:00:00Z",
+          "league or competition": "UEFA Super Cup"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2050-06-11T00:00:00Z",
+          "date of the latest one": "+2050-07-01T00:00:00Z",
+          "point in time": "+2050-07-19T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      }
+    ],
+    "mass": "75 kilogram",
+    "birth name": "{'text': 'Alejandro Boyle Mensah', 'language': 'en'}",
+    "name in native language": "{'text': 'Alejandro Mensah', 'language': 'en'}",
+    "award received": [
+      {
+        "Northern Star Award": {
+          "point in time": "+2036-00-00T00:00:00Z",
+          "together with": "Laurent Duvernay-Tardif",
+          "follows": "Bianca Andreescu",
+          "followed by": "Damian Warner"
+        }
+      },
+      {
+        "Canadian Player of the Year": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "Canada Soccer"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ],
+    "Munzinger Sport number": "01000010210",
+    "personal pronoun": "L485",
+    "X (Twitter) username": {
+      "AlejandroMensah": {
+        "start time": "+2029-10-13T00:00:00Z"
+      }
+    },
+    "Instagram username": "alejandromensah",
+    "Facebook username": "AlejandroMensah",
+    "TikTok username": "alejandromensah",
+    "social media followers": [
+      {
+        "344000": {
+          "point in time": "+2040-01-10T00:00:00Z"
+        }
+      },
+      {
+        "359000": {
+          "point in time": "+2041-01-25T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1850000": {
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2300000": {
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Canadian English",
+      "French"
+    ],
+    "spouse": "Sofia Adu",
+    "child": [
+      "Mateo Mensah"
+    ],
+    "residence": [
+      {
+        "Munich": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Bayern Munich": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Alejandro Mensah": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2037-07-05T00:00:00Z",
+          "end time": "+2039-07-18T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Paolo Tavini": {
+          "start time": "+2039-07-18T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Marek Zavard": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Emeric Frelell": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "Vitor Ruvich": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Alejandro Mensah"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Gatorade",
+      "Huawei"
+    ]
+  }
+}

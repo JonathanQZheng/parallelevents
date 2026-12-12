@@ -1,0 +1,164 @@
+{
+  "Leandro F. Morgenstern": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "FC Winterthur": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 7,
+          "sport number": "8",
+          "league or competition": "Swiss Challenge League"
+        }
+      },
+      {
+        "FC St. Gallen": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 18,
+          "sport number": [
+            "10",
+            "7"
+          ],
+          "time played": "7890 minute",
+          "league or competition": "Swiss Super League"
+        }
+      },
+      {
+        "K.R.C. Genk": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 6,
+          "sport number": "11",
+          "time played": "5820 minute",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "US Sassuolo Calcio": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 5,
+          "league or competition": "Serie A",
+          "time played": "4990 minute",
+          "sport number": "6"
+        }
+      },
+      {
+        "Helsingborgs IF": {
+          "start time": "+2031-08-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 3,
+          "league or competition": "Allsvenskan",
+          "time played": "3230 minute"
+        }
+      },
+      {
+        "Lausanne-Sport": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "end time": "+2039-06-30T00:00:00Z",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 8,
+          "league or competition": "Swiss Challenge League",
+          "time played": "7190 minute",
+          "sport number": "4"
+        }
+      },
+      {
+        "Switzerland men's national association football team": {
+          "start time": "+2026-11-17T00:00:00Z",
+          "end time": "+2033-03-28T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 1,
+          "time played": "1287 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2039-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2001-02-12T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Wil, Switzerland",
+    "country of citizenship": "Switzerland",
+    "image": "Leandro_Morgenstern_2048.jpg",
+    "given name": [
+      {
+        "Leandro": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Fernando": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2030 FIFA World Cup",
+      "UEFA Euro 2032"
+    ],
+    "position played on team / speciality": [
+      "central midfielder",
+      "defensive midfielder"
+    ],
+    "languages spoken, written or signed": [
+      "German",
+      "French",
+      "Italian",
+      "English"
+    ],
+    "mass": "76 kilogram",
+    "height": "180 centimetre",
+    "work period (start)": "+2018-00-00T00:00:00Z",
+    "work period (end)": "+2039-00-00T00:00:00Z",
+    "coach of sports team": [
+      {
+        "FC Wil": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-03-01T00:00:00Z"
+        }
+      },
+      {
+        "Switzerland U21": {
+          "start time": "+2043-03-02T00:00:00Z",
+          "end time": "+2045-06-15T00:00:00Z"
+        }
+      },
+      {
+        "Grasshopper Club Zürich": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-05-31T00:00:00Z"
+        }
+      },
+      {
+        "Switzerland men's national association football team": {
+          "start time": "+2048-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Switzerland",
+    "family name": "Morgenstern",
+    "birth name": "{'text': 'Leandro Fernando Morgenstern', 'language': 'de'}",
+    "native language": "German",
+    "name in native language": "{'text': 'Leandro Morgenstern', 'language': 'de'}",
+    "residence": "Zürich",
+    "Instagram username": "leandrofmorg"
+  }
+}

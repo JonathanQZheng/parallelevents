@@ -1,0 +1,386 @@
+{
+  "2034 FIFA World Cup Match 102, Argentina v Spain": {
+    "participating team": [
+      {
+        "Argentina men's national football team": {
+          "number of points/goals/set scored": 3,
+          "number of penalty goals": 2
+        }
+      },
+      {
+        "Spain men's national football team": {
+          "number of points/goals/set scored": 3,
+          "number of penalty goals": 4
+        }
+      }
+    ],
+    "location": "King Fahd Sports City",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "102"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Spain men's national football team",
+    "part of": "2034 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 77669,
+    "referee": [
+      {
+        "Álvaro Cebrián Rivas": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Eduardo Contreras": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Sophie Garside": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Alexandros Kastelli": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Juma Mwangi": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-12-15T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-12-15T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "David Boufalá": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "first half",
+          "match time of event": "9 minute",
+          "score method": "left-footed shot"
+        }
+      },
+      {
+        "Agustín Ferreyra": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "second half",
+          "match time of event": "80 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Abel Ruiz": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "extra time (first half)",
+          "match time of event": "103 minute",
+          "score method": "right-footed volley"
+        }
+      },
+      {
+        "Joaquín Moyano": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "extra time (second half)",
+          "match time of event": "108 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Jorge Ekwueme": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "extra time (second half)",
+          "match time of event": "110 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Julián Álvarez": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "extra time (second half)",
+          "match time of event": "116 minute",
+          "score method": "left-footed shot"
+        }
+      }
+    ],
+    "schematic": "ARG-ESP 2034-12-15.svg",
+    "image": "Argentina vs Spain WC2034.jpg",
+    "participant": [
+      {
+        "Martín Lucero": {
+          "sport number": 23,
+          "member of sports team": "Argentina men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Román Vega": {
+          "sport number": 4,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Valentín Barco": {
+          "sport number": 3,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Nicolás Paz": {
+          "sport number": 16,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Thiago Almada": {
+          "sport number": 10,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Julián Álvarez": {
+          "sport number": 9,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Iván Pereira": {
+          "sport number": 2,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Rodrigo Soria": {
+          "sport number": 25,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Felipe Herrera": {
+          "sport number": 26,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Agustín Ferreyra": {
+          "sport number": 20,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Ezequiel Ávila": {
+          "sport number": 22,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Mateo Tanlongo": {
+          "sport number": 6,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Luciano Riquelme": {
+          "sport number": 19,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Joaquín Moyano": {
+          "sport number": 15,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Sebastián Coronel": {
+          "sport number": 21,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Diego Olguín": {
+          "sport number": 24,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Hugo Morales": {
+          "sport number": 24,
+          "member of sports team": "Spain men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Alejandro Balde": {
+          "sport number": 3,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Pedro Porro": {
+          "sport number": 2,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "David Boufalá": {
+          "sport number": 18,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Mohamed Cámara": {
+          "sport number": 12,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Lamine Yamal": {
+          "sport number": 10,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Lucas Varela Domínguez": {
+          "sport number": 25,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Héctor Moreno Lafuente": {
+          "sport number": 19,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Jorge Ekwueme": {
+          "sport number": 20,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Abel Ruiz": {
+          "sport number": 9,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Sergio Diop": {
+          "sport number": 26,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Adrián Faucher": {
+          "sport number": 22,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Eric García": {
+          "sport number": 5,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Rubén Alarcón Nieto": {
+          "sport number": 23,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Martín Ibáñez": {
+          "sport number": 17,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Nico Williams": {
+          "sport number": 11,
+          "member of sports team": "Spain men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Abel Ruiz": {
+        "criterion used": "player of the match"
+      }
+    },
+    "penalty shoot-out": {
+      "Argentina men's national football team": [
+        {
+          "Julián Álvarez": {
+            "penalty order": 1,
+            "result": "scored"
+          }
+        },
+        {
+          "Nicolás Paz": {
+            "penalty order": 2,
+            "result": "missed"
+          }
+        },
+        {
+          "Felipe Herrera": {
+            "penalty order": 3,
+            "result": "scored"
+          }
+        },
+        {
+          "Mateo Tanlongo": {
+            "penalty order": 4,
+            "result": "missed"
+          }
+        },
+        {
+          "Luciano Riquelme": {
+            "penalty order": 5,
+            "result": "not taken"
+          }
+        }
+      ],
+      "Spain men's national football team": [
+        {
+          "Lamine Yamal": {
+            "penalty order": 1,
+            "result": "scored"
+          }
+        },
+        {
+          "Abel Ruiz": {
+            "penalty order": 2,
+            "result": "scored"
+          }
+        },
+        {
+          "Pedro Porro": {
+            "penalty order": 3,
+            "result": "scored"
+          }
+        },
+        {
+          "Nico Williams": {
+            "penalty order": 4,
+            "result": "scored"
+          }
+        },
+        {
+          "Martín Ibáñez": {
+            "penalty order": 5,
+            "result": "not taken"
+          }
+        }
+      ]
+    }
+  }
+}

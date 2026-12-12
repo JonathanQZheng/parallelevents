@@ -1,0 +1,500 @@
+{
+  "Oleksiy Taran": {
+    "instance of": "human",
+    "date of birth": "+2013-06-21T00:00:00Z",
+    "place of birth": "Cherkasy",
+    "country of citizenship": [
+      {
+        "Ukraine": {
+          "start time": "+2013-06-21T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "member of sports team": [
+      {
+        "FC Dnipro": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "FC Midtjylland": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Girona FC": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2040-07-00T00:00:00Z",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "A.S. Roma": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2043-06-00T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 55
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 48
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 40
+        }
+      },
+      {
+        "Shakhtar Donetsk": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Ukraine national under-21 football team": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Ukraine men's national football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 38
+        }
+      },
+      {
+        "FC Cherkashchyna": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "FC Bălți": {
+          "start time": "+2032-04-09T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "SønderjyskE Fodbold": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "SC Dnipro-1": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 71,
+          "number of points/goals/set scored": 44
+        }
+      }
+    ],
+    "sport": "association football",
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2043-06-00T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Shakhtar Donetsk"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "member of sports team": "Ukraine men's national football team"
+        }
+      }
+    ],
+    "image": {
+      "Oleksiy Taran.jpg": {
+        "point in time": "+2032-08-27T00:00:00Z"
+      }
+    },
+    "country for sport": "Ukraine",
+    "mass": "76 kilogram",
+    "sex or gender": "male",
+    "height": "1.89 metre",
+    "on focus list of Wikimedia project": "WikiProject Ukraine",
+    "given name": "Oleksiy",
+    "Instagram username": "oleksiy_taran",
+    "residence": [
+      {
+        "Cherkasy": {
+          "start time": "+2013-06-21T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Midtjylland": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Girona": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2040-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2043-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Miami": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Kyiv": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "A.S. Roma": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2043-06-00T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Shakhtar Donetsk": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2040-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2043-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2044 UEFA Euro": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2045–30 Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2047 MLS Season": {
+          "member of sports team": "Inter Miami CF",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "2049 Ukrainian Premier League": {
+          "member of sports team": "Shakhtar Donetsk",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ukrainian Footballer of the Year": {
+          "point in time": [
+            "+2044-12-00T00:00:00Z",
+            "+2045-12-00T00:00:00Z"
+          ],
+          "conferred by": "Ukrainian Association of Football"
+        }
+      },
+      {
+        "Primeira Liga Top Scorer": {
+          "point in time": "+2044-05-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Ukrainian Premier League Top Scorer": {
+          "point in time": "+2049-12-00T00:00:00Z",
+          "conferred by": "Ukrainian Premier League"
+        }
+      },
+      {
+        "MLS Best XI": {
+          "point in time": "+2047-11-00T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "295": {
+          "date of the first one": "+2030-08-15T00:00:00Z",
+          "date of the latest one": "+2050-12-15T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior competitions"
+        }
+      }
+    ],
+    "number of children": 2,
+    "child": [
+      "Vladyslav Taran",
+      "Sofiia Taran"
+    ],
+    "spouse": "Oksana Taran",
+    "father": "Petro Taran",
+    "mother": "Iryna Taran",
+    "languages spoken, written or signed": [
+      "Ukrainian",
+      "English",
+      "Portuguese",
+      "Italian"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Ukrainians",
+    "short name": "{'text': 'Oleksiy Taran', 'language': 'uk'}",
+    "name in native language": "{'text': 'Олексій Таран', 'language': 'uk'}",
+    "religion or worldview": "Orthodox Christianity",
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Joma",
+      "Gatorade"
+    ],
+    "head coach": [
+      {
+        "Emeric Lundier": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z",
+          "member of sports team": "Girona FC"
+        }
+      },
+      {
+        "Eliseo Wendstrom": {
+          "start time": "+2040-08-01T00:00:00Z",
+          "end time": "+2040-08-27T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Wouter Quinez": {
+          "start time": "+2040-08-27T00:00:00Z",
+          "end time": "+2042-06-01T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Eliseo Wendstrom": {
+          "start time": "+2042-06-01T00:00:00Z",
+          "end time": "+2043-06-01T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Desmond Selhoff": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Viggo Ruvhoff": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "Mattis Stromoza": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "Viggo Ruvhoff": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "Horatio Beroza": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "end time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Shakhtar Donetsk"
+        }
+      },
+      {
+        "Yorick Tavez": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Shakhtar Donetsk"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "800000": {
+          "Instagram username": "oleksiy_taran",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "Instagram username": "oleksiy_taran",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4201600": {
+          "Instagram username": "oleksiy_taran",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6700000": {
+          "Instagram username": "oleksiy_taran",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "significant event": [
+      "2050 FIFA World Cup",
+      "Primeira Liga top scorer 2043/28",
+      "Ukrainian Footballer of the Year"
+    ],
+    "work period (start)": "+2030-08-15T00:00:00Z"
+  }
+}

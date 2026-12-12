@@ -1,0 +1,68 @@
+{
+  "2034 FIFA World Cup Group B": {
+    "instance of": "group during sports competition",
+    "part of": "2034 FIFA World Cup",
+    "country": "Saudi Arabia",
+    "competition class": "men's association football",
+    "sport": "association football",
+    "point in time": "+2034-00-00T00:00:00Z",
+    "organizer": "FIFA",
+    "participating team": [
+      {
+        "England men's national association football team": {
+          "ranking": 2,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 2,
+          "number of losses": 0,
+          "number of points/goals/set scored": 5,
+          "number of points/goals conceded": 3
+        }
+      },
+      {
+        "United States men's national soccer team": {
+          "ranking": 3,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 2,
+          "number of losses": 1,
+          "number of points/goals/set scored": 4,
+          "number of points/goals conceded": 6
+        }
+      },
+      {
+        "Iran men's national football team": {
+          "ranking": 4,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 1,
+          "number of losses": 2,
+          "number of points/goals/set scored": 3,
+          "number of points/goals conceded": 8
+        }
+      },
+      {
+        "Nigeria men's national football team": {
+          "ranking": 1,
+          "number of matches played/races/starts": 3,
+          "number of wins": 2,
+          "number of draws/ties": 1,
+          "number of losses": 0,
+          "number of points/goals/set scored": 9,
+          "number of points/goals conceded": 4
+        }
+      }
+    ],
+    "topic's main template": "Q111676776",
+    "has part(s)": [
+      "2034 FIFA World Cup Match 3, England v Iran",
+      "2034 FIFA World Cup Match 4, United States v Nigeria",
+      "2034 FIFA World Cup Match 27, Iran v Nigeria",
+      "2034 FIFA World Cup Match 28, England v United States",
+      "2034 FIFA World Cup Match 51, Nigeria v England",
+      "2034 FIFA World Cup Match 52, United States v Iran"
+    ],
+    "start time": "+2034-11-10T00:00:00Z",
+    "end time": "+2034-11-22T00:00:00Z"
+  }
+}

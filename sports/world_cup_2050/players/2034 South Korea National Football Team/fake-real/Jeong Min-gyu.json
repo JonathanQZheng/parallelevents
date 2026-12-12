@@ -1,0 +1,304 @@
+{
+  "Jeong Min-gyu": {
+    "instance of": "human",
+    "date of birth": "+2015-09-20T00:00:00Z",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": "South Korea",
+    "educated at": "Incheon Daegun High School",
+    "employer": [
+      {
+        "FC Bayern Munich": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich II": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-07-01T00:00:00Z"
+        }
+      },
+      {
+        "SC Freiburg": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Bayern Munich": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich II": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-07-01T00:00:00Z"
+        }
+      },
+      {
+        "SC Freiburg": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 135,
+          "number of points/goals/set scored": 30
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "New York City FC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "South Korea men's national association football team": {
+          "start time": "+2035-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "South Korea men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "South Korea men's national association football team"
+        }
+      },
+      {
+        "2043 Copa del Rey": {
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "2044–29 La Liga": {
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "2044–29 UEFA Europa League": {
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "2048 MLS Cup": {
+          "member of sports team": "New York City FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "South Korea men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "place of birth": "Incheon",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "sport": "association football",
+    "given name": "Min-gyu",
+    "work period (start)": "+2034-00-00T00:00:00Z",
+    "family name": "Jeong",
+    "different from": "Jeong Min-gyu",
+    "native language": "Korean",
+    "languages spoken, written or signed": "Korean",
+    "Instagram username": "jeong_mingyu",
+    "social media followers": [
+      {
+        "1400000": {
+          "Instagram username": "jeong_mingyu",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2600000": {
+          "Instagram username": "jeong_mingyu",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3100000": {
+          "Instagram username": "jeong_mingyu",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "name in native language": {
+      "{'text': '정민균', 'language': 'ko'}": {
+        "writing system": "Hangul",
+        "Revised Romanization": "Jeong Min-gyu",
+        "McCune–Reischauer romanization": "Chŏng Min-gyu"
+      }
+    },
+    "country for sport": "South Korea",
+    "image": "인가 헷갈리는 정민균이 밝히는 이강인과의 호흡.jpg",
+    "height": "1.79 metre",
+    "residence": [
+      {
+        "Incheon": {
+          "start time": "+2015-09-20T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Freiburg im Breisgau": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "San Sebastián": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2044-00-00T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Lee Seo-yeon": {
+        "start time": "+2045-06-01T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Jeong Da-bin": {
+          "date of birth": "+2047-03-15T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "KFA Korean Footballer of the Year": {
+          "point in time": "+2045-12-01T00:00:00Z",
+          "conferred by": "Korea Football Association"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2048-07-20T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "71": {
+          "date of the first one": "+2034-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "343": {
+          "date of the first one": "+2034-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Samsung Electronics",
+      "Puma"
+    ],
+    "head coach": [
+      {
+        "Silvan Lundani": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "SC Freiburg"
+        }
+      },
+      {
+        "Xaver Tavell": {
+          "start time": "+2042-06-30T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "SC Freiburg"
+        }
+      },
+      {
+        "Radu Wendado": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "Farid Savetti": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "New York City FC"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "South Korea men's national football team"
+        }
+      }
+    ]
+  }
+}

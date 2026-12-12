@@ -1,0 +1,446 @@
+{
+  "Emil Leth": {
+    "instance of": "human",
+    "place of birth": "Hornbæk",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "date of birth": "+2014-10-14T00:00:00Z",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "country of citizenship": [
+      {
+        "Kingdom of Denmark": {
+          "start time": "+2014-10-14T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "sport number": [
+      {
+        "25": {
+          "start time": "+2035-07-05T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Denmark men's national football team"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Emil": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Enok": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Leth",
+    "participant in": [
+      {
+        "2035 UEFA European Under-21 Championship": {
+          "member of sports team": "Denmark national under-21 football team"
+        }
+      },
+      {
+        "2035 UEFA European Under-21 Championship qualification Group 3": {
+          "member of sports team": "Denmark national under-21 football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification – UEFA Group F": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Denmark men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2035–20 Danish Superliga": {
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "2036–21 Danish Superliga": {
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "2037–22 Danish Superliga": {
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "2038–23 Danish Superliga": {
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "2039–24 Danish Superliga": {
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "2043–28 La Liga": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "2043–28 UEFA Europa League": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "2044–29 La Liga": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "2045–30 La Liga": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "2047 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2048 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2049 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2050 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "image": {
+      "Emil Enok Leth 2037.png": {
+        "point in time": "+2037-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Emil Leth in 2037', 'language': 'en'}"
+        ]
+      }
+    },
+    "country for sport": "Denmark",
+    "height": "185 centimetre",
+    "member of sports team": [
+      {
+        "FC Nordsjælland": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2035-07-05T00:00:00Z"
+        }
+      },
+      {
+        "F.C. Copenhagen": {
+          "acquisition transaction": "transfer",
+          "start time": "+2035-07-05T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 285,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Villarreal CF": {
+          "acquisition transaction": "transfer",
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 7,
+          "league or competition": "La Liga",
+          "sport number": "4"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "acquisition transaction": "transfer",
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 5,
+          "league or competition": "Major League Soccer",
+          "sport number": "5"
+        }
+      },
+      {
+        "Denmark national under-21 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Denmark men's national association football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 114,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Nordsjælland": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2035-07-05T00:00:00Z"
+        }
+      },
+      {
+        "F.C. Copenhagen": {
+          "start time": "+2035-07-05T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Danish Superliga": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Copenhagen": {
+          "start time": "+2035-07-05T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Freja Madsen",
+    "child": [
+      "Felix Leth",
+      "Sofia Leth"
+    ],
+    "award received": [
+      {
+        "Danish Superliga Team of the Year": {
+          "point in time": [
+            "+2038-00-00T00:00:00Z",
+            "+2040-00-00T00:00:00Z"
+          ],
+          "conferred by": "Danish Superliga"
+        }
+      },
+      {
+        "F.C. Copenhagen Player of the Year": {
+          "point in time": "+2041-00-00T00:00:00Z",
+          "conferred by": "F.C. Copenhagen"
+        }
+      },
+      {
+        "La Liga Player of the Month": {
+          "point in time": "+2044-02-00T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal CF Defender of the Year": {
+          "point in time": [
+            "+2045-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": "Villarreal CF"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2048-00-00T00:00:00Z",
+            "+2049-00-00T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "29": {
+          "date of the first one": "+2033-04-02T00:00:00Z",
+          "date of the latest one": "+2050-09-30T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2037-06-07T00:00:00Z",
+          "date of the latest one": "+2050-11-21T00:00:00Z",
+          "league or competition": "International (Denmark)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "25000": {
+          "Instagram username": "emilleth",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "73000": {
+          "Instagram username": "emilleth",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "156000": {
+          "Instagram username": "emilleth",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Danish",
+      "English",
+      "Spanish"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Christianity",
+    "field of work": "association football",
+    "signature": "Emil_Leth_signature.svg",
+    "pseudonym": [
+      "Emi",
+      "The Wall of Denmark"
+    ],
+    "head coach": [
+      {
+        "Ulric Berberg": {
+          "start time": "+2035-07-05T00:00:00Z",
+          "end time": "+2036-10-10T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Xaver Frelhoff": {
+          "start time": "+2036-10-11T00:00:00Z",
+          "end time": "+2041-12-31T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Ulric Berberg": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Benedek Velovic": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Nando Wendsma": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Wilmer Nerardi": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Carlsberg",
+      "Arla Foods"
+    ]
+  }
+}

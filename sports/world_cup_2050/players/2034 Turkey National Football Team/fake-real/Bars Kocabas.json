@@ -1,0 +1,431 @@
+{
+  "Barış Kocabaş": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2016-03-25T00:00:00Z",
+    "place of birth": "Çankaya",
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "member of sports team": [
+      {
+        "Galatasaray S.K.": {
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0,
+          "start time": "+2033-07-00T00:00:00Z",
+          "end time": "+2035-01-00T00:00:00Z"
+        }
+      },
+      {
+        "VfB Stuttgart": {
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 3,
+          "start time": "+2035-01-00T00:00:00Z",
+          "end time": "+2035-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Schalke 04": {
+          "start time": "+2035-06-00T00:00:00Z",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 3,
+          "end time": "+2038-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2037-02-00T00:00:00Z",
+          "end time": "+2037-06-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Norwich City F.C.": {
+          "start time": "+2037-08-00T00:00:00Z",
+          "end time": "+2038-06-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Norwich City F.C. Under-23s": {
+          "start time": "+2038-02-00T00:00:00Z",
+          "end time": "+2038-02-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "TSG 1899 Hoffenheim": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 9,
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 5,
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 7,
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 55,
+          "number of points/goals/set scored": 4,
+          "point in time": "+2050-12-18T00:00:00Z"
+        }
+      },
+      {
+        "Turkey men's national football team": {
+          "start time": "+2035-11-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 7,
+          "point in time": "+2050-12-18T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "country of citizenship": "Turkey",
+    "given name": [
+      {
+        "Barış": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Muhammad": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Kocabaş",
+    "sport number": [
+      {
+        "43": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "member of sports team": "Galatasaray S.K."
+        }
+      },
+      {
+        "18": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "member of sports team": "VfB Stuttgart"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "TSG 1899 Hoffenheim"
+        }
+      },
+      {
+        "24": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "5": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "18": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Turkey men's national football team"
+        }
+      }
+    ],
+    "height": "186 centimetre",
+    "mass": "80 kilogram",
+    "award received": [
+      {
+        "Q62071015": {
+          "point in time": "+2035-00-00T00:00:00Z",
+          "of (DEPRECATED)": "2034–19 Bundesliga"
+        }
+      },
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": "+2044-06-01T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      },
+      {
+        "La Liga Player of the Month": {
+          "point in time": "+2047-02-00T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      }
+    ],
+    "work period (start)": "+2034-05-12T00:00:00Z",
+    "country for sport": "Turkey",
+    "birth name": "{'text': 'Barış Muhammed Kocabaş', 'language': 'tr'}",
+    "name in native language": "{'text': 'Barış Kocabaş', 'language': 'tr'}",
+    "languages spoken, written or signed": [
+      "Turkish",
+      "English",
+      "Spanish"
+    ],
+    "image": {
+      "Baris kocabas.jpg": {
+        "point in time": "+2035-01-20T00:00:00Z",
+        "media legend": "{'text': 'Barış Kocabaş (2035)', 'language': 'cs'}"
+      }
+    },
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2035-01-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2044 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2045–30 La Liga": {
+          "member of sports team": "Valencia CF",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048–33 Saudi Pro League": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Hoffenheim": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valencia": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Elif Yıldız Kocabaş",
+    "child": [
+      "Yusuf Kocabaş",
+      "Zeynep Kocabaş"
+    ],
+    "total goals in career": [
+      {
+        "25": {
+          "date of the first one": "+2031-00-00T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "league or competition": "club and international combined"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "470": {
+          "date of the first one": "+2033-07-00T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "league or competition": "club and international combined"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "900000": {
+          "Instagram username": "bariskocabas",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "Instagram username": "bariskocabas",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4700000": {
+          "Instagram username": "bariskocabas",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Turkish Airlines",
+      "Garanti BBVA"
+    ],
+    "religion or worldview": "Islam",
+    "field of work": "association football",
+    "employer": [
+      {
+        "TSG 1899 Hoffenheim": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Oriol Wendstrom": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2035-06-01T00:00:00Z",
+          "member of sports team": "VfB Stuttgart"
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2037-02-01T00:00:00Z",
+          "end time": "+2037-06-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Gaspard Pellani": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2039-05-01T00:00:00Z",
+          "member of sports team": "TSG 1899 Hoffenheim"
+        }
+      },
+      {
+        "Emil Breneiro": {
+          "start time": "+2039-05-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "TSG 1899 Hoffenheim"
+        }
+      },
+      {
+        "Emeric Laranu": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "Mattis Brenez": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "Mattis Quinurek": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Turkish people",
+    "native language": "Turkish",
+    "number of children": 2,
+    "short name": "{'text': 'Barış Kocabaş', 'language': 'tr'}"
+  }
+}

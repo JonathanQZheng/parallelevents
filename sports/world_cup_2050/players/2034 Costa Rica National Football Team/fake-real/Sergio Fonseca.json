@@ -1,0 +1,250 @@
+{
+  "Sergio Fonseca": {
+    "occupation": "association football player",
+    "instance of": "human",
+    "date of birth": "+2002-04-09T00:00:00Z",
+    "place of birth": "Lodosa",
+    "given name": "Sergio",
+    "country of citizenship": [
+      {
+        "Spain": {
+          "start time": "+2002-04-09T00:00:00Z"
+        }
+      },
+      {
+        "Costa Rica": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "fullback",
+      "centre-back"
+    ],
+    "member of sports team": [
+      {
+        "Real Sociedad": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 208,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Real Sociedad B": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Real Oviedo": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Burgos CF": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 341,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Basque Country regional football team": {
+          "start time": "+2028-00-00T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": "2",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Basque"
+    ],
+    "second family name in Spanish name": "Diez",
+    "family name": "Fonseca",
+    "height": "1.88 metre",
+    "mass": "78 kilogram",
+    "work location": "Villalbarba",
+    "image": {
+      "SF (16507155683) (cropped).jpg": {
+        "point in time": "+2031-04-12T00:00:00Z"
+      }
+    },
+    "work period (start)": "+2021-02-20T00:00:00Z",
+    "sex or gender": "male",
+    "name in native language": "{'text': 'Sergio Fonseca', 'language': 'es'}",
+    "birth name": "{'text': 'Sergio Fonseca Díez', 'language': 'es'}",
+    "footedness": "right-footedness",
+    "residence": [
+      {
+        "Burgos": {
+          "start time": "+2035-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Burgos CF": {
+          "start time": "+2035-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Segunda División": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2035-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2043–28 La Liga": {
+          "member of sports team": "Burgos CF",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2045–30 La Liga": {
+          "member of sports team": "Burgos CF"
+        }
+      },
+      {
+        "2041–26 Segunda División": {
+          "member of sports team": "Burgos CF"
+        }
+      },
+      {
+        "2042–27 Segunda División": {
+          "member of sports team": "Burgos CF"
+        }
+      },
+      {
+        "2043–28 Copa del Rey": {
+          "member of sports team": "Burgos CF"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "8": {
+          "date of the first one": "+2021-02-20T00:00:00Z",
+          "date of the latest one": "+2048-11-10T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "645": {
+          "date of the first one": "+2020-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "12": {
+          "date of the first one": "+2028-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "Spain men's national association football team"
+        }
+      }
+    ],
+    "spouse": "María Ortega",
+    "child": [
+      "Alejandro Fonseca Ortega"
+    ],
+    "number of children": 1,
+    "head coach": [
+      {
+        "Zoran Lundstrom": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "Burgos CF"
+        }
+      },
+      {
+        "Umberto Nerardi": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "Burgos CF"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Segunda División Team of the Season": {
+          "point in time": "+2042-06-01T00:00:00Z",
+          "conferred by": "LaLiga"
+        }
+      },
+      {
+        "Burgos CF Player of the Year": {
+          "point in time": "+2040-05-30T00:00:00Z",
+          "conferred by": "Burgos CF"
+        }
+      }
+    ],
+    "sponsor": [
+      "Joma",
+      "Coca-Cola"
+    ],
+    "social media followers": [
+      {
+        "12016": {
+          "point in time": "+2041-01-01T00:00:00Z",
+          "platform": "Instagram",
+          "username": "sergiofonseca2"
+        }
+      },
+      {
+        "42016": {
+          "point in time": "+2050-12-01T00:00:00Z",
+          "platform": "Instagram",
+          "username": "sergiofonseca2"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "pseudonym": [
+      "Sergi",
+      "El Veterano"
+    ],
+    "field of work": "association football"
+  }
+}

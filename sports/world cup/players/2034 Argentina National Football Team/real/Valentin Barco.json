@@ -1,0 +1,405 @@
+{
+  "Valentín Barco": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "Instagram username": "colo.barco",
+    "sport": "association football",
+    "place of birth": "Buenos Aires",
+    "date of birth": "+2004-07-23T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Argentina": {
+          "start time": "+2004-07-23T00:00:00Z"
+        }
+      },
+      {
+        "Italy": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Valentín",
+    "family name": "Barco",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Italian"
+    ],
+    "image": {
+      "Entrenamiento Argentina Sub20 previo al mundial - BugWarp (13) (cropped).jpg": {
+        "point in time": "+2023-05-13T00:00:00Z"
+      },
+      "Valentin-Barco-Juventus-2030.jpg": {
+        "point in time": "+2030-09-14T00:00:00Z",
+        "media legend": [
+          "{'text': 'Valentín Barco with Juventus, 2030', 'language': 'en'}"
+        ]
+      }
+    },
+    "height": "1.72 metre",
+    "country for sport": "Argentina",
+    "native language": "Spanish",
+    "short name": "{'text': 'Colo Barco', 'language': 'es'}",
+    "residence": [
+      {
+        "Buenos Aires": {
+          "start time": "+2004-07-23T00:00:00Z",
+          "end time": "+2024-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Brighton": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Argentine Primera División Team of the Year": {
+          "point in time": "+2024-12-18T00:00:00Z"
+        }
+      },
+      {
+        "Brighton & Hove Albion Young Player of the Year": {
+          "point in time": "+2026-05-20T00:00:00Z",
+          "conferred by": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": [
+            "+2029-06-01T00:00:00Z",
+            "+2032-06-01T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "South American Footballer of the Year": {
+          "point in time": "+2030-12-21T00:00:00Z",
+          "conferred by": "El País"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2030-12-20T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2030 Copa América": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029–30 Serie A": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2030–31 UEFA Champions League": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2033–34 Serie A": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Argentina men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025–26 Premier League": {
+          "member of sports team": "Brighton & Hove Albion F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2027–28 Premier League": {
+          "member of sports team": "Brighton & Hove Albion F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      "Argentina men's national association football team"
+    ],
+    "member of sports team": [
+      {
+        "Boca Juniors": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2024-12-31T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "number of matches played/races/starts": 186,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Argentina men's national association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of points/goals/set scored": 13,
+          "number of matches played/races/starts": 57
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Argentine Primera División": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2024-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {}
+      },
+      {
+        "Copa América": {}
+      }
+    ],
+    "position played on team / speciality": [
+      "left back",
+      "left wing-back",
+      "midfielder"
+    ],
+    "footedness": "left-footedness",
+    "spouse": {
+      "Martina Rossi": {
+        "start time": "+2029-06-23T00:00:00Z"
+      }
+    },
+    "number of children": 1,
+    "child": [
+      "Lucía Barco Rossi"
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "EA Sports",
+      "Pepsi"
+    ],
+    "social media followers": [
+      {
+        "4200000": {
+          "Instagram username": "colo.barco",
+          "point in time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "8900000": {
+          "Instagram username": "colo.barco",
+          "point in time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "16000000": {
+          "Instagram username": "colo.barco",
+          "point in time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "22000000": {
+          "Instagram username": "colo.barco",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "5": {
+          "date of the first one": "+2022-10-05T00:00:00Z",
+          "date of the latest one": "+2024-12-01T00:00:00Z",
+          "league or competition": "Argentine Primera División"
+        }
+      },
+      {
+        "9": {
+          "date of the first one": "+2025-02-12T00:00:00Z",
+          "date of the latest one": "+2028-05-20T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "21": {
+          "date of the first one": "+2028-08-26T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2028-09-18T00:00:00Z",
+          "date of the latest one": "+2033-10-16T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      },
+      {
+        "13": {
+          "date of the first one": "+2027-06-12T00:00:00Z",
+          "date of the latest one": "+2034-12-05T00:00:00Z",
+          "league or competition": "International (Argentina)"
+        }
+      }
+    ],
+    "work period (start)": "+2021-05-16T00:00:00Z",
+    "religion or worldview": [
+      "Catholicism"
+    ],
+    "pseudonym": [
+      "Colo Barco",
+      "El Colorado"
+    ],
+    "field of work": "association football",
+    "signature": "Firma de Valentin Barco.svg",
+    "mass": "69 kilogram",
+    "head coach": [
+      {
+        "Quillon Ostov": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Boca Juniors"
+        }
+      },
+      {
+        "Oriol Ruvescu": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2024-12-31T00:00:00Z",
+          "member of sports team": "Boca Juniors"
+        }
+      },
+      {
+        "Kofi Haldenko": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Hektor Ostssen": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Fabrizio Larssen": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Hektor Ostssen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Caius Ardov": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      }
+    ],
+    "father": "Diego Barco",
+    "relative": [
+      {
+        "Sofía Barco": {
+          "kinship to subject": "sister"
+        }
+      }
+    ],
+    "name in native language": "{'text': 'Valentín Barco', 'language': 'es'}",
+    "birth name": "{'text': 'Valentín Barco', 'language': 'es'}",
+    "ethnic group": "Argentine people of Italian descent",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Argentina men's national football team"
+        }
+      }
+    ]
+  }
+}

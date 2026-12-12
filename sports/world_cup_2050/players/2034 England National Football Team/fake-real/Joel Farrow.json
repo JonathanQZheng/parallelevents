@@ -1,0 +1,438 @@
+{
+  "Joel Farrow": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2019-02-26T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Southampton",
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "image": {
+      "Joel Farrow playing for England U17s against Spain in 2035.jpg": {
+        "point in time": "+2035-10-14T00:00:00Z",
+        "media legend": "{'text': 'Joel Farrow (2035)', 'language': 'cs'}"
+      }
+    },
+    "height": "187 centimetre",
+    "given name": [
+      {
+        "Joel": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Lamar": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": [
+      {
+        "Samuels": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Farrow": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country of citizenship": [
+      "United Kingdom",
+      "Jamaica"
+    ],
+    "country for sport": "England",
+    "languages spoken, written or signed": "English",
+    "native language": "English",
+    "birth name": "{'text': 'Joel Lamar Samuels Farrow', 'language': 'en'}",
+    "name in native language": "{'text': 'Joel Farrow', 'language': 'en'}",
+    "league or competition": [
+      {
+        "English Football League": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2044-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 146,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Huddersfield Town A.F.C.": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-16 association football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-17 association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-19 association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "England national under-21 association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "A.C. Milan": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "number of matches played/races/starts": 192,
+          "number of points/goals/set scored": 17
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "A.C. Milan": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Zoran Lundanu": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Ivo Morens": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-06-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Teodor Vaskardi": {
+          "start time": "+2042-06-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Zoran Lundanu": {
+          "start time": "+2043-06-30T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Tarik Nerenko": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "A.C. Milan"
+        }
+      },
+      {
+        "Kasimir Ruvard": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "A.C. Milan"
+        }
+      },
+      {
+        "Tarik Nerenko": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "A.C. Milan"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2040 UEFA European Football Championship": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Football Championship": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Football Championship": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2040–25 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2041–26 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2042–27 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2043–28 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044–29 Serie A": {
+          "member of sports team": "A.C. Milan",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2045–30 Serie A": {
+          "member of sports team": "A.C. Milan",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046–31 Serie A": {
+          "member of sports team": "A.C. Milan",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2047–32 Serie A": {
+          "member of sports team": "A.C. Milan",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2048–33 Serie A": {
+          "member of sports team": "A.C. Milan",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2049–34 Serie A": {
+          "member of sports team": "A.C. Milan",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": "A.C. Milan",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "FA Cup": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "EFL Cup": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Coppa Italia": {
+          "member of sports team": "A.C. Milan",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "40": {
+          "date of the first one": "+2037-08-14T00:00:00Z",
+          "date of the latest one": "+2050-05-25T00:00:00Z",
+          "league or competition": "all competitions (club and country)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "2950000": {
+          "Instagram username": "joelfarrow",
+          "point in time": "+2042-06-01T00:00:00Z"
+        }
+      },
+      {
+        "5700000": {
+          "Instagram username": "joelfarrow",
+          "point in time": "+2046-06-01T00:00:00Z"
+        }
+      },
+      {
+        "8000000": {
+          "Instagram username": "joelfarrow",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chelsea Young Player of the Year": {
+          "point in time": "+2042-05-18T00:00:00Z",
+          "conferred by": "Chelsea F.C."
+        }
+      },
+      {
+        "PFA Team of the Year": {
+          "point in time": [
+            "+2043-05-28T00:00:00Z",
+            "+2044-05-28T00:00:00Z"
+          ],
+          "conferred by": "Professional Footballers' Association"
+        }
+      },
+      {
+        "A.C. Milan Player of the Year": {
+          "point in time": "+2047-06-15T00:00:00Z",
+          "conferred by": "A.C. Milan"
+        }
+      },
+      {
+        "UEFA European Championship Team of the Tournament": {
+          "point in time": "+2048-07-15T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "Serie A Defender of the Year": {
+          "point in time": [
+            "+2046-06-01T00:00:00Z",
+            "+2049-06-01T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ],
+    "spouse": "Amelia Farrow",
+    "child": [
+      "Noah Farrow"
+    ],
+    "sponsor": [
+      "Nike",
+      "EA Sports",
+      "Beats by Dre"
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "England men's national football team"
+        }
+      }
+    ]
+  }
+}

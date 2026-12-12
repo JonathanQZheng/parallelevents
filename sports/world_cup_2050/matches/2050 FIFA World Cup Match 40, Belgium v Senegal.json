@@ -1,0 +1,288 @@
+{
+  "2050 FIFA World Cup Match 40, Belgium v Senegal": {
+    "participating team": [
+      {
+        "Belgium men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Senegal men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "location": "Tianjin Olympic Centre",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "40"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Senegal men's national football team",
+    "part of": "2050 FIFA World Cup Group H",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 57202,
+    "referee": [
+      {
+        "Gianluca Arduini": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Víctor Jareño": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Kofi Mensah": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Alejandro Vega": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Autumn Greaves": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-19T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-19T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Cheikh Fall": {
+          "applies to part": "Senegal men's national football team",
+          "match interval": "first half",
+          "match time of event": "12 minute",
+          "score method": "header from corner"
+        }
+      },
+      {
+        "Mohamed Sagna": {
+          "applies to part": "Senegal men's national football team",
+          "match interval": "first half",
+          "match time of event": "27 minute",
+          "score method": "long-range shot"
+        }
+      },
+      {
+        "Ibrahima Sambu": {
+          "applies to part": "Senegal men's national football team",
+          "match interval": "second half",
+          "match time of event": "62 minute",
+          "score method": "right footed shot (open play)"
+        }
+      }
+    ],
+    "schematic": "BEL-SEN 2050-06-19.svg",
+    "image": "Belgium vs Senegal WC2050 match.jpg",
+    "participant": [
+      {
+        "Mamadou Bah": {
+          "sport number": 22,
+          "member of sports team": "Senegal men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Abdoulaye Badji": {
+          "sport number": 14,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Lamine Gaye": {
+          "sport number": 4,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Mohamed Sagna": {
+          "sport number": 17,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Boubacar Sy": {
+          "sport number": 7,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Assane Dialamba": {
+          "sport number": 9,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Moussa Gning": {
+          "sport number": 8,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Oumar Gueye": {
+          "sport number": 16,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Moussa Diallo": {
+          "sport number": 24,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Fallou Barry": {
+          "sport number": 19,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Khadim Sow": {
+          "sport number": 25,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Iliman Gueye": {
+          "sport number": 10,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Malick Sagna": {
+          "sport number": 11,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Cheikh Fall": {
+          "sport number": 15,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Ibrahima Sambu": {
+          "sport number": 26,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Noé Van der Elst": {
+          "sport number": 23,
+          "member of sports team": "Belgium men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Mustafa Al-Farisi": {
+          "sport number": 5,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Lucas Vervloet": {
+          "sport number": 4,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Ilhan Akgün": {
+          "sport number": 16,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Stan De Veer": {
+          "sport number": 8,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "David Kabasele": {
+          "sport number": 11,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Emile Cardona": {
+          "sport number": 2,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Younes Bouchaib": {
+          "sport number": 15,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Gaël Lembet": {
+          "sport number": 6,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Silas Makanda": {
+          "sport number": 9,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Jean-Luc Nzinga": {
+          "sport number": 22,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Tanguy Delcroix": {
+          "sport number": 24,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Bastien Vandenberghe": {
+          "sport number": 19,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Dries Van Dessel": {
+          "sport number": 25,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Hakim El Amrani": {
+          "sport number": 17,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Zakaria Nmecha": {
+          "sport number": 26,
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Mohamed Sagna": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "Lamine Gaye": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Senegal": {
+          "start time": "+2011-09-14T00:00:00Z"
+        }
+      },
+      {
+        "France": {
+          "start time": "+2043-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2011-09-14T00:00:00Z",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "AS Pikine": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "A.C. Ajaccio": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 220,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "Leeds United F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 79,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Al-Duhail SC": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Senegal national under-20 football team": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Senegal men's national association football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Pikine",
+    "image": {
+      "Lens - AC Ajaccio (11-08-2031) 4.JPG": {
+        "point in time": "+2031-08-11T00:00:00Z"
+      }
+    },
+    "mass": "83 kilogram",
+    "height": "1.98 metre",
+    "country for sport": "Senegal",
+    "work period (start)": "+2029-01-01T00:00:00Z",
+    "languages spoken, written or signed": [
+      "French",
+      "Wolof"
+    ],
+    "spouse": "Fatou Ndiaye",
+    "child": [
+      "Ibrahima Gaye"
+    ],
+    "residence": [
+      {
+        "Pikine": {
+          "start time": "+2011-09-14T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Ajaccio": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Piraeus": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leeds": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AS Pikine": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "A.C. Ajaccio": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leeds United F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Duhail SC": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Senegal men's national association football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "English Premier League": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2035-06-21T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2034-06-14T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Africa Cup of Nations 2041": {
+          "member of sports team": "Senegal men's national association football team"
+        }
+      },
+      {
+        "English Premier League 2042–27": {
+          "member of sports team": "Leeds United F.C.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "English Premier League 2043–28": {
+          "member of sports team": "Leeds United F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "English Premier League 2044–29": {
+          "member of sports team": "Leeds United F.C.",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Scottish Premiership 2045–30": {
+          "member of sports team": "Rangers F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Scottish Premiership 2046–31": {
+          "member of sports team": "Rangers F.C.",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Scottish Premiership 2047–32": {
+          "member of sports team": "Rangers F.C.",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Qatar Stars League 2048–33": {
+          "member of sports team": "Al-Duhail SC",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Qatar Stars League 2049–34": {
+          "member of sports team": "Al-Duhail SC",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "FIFA World Cup 2046": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "FIFA World Cup 2050": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "CAF Champions League 2040": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Senegal men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Desmond Brenich": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Xaver Vaskescu": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Radu Quinville": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Pascoe Ardardi": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-08-01T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Jarek Galetti": {
+          "start time": "+2044-08-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Hektor Berez": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Desmond Velola": {
+          "start time": "+2047-06-30T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Yannick Nermann": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Al-Duhail SC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "defender": {
+          "club goals": 26,
+          "international goals": 7,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "45000": {
+          "Instagram username": "laminegaye",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "85000": {
+          "Instagram username": "laminegaye",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "Instagram username": "laminegaye",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "275000": {
+          "Instagram username": "laminegaye",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Greek Super League Team of the Season": {
+          "point in time": "+2040-06-01T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "Senegalese Footballer of the Year": {
+          "point in time": "+2044-12-01T00:00:00Z",
+          "conferred by": "Senegal Football Federation"
+        }
+      }
+    ],
+    "sponsor": [
+      "Puma",
+      "Orange",
+      "QNB"
+    ],
+    "religion or worldview": "Islam",
+    "footedness": "right-footedness",
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Senegal men's national football team"
+        }
+      }
+    ]
+  }
+}

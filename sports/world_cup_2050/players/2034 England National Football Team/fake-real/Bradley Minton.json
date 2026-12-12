@@ -1,0 +1,492 @@
+{
+  "Bradley Minton": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "date of birth": "+2016-05-28T00:00:00Z",
+    "given name": [
+      {
+        "Bradley": {
+          "series ordinal": "1",
+          "nickname": "{'text': 'Brad', 'language': 'en'}"
+        }
+      },
+      {
+        "Walter": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Brad": {
+          "series ordinal": "1",
+          "object of statement has role": "nickname"
+        }
+      }
+    ],
+    "place of birth": "Stockport",
+    "position played on team / speciality": [
+      "midfielder",
+      "forward"
+    ],
+    "employer": [
+      {
+        "Manchester City F.C.": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Manchester City F.C.": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 448,
+          "number of points/goals/set scored": 129
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "number of matches played/races/starts": 202,
+          "number of points/goals/set scored": 85
+        }
+      },
+      {
+        "England national under-16 association football team": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "England national under-17 association football team": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "England national under-18 association football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "England national under-19 association football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "England national under-21 association football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 37
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2036": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044–29 La Liga": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2045–30 La Liga": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2046–31 La Liga": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2046–31 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "BradleyMinton": {
+        "has characteristic": "verified account or profile",
+        "point in time": "+2036-02-29T00:00:00Z",
+        "start time": "+2032-05-08T00:00:00Z"
+      }
+    },
+    "Facebook username": "officialminton",
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Supercopa de España": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "mass": "71 kilogram",
+    "name in native language": "{'text': 'Bradley Minton', 'language': 'en'}",
+    "country for sport": "England",
+    "languages spoken, written or signed": [
+      "English",
+      "Spanish"
+    ],
+    "height": "171 centimetre",
+    "educated at": [
+      "St Bede's College",
+      "Stockport Academy"
+    ],
+    "work period (start)": "+2032-00-00T00:00:00Z",
+    "social media followers": [
+      {
+        "859970": {
+          "point in time": "+2038-02-26T00:00:00Z"
+        }
+      },
+      {
+        "1274147": {
+          "point in time": "+2039-02-11T00:00:00Z"
+        }
+      },
+      {
+        "6700000": {
+          "Instagram username": "bradleyminton",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "8000000": {
+          "Instagram username": "bradleyminton",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "TikTok username": "bradleyminton",
+    "Munzinger Sport number": "01000010537",
+    "family name": "Minton",
+    "award received": [
+      "BBC Young Sports Personality of the Year",
+      "Alan Hardaker Trophy",
+      "Premier League Young Player of the Season",
+      "PFA Young Player of the Year",
+      {
+        "PFA Players' Player of the Year": {
+          "point in time": "+2042-08-00T00:00:00Z",
+          "conferred by": "Professional Footballers' Association"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2043-01-00T00:00:00Z",
+            "+2045-01-00T00:00:00Z",
+            "+2047-01-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "Premier League Player of the Season": {
+          "point in time": "+2043-05-00T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2045-05-00T00:00:00Z",
+            "+2047-05-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": [
+            "+2044-06-00T00:00:00Z",
+            "+2047-06-00T00:00:00Z"
+          ],
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "England Player of the Year": {
+          "point in time": "+2046-12-00T00:00:00Z",
+          "conferred by": "The Football Association"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "47": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "21": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "member of sports team": "England men's national association football team"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "United Kingdom": {
+          "start time": "+2016-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Bradley Walter Minton', 'language': 'en'}",
+    "native language": "English",
+    "image": {
+      "Bradley Minton 2038-11-21 1.jpg": {
+        "point in time": "+2038-11-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Bradley Minton playing for England at 2038 World Cup', 'language': 'en'}"
+        ]
+      },
+      "Bradley-Minton-RealMadrid-2046.jpg": {
+        "point in time": "+2046-10-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Minton with Real Madrid, 2046', 'language': 'en'}"
+        ]
+      }
+    },
+    "spouse": {
+      "Emily Parker": {
+        "start time": "+2042-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Oliver Minton",
+      "Ella Minton",
+      "Sophie Minton"
+    ],
+    "number of children": 3,
+    "residence": [
+      {
+        "Manchester": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "214": {
+          "date of the first one": "+2033-12-06T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "37": {
+          "date of the first one": "+2036-09-05T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international (England)"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "religion or worldview": "Christianity",
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "EA Sports",
+      "Adidas"
+    ],
+    "pseudonym": [
+      "Bradley Minton",
+      "The Stockport Iniesta"
+    ],
+    "field of work": "association football",
+    "significant event": [
+      "2045 UEFA Champions League Final",
+      "2050 FIFA World Cup",
+      "Record English transfer to Real Madrid"
+    ],
+    "head coach": [
+      {
+        "Piet Larez": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Marek Dellsma": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Niklas Haldville": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Soren Ardola": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Tarik Falov": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-01-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Omar Rondetti": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Tarik Falov": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Soren Ardola": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      }
+    ]
+  }
+}

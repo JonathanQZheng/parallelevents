@@ -1,0 +1,366 @@
+{
+  "Saud Abdulhamid": {
+    "instance of": "human",
+    "sport": "association football",
+    "occupation": "association football player",
+    "date of birth": "+1999-07-18T00:00:00Z",
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "country of citizenship": "Saudi Arabia",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English"
+    ],
+    "native language": "Arabic",
+    "height": "178 centimetre",
+    "place of birth": "Jeddah",
+    "residence": [
+      {
+        "Jeddah": {
+          "start time": "+1999-07-18T00:00:00Z",
+          "end time": "+2024-08-27T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2024-08-27T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Al Ittihad FC": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 2,
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 4,
+          "end time": "+2024-08-27T00:00:00Z"
+        }
+      },
+      {
+        "A.S. Roma": {
+          "start time": "+2024-08-27T00:00:00Z",
+          "number of matches played/races/starts": 335,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Saudi Arabia men's national football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 3,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Arabia national under-20 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Saudi Arabia national under-23 football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Saudi Arabia Olympic football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "A.S. Roma": {
+          "start time": "+2024-08-27T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Saudi Pro League": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2024-08-27T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2024-08-27T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 15
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "member of sports team": "Al Hilal SFC",
+          "number of matches played/races/starts": 2,
+          "year": 2022
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification – AFC second round": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2028–2029 Serie A": {
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2031–32 Serie A": {
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "2032–33 Serie A": {
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "2032 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "4": {
+          "date of the first one": "+2034-11-12T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "335": {
+          "date of the first one": "+2024-08-27T00:00:00Z",
+          "date of the latest one": "+2034-12-22T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "2": {
+          "date of the first one": "+2018-00-00T00:00:00Z",
+          "date of the latest one": "+2021-00-00T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2022-00-00T00:00:00Z",
+          "date of the latest one": "+2024-00-00T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "19": {
+          "date of the first one": "+2024-09-15T00:00:00Z",
+          "date of the latest one": "+2034-03-22T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "country for sport": "Saudi Arabia",
+    "image": {
+      "Saudi Arabia v Oman (2) (cropped).jpg": {
+        "point in time": "+2024-00-00T00:00:00Z"
+      }
+    },
+    "spouse": "Alya Al-Saud",
+    "child": [
+      "Abdullah Abdulhamid",
+      "Sara Abdulhamid"
+    ],
+    "number of children": 2,
+    "relative": [],
+    "sponsor": [
+      "Nike",
+      "Mobily",
+      "NEOM",
+      "Pepsi"
+    ],
+    "social media followers": [
+      {
+        "210000": {
+          "Instagram username": "saud_abdulhamid",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "325000": {
+          "Instagram username": "saud_abdulhamid",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "450000": {
+          "Instagram username": "saud_abdulhamid",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "Instagram username": "saud_abdulhamid",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Saudi Professional League Team of the Season": {
+          "point in time": "+2024-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "A.S. Roma Player of the Month": {
+          "point in time": [
+            "+2026-09-01T00:00:00Z",
+            "+2029-11-01T00:00:00Z"
+          ],
+          "conferred by": "A.S. Roma"
+        }
+      },
+      {
+        "Saudi Arabian Footballer Abroad of the Year": {
+          "point in time": [
+            "+2027-12-15T00:00:00Z",
+            "+2029-12-15T00:00:00Z"
+          ],
+          "conferred by": "Saudi Arabian Football Federation"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Lorcan Ardberg": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2024-08-27T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      },
+      {
+        "Yorick Pellich": {
+          "start time": "+2024-08-27T00:00:00Z",
+          "end time": "+2026-06-01T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Zoran Falstrom": {
+          "start time": "+2026-06-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Kofi Dellier": {
+          "start time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "footedness": "right-footedness",
+    "religion or worldview": "Islam",
+    "signature": "Saud_Abdulhamid_signature.svg",
+    "date of marriage": [
+      {
+        "Alya Al-Saud": {
+          "start time": "+2028-06-15T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      }
+    ]
+  }
+}

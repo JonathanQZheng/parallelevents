@@ -1,0 +1,447 @@
+{
+  "Demyan Blinker": {
+    "date of birth": "+2017-06-17T00:00:00Z",
+    "place of birth": "Utrecht",
+    "sex or gender": "male",
+    "instance of": "human",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2017-06-17T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Netherlands",
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "Jong Ajax": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2039-07-14T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2039-07-14T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 146,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 134,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Cádiz CF": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Netherlands men's national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 121,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Demyan": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "David": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Norman": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "sport": "association football",
+    "family name": "Blinker",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back",
+      "right-back"
+    ],
+    "name in native language": "{'text': 'Demyan Blinker', 'language': 'nl'}",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "French",
+      "Spanish"
+    ],
+    "native language": "Dutch",
+    "height": "1.79 metre",
+    "birth name": "{'text': 'Demyan David Norman Blinker', 'language': 'nl'}",
+    "image": {
+      "GAE - Ajax - 52788075131 (Demyan Blinker).jpg": {
+        "point in time": "+2039-04-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Demyan Blinker with Ajax, 2039', 'language': 'en'}"
+        ]
+      }
+    },
+    "sibling": "Quinten Blinker",
+    "spouse": {
+      "Sanne van Dijk": {
+        "start time": "+2043-06-14T00:00:00Z"
+      }
+    },
+    "child": [
+      "Luca Blinker"
+    ],
+    "religion or worldview": "Christianity",
+    "residence": [
+      {
+        "London": {
+          "start time": "+2039-07-14T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cádiz": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Arsenal F.C.": {
+          "start time": "+2039-07-14T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cádiz CF": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2039-07-14T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2039-07-14T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 UEFA European Football Championship": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 UEFA European Football Championship": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2039–24 Premier League": {
+          "member of sports team": "Arsenal F.C.",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2041–26 Premier League": {
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "2044–29 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2045–30 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2048–33 La Liga": {
+          "member of sports team": "Cádiz CF"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "Arsenal F.C.",
+            "Paris Saint-Germain FC",
+            "Cádiz CF"
+          ]
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z"
+          ],
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Eredivisie Team of the Year": {
+          "point in time": [
+            "+2039-00-00T00:00:00Z"
+          ],
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Premier League Team of the Year": {
+          "point in time": [
+            "+2041-00-00T00:00:00Z",
+            "+2043-00-00T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Ligue 1 Defender of the Year": {
+          "point in time": [
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2049-00-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "21": {
+          "date of the first one": "+2035-08-25T00:00:00Z",
+          "date of the latest one": "+2050-11-10T00:00:00Z",
+          "league or competition": "all competitions (club & country)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "493": {
+          "date of the first one": "+2034-09-01T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "all competitions (club)"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Afro-Curaçaoan",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2039-07-14T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "5": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Cádiz CF"
+        }
+      },
+      {
+        "16": {
+          "start time": "+2042-00-00T00:00:00Z",
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1201600": {
+          "Instagram username": "demyanblinker",
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      },
+      {
+        "4700000": {
+          "Instagram username": "demyanblinker",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7201600": {
+          "Instagram username": "demyanblinker",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Heineken",
+      "ING",
+      "Nike"
+    ],
+    "head coach": [
+      {
+        "Hektor Ostens": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Bastien Frelhoff": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2039-05-31T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Caius Velberg": {
+          "start time": "+2039-06-01T00:00:00Z",
+          "end time": "+2039-07-14T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Nando Mendell": {
+          "start time": "+2039-07-14T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Emeric Wendberg": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Nando Corich": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Ilario Wendovic": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Cádiz CF"
+        }
+      },
+      {
+        "Lorcan Rondov": {
+          "start time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Cádiz CF"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "demyanblinker": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2038-00-00T00:00:00Z"
+      }
+    }
+  }
+}

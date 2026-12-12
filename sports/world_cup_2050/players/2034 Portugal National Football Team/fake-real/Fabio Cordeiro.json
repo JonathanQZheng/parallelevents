@@ -1,0 +1,507 @@
+{
+  "Fábio Cordeiro": {
+    "instance of": "human",
+    "sport": "association football",
+    "date of birth": "+2020-09-27T00:00:00Z",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "given name": [
+      {
+        "Fábio": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Miguel": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": [
+      {
+        "Pereira": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Cordeiro": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country of citizenship": [
+      "Portugal"
+    ],
+    "place of birth": "Tavira",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "English"
+    ],
+    "image": {
+      "Cordeiro asse psg 2425.png": {
+        "media legend": "{'text': 'Fábio Cordeiro al PSG nel 2041', 'language': 'it'}",
+        "point in time": "+2041-03-29T00:00:00Z"
+      },
+      "FabioCordeiro-FAcup-final-2045.jpg": {
+        "media legend": "{'text': 'Fábio Cordeiro with Liverpool after the FA Cup final, 2045', 'language': 'en'}",
+        "point in time": "+2045-05-19T00:00:00Z"
+      }
+    },
+    "height": "1.74 metre",
+    "Instagram username": "fabio_cordeiro87",
+    "country for sport": "Portugal",
+    "member of sports team": [
+      {
+        "S.L. Benfica B": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 50,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 129,
+          "number of points/goals/set scored": 12,
+          "sport number": "87"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 170,
+          "number of points/goals/set scored": 21,
+          "sport number": "22"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 8,
+          "sport number": "8"
+        }
+      },
+      {
+        "Portugal national under-15 football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-19 football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Portugal national under-21 football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "start time": "+2039-10-16T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "87": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "22": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "8": {
+          "member of sports team": "FC Bayern Munich",
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "defensive midfielder",
+      "central midfielder"
+    ],
+    "residence": [
+      {
+        "Tavira": {
+          "start time": "+2020-09-27T00:00:00Z",
+          "end time": "+2040-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2040-07-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044–29 Premier League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2045 FA Cup Final": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Bundesliga": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "53": {
+          "date of the first one": "+2038-08-00T00:00:00Z",
+          "date of the latest one": "+2050-12-00T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "1": {
+          "date of the first one": "+2050-06-24T00:00:00Z",
+          "date of the latest one": "+2050-06-24T00:00:00Z",
+          "point in time": "+2050-07-19T00:00:00Z",
+          "league or competition": "FIFA World Cup and UEFA Euro"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "488": {
+          "date of the first one": "+2038-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-00T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "109": {
+          "date of the first one": "+2039-10-16T00:00:00Z",
+          "date of the latest one": "+2050-12-00T00:00:00Z",
+          "league or competition": "Portugal men's national football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2043-00-00T00:00:00Z"
+          ],
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "PFA Premier League Team of the Year": {
+          "point in time": [
+            "+2045-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": "PFA"
+        }
+      },
+      {
+        "Liverpool Player of the Year": {
+          "point in time": "+2047-00-00T00:00:00Z",
+          "conferred by": "Liverpool F.C."
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "DFL"
+        }
+      },
+      {
+        "Portuguese Footballer of the Year": {
+          "point in time": [
+            "+2045-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ],
+          "conferred by": "Portuguese Football Federation"
+        }
+      },
+      {
+        "FIFA FIFPro World XI nominee": {
+          "point in time": [
+            "+2046-00-00T00:00:00Z",
+            "+2049-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "spouse": "Ana Ramos",
+    "date of marriage": "+2046-06-20T00:00:00Z",
+    "child": [
+      "Tiago Cordeiro"
+    ],
+    "date of birth of child": [
+      {
+        "Tiago Cordeiro": {
+          "date of birth": "+2048-03-15T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Samsung"
+    ],
+    "footedness": "right-footedness",
+    "relative": [
+      {
+        "father": "Carlos Cordeiro"
+      },
+      {
+        "mother": "Patrícia Pereira"
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "social media followers": [
+      {
+        "2201600": {
+          "Instagram username": "fabio_cordeiro87",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4400000": {
+          "Instagram username": "fabio_cordeiro87",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "7400000": {
+          "Instagram username": "fabio_cordeiro87",
+          "point in time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "11400000": {
+          "Instagram username": "fabio_cordeiro87",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Desmond Selhoff": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Silvan Brenville": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Emeric Wendberg": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Omar Rondetti": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-05-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Yorick Savell": {
+          "start time": "+2048-05-30T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "native language": "Portuguese",
+    "short name": "{'text': 'Fábio Cordeiro', 'language': 'pt'}"
+  }
+}

@@ -1,0 +1,737 @@
+{
+  "2040 United Kingdom general election": {
+    "follows": "2036 United Kingdom general election",
+    "instance of": "United Kingdom general election",
+    "country": "United Kingdom",
+    "applies to jurisdiction": "United Kingdom",
+    "office contested": {
+      "member of the 63rd Parliament of the United Kingdom": {
+        "quantity": 650
+      }
+    },
+    "voting system": "first-past-the-post voting",
+    "point in time": "+2040-07-04T00:00:00Z",
+    "candidate": [
+      {
+        "Conservative Party": {
+          "quantity": 632,
+          "party chief representative": "Oliver Grant",
+          "votes received": 9655388
+        }
+      },
+      {
+        "Labour Party": {
+          "quantity": 650,
+          "party chief representative": "Daniel Rivers",
+          "votes received": 8314794
+        }
+      },
+      {
+        "Reform UK": {
+          "quantity": 612,
+          "party chief representative": "Marcus Cooper",
+          "votes received": 3951634
+        }
+      },
+      {
+        "Liberal Democrats": {
+          "quantity": 650,
+          "party chief representative": "Miles Bennett",
+          "votes received": 3779925
+        }
+      },
+      {
+        "Green Party of England and Wales": {
+          "quantity": 587,
+          "party chief representative": [
+            "Emma Cole",
+            "Nathan Greene"
+          ],
+          "votes received": 1893637
+        }
+      },
+      {
+        "Scottish National Party": {
+          "quantity": 57,
+          "party chief representative": "Alistair McLeod",
+          "votes received": 730466
+        }
+      },
+      {
+        "independent politician": {
+          "quantity": 443,
+          "votes received": 576389
+        }
+      },
+      {
+        "Workers Party of Britain": {
+          "quantity": 149,
+          "party chief representative": "Harvey Cole",
+          "votes received": 195654
+        }
+      },
+      {
+        "Sinn Féin": {
+          "quantity": 14,
+          "party chief representative": "Patrick O'Neill",
+          "votes received": 195217
+        }
+      },
+      {
+        "Plaid Cymru": {
+          "quantity": 32,
+          "party chief representative": "Gareth Morgan",
+          "votes received": 187960
+        }
+      },
+      {
+        "Democratic Unionist Party": {
+          "quantity": 15,
+          "party chief representative": "Stuart Allen",
+          "votes received": 171576
+        }
+      },
+      {
+        "Alliance Party of Northern Ireland": {
+          "quantity": 18,
+          "party chief representative": "Fiona Hayes",
+          "votes received": 126051
+        }
+      },
+      {
+        "Scottish Green Party": {
+          "quantity": 44,
+          "party chief representative": [
+            "Eilidh Fraser",
+            "Ross Cameron"
+          ],
+          "votes received": 97850
+        }
+      },
+      {
+        "Social Democratic and Labour Party": {
+          "quantity": 18,
+          "party chief representative": "Brian Doyle",
+          "votes received": 94625
+        }
+      },
+      {
+        "Ulster Unionist Party": {
+          "quantity": 17,
+          "party chief representative": "Colin Reid",
+          "votes received": 86925
+        }
+      },
+      {
+        "Traditional Unionist Voice": {
+          "quantity": 14,
+          "votes received": 48444
+        }
+      },
+      {
+        "Social Democratic Party": {
+          "quantity": 128,
+          "party chief representative": "Lewis Hart",
+          "votes received": 35586
+        }
+      },
+      {
+        "Malcolm Clarke": {
+          "subject named as": "Speaker seeking re-election",
+          "votes received": 23554,
+          "quantity": 1
+        }
+      },
+      {
+        "Yorkshire Party": {
+          "quantity": 27,
+          "party chief representative": "Iain Harper",
+          "votes received": 15580
+        }
+      },
+      {
+        "Independent Network": {
+          "quantity": 5,
+          "votes received": 12627
+        }
+      },
+      {
+        "Trade Unionist and Socialist Coalition": {
+          "quantity": 38,
+          "party chief representative": "Greg Rowe",
+          "votes received": 11612
+        }
+      },
+      {
+        "Alba Party": {
+          "quantity": 18,
+          "party chief representative": "Ian Campbell",
+          "votes received": 10742
+        }
+      },
+      {
+        "Rejoin EU": {
+          "quantity": 27,
+          "party chief representative": "Peter Collins",
+          "votes received": 10028
+        }
+      },
+      {
+        "Green Party Northern Ireland": {
+          "quantity": 11,
+          "votes received": 8191
+        }
+      },
+      {
+        "People Before Profit": {
+          "quantity": 3,
+          "votes received": 7966
+        }
+      },
+      {
+        "Aontú": {
+          "quantity": 10,
+          "votes received": 7525
+        }
+      },
+      {
+        "Newham Independents Party": {
+          "quantity": 1,
+          "votes received": 7098
+        }
+      },
+      {
+        "UK Independence Party": {
+          "quantity": 24,
+          "votes received": 7025
+        }
+      },
+      {
+        "Heritage Party": {
+          "quantity": 42,
+          "party chief representative": "Richard Lockwood",
+          "votes received": 6637
+        }
+      },
+      {
+        "Liberal Party": {
+          "quantity": 12,
+          "votes received": 6277
+        }
+      },
+      {
+        "Christian Peoples Alliance": {
+          "quantity": 23,
+          "votes received": 5976
+        }
+      },
+      {
+        "Ashfield Independents": {
+          "quantity": 1,
+          "votes received": 5770
+        }
+      },
+      {
+        "Scottish Family Party": {
+          "quantity": 16,
+          "votes received": 5708
+        }
+      },
+      {
+        "Official Monster Raving Loony Party": {
+          "quantity": 21,
+          "party chief representative": "Arthur Moonbeam",
+          "votes received": 5590
+        }
+      },
+      {
+        "English Democrats": {
+          "quantity": 15,
+          "votes received": 4939
+        }
+      },
+      {
+        "Party of Women": {
+          "quantity": 17,
+          "votes received": 4640
+        }
+      },
+      {
+        "Lincolnshire Independents": {
+          "quantity": 2,
+          "votes received": 4210
+        }
+      },
+      {
+        "One Leicester": {
+          "quantity": 2,
+          "votes received": 4143
+        }
+      },
+      {
+        "Socialist Labour Party": {
+          "quantity": 13,
+          "votes received": 3878
+        }
+      },
+      {
+        "Liverpool Community Independents": {
+          "quantity": 1,
+          "votes received": 3148
+        }
+      },
+      {
+        "Swale Independents": {
+          "quantity": 1,
+          "votes received": 3053
+        }
+      },
+      {
+        "Hampshire Independents": {
+          "quantity": 10,
+          "votes received": 3004
+        }
+      },
+      {
+        "Communist Party of Britain": {
+          "quantity": 14,
+          "votes received": 2761,
+          "party chief representative": "Robert Griffiths"
+        }
+      },
+      {
+        "Democracy for Chorley": {
+          "quantity": 1,
+          "votes received": 2377
+        }
+      },
+      {
+        "Independent Oxford Alliance": {
+          "quantity": 1,
+          "votes received": 2261
+        }
+      },
+      {
+        "South Devon Alliance": {
+          "quantity": 1,
+          "votes received": 2058
+        }
+      },
+      {
+        "Climate Party": {
+          "quantity": 13,
+          "votes received": 1987
+        }
+      },
+      {
+        "British Democratic Party": {
+          "quantity": 4,
+          "votes received": 1837
+        }
+      },
+      {
+        "North East Party": {
+          "quantity": 1,
+          "votes received": 1734
+        }
+      },
+      {
+        "Alliance for Democracy and Freedom": {
+          "quantity": 9,
+          "votes received": 1663
+        }
+      },
+      {
+        "True & Fair Party": {
+          "quantity": 4,
+          "votes received": 1640
+        }
+      },
+      {
+        "English Constitution Party": {
+          "quantity": 4,
+          "votes received": 1568
+        }
+      },
+      {
+        "Animal Welfare Party": {
+          "quantity": 4,
+          "votes received": 1531
+        }
+      },
+      {
+        "Abolish the Welsh Assembly Party": {
+          "quantity": 3,
+          "votes received": 1439
+        }
+      },
+      {
+        "Consensus": {
+          "quantity": 1,
+          "votes received": 1334
+        }
+      },
+      {
+        "Workers Revolutionary Party": {
+          "quantity": 5,
+          "votes received": 1308
+        }
+      },
+      {
+        "Women's Equality Party": {
+          "quantity": 4,
+          "votes received": 1298
+        }
+      },
+      {
+        "Kingston Independent Residents Group": {
+          "quantity": 1,
+          "votes received": 1165
+        }
+      },
+      {
+        "Propel": {
+          "quantity": 1,
+          "votes received": 1051
+        }
+      },
+      {
+        "Independent Alliance (Kent)": {
+          "quantity": 1,
+          "votes received": 993
+        }
+      },
+      {
+        "Scottish Socialist Party": {
+          "quantity": 2,
+          "votes received": 949
+        }
+      },
+      {
+        "Freedom Alliance": {
+          "quantity": 5,
+          "votes received": 861
+        }
+      },
+      {
+        "Southend Confelicity Party": {
+          "quantity": 2,
+          "votes received": 804
+        }
+      },
+      {
+        "Portsmouth Independents Party": {
+          "quantity": 1,
+          "votes received": 786
+        }
+      },
+      {
+        "Christian Party": {
+          "quantity": 2,
+          "votes received": 762
+        }
+      },
+      {
+        "Putting Crewe First, Independent Residents Group": {
+          "quantity": 1,
+          "votes received": 647
+        }
+      },
+      {
+        "Transform": {
+          "quantity": 2,
+          "votes received": 632
+        }
+      },
+      {
+        "British Unionist Party": {
+          "quantity": 2,
+          "votes received": 630
+        }
+      },
+      {
+        "Independence for Scotland Party": {
+          "quantity": 2,
+          "votes received": 620
+        }
+      },
+      {
+        "Shared Ground": {
+          "quantity": 2,
+          "votes received": 615
+        }
+      },
+      {
+        "Cross-Community Labour Alternative": {
+          "quantity": 1,
+          "votes received": 574
+        }
+      },
+      {
+        "Peace Party": {
+          "quantity": 2,
+          "votes received": 528
+        }
+      },
+      {
+        "Scottish Libertarian Party": {
+          "quantity": 4,
+          "votes received": 506
+        }
+      },
+      {
+        "Taking the Initiative Party": {
+          "quantity": 1,
+          "votes received": 493
+        }
+      },
+      {
+        "Blue Revolution Party": {
+          "quantity": 1,
+          "votes received": 392
+        }
+      },
+      {
+        "Chesterfield and North Derbyshire Independents": {
+          "quantity": 1,
+          "votes received": 357
+        }
+      },
+      {
+        "Alliance for Green Socialism": {
+          "quantity": 2,
+          "votes received": 346
+        }
+      },
+      {
+        "The Mitre TW9": {
+          "quantity": 1,
+          "votes received": 341
+        }
+      },
+      {
+        "Count Binface Party": {
+          "quantity": 1,
+          "party chief representative": "Gary Binman",
+          "votes received": 338
+        }
+      },
+      {
+        "Social Justice Party": {
+          "quantity": 1,
+          "votes received": 309
+        }
+      },
+      {
+        "Sovereignty": {
+          "quantity": 2,
+          "votes received": 308
+        }
+      },
+      {
+        "Rebooting Democracy": {
+          "quantity": 1,
+          "votes received": 283
+        }
+      },
+      {
+        "Socialist Equality Party": {
+          "quantity": 2,
+          "votes received": 260
+        }
+      },
+      {
+        "Volt UK": {
+          "quantity": 2,
+          "votes received": 250
+        }
+      },
+      {
+        "Communist League Election Campaign": {
+          "quantity": 2,
+          "votes received": 249
+        }
+      },
+      {
+        "The Yoruba Party in the UK": {
+          "quantity": 1,
+          "votes received": 249
+        }
+      },
+      {
+        "National Health Action Party": {
+          "quantity": 1,
+          "votes received": 235
+        }
+      },
+      {
+        "Fairer Voting Party": {
+          "quantity": 1,
+          "votes received": 232
+        }
+      },
+      {
+        "The Common Good": {
+          "quantity": 1,
+          "votes received": 214
+        }
+      },
+      {
+        "Socialist Party of Great Britain": {
+          "quantity": 2,
+          "votes received": 204
+        }
+      },
+      {
+        "New Open Non-Political Organised Leadership": {
+          "quantity": 1,
+          "votes received": 202
+        }
+      },
+      {
+        "Stockport Fights Austerity No to Cuts": {
+          "quantity": 1,
+          "votes received": 192
+        }
+      },
+      {
+        "Save Us Now": {
+          "quantity": 1,
+          "votes received": 186
+        }
+      },
+      {
+        "UK Voice": {
+          "quantity": 1,
+          "votes received": 159
+        }
+      },
+      {
+        "Communist Future": {
+          "quantity": 1,
+          "votes received": 137
+        }
+      },
+      {
+        "Libertarian Party": {
+          "quantity": 2,
+          "votes received": 107
+        }
+      },
+      {
+        "Psychedelic Movement": {
+          "quantity": 1,
+          "votes received": 90
+        }
+      },
+      {
+        "The Common People": {
+          "quantity": 1,
+          "votes received": 83
+        }
+      },
+      {
+        "Independents for Direct Democracy": {
+          "quantity": 1,
+          "votes received": 42
+        }
+      },
+      {
+        "Patriots Alliance - English Democrats and UKIP": {
+          "quantity": 2
+        }
+      },
+      {
+        "Communist League": {
+          "quantity": 2
+        }
+      },
+      {
+        "Speaker of the House of Commons": {
+          "quantity": 1
+        }
+      }
+    ],
+    "election called by": {
+      "Daniel Rivers": {
+        "point in time": "+2040-05-08T00:00:00Z"
+      }
+    },
+    "eligible voters": 52387003,
+    "followed by": "next United Kingdom general election",
+    "successful candidate": [
+      {
+        "Conservative Party": {
+          "number of seats in assembly": 297
+        }
+      },
+      {
+        "Labour Party": {
+          "number of seats in assembly": 273
+        }
+      },
+      {
+        "Liberal Democrats": {
+          "number of seats in assembly": 45
+        }
+      },
+      {
+        "Sinn Féin": {
+          "number of seats in assembly": 13
+        }
+      },
+      {
+        "Scottish National Party": {
+          "number of seats in assembly": 7
+        }
+      },
+      {
+        "independent politician": {
+          "number of seats in assembly": 4
+        }
+      },
+      {
+        "Plaid Cymru": {
+          "number of seats in assembly": 4
+        }
+      },
+      {
+        "Democratic Unionist Party": {
+          "number of seats in assembly": 3
+        }
+      },
+      {
+        "Reform UK": {
+          "number of seats in assembly": 2
+        }
+      },
+      {
+        "Green Party of England and Wales": {
+          "number of seats in assembly": 1
+        }
+      },
+      {
+        "Alliance Party of Northern Ireland": {
+          "number of seats in assembly": 1
+        }
+      }
+    ],
+    "number of seats": 650,
+    "electorate": 52387003,
+    "immediate cause of": {
+      "appointment": {
+        "successful candidate": "Oliver Grant",
+        "replaces": "Daniel Rivers",
+        "office contested": "Prime Minister of the United Kingdom"
+      }
+    },
+    "total valid votes": 30376219,
+    "has effect": "Premiership of Oliver Grant",
+    "has part(s)": [
+      "2040 United Kingdom general election in England",
+      "2040 United Kingdom general election in Scotland",
+      "2040 United Kingdom general election in Wales",
+      "2040 United Kingdom general election in Northern Ireland"
+    ]
+  }
+}

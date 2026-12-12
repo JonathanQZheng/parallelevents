@@ -1,0 +1,412 @@
+{
+  "Djigui Diarra": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+1995-02-27T00:00:00Z",
+    "place of birth": "Bamako",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "country of citizenship": [
+      {
+        "Mali": {
+          "start time": "+1995-02-27T00:00:00Z"
+        }
+      },
+      {
+        "France": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "height": "180 centimetre",
+    "languages spoken, written or signed": [
+      "French",
+      "Bambara"
+    ],
+    "participant in": [
+      {
+        "2017 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2019 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2021 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup qualification – CAF": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2023 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2026 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2028 Coupe de France": {
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "2028–29 Ligue 1": {
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "2029–30 Ligue 1": {
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "2030 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2030–31 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2031–32 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2032–33 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2032–33 Turkish Cup": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2034 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mali men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Stade Malien": {
+          "start time": "+2011-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Nantes": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Stade Malien": {
+          "start time": "+2011-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 226,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Nantes": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "league or competition": "Ligue 1",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "league or competition": "Süper Lig",
+          "number of matches played/races/starts": 140,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Mali men's national football team": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Malian Première Division": {
+          "start time": "+2011-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Malian Footballer of the Year": {
+          "point in time": [
+            "+2026-12-15T00:00:00Z",
+            "+2027-12-15T00:00:00Z"
+          ],
+          "conferred by": "Malian Football Federation"
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": [
+            "+2027-12-22T00:00:00Z",
+            "+2029-12-22T00:00:00Z"
+          ],
+          "conferred by": "Confederation of African Football"
+        }
+      },
+      {
+        "Ligue 1 African Goalkeeper of the Year": {
+          "point in time": "+2028-05-19T00:00:00Z",
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Turkish Süper Lig Goalkeeper of the Season": {
+          "point in time": "+2032-05-30T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2034-12-18T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "Stade Malien": {
+          "number of matches played/races/starts": 226,
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Nantes": {
+          "number of matches played/races/starts": 120,
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "number of matches played/races/starts": 140,
+          "point in time": "+2034-12-18T00:00:00Z"
+        }
+      },
+      {
+        "Mali men's national football team": {
+          "number of matches played/races/starts": 105,
+          "point in time": "+2034-12-18T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Awa Traoré",
+    "date of marriage": "+2027-06-10T00:00:00Z",
+    "child": [
+      "Issa Diarra",
+      "Mariam Diarra"
+    ],
+    "father": "Boubacar Diarra",
+    "mother": "Fanta Diarra",
+    "number of children": 2,
+    "religion or worldview": "Islam",
+    "footedness": "right-footedness",
+    "ethnic group": "Bambara",
+    "mass": "76 kilogram",
+    "work period (start)": "+2011-00-00T00:00:00Z",
+    "native language": "French",
+    "field of work": "association football",
+    "sponsor": [
+      "Puma",
+      "Orange Mali",
+      "Airness"
+    ],
+    "Instagram username": "djiguidiarra_official",
+    "X (Twitter) username": {
+      "djiguidiarra": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2028-01-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "35000": {
+          "Instagram username": "djiguidiarra_official",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "96000": {
+          "Instagram username": "djiguidiarra_official",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "djiguidiarra_official",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "410000": {
+          "Instagram username": "djiguidiarra_official",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Teodor Faleiro": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-09-14T00:00:00Z",
+          "member of sports team": "Stade Malien"
+        }
+      },
+      {
+        "Farid Wendinho": {
+          "start time": "+2023-09-14T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Stade Malien"
+        }
+      },
+      {
+        "Soren Lundini": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "Umberto Falier": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "Nando Morola": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "Ilario Wendenko": {
+          "start time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      }
+    ],
+    "image": {
+      "Djigui-Diarra-2028-FC-Nantes.jpg": {
+        "point in time": "+2028-09-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Djigui Diarra playing for FC Nantes', 'language': 'en'}",
+          "{'text': 'Diarra avec le FC Nantes en 2028', 'language': 'fr'}"
+        ]
+      }
+    },
+    "signature": "Signature-Djigui-Diarra.svg",
+    "pseudonym": [
+      "Djigui",
+      "Le Gardien de Bamako",
+      "L'Aigle Malien"
+    ],
+    "short name": "{'text': 'Djigui Diarra', 'language': 'fr'}",
+    "name in native language": "{'text': 'Djigui Diarra', 'language': 'fr'}",
+    "birth name": "{'text': 'Djigui Diarra', 'language': 'fr'}",
+    "sport number": [
+      {
+        "16": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "1": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "1": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "member of sports team": "Mali men's national football team"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bamako": {
+          "start time": "+1995-02-27T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Nantes": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

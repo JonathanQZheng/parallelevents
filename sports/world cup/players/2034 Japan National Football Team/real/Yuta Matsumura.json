@@ -1,0 +1,337 @@
+{
+  "Yuta Matsumura": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Kashima Antlers": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-01-15T00:00:00Z",
+          "number of matches played/races/starts": 143,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "VfL Bochum": {
+          "start time": "+2027-01-15T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 107,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Japan men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Kashima Antlers": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-01-15T00:00:00Z"
+        }
+      },
+      {
+        "VfL Bochum": {
+          "start time": "+2027-01-15T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2001-04-13T00:00:00Z",
+    "Instagram username": "matsu.yuta_official",
+    "X (Twitter) username": {
+      "matsuyuta_413": {
+        "number of subscribers": 41800,
+        "start time": "+2014-11-21T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "9050": {
+          "point in time": "+2021-01-06T00:00:00Z"
+        }
+      },
+      {
+        "11751": {
+          "point in time": "+2022-02-21T00:00:00Z"
+        }
+      },
+      {
+        "13888": {
+          "point in time": "+2023-02-04T00:00:00Z"
+        }
+      },
+      {
+        "27000": {
+          "Instagram username": "matsu.yuta_official",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "54000": {
+          "Instagram username": "matsu.yuta_official",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      },
+      {
+        "41800": {
+          "X (Twitter) username": "matsuyuta_413",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "name in kana": "まつむら ゆうた",
+    "country of citizenship": [
+      {
+        "Japan": {
+          "start time": "+2001-04-13T00:00:00Z"
+        }
+      }
+    ],
+    "family name": "Matsumura",
+    "country for sport": "Japan",
+    "place of birth": "Osaka Prefecture",
+    "residence": [
+      {
+        "Kashima": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-01-15T00:00:00Z"
+        }
+      },
+      {
+        "Bochum": {
+          "start time": "+2027-01-15T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualification – AFC third round": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2028–29 Bundesliga": {
+          "member of sports team": "VfL Bochum"
+        }
+      },
+      {
+        "2029–30 Bundesliga": {
+          "member of sports team": "VfL Bochum"
+        }
+      },
+      {
+        "2031–32 Süper Lig": {
+          "member of sports team": "Galatasaray S.K."
+        }
+      },
+      {
+        "2032–33 Süper Lig": {
+          "member of sports team": "Galatasaray S.K."
+        }
+      },
+      {
+        "2031–32 UEFA Champions League": {
+          "member of sports team": "Galatasaray S.K."
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification – AFC third round": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "J1 League": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-01-15T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2027-01-15T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Emeric Ardier": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "Kashima Antlers"
+        }
+      },
+      {
+        "Quillon Quinard": {
+          "start time": "+2027-01-15T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "member of sports team": "VfL Bochum"
+        }
+      },
+      {
+        "Zoran Ardard": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "VfL Bochum"
+        }
+      },
+      {
+        "Anselm Vaskhoff": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Galatasaray S.K."
+        }
+      },
+      {
+        "Goran Osturek": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Galatasaray S.K."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "43": {
+          "date of the first one": "+2020-07-12T00:00:00Z",
+          "date of the latest one": "+2034-11-19T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2026-03-24T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Japan men's national association football team"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "work period (start)": "+2020-00-00T00:00:00Z",
+    "spouse": "Ayumi Tanaka",
+    "child": [
+      "Haruto Matsumura"
+    ],
+    "number of children": 1,
+    "footedness": "right-footedness",
+    "height": "176 centimetre",
+    "mass": "70 kilogram",
+    "languages spoken, written or signed": [
+      "Japanese",
+      "German",
+      "English"
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Puma",
+      "Asahi",
+      "Calbee"
+    ],
+    "image": {
+      "Yuta-Matsumura-2034.jpg": {
+        "point in time": "+2034-11-12T00:00:00Z",
+        "media legend": [
+          "{'text': 'Yuta Matsumura warming up at the 2034 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "pseudonym": [
+      "Yuta",
+      "Matsu"
+    ],
+    "native language": "Japanese",
+    "religion or worldview": "Buddhism",
+    "name in native language": "{'text': '松村勇太', 'language': 'ja'}",
+    "short name": "{'text': 'Yuta Matsumura', 'language': 'en'}",
+    "award received": [
+      {
+        "J1 League Best Eleven": {
+          "point in time": [
+            "+2026-12-01T00:00:00Z"
+          ],
+          "conferred by": "J. League"
+        }
+      },
+      {
+        "Bundesliga Rookie of the Month": {
+          "point in time": [
+            "+2027-11-01T00:00:00Z"
+          ],
+          "conferred by": "Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": [
+            "+2032-06-01T00:00:00Z"
+          ],
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Japan men's national football team"
+        }
+      }
+    ]
+  }
+}

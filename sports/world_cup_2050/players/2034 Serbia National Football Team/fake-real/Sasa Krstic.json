@@ -1,0 +1,380 @@
+{
+  "Saša Krstić": {
+    "instance of": "human",
+    "date of birth": "+2019-11-07T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Hungary",
+      "Serbia"
+    ],
+    "place of birth": "Vrbas",
+    "sport": "association football",
+    "given name": "Saša",
+    "country for sport": "Serbia",
+    "height": "1.8 metre",
+    "image": {
+      "Sasa Krstic (cropped).png": {
+        "point in time": "+2039-07-20T00:00:00Z",
+        "media legend": "{'text': 'Saša Krstić (2039)', 'language': 'cs'}"
+      }
+    },
+    "family name": "Krstić",
+    "languages spoken, written or signed": "Hungarian",
+    "native language": "Hungarian",
+    "name in native language": "{'text': 'Saša Krstić', 'language': 'hu'}",
+    "Instagram username": "sasakrsticofficial",
+    "spouse": "Anna Varga",
+    "child": [
+      "Bence Krstić"
+    ],
+    "residence": [
+      {
+        "Vrbas": {
+          "start time": "+2019-11-07T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Alkmaar": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bournemouth": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AFC Bournemouth": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AFC Bournemouth": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "number of matches played/races/starts": 151,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 132,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Hungary men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 8,
+          "end time": "+2049-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Serbia men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Magyar Kupa": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2040-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "Hungary men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Hungary men's national association football team"
+        }
+      },
+      {
+        "Premier League 2039–24": {
+          "member of sports team": "AFC Bournemouth",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Europa League 2042–27": {
+          "member of sports team": "AFC Bournemouth",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "La Liga 2044–29": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Champions League 2045–30": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Serie A 2048–33": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Champions League 2049–34": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "FIFA World Cup 2050": {
+          "member of sports team": "Hungary men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Serbia men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Zoran Darardi": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Nando Torberg": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Zoran Darardi": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Nando Torberg": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Dorian Larini": {
+          "start time": "+2042-06-30T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Zoran Darardi": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Atlético Madrid"
+        }
+      },
+      {
+        "Emeric Frelell": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Hungarian Footballer of the Year": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Hungarian Football Federation"
+        }
+      },
+      {
+        "UEFA Team of the Year": {
+          "point in time": "+2046-00-00T00:00:00Z",
+          "conferred by": "Union of European Football Associations"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": "+2047-00-00T00:00:00Z",
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "Serie A Defender of the Year": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2038-06-09T00:00:00Z",
+          "date of the latest one": "+2050-11-17T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Club and international"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "38500": {
+          "Instagram username": "sasakrsticofficial",
+          "point in time": "+2039-07-20T00:00:00Z"
+        }
+      },
+      {
+        "430000": {
+          "Instagram username": "sasakrsticofficial",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "sasakrsticofficial",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1900000": {
+          "Instagram username": "sasakrsticofficial",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "left-back",
+      "left wing-back"
+    ],
+    "footedness": "left-footedness",
+    "number of children": 1,
+    "religion or worldview": "Christianity",
+    "pseudonym": [
+      "Krste",
+      "The Hungarian Bullet"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "OTP Bank"
+    ],
+    "field of work": "association football",
+    "work period (start)": "+2036-00-00T00:00:00Z",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Serbia men's national football team"
+        }
+      }
+    ]
+  }
+}

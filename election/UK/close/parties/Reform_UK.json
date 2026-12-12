@@ -1,0 +1,143 @@
+{
+  "Reform UK": {
+    "instance of": "political party",
+    "sRGB color hex triplet": "12B6CF",
+    "official website": {
+      "https://www.reformparty.uk": {
+        "language of work or name": "English"
+      }
+    },
+    "country": "United Kingdom",
+    "replaces": {
+      "Brexit Party": {
+        "point in time": "+2021-01-04T00:00:00Z"
+      }
+    },
+    "separated from": "UK Independence Party",
+    "different from": "Re:State",
+    "inception": "+2019-01-20T00:00:00Z",
+    "number of seats in assembly": [
+      {
+        "5": {
+          "legislative body": "House of Commons",
+          "start time": "+2024-03-11T00:00:00Z"
+        }
+      },
+      {
+        "2": {
+          "legislative body": "House of Commons",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      }
+    ],
+    "owned by": [
+      {
+        "Nigel Farage": {
+          "proportion": 0.533,
+          "point in time": "+2020-02-19T00:00:00Z"
+        }
+      },
+      {
+        "Richard Tice": {
+          "proportion": 0.333,
+          "point in time": "+2020-02-19T00:00:00Z"
+        }
+      },
+      {
+        "Paul Oakden": {
+          "proportion": 0.067,
+          "point in time": "+2020-02-19T00:00:00Z"
+        }
+      },
+      {
+        "Mehrtash A'zami": {
+          "proportion": 0.067,
+          "point in time": "+2020-02-19T00:00:00Z"
+        }
+      }
+    ],
+    "member count": [
+      {
+        "4": {
+          "point in time": "+2020-02-19T00:00:00Z"
+        }
+      },
+      {
+        "170000": {
+          "point in time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "point in time": "+2030-00-00T00:00:00Z"
+        }
+      },
+      {
+        "200000": {
+          "point in time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "legal form": [
+      {
+        "private company limited by shares": {
+          "end time": "+2025-00-00T00:00:00Z",
+          "reason for deprecated rank": "former entity"
+        }
+      },
+      {
+        "private company limited by guarantee": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "reason for preferred rank": "most recent value"
+        }
+      }
+    ],
+    "beneficial owner": "Nigel Farage",
+    "chairperson": [
+      {
+        "Richard Tice": {
+          "start time": "+2021-03-06T00:00:00Z",
+          "end time": "+2024-06-03T00:00:00Z"
+        }
+      },
+      {
+        "Nigel Farage": {
+          "start time": "+2024-06-03T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Sarah Thompson": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2035-01-01T00:00:00Z"
+        }
+      },
+      {
+        "James Barnett": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Marcus Cooper": {
+          "start time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Nigel Farage": {
+          "start time": "+2019-03-22T00:00:00Z",
+          "end time": "+2021-03-06T00:00:00Z"
+        }
+      },
+      {
+        "Catherine Blaiklock": {
+          "start time": "+2019-01-20T00:00:00Z",
+          "end time": "+2019-03-22T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "TheReformPartyUK",
+    "logo image": "Reform UK Party Ballot Logo.png",
+    "political alignment": "right-wing"
+  }
+}

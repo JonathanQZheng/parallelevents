@@ -1,0 +1,479 @@
+{
+  "Stan De Veer": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2021-02-07T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": "Belgium",
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2040-01-26T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Bologna FC 1925": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 63,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Belgium national under-17 association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Belgium national under-18 football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Belgium national under-19 football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Belgium national under-21 football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Belgium men's national football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 10
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Stan": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Denis": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "De Veer",
+    "place of birth": "Lier",
+    "image": {
+      "Stan de veer-1691931252.png": {
+        "point in time": "+2039-00-00T00:00:00Z"
+      }
+    },
+    "height": "180 centimetre",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "French",
+      "Italian"
+    ],
+    "native language": "Dutch",
+    "country for sport": "Belgium",
+    "birth name": "{'text': 'Stan Denis De Veer', 'language': 'nl'}",
+    "name in native language": "{'text': 'Stan De Veer', 'language': 'nl'}",
+    "spouse": "Charlotte Janssen",
+    "child": [
+      "Lucas De Veer",
+      "Emma De Veer"
+    ],
+    "residence": [
+      {
+        "Lier": {
+          "start time": "+2021-02-07T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Antwerp": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-01-25T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2040-01-26T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bournemouth": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bologna": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lille": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Royal Antwerp F.C.": {
+          "end time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2040-01-26T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bologna FC 1925": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2040-01-26T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2044-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2041–26 Premier League": {
+          "member of sports team": "AFC Bournemouth",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044–29 Serie A": {
+          "member of sports team": "Bologna FC 1925",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2046–31 Ligue 1": {
+          "member of sports team": "Lille OSC",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2048–33 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2049–34 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Beats by Dre"
+    ],
+    "award received": [
+      {
+        "Belgian Golden Shoe": {
+          "point in time": "+2040-01-00T00:00:00Z",
+          "conferred by": "Het Laatste Nieuws"
+        }
+      },
+      {
+        "AFC Bournemouth Player of the Year": {
+          "point in time": "+2043-05-00T00:00:00Z",
+          "conferred by": "AFC Bournemouth"
+        }
+      },
+      {
+        "Scottish Premiership Player of the Year": {
+          "point in time": "+2049-05-00T00:00:00Z",
+          "conferred by": "Scottish Professional Football League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "34": {
+          "date of the first one": "+2039-03-25T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club and international senior competitions"
+        }
+      }
+    ],
+    "number of children": 2,
+    "mass": "73 kilogram",
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "standeveer",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "420160": {
+          "Instagram username": "standeveer",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1300000": {
+          "Instagram username": "standeveer",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2600000": {
+          "Instagram username": "standeveer",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Sandro Neranu": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2040-01-26T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Zoran Darardi": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Nando Torberg": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Dorian Larini": {
+          "start time": "+2042-06-30T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Zoran Darardi": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Omar Larescu": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Bologna FC 1925"
+        }
+      },
+      {
+        "Soren Morez": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ]
+  }
+}

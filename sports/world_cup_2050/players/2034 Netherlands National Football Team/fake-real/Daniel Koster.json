@@ -1,0 +1,450 @@
+{
+  "Daniel Koster": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2018-05-16T00:00:00Z",
+    "given name": [
+      {
+        "Daniel": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Ina": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Dorothea": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2018-05-16T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Alkmaar",
+    "family name": "Koster",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English"
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Jong Ajax": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-12-31T00:00:00Z",
+          "number of matches played/races/starts": 60,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 155,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 130,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Netherlands men's national football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "name in native language": "{'text': 'Daniel Koster', 'language': 'nl'}",
+    "country for sport": "Netherlands",
+    "birth name": "{'text': 'Daniel Ina Dorothea Koster', 'language': 'nl'}",
+    "height": "1.82 metre",
+    "image": {
+      "GAE - Ajax - 52788474930 (Daniel Koster).jpg": {
+        "media legend": "{'text': 'Daniel Koster (2039)', 'language': 'cs'}"
+      },
+      "Daniel-Koster-Everton-2049.jpg": {
+        "media legend": "{'text': 'Daniel Koster with Everton (2049)', 'language': 'en'}",
+        "point in time": "+2049-08-15T00:00:00Z"
+      }
+    },
+    "participant in": [
+      {
+        "UEFA Champions League": {
+          "member of sports team": "AFC Ajax",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 2,
+          "point in time": [
+            "+2038-00-00T00:00:00Z",
+            "+2039-00-00T00:00:00Z",
+            "+2040-00-00T00:00:00Z",
+            "+2041-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "KNVB Cup": {
+          "member of sports team": "AFC Ajax",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3,
+          "point in time": [
+            "+2038-00-00T00:00:00Z",
+            "+2039-00-00T00:00:00Z",
+            "+2041-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 15,
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Austrian Cup": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 4,
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Premier League": {
+          "member of sports team": "Everton F.C.",
+          "number of matches played/races/starts": 130,
+          "number of points/goals/set scored": 17,
+          "point in time": [
+            "+2046-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z",
+            "+2049-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "FA Cup": {
+          "member of sports team": "Everton F.C.",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 3,
+          "point in time": [
+            "+2047-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z",
+            "+2049-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "member of sports team": "Everton F.C.",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 2,
+          "point in time": [
+            "+2048-00-00T00:00:00Z",
+            "+2049-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 UEFA Nations League": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Nando Corani": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2035-12-31T00:00:00Z",
+          "member of sports team": "Jong Ajax"
+        }
+      },
+      {
+        "Hektor Ostens": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Bastien Frelhoff": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2039-05-31T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Caius Velberg": {
+          "start time": "+2039-06-01T00:00:00Z",
+          "end time": "+2039-08-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Idris Ostenko": {
+          "start time": "+2039-08-01T00:00:00Z",
+          "end time": "+2040-05-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Jovan Stromola": {
+          "start time": "+2040-05-01T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Soren Mendurek": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Jovan Quinier": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "Cyprian Velsma": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eerste Divisie": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Amsterdam": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AFC Ajax": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Sophie Janssen",
+    "date of marriage": "+2045-06-22T00:00:00Z",
+    "child": [
+      "Lucas Koster"
+    ],
+    "number of children": 1,
+    "award received": [
+      {
+        "Austrian Bundesliga Team of the Year": {
+          "point in time": "+2044-06-01T00:00:00Z",
+          "conferred by": "Austrian Bundesliga"
+        }
+      },
+      {
+        "Everton Player of the Season": {
+          "point in time": "+2048-05-18T00:00:00Z",
+          "conferred by": "Everton F.C."
+        }
+      },
+      {
+        "Dutch Footballer Abroad": {
+          "point in time": "+2048-06-01T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "ethnic group": "Dutch people",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "65": {
+          "date of the first one": "+2036-11-08T00:00:00Z",
+          "date of the latest one": "+2050-12-15T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2038-09-23T00:00:00Z",
+          "date of the latest one": "+2049-10-11T00:00:00Z",
+          "league or competition": "international (senior)"
+        }
+      }
+    ],
+    "relative": [],
+    "Facebook username": "DanielKosterOfficial",
+    "Instagram username": "daniel.koster",
+    "X (Twitter) username": {
+      "DanKoster8": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2044-09-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "100000": {
+          "Instagram username": "daniel.koster",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "280000": {
+          "Instagram username": "daniel.koster",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "daniel.koster",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Heineken"
+    ],
+    "religion or worldview": "Christianity",
+    "pseudonym": [
+      "Dan Koster",
+      "DK8"
+    ],
+    "mass": "77 kilogram",
+    "field of work": "association football"
+  }
+}

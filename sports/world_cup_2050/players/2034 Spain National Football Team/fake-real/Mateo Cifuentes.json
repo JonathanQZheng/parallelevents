@@ -1,0 +1,395 @@
+{
+  "Mateo Cifuentes": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "full-back"
+    ],
+    "sport": "association football",
+    "country of citizenship": [
+      "Spain",
+      "Guinea"
+    ],
+    "given name": "Mateo",
+    "family name": "Cifuentes",
+    "second family name in Spanish name": "Martínez",
+    "date of birth": "+2019-10-18T00:00:00Z",
+    "place of birth": "Barcelona",
+    "height": "1.75 metre",
+    "image": {
+      "Esapana-inglaterra-74 (48899354493).jpg": {
+        "point in time": "+2035-10-14T00:00:00Z"
+      },
+      "Mateo-Cifuentes-Chelsea-2047.jpg": {
+        "point in time": "+2047-03-05T00:00:00Z",
+        "media legend": [
+          "{'text': 'Cifuentes with Chelsea in 2047', 'language': 'en'}"
+        ]
+      },
+      "Mateo-Cifuentes-InterMiami-2050.jpg": {
+        "point in time": "+2050-08-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Cifuentes playing for Inter Miami CF in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Q8347106": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "RCD Espanyol de Barcelona": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "end time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 340,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Chelsea FC": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "number of matches played/races/starts": 158,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Spain men's national football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Barcelona": {
+          "start time": "+2019-10-18T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Miami": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Barcelona": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea FC": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "La Liga": {
+          "start time": "+2037-08-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2045-08-00T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2049-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2045-08-00T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "U.S. Open Cup": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2040 UEFA European Championship": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044 FA Cup": {
+          "member of sports team": "Chelsea FC"
+        }
+      },
+      {
+        "2045-30 Premier League": {
+          "member of sports team": "Chelsea FC",
+          "number of matches played/races/starts": 36
+        }
+      },
+      {
+        "2049 Leagues Cup": {
+          "member of sports team": "Inter Miami CF"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Tiago Larstrom": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Silvan Brenville": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Umberto Quinado": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2037-01-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Quillon Mendens": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2037-11-06T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Tiago Larstrom": {
+          "start time": "+2037-11-06T00:00:00Z",
+          "end time": "+2038-08-27T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Quillon Mendens": {
+          "start time": "+2038-08-27T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Umberto Quinado": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Omar Brenanu": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Chelsea FC"
+        }
+      },
+      {
+        "Wouter Frelssen": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Chelsea FC"
+        }
+      },
+      {
+        "Viggo Ruvhoff": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "26": {
+          "date of the first one": "+2038-09-17T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2039-03-28T00:00:00Z",
+          "date of the latest one": "+2050-11-27T00:00:00Z",
+          "league or competition": "Spain men's national football team"
+        }
+      }
+    ],
+    "spouse": {
+      "Lucía Ramírez": {
+        "start time": "+2045-06-01T00:00:00Z"
+      }
+    },
+    "child": [
+      "Hugo Cifuentes Ramírez"
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Gatorade",
+      "Spotify"
+    ],
+    "native language": "Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Catalan",
+      "English",
+      "French"
+    ],
+    "footedness": "left-footedness",
+    "award received": [
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2041-06-01T00:00:00Z",
+            "+2042-06-01T00:00:00Z",
+            "+2043-06-01T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "UEFA Champions League Breakthrough XI": {
+          "point in time": "+2042-06-10T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "Chelsea Player of the Year": {
+          "point in time": "+2047-05-20T00:00:00Z",
+          "conferred by": "Chelsea FC"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2050-07-15T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "FIFA World Cup Best Young Player Award": {
+          "point in time": "+2042-07-19T00:00:00Z",
+          "statement is subject of": "2042 FIFA World Cup",
+          "conferred by": "FIFA"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1100000": {
+          "Instagram username": "mateocifuentes",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2600000": {
+          "Instagram username": "mateocifuentes",
+          "point in time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "4100000": {
+          "Instagram username": "mateocifuentes",
+          "point in time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "6000000": {
+          "Instagram username": "mateocifuentes",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 1,
+    "religion or worldview": "Catholicism",
+    "ethnic group": "Guinean Spaniards",
+    "field of work": "association football",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Spain men's national football team"
+        }
+      }
+    ]
+  }
+}

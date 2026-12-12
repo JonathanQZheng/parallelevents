@@ -1,0 +1,407 @@
+{
+  "Shahid Ansari": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2016-04-21T00:00:00Z",
+    "place of birth": "Barrackpore",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "occupation": "association football player",
+    "country of citizenship": "India",
+    "country for sport": "India",
+    "native language": "Bengali",
+    "languages spoken, written or signed": [
+      "Bengali",
+      "Hindi",
+      "English"
+    ],
+    "religion or worldview": "Islam",
+    "mass": "76 kilogram",
+    "height": "179 centimetre",
+    "image": {
+      "shahid-ansari-2045.jpg": {
+        "point in time": "+2045-05-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Shahid Ansari playing for FC Midtjylland', 'language': 'en'}"
+        ]
+      }
+    },
+    "given name": [
+      {
+        "Shahid": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Ansari",
+    "birth name": "{'text': 'Shahid Ansari', 'language': 'en'}",
+    "short name": "{'text': 'Shahid Ansari', 'language': 'en'}",
+    "field of work": "association football",
+    "sport": "association football",
+    "footedness": "right-footedness",
+    "ethnic group": "Bengali",
+    "pseudonym": [
+      "SA21"
+    ],
+    "spouse": {
+      "Fatima Rahman": {
+        "start time": "+2043-12-15T00:00:00Z"
+      }
+    },
+    "number of children": 1,
+    "child": [
+      "Imran Ansari"
+    ],
+    "father": "Parvez Ansari",
+    "mother": "Shabana Ansari",
+    "residence": [
+      {
+        "Barrackpore": {
+          "start time": "+2016-04-21T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Goa": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Herning": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AIFF Elite Academy": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Midtjylland": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "İstanbul Başakşehir F.K.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AIFF Elite Academy": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 37
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 21,
+          "sport number": "21"
+        }
+      },
+      {
+        "FC Midtjylland": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 28,
+          "sport number": "9"
+        }
+      },
+      {
+        "İstanbul Başakşehir F.K.": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 44,
+          "number of points/goals/set scored": 16,
+          "sport number": "11"
+        }
+      },
+      {
+        "India men's national under-23 football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "India men's national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 34
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "21": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "FC Midtjylland"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "İstanbul Başakşehir F.K."
+        }
+      },
+      {
+        "9": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "India men's national football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Indian Arrows (I-League)": {
+          "start time": "+2033-11-29T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "start time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2050-11-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042–27 Danish Superliga": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2044–29 Danish Superliga": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2045–30 Danish Superliga": {
+          "member of sports team": "FC Midtjylland",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2046–31 Danish Superliga": {
+          "member of sports team": "FC Midtjylland",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2048–33 Süper Lig": {
+          "member of sports team": "İstanbul Başakşehir F.K.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2050 Süper Lig": {
+          "member of sports team": "İstanbul Başakşehir F.K.",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "India men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2047 SAFF Championship": {
+          "member of sports team": "India men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "India men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "137": {
+          "date of the first one": "+2034-10-10T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all professional competitions"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "SAFF Championship Golden Boot": {
+          "point in time": "+2047-07-20T00:00:00Z",
+          "conferred by": "South Asian Football Federation"
+        }
+      },
+      {
+        "AIFF Men's Emerging Player of the Year": {
+          "point in time": "+2042-12-01T00:00:00Z",
+          "conferred by": "All India Football Federation"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Tata Motors",
+      "Byju's",
+      "Hero MotoCorp"
+    ],
+    "social media followers": [
+      {
+        "201600": {
+          "Instagram username": "shahidansari21",
+          "point in time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "shahidansari21",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "Instagram username": "shahidansari21",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Marek Torens": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-06-01T00:00:00Z",
+          "member of sports team": "AIFF Elite Academy"
+        }
+      },
+      {
+        "Goran Ostov": {
+          "start time": "+2038-06-01T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z",
+          "member of sports team": "AIFF Elite Academy"
+        }
+      },
+      {
+        "Marek Torens": {
+          "start time": "+2041-06-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "AIFF Elite Academy"
+        }
+      },
+      {
+        "Ulric Berberg": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "Paolo Dellhoff": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "Bastien Rondich": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "FC Midtjylland"
+        }
+      },
+      {
+        "Oriol Selier": {
+          "start time": "+2047-06-30T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "FC Midtjylland"
+        }
+      },
+      {
+        "Marek Larell": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "İstanbul Başakşehir F.K."
+        }
+      }
+    ],
+    "significant event": [
+      "first Indian player to score in Danish Superliga (2043)",
+      "first Indian player to play in Süper Lig (2048)",
+      "India's first World Cup goal scorer in 2050"
+    ],
+    "work period (start)": "+2033-11-29T00:00:00Z",
+    "X (Twitter) username": {
+      "shahidansari21": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-07-01T00:00:00Z"
+      }
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "Jhojan Torres": {
+    "given name": [
+      {
+        "Jhojan": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Camilo": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Torres",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "instance of": "human",
+    "sex or gender": "male",
+    "place of birth": "Cali",
+    "country of citizenship": [
+      {
+        "Colombia": {
+          "start time": "+2004-09-07T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "date of birth": "+2004-09-07T00:00:00Z",
+    "country for sport": "Colombia",
+    "languages spoken, written or signed": [
+      "Spanish"
+    ],
+    "native language": "Colombian Spanish",
+    "work period (start)": "+2021-01-01T00:00:00Z",
+    "religion or worldview": "Catholicism",
+    "height": "178 centimetre",
+    "mass": "73 kilogram",
+    "footedness": "right-footedness",
+    "ethnic group": "Colombians",
+    "number of children": 2,
+    "child": [
+      "Emilia Torres",
+      "Mateo Torres"
+    ],
+    "spouse": "Valentina Ruiz",
+    "date of marriage": "+2028-06-21T00:00:00Z",
+    "field of work": "association football",
+    "image": {
+      "Jhojan-Torres-2032.jpg": {
+        "point in time": "+2032-05-12T00:00:00Z",
+        "media legend": [
+          "{'text': 'Jhojan Torres with Girona FC', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "jhojancamilo10",
+    "X (Twitter) username": {
+      "jhojan_torres": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-03-10T00:00:00Z"
+      }
+    },
+    "Facebook username": "jhojantorresoficial",
+    "residence": [
+      {
+        "Cali": {
+          "start time": "+2004-09-07T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Monterrey": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Girona": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Arouca": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Deportivo Cali": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "CF Monterrey": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Girona FC": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Arouca": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Deportivo Cali": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "CF Monterrey": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Girona FC": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 123,
+          "number of points/goals/set scored": 25
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "FC Arouca": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Colombia men's national association football team": {
+          "start time": "+2023-06-01T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 14
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "28": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z",
+          "member of sports team": "Deportivo Cali"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "CF Monterrey"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Girona FC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "FC Arouca"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "Colombia men's national association football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Categoría Primera A": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030 FIFA World Cup qualifiers": {
+          "member of sports team": "Colombia men's national association football team"
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Girona FC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Girona FC",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 Premier League": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2033–34 UEFA Europa League": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Categoría Primera A Best Young Player": {
+          "point in time": "+2024-12-15T00:00:00Z",
+          "conferred by": "Dimayor"
+        }
+      },
+      {
+        "Liga MX Best Foreign Player": {
+          "point in time": "+2027-06-01T00:00:00Z",
+          "conferred by": "Liga MX"
+        }
+      },
+      {
+        "La Liga Revelation Team": {
+          "point in time": "+2029-05-30T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Colombian Footballer of the Year": {
+          "point in time": [
+            "+2030-12-10T00:00:00Z",
+            "+2032-12-10T00:00:00Z"
+          ],
+          "conferred by": "ACOLFUTPRO"
+        }
+      },
+      {
+        "Copa América Team of the Tournament": {
+          "point in time": "+2027-07-20T00:00:00Z",
+          "conferred by": "CONMEBOL"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "67": {
+          "date of the first one": "+2022-07-12T00:00:00Z",
+          "date of the latest one": "+2034-12-07T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "14": {
+          "date of the first one": "+2025-03-29T00:00:00Z",
+          "date of the latest one": "+2034-11-23T00:00:00Z",
+          "league or competition": "international (senior level)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "347": {
+          "date of the first one": "+2021-01-20T00:00:00Z",
+          "date of the latest one": "+2034-12-07T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "77": {
+          "date of the first one": "+2023-06-12T00:00:00Z",
+          "date of the latest one": "+2034-12-07T00:00:00Z",
+          "league or competition": "international (senior level)"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Emeric Galov": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-12-31T00:00:00Z",
+          "member of sports team": "Deportivo Cali"
+        }
+      },
+      {
+        "Zoran Morich": {
+          "start time": "+2023-06-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z",
+          "member of sports team": "Deportivo Cali"
+        }
+      },
+      {
+        "Joaquim Galez": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "member of sports team": "CF Monterrey"
+        }
+      },
+      {
+        "Leandro Mendescu": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "CF Monterrey"
+        }
+      },
+      {
+        "Tiago Zavurek": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Girona FC"
+        }
+      },
+      {
+        "Dorian Torurek": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "Wouter Galini": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "FC Arouca"
+        }
+      }
+    ],
+    "pseudonym": [
+      "La Joya de Cali",
+      "El Motor",
+      "Jhoja",
+      "Torres"
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Huawei",
+      "Colombina"
+    ],
+    "signature": "Firma de Jhojan Torres.svg",
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "jhojancamilo10",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "jhojancamilo10",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1820000": {
+          "Instagram username": "jhojancamilo10",
+          "point in time": "+2032-12-31T00:00:00Z"
+        }
+      },
+      {
+        "3800000": {
+          "Instagram username": "jhojancamilo10",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "relative": [
+      {
+        "Camilo Torres Sr.": {
+          "kinship to subject": "father"
+        }
+      }
+    ],
+    "significant event": [
+      "Debut in 2026 FIFA World Cup",
+      "First La Liga goal in 2028",
+      "Transfer to Fulham in 2032",
+      "Transfer to FC Arouca in 2034"
+    ],
+    "name in native language": "{'text': 'Jhojan Camilo Torres', 'language': 'es'}",
+    "birth name": "{'text': 'Jhojan Camilo Torres', 'language': 'es'}"
+  }
+}

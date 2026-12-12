@@ -1,0 +1,410 @@
+{
+  "Maarten Visser": {
+    "instance of": "human",
+    "height": "188 centimetre",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "date of birth": "+2014-01-22T00:00:00Z",
+    "given name": "Maarten",
+    "place of birth": "Rotterdam",
+    "sport": "association football",
+    "country of citizenship": [
+      "Kingdom of the Netherlands"
+    ],
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "name in native language": "{'text': 'Maarten Visser', 'language': 'nl'}",
+    "sibling": "Joël Visser",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English"
+    ],
+    "native language": "Dutch",
+    "sport number": [
+      {
+        "1": {
+          "member of sports team": "Feyenoord Rotterdam",
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "16": {
+          "member of sports team": "AS Monaco FC",
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Mallorca",
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "mass": "84 kilogram",
+    "work period (start)": "+2033-08-13T00:00:00Z",
+    "country for sport": "Netherlands",
+    "family name": "Visser",
+    "image": {
+      "Go Ahead Eagles - Feyenoord - 53679350950 (Maarten Visser).jpg": {
+        "point in time": "+2040-04-25T00:00:00Z"
+      },
+      "Visser_RealSociedad_2049.jpg": {
+        "point in time": "+2049-10-04T00:00:00Z",
+        "media legend": [
+          "{'text': 'Maarten Visser in action for Real Sociedad, 2049', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Rotterdam": {
+          "start time": "+2014-01-22T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Monaco": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Palma de Mallorca": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 234,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 145,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "Mallorca": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "Netherlands national under-16 association football team": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2030-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-17 football team": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-19 football team": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-20 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-21 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mallorca": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "KNVB Cup": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2035 UEFA European Under-21 Championship qualification Group 4": {
+          "member of sports team": "Netherlands national under-21 football team"
+        }
+      },
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044 Coupe de France Final": {
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "2049 Copa del Rey Final": {
+          "member of sports team": "Mallorca"
+        }
+      },
+      {
+        "2048-33 UEFA Champions League": {
+          "member of sports team": "Mallorca"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Rasmus Kastardi": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Umberto Delloza": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Cyprian Stromhoff": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Bram Kaststrom": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Desmond Vaskenko": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Quillon Quinini": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-08-21T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Oriol Vaskaga": {
+          "start time": "+2045-08-21T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Oriol Morola": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Fabrizio Vaskini": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Mallorca"
+        }
+      }
+    ],
+    "spouse": "Lisa van Dijk",
+    "date of marriage": "+2044-06-15T00:00:00Z",
+    "child": [
+      "Daan Visser",
+      "Sophie Visser"
+    ],
+    "number of children": 2,
+    "award received": [
+      {
+        "KNVB Cup": {
+          "point in time": "+2042-05-01T00:00:00Z",
+          "conferred by": "Royal Dutch Football Association"
+        }
+      },
+      {
+        "Ligue 1 Goalkeeper of the Year": {
+          "point in time": "+2045-05-20T00:00:00Z",
+          "conferred by": "Ligue de Football Professionnel"
+        }
+      },
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": "+2041-06-01T00:00:00Z",
+          "conferred by": "Voetbal International"
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": "+2049-06-01T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "All senior competitions (as of 2050)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "420160": {
+          "Instagram username": "maartenvisser",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "maartenvisser",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "Instagram username": "maartenvisser",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Philips",
+      "Heineken"
+    ],
+    "religion or worldview": "Christianity",
+    "signature": "Signature-Maarten-Visser.svg"
+  }
+}

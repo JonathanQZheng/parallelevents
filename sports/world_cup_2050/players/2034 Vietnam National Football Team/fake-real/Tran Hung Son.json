@@ -1,0 +1,407 @@
+{
+  "Trần Hùng Sơn": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "place of birth": "Vietnam",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "date of birth": "+1993-09-08T00:00:00Z",
+    "country of citizenship": "Vietnam",
+    "languages spoken, written or signed": "Vietnamese",
+    "family name": "Trần",
+    "given name": [
+      "Sơn",
+      "Hùng"
+    ],
+    "image": {
+      "TRAN HUNG SON - VIE vs JPN - 2019.01.24 (cropped).jpg": {
+        "point in time": "+2019-01-24T00:00:00Z",
+        "media legend": [
+          "{'text': 'Trần Hùng Sơn tại Asian Cup 2019', 'language': 'vi'}",
+          "{'text': 'Tran Hung Son at Asian Cup 2019', 'language': 'en'}"
+        ]
+      }
+    },
+    "spouse": "Lê Thị Mai",
+    "child": [
+      "Trần Minh Quân"
+    ],
+    "residence": [
+      {
+        "Hà Nội": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Yokohama": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Sydney": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Hanoi FC": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z",
+          "number of matches played/races/starts": 255,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "Sài Gòn F.C.": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2015-12-31T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Vietnam national under-20 football team": {
+          "start time": "+2011-01-01T00:00:00Z",
+          "end time": "+2011-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Vietnam national under-23 football team": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2015-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Yokohama F. Marinos": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Sydney FC": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Vietnam men's national association football team": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 13
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Hanoi FC": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Yokohama F. Marinos": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Sydney FC": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "V.League 1": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "J1 League": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "A-League Men": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-20T00:00:00Z"
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "start time": "+2019-01-05T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "V.League 1 2016–2027 seasons": {
+          "member of sports team": "Hanoi FC"
+        }
+      },
+      {
+        "2028 J1 League": {
+          "member of sports team": "Yokohama F. Marinos"
+        }
+      },
+      {
+        "2029 J1 League": {
+          "member of sports team": "Yokohama F. Marinos"
+        }
+      },
+      {
+        "2030 J1 League": {
+          "member of sports team": "Yokohama F. Marinos"
+        }
+      },
+      {
+        "2031 J1 League": {
+          "member of sports team": "Yokohama F. Marinos"
+        }
+      },
+      {
+        "AFC Champions League 2028–2031": {
+          "member of sports team": "Yokohama F. Marinos"
+        }
+      },
+      {
+        "A-League Men 2032 season": {
+          "member of sports team": "Sydney FC"
+        }
+      },
+      {
+        "A-League Men 2033 season": {
+          "member of sports team": "Sydney FC"
+        }
+      },
+      {
+        "A-League Men 2034 season": {
+          "member of sports team": "Sydney FC"
+        }
+      },
+      {
+        "AFC Champions League 2032–2034": {
+          "member of sports team": "Sydney FC"
+        }
+      },
+      {
+        "2019 AFC Asian Cup": {
+          "member of sports team": "Vietnam men's national association football team"
+        }
+      },
+      {
+        "2023 AFC Asian Cup": {
+          "member of sports team": "Vietnam men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualifiers": {
+          "member of sports team": "Vietnam men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualifiers": {
+          "member of sports team": "Vietnam men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Vietnam men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Vietnam men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Osric Seleiro": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2020-12-31T00:00:00Z",
+          "member of sports team": "Hanoi FC"
+        }
+      },
+      {
+        "Xaver Osteiro": {
+          "start time": "+2020-12-31T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Hanoi FC"
+        }
+      },
+      {
+        "Osric Seleiro": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Hanoi FC"
+        }
+      },
+      {
+        "Omar Ostssen": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z",
+          "member of sports team": "Hanoi FC"
+        }
+      },
+      {
+        "Aurel Frelberg": {
+          "start time": "+2026-12-31T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z",
+          "member of sports team": "Hanoi FC"
+        }
+      },
+      {
+        "Kenji Morville": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "member of sports team": "Yokohama F. Marinos"
+        }
+      },
+      {
+        "Kenji Morville": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Yokohama F. Marinos"
+        }
+      },
+      {
+        "Zeno Wendanu": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "Sydney FC"
+        }
+      },
+      {
+        "Leandro Stromez": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Sydney FC"
+        }
+      },
+      {
+        "Zeno Wendanu": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Sydney FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "44": {
+          "date of the first one": "+2015-02-14T00:00:00Z",
+          "date of the latest one": "+2034-08-25T00:00:00Z",
+          "league or competition": "club football (all competitions)"
+        }
+      },
+      {
+        "13": {
+          "date of the first one": "+2019-01-08T00:00:00Z",
+          "date of the latest one": "+2033-09-10T00:00:00Z",
+          "league or competition": "international (Vietnam men's national team)"
+        }
+      }
+    ],
+    "number of children": 1,
+    "mass": "70 kilogram",
+    "height": "170 centimetre",
+    "Instagram username": "tranhungson88",
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "tranhungson88",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "650000": {
+          "Instagram username": "tranhungson88",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Sơn Chíp",
+      "Sơn Trần"
+    ],
+    "award received": [
+      {
+        "Vietnam Golden Ball": {
+          "point in time": [
+            "+2019-12-01T00:00:00Z",
+            "+2027-12-01T00:00:00Z"
+          ],
+          "conferred by": "Sài Gòn Giải Phóng"
+        }
+      },
+      {
+        "V.League 1 Best Midfielder": {
+          "point in time": "+2026-10-01T00:00:00Z",
+          "conferred by": "V.League 1"
+        }
+      },
+      {
+        "J.League Team of the Year": {
+          "point in time": "+2029-12-01T00:00:00Z",
+          "conferred by": "J1 League"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Buddhism",
+    "field of work": "association football",
+    "sponsor": [
+      "Mizuno",
+      "Vinamilk"
+    ],
+    "number of matches played/races/starts": [
+      {
+        "458": {
+          "date of the first one": "+2015-01-01T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "league or competition": "club football (all competitions)"
+        }
+      },
+      {
+        "124": {
+          "date of the first one": "+2018-01-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "international (Vietnam men's national team)"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Vietnam men's national football team"
+        }
+      }
+    ]
+  }
+}

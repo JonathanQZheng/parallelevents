@@ -1,0 +1,427 @@
+{
+  "Nestor Irankunda": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2006-02-09T00:00:00Z",
+    "occupation": "association football player",
+    "given name": "Nestor",
+    "family name": "Irankunda",
+    "place of birth": "Kigoma",
+    "sport": "association football",
+    "country of citizenship": [
+      "Australia"
+    ],
+    "country for sport": "Australia",
+    "height": "1.75 metre",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "member of sports team": [
+      {
+        "Grasshopper Club Zürich": {
+          "position played on team / speciality": "forward",
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 40,
+          "sport number": "66"
+        }
+      },
+      {
+        "Olympiacos FC": {
+          "position played on team / speciality": "forward",
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 44,
+          "sport number": "17"
+        }
+      },
+      {
+        "LOSC Lille": {
+          "position played on team / speciality": "forward",
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 27,
+          "sport number": "11"
+        }
+      },
+      {
+        "Australia men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Grasshopper Club Zürich": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos FC": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "LOSC Lille": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Zürich": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Piraeus": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lille": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Swiss Super League 2025–26": {
+          "member of sports team": "Grasshopper Club Zürich",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Swiss Super League 2026–27": {
+          "member of sports team": "Grasshopper Club Zürich",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Swiss Super League 2027–28": {
+          "member of sports team": "Grasshopper Club Zürich",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Super League Greece 2028–29": {
+          "member of sports team": "Olympiacos FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Super League Greece 2029–30": {
+          "member of sports team": "Olympiacos FC",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Super League Greece 2030–31": {
+          "member of sports team": "Olympiacos FC",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Super League Greece 2031–32": {
+          "member of sports team": "Olympiacos FC",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Ligue 1 2032–33": {
+          "member of sports team": "LOSC Lille",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Ligue 1 2033–34": {
+          "member of sports team": "LOSC Lille",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "UEFA Europa League 2029–30": {
+          "member of sports team": "Olympiacos FC",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "UEFA Champions League 2032–33": {
+          "member of sports team": "LOSC Lille",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "AFC Asian Cup 2027": {
+          "member of sports team": "Australia men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "AFC Asian Cup 2031": {
+          "member of sports team": "Australia men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "FIFA World Cup qualification 2026": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "FIFA World Cup 2030": {
+          "member of sports team": "Australia men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "FIFA World Cup 2034": {
+          "member of sports team": "Australia men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "award received": [
+      {
+        "A-League Men Young Footballer of the Year": {
+          "point in time": "+2024-06-01T00:00:00Z",
+          "conferred by": "A-League Men"
+        }
+      },
+      {
+        "Grasshopper Club Zürich Player of the Season": {
+          "point in time": "+2027-06-01T00:00:00Z",
+          "conferred by": "Grasshopper Club Zürich"
+        }
+      },
+      {
+        "Olympiacos FC Player of the Season": {
+          "point in time": "+2030-05-31T00:00:00Z",
+          "conferred by": "Olympiacos FC"
+        }
+      },
+      {
+        "PFA Australia Footballer of the Year": {
+          "point in time": "+2033-08-01T00:00:00Z",
+          "conferred by": "Professional Footballers Australia"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "111": {
+          "date of the first one": "+2023-10-25T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "13": {
+          "date of the first one": "+2026-03-15T00:00:00Z",
+          "date of the latest one": "+2034-11-22T00:00:00Z",
+          "league or competition": "Senior international (Australia)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "259": {
+          "date of the first one": "+2025-01-15T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "63": {
+          "date of the first one": "+2026-03-15T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "league or competition": "Senior international (Australia)"
+        }
+      }
+    ],
+    "spouse": {
+      "Amelia Williams": {
+        "start time": "+2031-06-21T00:00:00Z"
+      }
+    },
+    "number of children": 1,
+    "child": [
+      "Leo Irankunda"
+    ],
+    "footedness": "right-footedness",
+    "significant event": [
+      "Scored first international goal for Australia (2026)",
+      "Transfer to Olympiacos FC (2028)",
+      "Transfer to LOSC Lille (2032)"
+    ],
+    "sport number": [
+      {
+        "66": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Grasshopper Club Zürich"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos FC"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "LOSC Lille"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Bastien Freleiro": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Grasshopper Club Zürich"
+        }
+      },
+      {
+        "Wouter Berier": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos FC"
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos FC"
+        }
+      },
+      {
+        "Emeric Velado": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos FC"
+        }
+      },
+      {
+        "Anselm Selstrom": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-03-22T00:00:00Z",
+          "member of sports team": "LOSC Lille"
+        }
+      },
+      {
+        "Benedek Larell": {
+          "start time": "+2033-03-22T00:00:00Z",
+          "member of sports team": "LOSC Lille"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Swiss Super League": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Gatorade"
+    ],
+    "social media followers": [
+      {
+        "1000000": {
+          "Instagram username": "irankunda_nestor",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3500000": {
+          "Instagram username": "irankunda_nestor",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6000000": {
+          "Instagram username": "irankunda_nestor",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "father": "Isaac Irankunda",
+    "native language": "English",
+    "image": {
+      "Nestor-Irankunda-Grasshoppers-2027.jpg": {
+        "point in time": "+2027-05-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Nestor Irankunda playing for Grasshopper Club Zürich', 'language': 'en'}"
+        ]
+      }
+    }
+  }
+}

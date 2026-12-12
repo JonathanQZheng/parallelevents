@@ -1,0 +1,443 @@
+{
+  "Dani Olmo": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1998-05-07T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Terrassa",
+    "position played on team / speciality": [
+      "attacking midfielder",
+      "midfielder"
+    ],
+    "country of citizenship": "Spain",
+    "languages spoken, written or signed": [
+      "Catalan",
+      "Spanish",
+      "English",
+      "German"
+    ],
+    "sport": "association football",
+    "employer": [
+      {
+        "GNK Dinamo Zagreb": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "RB Leipzig": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2024-08-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "GNK Dinamo Zagreb": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 20
+        }
+      },
+      {
+        "Spain national under-16 association football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Spain national under-17 football team": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Spain national under-18 football team": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2016-01-01T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "FC Barcelona": {
+          "competition class": "youth sports",
+          "start time": "+2007-00-00T00:00:00Z",
+          "end time": "+2014-00-00T00:00:00Z"
+        }
+      },
+      {
+        "RCD Espanyol de Barcelona": {
+          "competition class": "youth sports",
+          "start time": "+2006-00-00T00:00:00Z",
+          "end time": "+2007-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Spain national under-21 association football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 6,
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "GNK Dinamo Zagreb Academy": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "competition class": "youth sports",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "RB Leipzig": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 107,
+          "number of points/goals/set scored": 17,
+          "end time": "+2024-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Spain men's national football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "number of matches played/races/starts": 225,
+          "number of points/goals/set scored": 72,
+          "sport number": "20",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 100,
+          "number of points/goals/set scored": 28,
+          "sport number": "20",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship": {
+          "member of sports team": "Spain national under-21 association football team"
+        }
+      },
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 2
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "UEFA Champions League 2025–26": {
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "La Liga 2025–26": {
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "2029 UEFA European Championship": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Primeira Liga 2031–32": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "UEFA Champions League 2032–33": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "20": {
+          "member of sports team": [
+            "FC Barcelona",
+            "SL Benfica"
+          ]
+        }
+      },
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Spain men's national football team"
+        }
+      }
+    ],
+    "mass": "68 kilogram",
+    "height": "176 centimetre",
+    "given name": [
+      {
+        "Daniel": {
+          "nickname": "{'text': 'Dani', 'language': 'es'}"
+        }
+      },
+      {
+        "Dani": {
+          "object of statement has role": "nickname"
+        }
+      }
+    ],
+    "country for sport": "Spain",
+    "work period (start)": "+2015-02-07T00:00:00Z",
+    "Instagram username": "daniolmo7",
+    "family name": "Olmo",
+    "second family name in Spanish name": "Carvajal",
+    "father": "Miquel Olmo Forte",
+    "birth name": "{'text': 'Daniel Olmo Carvajal', 'language': 'es'}",
+    "name in native language": "{'text': 'Dani Olmo', 'language': 'es'}",
+    "Munzinger Sport number": "01000010463",
+    "X (Twitter) username": {
+      "daniolmo7": {
+        "start time": "+2018-08-30T00:00:00Z",
+        "point in time": "+2034-12-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "36231": {
+          "point in time": "+2023-06-06T00:00:00Z"
+        }
+      },
+      {
+        "2680000": {
+          "Instagram username": "daniolmo7",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      },
+      {
+        "420000": {
+          "X (Twitter) username": "daniolmo7",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": "Dani Olmo 2022.jpg",
+    "residence": [
+      {
+        "Leipzig": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2024-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Barcelona": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Clara Garcia",
+    "child": [
+      "Lucas Olmo Garcia",
+      "Sofia Olmo Garcia"
+    ],
+    "number of children": 2,
+    "total goals in career": [
+      {
+        "170": {
+          "league or competition": "club career",
+          "date of the first one": "+2015-09-12T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z"
+        }
+      },
+      {
+        "29": {
+          "league or competition": "Spain men's national football team",
+          "date of the first one": "+2019-11-15T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Dani Olmo"
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Red Bull",
+      "Nike",
+      "Spotify"
+    ],
+    "league or competition": [
+      {
+        "Prva HNL": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2024-08-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Rasmus Tavssen": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2020-01-01T00:00:00Z",
+          "member of sports team": "GNK Dinamo Zagreb"
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Lorcan Selani": {
+          "start time": "+2021-06-30T00:00:00Z",
+          "end time": "+2022-09-08T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Emeric Corovski": {
+          "start time": "+2022-09-08T00:00:00Z",
+          "end time": "+2024-08-01T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Benedek Frelville": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Emil Selardi": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Idris Tavssen": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Yusuf Dellens": {
+          "start time": "+2033-06-30T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "award received": [
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2025-06-01T00:00:00Z",
+            "+2027-06-01T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Primeira Liga Player of the Month": {
+          "point in time": "+2032-10-01T00:00:00Z",
+          "conferred by": "Primeira Liga"
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": "+2026-06-01T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "UEFA Europa League Winner": {
+          "point in time": "+2029-05-24T00:00:00Z",
+          "conferred by": "UEFA",
+          "member of sports team": "FC Barcelona"
+        }
+      }
+    ]
+  }
+}

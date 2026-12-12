@@ -1,0 +1,134 @@
+{
+  "Armin Shadmehr": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Saipa FC": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 44,
+          "number of points/goals/set scored": 6,
+          "sport number": "11",
+          "league or competition": "Persian Gulf Pro League"
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2035-06-30T00:00:00Z",
+          "number of matches played/races/starts": 139,
+          "number of points/goals/set scored": 15,
+          "time played": "9120 minute",
+          "sport number": "14",
+          "league or competition": "Süper Lig"
+        }
+      },
+      {
+        "Adelaide United FC": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2037-06-30T00:00:00Z",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 3,
+          "time played": "2820 minute",
+          "sport number": "6",
+          "league or competition": "A-League"
+        }
+      },
+      {
+        "Tractor SC": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2039-06-30T00:00:00Z",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 4,
+          "league or competition": "Persian Gulf Pro League",
+          "sport number": [
+            "4",
+            "8"
+          ]
+        }
+      },
+      {
+        "Iran men's national under-23 football team": {
+          "start time": "+2030-08-01T00:00:00Z",
+          "end time": "+2031-09-30T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1,
+          "league or competition": "Asian Games"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2039-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2008-03-14T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Tehran",
+    "country of citizenship": "Iran",
+    "image": "Armin_Shadmehr_2049.jpg",
+    "given name": [
+      {
+        "Armin": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2031 AFC Asian Cup",
+      "2034 FIFA World Cup qualification"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "Persian",
+      "English",
+      "Turkish"
+    ],
+    "mass": "78 kilogram",
+    "height": "179 centimetre",
+    "league or competition": "Persian Gulf Pro League",
+    "work period (start)": "+2026-07-01T00:00:00Z",
+    "work period (end)": "+2039-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Nassaji Mazandaran": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Fayha FC": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Foolad FC": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-01-09T00:00:00Z"
+        }
+      },
+      {
+        "Iran men's national association football team": {
+          "start time": "+2045-01-10T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Iran",
+    "family name": "Shadmehr",
+    "birth name": "{'text': 'Armin Shadmehr', 'language': 'fa'}",
+    "native language": "Persian",
+    "name in native language": "{'text': 'آرمین شادمهر', 'language': 'fa'}",
+    "residence": "Tabriz",
+    "Instagram username": "arminshadmehr_official"
+  }
+}

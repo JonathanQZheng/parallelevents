@@ -1,0 +1,40 @@
+{
+  "2035 Thessaly earthquake": {
+    "instance of": [
+      "earthquake",
+      "natural disaster"
+    ],
+    "number of deaths": 17,
+    "coordinate location": "{'latitude': 39.650, 'longitude': 22.420, 'altitude': None, 'precision': 2.7777777777778e-05, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "locator map image": [
+      "2035 Thessaly earthquake map.png"
+    ],
+    "point in time": {
+      "+2035-09-14T00:00:00Z": {
+        "series ordinal": "1"
+      }
+    },
+    "country": "Greece",
+    "vertical depth": "14 kilometre",
+    "image": "2035 Thessaly earthquake - rail derailment aftermath.jpg",
+    "earthquake magnitude on the moment magnitude scale": 6.3,
+    "duration": "45 second",
+    "location": [
+      "Thessaly",
+      "Larissa",
+      "Volos"
+    ],
+    "earthquake magnitude on the Richter magnitude scale": 6.3,
+    "has effect": {
+      "2035 Thessaly High-Speed Rail Derailment": {
+        "instance of": "rail accident",
+        "coordinate location": "{'latitude': 39.636, 'longitude': 22.415, 'altitude': None, 'precision': 2.7777777777778e-05, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+        "point in time": "+2035-09-14T00:01:00Z",
+        "number of deaths": 3,
+        "number of injured": 41,
+        "image": "2035 Larissa derailment - overturned cars.jpg",
+        "location": "Larissa, Thessaly, Greece"
+      }
+    }
+  }
+}

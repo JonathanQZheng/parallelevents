@@ -1,0 +1,424 @@
+{
+  "Erkut Dervişoğlu": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2014-04-14T00:00:00Z",
+    "country of citizenship": "Turkey",
+    "member of sports team": [
+      {
+        "Fenerbahçe Istanbul": {
+          "start time": "+2035-07-00T00:00:00Z",
+          "end time": "+2039-09-01T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "MKE Ankaragücü": {
+          "start time": "+2031-02-00T00:00:00Z",
+          "end time": "+2035-07-00T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Turkey national under-17 football team": {
+          "start time": "+2030-08-00T00:00:00Z",
+          "end time": "+2030-08-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Turkey national under-19 football team": {
+          "start time": "+2033-02-00T00:00:00Z",
+          "end time": "+2033-02-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Turkey national under-20 football team": {
+          "start time": "+2034-06-00T00:00:00Z",
+          "end time": "+2034-06-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Turkey national under-21 football team": {
+          "start time": "+2034-03-00T00:00:00Z",
+          "end time": "+2036-10-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Turkey men's national football team": {
+          "start time": "+2037-05-00T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 63,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "number of matches played/races/starts": 158,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "place of birth": "Osmangazi",
+    "name in native language": {
+      "text": "Erkut Dervişoğlu",
+      "language": "tr"
+    },
+    "given name": "Erkut",
+    "family name": "Dervişoğlu",
+    "languages spoken, written or signed": "Turkish",
+    "native language": "Turkish",
+    "image": [
+      {
+        "Erkut Dervişoğlu (2037-22 Süper Lig) - Resim1.png": {
+          "media legend": [
+            {
+              "text": "Erkut Dervişoğlu mit der Kapitänsbinde (Februar 2038)",
+              "language": "de"
+            },
+            {
+              "text": "Erkut Dervişoğlu with the captain's armband (February 2038)",
+              "language": "en"
+            },
+            {
+              "text": "Erkut Dervişoğlu kaptan kolluğu ile (Şubat 2038)",
+              "language": "tr"
+            }
+          ],
+          "point in time": "+2038-02-00T00:00:00Z",
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Erkut Dervişoğlu.jpg": {
+          "media legend": [
+            {
+              "text": "Erkut Dervişoğlu (Oktober 2037)",
+              "language": "de"
+            },
+            {
+              "text": "Erkut Dervişoğlu (October 2037)",
+              "language": "en"
+            },
+            {
+              "text": "Erkut Dervişoğlu (Octubre de 2037)",
+              "language": "es"
+            },
+            {
+              "text": "Erkut Dervişoğlu (Ekim 2037)",
+              "language": "tr"
+            }
+          ],
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "height": "1.98 metre",
+    "country for sport": "Turkey",
+    "sport number": [
+      {
+        "98": {
+          "member of sports team": "Fenerbahçe Istanbul",
+          "start time": "+2035-08-00T00:00:00Z",
+          "end time": "+2036-07-00T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Fenerbahçe Istanbul",
+          "start time": "+2036-09-00T00:00:00Z",
+          "end time": "+2039-08-00T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Manchester United F.C.",
+          "start time": "+2039-09-03T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "AS Roma",
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Galatasaray S.K.",
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Osmangazi": {
+          "start time": "+2014-04-14T00:00:00Z",
+          "end time": "+2031-02-00T00:00:00Z"
+        }
+      },
+      {
+        "Ankara": {
+          "start time": "+2031-02-00T00:00:00Z",
+          "end time": "+2035-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2035-07-00T00:00:00Z",
+          "end time": "+2039-09-01T00:00:00Z"
+        }
+      },
+      {
+        "Manchester": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Süper Lig": {
+          "start time": "+2031-02-00T00:00:00Z",
+          "end time": "+2039-09-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2040-25 Premier League": {
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "2043–28 Premier League": {
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "2044–29 Serie A": {
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "2045–30 Serie A": {
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "2049–34 Süper Lig": {
+          "member of sports team": "Galatasaray S.K."
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Emil Larstrom": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2039-09-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe Istanbul"
+        }
+      },
+      {
+        "Piet Saveiro": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "Eliseo Wendstrom": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "Dorian Zavhoff": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Galatasaray S.K."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "club career",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "411": {
+          "league or competition": "club career",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "70": {
+          "league or competition": "international career",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Turkish Footballer of the Year": {
+          "point in time": "+2043-00-00T00:00:00Z",
+          "conferred by": "Türkiye Futbol Federasyonu"
+        }
+      },
+      {
+        "Turkish Footballer of the Year": {
+          "point in time": "+2047-00-00T00:00:00Z",
+          "conferred by": "Türkiye Futbol Federasyonu"
+        }
+      },
+      {
+        "Süper Lig Goalkeeper of the Season": {
+          "point in time": "+2050-06-01T00:00:00Z",
+          "conferred by": "Türkiye Futbol Federasyonu"
+        }
+      }
+    ],
+    "spouse": "Zeynep Kılıç",
+    "date of marriage": "+2043-06-00T00:00:00Z",
+    "child": [
+      "Bora Dervişoğlu",
+      "Deniz Dervişoğlu"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Nike",
+      "Turkish Airlines"
+    ],
+    "social media followers": [
+      {
+        "6500000": {
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

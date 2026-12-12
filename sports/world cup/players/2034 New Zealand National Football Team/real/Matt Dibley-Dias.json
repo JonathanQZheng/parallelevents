@@ -1,0 +1,334 @@
+{
+  "Matt Dibley-Dias": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-10-29T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "native language": "English",
+    "place of birth": "England",
+    "country of citizenship": [
+      "England",
+      {
+        "New Zealand": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "height": "178 centimetre",
+    "mass": "73 kilogram",
+    "footedness": "right-footedness",
+    "field of work": "association football",
+    "religion or worldview": "Christianity",
+    "languages spoken, written or signed": [
+      "English",
+      "Portuguese"
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "New Zealand men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Fulham F.C.": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Fulham F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 340,
+          "number of points/goals/set scored": 39
+        }
+      },
+      {
+        "England national football team": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 3,
+          "end time": "+2033-12-31T00:00:00Z"
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "end time": "+2027-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Premier League 2024-25": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "FA Cup 2026": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "EFL Cup 2028": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Europa League 2027-28": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "England national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 UEFA European Championship": {
+          "member of sports team": "England national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "340": {
+          "league or competition": "Premier League",
+          "point in time": "+2034-05-25T00:00:00Z"
+        }
+      },
+      {
+        "50": {
+          "league or competition": "FA Cup",
+          "point in time": "+2034-05-25T00:00:00Z"
+        }
+      },
+      {
+        "38": {
+          "league or competition": "EFL Cup",
+          "point in time": "+2034-05-25T00:00:00Z"
+        }
+      },
+      {
+        "24": {
+          "league or competition": "UEFA club competitions",
+          "point in time": "+2034-05-25T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "39": {
+          "league or competition": "Premier League",
+          "date of the first one": "+2025-03-14T00:00:00Z",
+          "date of the latest one": "+2034-05-18T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "league or competition": "FA Cup",
+          "date of the first one": "+2026-01-07T00:00:00Z",
+          "date of the latest one": "+2033-03-12T00:00:00Z"
+        }
+      },
+      {
+        "2": {
+          "league or competition": "EFL Cup",
+          "date of the first one": "+2027-10-15T00:00:00Z",
+          "date of the latest one": "+2034-10-25T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "league or competition": "UEFA competitions",
+          "date of the first one": "+2027-09-28T00:00:00Z",
+          "date of the latest one": "+2027-12-12T00:00:00Z"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "country for sport": "New Zealand",
+    "position held": {
+      "Fulham F.C. vice-captain": {
+        "start time": "+2031-00-00T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "270000": {
+          "Instagram username": "mattdibleydias",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "mattdibleydias",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2400000": {
+          "Instagram username": "mattdibleydias",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "mattdibleydias",
+    "Instagram username": "mattdibleydias",
+    "X (Twitter) username": {
+      "mattdibleydias": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-01-01T00:00:00Z"
+      }
+    },
+    "image": {
+      "Matt-Dibley-Dias-Fulham-2034.jpg": {
+        "point in time": "+2034-05-25T00:00:00Z",
+        "media legend": [
+          "{'text': 'Matt Dibley-Dias with Fulham in 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "London": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "relative": [
+      {
+        "Mother": {
+          "kinship to subject": "mother"
+        }
+      },
+      {
+        "Father": {
+          "kinship to subject": "father"
+        }
+      }
+    ],
+    "spouse": "Jessica Carter",
+    "date of marriage": "+2032-06-18T00:00:00Z",
+    "child": [
+      "Lucas Dibley-Dias"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "EA Sports",
+      "Lucozade",
+      "Samsung"
+    ],
+    "award received": [
+      {
+        "Fulham Young Player of the Year": {
+          "point in time": "+2026-05-12T00:00:00Z",
+          "conferred by": "Fulham F.C."
+        }
+      },
+      {
+        "PFA Team of the Year": {
+          "point in time": [
+            "+2030-05-10T00:00:00Z",
+            "+2032-05-12T00:00:00Z"
+          ],
+          "conferred by": "Professional Footballers' Association"
+        }
+      },
+      {
+        "Fulham Player of the Season": {
+          "point in time": "+2031-05-18T00:00:00Z",
+          "conferred by": "Fulham F.C."
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Lorcan Corinho": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "Aurel Darier": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "Dorian Torurek": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      }
+    ],
+    "significant event": [
+      "2034 FIFA World Cup"
+    ],
+    "birth name": "{'text': 'Matt Dibley-Dias', 'language': 'en'}",
+    "name in native language": "{'text': 'Matt Dibley-Dias', 'language': 'en'}",
+    "short name": "{'text': 'M. Dibley-Dias', 'language': 'en'}",
+    "work period (start)": "+2023-00-00T00:00:00Z"
+  }
+}

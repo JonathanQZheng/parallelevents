@@ -1,0 +1,437 @@
+{
+  "Stipe Biuk": {
+    "instance of": "human",
+    "date of birth": "+2002-12-26T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "given name": "Stipe",
+    "country of citizenship": "Croatia",
+    "place of birth": "Split",
+    "position played on team / speciality": [
+      "forward",
+      "left winger"
+    ],
+    "league or competition": [
+      {
+        "Major League Soccer": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-11-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "point in time": [
+            "+2022-11-00T00:00:00Z",
+            "+2030-06-00T00:00:00Z",
+            "+2034-11-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "point in time": [
+            "+2028-06-00T00:00:00Z",
+            "+2032-06-00T00:00:00Z"
+          ]
+        }
+      }
+    ],
+    "country for sport": "Croatia",
+    "employer": [
+      {
+        "Los Angeles FC": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-11-30T00:00:00Z"
+        }
+      },
+      {
+        "SC Braga": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Split": {
+          "start time": "+2002-12-26T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-12-01T00:00:00Z"
+        }
+      },
+      {
+        "Braga": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Enschede": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Los Angeles FC": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-11-30T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 44,
+          "sport number": "7"
+        }
+      },
+      {
+        "SC Braga": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 32,
+          "sport number": "11"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 24,
+          "sport number": "17"
+        }
+      },
+      {
+        "Croatia men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 21
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship qualification": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2029–30 Primeira Liga": {
+          "member of sports team": "SC Braga",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2031–32 Eredivisie": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2033–34 Eredivisie": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Croatia men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Piet Dellhoff": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-08-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "Lorcan Vasksma": {
+          "start time": "+2026-08-01T00:00:00Z",
+          "end time": "+2027-11-30T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "Xaver Mendhoff": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Jovan Zavini": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Oriol Savenko": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Yusuf Tavetti": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Sandro Tavovic": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Player of the Month": {
+          "point in time": "+2026-05-00T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Croatian Football Hope of the Year": {
+          "point in time": "+2027-12-01T00:00:00Z",
+          "conferred by": "Croatian Football Federation"
+        }
+      },
+      {
+        "Primeira Liga Team of the Season": {
+          "point in time": [
+            "+2028-06-01T00:00:00Z",
+            "+2030-06-01T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Croatia national team Most Improved Player": {
+          "point in time": "+2030-12-01T00:00:00Z",
+          "conferred by": "Croatian Football Federation"
+        }
+      },
+      {
+        "Eredivisie Team of the Month": {
+          "point in time": "+2033-10-01T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "121": {
+          "date of the first one": "+2021-07-17T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "club career (all competitions)"
+        }
+      },
+      {
+        "21": {
+          "date of the first one": "+2023-06-12T00:00:00Z",
+          "date of the latest one": "+2034-11-26T00:00:00Z",
+          "point in time": "+2034-12-01T00:00:00Z",
+          "league or competition": "Croatia men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "304": {
+          "date of the first one": "+2021-07-17T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "club career (all competitions)"
+        }
+      },
+      {
+        "77": {
+          "date of the first one": "+2022-09-23T00:00:00Z",
+          "date of the latest one": "+2034-11-26T00:00:00Z",
+          "point in time": "+2034-12-01T00:00:00Z",
+          "league or competition": "Croatia men's national association football team"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Croatian",
+      "English",
+      "Portuguese",
+      "Dutch"
+    ],
+    "spouse": "Lana Perković",
+    "date of marriage": "+2029-06-21T00:00:00Z",
+    "child": [
+      "Mate Biuk",
+      "Sara Biuk"
+    ],
+    "number of children": 2,
+    "native language": "Croatian",
+    "religion or worldview": "Catholicism",
+    "height": "183 centimetre",
+    "mass": "74 kilogram",
+    "footedness": "left-footedness",
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-11-30T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      },
+      {
+        "14": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Croatia men's national football team"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "father": "Ivan Biuk",
+    "mother": "Marija Biuk",
+    "relative": [
+      {
+        "Petar Biuk": {
+          "kinship to subject": "brother"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Ožujsko",
+      "Hrvatski Telekom"
+    ],
+    "Instagram username": "stipebiuk",
+    "Facebook username": "stipebiukofficial",
+    "X (Twitter) username": {
+      "biukstipe": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-04-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "stipebiuk",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "725000": {
+          "Instagram username": "stipebiuk",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "Instagram username": "stipebiuk",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Stipe-Biuk-MLS-2023.jpg": {
+        "point in time": "+2023-04-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Stipe Biuk with LAFC in 2023', 'language': 'en'}"
+        ]
+      }
+    },
+    "pseudonym": [
+      "Biuka",
+      "The Split Arrow"
+    ],
+    "significant event": [
+      "Primeira Liga debut",
+      "First World Cup goal",
+      "Marriage to Lana Perković"
+    ],
+    "name in native language": "{'text': 'Stipe Biuk', 'language': 'hr'}",
+    "birth name": "{'text': 'Stipe Biuk', 'language': 'hr'}"
+  }
+}

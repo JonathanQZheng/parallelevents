@@ -1,0 +1,19 @@
+{
+  "Tongi tornado": {
+    "instance of": [
+      "tornado",
+      "EF5 tornado"
+    ],
+    "country": "Bangladesh",
+    "number of deaths": 600,
+    "number of injured": 3750,
+    "cost of damage": 4200000000,
+    "location": [
+      "Tongi",
+      "Gazipur Sadar Upazila",
+      "Bangladesh"
+    ],
+    "coordinate location": "{'latitude': 23.8756, 'longitude': 90.3975, 'altitude': None, 'precision': 0.022177606951857, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "point in time": "+2034-05-27T04:15:00Z"
+  }
+}

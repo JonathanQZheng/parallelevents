@@ -1,0 +1,136 @@
+{
+  "Simon Fairbrook": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Sheffield Wednesday F.C.": {
+          "start time": "+2013-07-01T00:00:00Z",
+          "end time": "+2016-06-30T00:00:00Z",
+          "number of matches played/races/starts": 65,
+          "number of points/goals/set scored": 7,
+          "sport number": [
+            "15",
+            "8"
+          ],
+          "time played": "5120 minute",
+          "league or competition": "EFL Championship"
+        }
+      },
+      {
+        "Granada CF": {
+          "start time": "+2016-07-01T00:00:00Z",
+          "end time": "+2019-06-30T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 4,
+          "sport number": [
+            "6"
+          ],
+          "time played": "6040 minute",
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "PSV Eindhoven": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 3,
+          "time played": "3285 minute",
+          "league or competition": "Eredivisie",
+          "sport number": [
+            "4",
+            "17"
+          ]
+        }
+      },
+      {
+        "Portsmouth F.C.": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2024-05-15T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 12,
+          "sport number": "10",
+          "time played": "7120 minute",
+          "league or competition": "EFL League One"
+        }
+      },
+      {
+        "England under-21 national football team": {
+          "start time": "+2016-09-03T00:00:00Z",
+          "end time": "+2018-10-16T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1,
+          "time played": "560 minute",
+          "league or competition": "UEFA European Under-21 Championship"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2013-07-01T00:00:00Z",
+          "end time": "+2024-05-15T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2024-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+1996-04-18T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Leeds",
+    "country of citizenship": "United Kingdom",
+    "image": "Simon_Fairbrook_2033_press.jpg",
+    "given name": [
+      {
+        "Simon": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2021 EFL Trophy Final",
+      "2017 UEFA European Under-21 Championship"
+    ],
+    "position played on team / speciality": "central midfielder",
+    "languages spoken, written or signed": [
+      "English",
+      "Spanish",
+      "Dutch"
+    ],
+    "mass": "77 kilogram",
+    "height": "179 centimetre",
+    "league or competition": "EFL Championship",
+    "work period (start)": "+2013-07-01T00:00:00Z",
+    "work period (end)": "+2024-05-15T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Fleetwood Town F.C.": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "OH Leuven": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "England",
+    "family name": "Fairbrook",
+    "birth name": "{'text': 'Simon Fairbrook', 'language': 'en'}",
+    "native language": "English",
+    "name in native language": "{'text': 'Simon Fairbrook', 'language': 'en'}",
+    "residence": "Harrogate",
+    "Instagram username": "sfairbrook96"
+  }
+}

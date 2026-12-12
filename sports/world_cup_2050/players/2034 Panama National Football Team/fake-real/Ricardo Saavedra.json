@@ -1,0 +1,391 @@
+{
+  "Ricardo Saavedra": {
+    "date of birth": "+2017-10-19T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": "Panama",
+    "country for sport": "Panama",
+    "ethnic group": "Panamanians",
+    "native language": "Panamanian Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Panamanian Spanish"
+    ],
+    "place of birth": "Panama City",
+    "height": "180 centimetre",
+    "mass": "77 kilogram",
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "family name": "Saavedra",
+    "given name": [
+      {
+        "Ricardo": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "short name": "{'text': 'Saavedra', 'language': 'es'}",
+    "name in native language": "{'text': 'Ricardo Saavedra', 'language': 'es'}",
+    "image": {
+      "Partido Galicia - Panamá en Balaídos 21 (Ricardo Saavedra).jpg": {
+        "point in time": "+2039-11-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ricardo Saavedra en partido internacional', 'language': 'es'}",
+          "{'text': 'Saavedra in 2039', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Sociedad Deportiva Atlético Nacional": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Club Atlético Independiente de La Chorrera": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-00-00T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Club Deportivo Universitario": {
+          "start time": "+2042-01-00T00:00:00Z",
+          "end time": "+2044-07-00T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "C.S.D. Municipal": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Panama men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Sociedad Deportiva Atlético Nacional": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Club Atlético Independiente de La Chorrera": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Club Deportivo Universitario": {
+          "start time": "+2042-01-00T00:00:00Z",
+          "end time": "+2044-07-00T00:00:00Z"
+        }
+      },
+      {
+        "C.S.D. Municipal": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Panama City": {
+          "start time": "+2017-10-19T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Guatemala City": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga Panameña de Fútbol": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2044-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Liga Nacional de Guatemala": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Panama men's national association football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2043 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2045 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2047 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "CONCACAF Champions Cup 2045": {
+          "member of sports team": "C.S.D. Municipal",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048 MLS Cup Playoffs": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "sponsor": [
+      "New Balance",
+      "Gatorade",
+      "Copa Airlines"
+    ],
+    "award received": [
+      {
+        "Liga Panameña de Fútbol Best Young Player": {
+          "point in time": "+2040-00-00T00:00:00Z",
+          "conferred by": "Liga Panameña de Fútbol"
+        }
+      },
+      {
+        "C.S.D. Municipal Player of the Season": {
+          "point in time": "+2045-00-00T00:00:00Z",
+          "conferred by": "C.S.D. Municipal"
+        }
+      },
+      {
+        "Panama National Team Player of the Year": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "FEPAFUT"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "38": {
+          "date of the first one": "+2037-05-01T00:00:00Z",
+          "date of the latest one": "+2050-11-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2043-06-15T00:00:00Z",
+          "date of the latest one": "+2050-11-10T00:00:00Z",
+          "league or competition": "international (senior, Panama)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "35": {
+          "date of the first one": "+2034-09-01T00:00:00Z",
+          "date of the latest one": "+2038-04-10T00:00:00Z",
+          "league or competition": "Sociedad Deportiva Atlético Nacional"
+        }
+      },
+      {
+        "80": {
+          "date of the first one": "+2038-08-01T00:00:00Z",
+          "date of the latest one": "+2042-05-10T00:00:00Z",
+          "league or competition": "Club Atlético Independiente de La Chorrera"
+        }
+      },
+      {
+        "62": {
+          "date of the first one": "+2042-01-10T00:00:00Z",
+          "date of the latest one": "+2044-06-20T00:00:00Z",
+          "league or competition": "Club Deportivo Universitario"
+        }
+      },
+      {
+        "92": {
+          "date of the first one": "+2044-07-15T00:00:00Z",
+          "date of the latest one": "+2047-06-10T00:00:00Z",
+          "league or competition": "C.S.D. Municipal"
+        }
+      },
+      {
+        "92": {
+          "date of the first one": "+2047-08-05T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Chicago Fire FC"
+        }
+      }
+    ],
+    "number of children": 2,
+    "child": [
+      "Mateo Saavedra",
+      "Valeria Saavedra"
+    ],
+    "spouse": "Gabriela Mendoza",
+    "signature": "Ricardo_Saavedra_signature.svg",
+    "social media followers": [
+      {
+        "35000": {
+          "Instagram username": "ricardosaavedra",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "80000": {
+          "Instagram username": "ricardosaavedra",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "150000": {
+          "Instagram username": "ricardosaavedra",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "375000": {
+          "Instagram username": "ricardosaavedra",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "ricardosaavedra",
+    "Instagram username": "ricardosaavedra",
+    "X (Twitter) username": {
+      "ricardosaavedra": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-03-10T00:00:00Z"
+      }
+    },
+    "head coach": [
+      {
+        "Lorcan Pellier": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-12-31T00:00:00Z",
+          "member of sports team": "Club Atlético Independiente de La Chorrera"
+        }
+      },
+      {
+        "Goran Ardov": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Club Deportivo Universitario"
+        }
+      },
+      {
+        "Xaver Darens": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "C.S.D. Municipal"
+        }
+      },
+      {
+        "Wilmer Nerardi": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Ricky",
+      "El León del Istmo",
+      "Sava",
+      "El Panameño de Hierro"
+    ],
+    "field of work": "association football",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ]
+  }
+}

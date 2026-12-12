@@ -1,0 +1,257 @@
+{
+  "2050 FIFA World Cup Match 9, Italy v Qatar": {
+    "participating team": [
+      {
+        "Italy men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Qatar men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "Tianjin Olympic Centre",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "9"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Draw",
+    "part of": "2050 FIFA World Cup Group E",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 59939,
+    "referee": [
+      {
+        "Matey Szolláth": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Lachlan Trevors": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Iván Zurita": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Chen Rongyu": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Malik Joseph": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-12T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-12T00:00:00Z",
+    "points/goal scored by": [],
+    "schematic": "ITA-QAT 2050-06-12.svg",
+    "image": "Italy vs Qatar WC2050 Gnonto and El-Badawi.jpg",
+    "participant": [
+      {
+        "Nicola Ricci": {
+          "sport number": 22,
+          "member of sports team": "Italy men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Matteo Bellanova": {
+          "sport number": 13,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Alberto Marinelli": {
+          "sport number": 2,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Samuele Zanfretta": {
+          "sport number": 15,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Matteo Romano": {
+          "sport number": 14,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Antonio Fabbri": {
+          "sport number": 10,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Simone Rossi": {
+          "sport number": 5,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Luca Marchegiani": {
+          "sport number": 20,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Luca Venturini": {
+          "sport number": 7,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Emmanuel N'Komo": {
+          "sport number": 11,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Tommaso Colombo": {
+          "sport number": 9,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Leonardo Sorrentino": {
+          "sport number": 6,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Samuel Campolongo": {
+          "sport number": 26,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Christian Ekwueme": {
+          "sport number": 3,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Enrico Castiglia": {
+          "sport number": 8,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Antonio Lo Presti": {
+          "sport number": 25,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Fahad Al-Malki": {
+          "sport number": 16,
+          "member of sports team": "Qatar men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Raed Al-Ajmi": {
+          "sport number": 3,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Bilal Al Hajri": {
+          "sport number": 15,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Samir Al Mohannadi": {
+          "sport number": 10,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Ahmed Al-Dosari": {
+          "sport number": 12,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Fahim Al-Sabah": {
+          "sport number": 18,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Mansour Al-Kuwari": {
+          "sport number": 6,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Yassine Al-Rawi": {
+          "sport number": 23,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Nasser El-Badawi": {
+          "sport number": 9,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Suleiman Ouedraogo": {
+          "sport number": 24,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Adam Al-Mansouri": {
+          "sport number": 26,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Hassan Al Obaidli": {
+          "sport number": 14,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Mohamed Al-Sulaiti": {
+          "sport number": 7,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Ayham Al-Mutairi": {
+          "sport number": 11,
+          "member of sports team": "Qatar men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Emmanuel N'Komo": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

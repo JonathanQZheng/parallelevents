@@ -1,0 +1,488 @@
+{
+  "Mykola Matviyenko": {
+    "instance of": "human",
+    "date of birth": "+1996-05-02T00:00:00Z",
+    "place of birth": "Saky",
+    "occupation": "association football player",
+    "given name": "Mykola",
+    "family name": "Matviyenko",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Ukraine": {
+          "start time": "+1996-05-02T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Ukraine",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back",
+      "left-back"
+    ],
+    "sport": "association football",
+    "footedness": "left-footedness",
+    "height": "181 centimetre",
+    "mass": "69 kilogram",
+    "work period (start)": "+2015-00-00T00:00:00Z",
+    "on focus list of Wikimedia project": "WikiProject Ukraine",
+    "image": {
+      "Mykola Matviyenko 2016.jpg": {
+        "point in time": "+2016-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Matviyenko in 2016', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "koliamatvienko",
+    "sport number": [
+      {
+        "25": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "18": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "4": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "5": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Ukraine men's national football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Shakhtar Donetsk": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 320,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Ukraine national under-18 football team": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2013-12-31T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ukraine national under-19 football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-12-31T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ukraine national under-21 football team": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2017-12-31T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Ukraine men's national association football team": {
+          "start time": "+2017-03-01T00:00:00Z",
+          "number of matches played/races/starts": 145,
+          "number of points/goals/set scored": 7
+        }
+      },
+      "FC Vorskla Poltava"
+    ],
+    "employer": [
+      {
+        "FC Shakhtar Donetsk": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Donetsk": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Warsaw": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Antwerp": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ekstraklasa": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2017-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2016-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "FC Shakhtar Donetsk",
+            "Celtic F.C.",
+            "Royal Antwerp F.C."
+          ],
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "member of sports team": [
+            "FC Shakhtar Donetsk",
+            "Celtic F.C.",
+            "Royal Antwerp F.C."
+          ],
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Ukrainian Premier League": {
+          "member of sports team": "FC Shakhtar Donetsk",
+          "number of matches played/races/starts": 245,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "member of sports team": "Royal Antwerp F.C.",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "UEFA Euro 2028 qualifying": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Ukraine men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "Ukraine men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "26": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "7": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "549": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "145": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Ukrainian",
+      "Russian",
+      "English"
+    ],
+    "head coach": [
+      {
+        "Kofi Haldenko": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Umberto Laroza": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Pascoe Lundstrom": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2025-07-15T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Vitor Savez": {
+          "start time": "+2025-07-15T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Anselm Haldville": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Lior Toraga": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "Farid Mendsma": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      }
+    ],
+    "spouse": "Anastasiya Matviyenko",
+    "child": [
+      "Dmytro Matviyenko",
+      "Olena Matviyenko"
+    ],
+    "award received": [
+      {
+        "Ukrainian Premier League champion": {
+          "point in time": [
+            "+2017-00-00T00:00:00Z",
+            "+2018-00-00T00:00:00Z",
+            "+2019-00-00T00:00:00Z",
+            "+2020-00-00T00:00:00Z",
+            "+2022-00-00T00:00:00Z",
+            "+2025-00-00T00:00:00Z"
+          ],
+          "conferred by": "Ukrainian Association of Football"
+        }
+      },
+      {
+        "Ukrainian Cup winner": {
+          "point in time": [
+            "+2018-00-00T00:00:00Z",
+            "+2019-00-00T00:00:00Z",
+            "+2024-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Ukrainian Super Cup winner": {
+          "point in time": [
+            "+2023-00-00T00:00:00Z",
+            "+2024-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Scottish Premiership champion": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "Scottish Professional Football League"
+        }
+      },
+      {
+        "Scottish Cup winner": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "Scottish Football Association"
+        }
+      },
+      {
+        "Belgian Pro League champion": {
+          "point in time": [
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": "Royal Belgian Football Association"
+        }
+      },
+      {
+        "Ukrainian Footballer of the Year": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z"
+          ],
+          "conferred by": "Ukrainian Association of Football"
+        }
+      }
+    ],
+    "religion or worldview": "Orthodox Christianity",
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Joma"
+    ],
+    "social media followers": [
+      {
+        "270000": {
+          "Instagram username": "koliamatvienko",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "410000": {
+          "Instagram username": "koliamatvienko",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "720000": {
+          "Instagram username": "koliamatvienko",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "koliamatvienko",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Ukrainian",
+    "name in native language": "{'text': 'Микола Матвієнко', 'language': 'uk'}"
+  }
+}

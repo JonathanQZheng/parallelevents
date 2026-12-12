@@ -1,0 +1,154 @@
+{
+  "Radek Volek": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "FK Teplice": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 4,
+          "sport number": [
+            "7",
+            "11"
+          ],
+          "time played": "2850 minute",
+          "league or competition": "Czech First League"
+        }
+      },
+      {
+        "VVV-Venlo": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 9,
+          "sport number": "8",
+          "time played": "4092 minute",
+          "league or competition": "Eerste Divisie"
+        }
+      },
+      {
+        "Wisła Kraków": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2036-06-30T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 11,
+          "sport number": [
+            "10",
+            "8"
+          ],
+          "time played": "6245 minute",
+          "league or competition": "Ekstraklasa"
+        }
+      },
+      {
+        "Sigma Olomouc": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "number of matches played/races/starts": 46,
+          "number of points/goals/set scored": 6,
+          "sport number": "8",
+          "time played": "3340 minute",
+          "league or competition": "Czech First League"
+        }
+      },
+      {
+        "FC Lausanne-Sport": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 3,
+          "sport number": "6",
+          "time played": "2036 minute",
+          "league or competition": "Swiss Super League"
+        }
+      },
+      {
+        "Czech Republic national under-21 football team": {
+          "start time": "+2031-09-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2,
+          "league or competition": "UEFA European Under-21 Championship"
+        }
+      },
+      {
+        "Czech Republic men's national association football team": {
+          "start time": "+2034-03-23T00:00:00Z",
+          "end time": "+2039-11-19T00:00:00Z",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 1,
+          "time played": "1320 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2011-04-14T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Brno",
+    "country of citizenship": "Czech Republic",
+    "image": "Radek_Volek_2049_CZE.jpg",
+    "given name": [
+      {
+        "Radek": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2036 UEFA European Championship",
+      "2038 FIFA World Cup"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "Czech",
+      "English",
+      "Polish"
+    ],
+    "mass": "78 kilogram",
+    "height": "181 centimetre",
+    "league or competition": "Czech First League",
+    "work period (start)": "+2028-07-01T00:00:00Z",
+    "work period (end)": "+2040-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "FC Baník Ostrava": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SK Austria Klagenfurt": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "league or competition": "Austrian Football Bundesliga"
+        }
+      },
+      {
+        "Czech Republic men's national association football team": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Czech Republic",
+    "family name": "Volek",
+    "birth name": "{'text': 'Radek Volek', 'language': 'cs'}",
+    "native language": "Czech",
+    "name in native language": "{'text': 'Radek Volek', 'language': 'cs'}",
+    "residence": "Prague",
+    "Instagram username": "radekvolek"
+  }
+}

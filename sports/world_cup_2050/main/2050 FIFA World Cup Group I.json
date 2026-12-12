@@ -1,0 +1,68 @@
+{
+  "2050 FIFA World Cup Group I": {
+    "instance of": "group during sports competition",
+    "part of": "2050 FIFA World Cup",
+    "country": "China",
+    "competition class": "men's association football",
+    "sport": "association football",
+    "point in time": "+2050-00-00T00:00:00Z",
+    "organizer": "FIFA",
+    "participating team": [
+      {
+        "Spain men's national football team": {
+          "ranking": 1,
+          "number of matches played/races/starts": 3,
+          "number of wins": 3,
+          "number of draws/ties": 0,
+          "number of losses": 0,
+          "number of points/goals/set scored": 9,
+          "number of points/goals conceded": 2
+        }
+      },
+      {
+        "Egypt men's national football team": {
+          "ranking": 2,
+          "number of matches played/races/starts": 3,
+          "number of wins": 2,
+          "number of draws/ties": 0,
+          "number of losses": 1,
+          "number of points/goals/set scored": 4,
+          "number of points/goals conceded": 5
+        }
+      },
+      {
+        "Czech Republic men's national football team": {
+          "ranking": 3,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 0,
+          "number of losses": 2,
+          "number of points/goals/set scored": 8,
+          "number of points/goals conceded": 6
+        }
+      },
+      {
+        "China men's national football team": {
+          "ranking": 4,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 0,
+          "number of losses": 3,
+          "number of points/goals/set scored": 4,
+          "number of points/goals conceded": 12
+        }
+      }
+    ],
+    "topic's main template": "Q111676776",
+    "has part(s)": [
+      "2050 FIFA World Cup Match 17, Spain v China",
+      "2050 FIFA World Cup Match 18, Egypt v Czech Republic",
+      "2050 FIFA World Cup Match 41, China v Czech Republic",
+      "2050 FIFA World Cup Match 42, Spain v Egypt",
+      "2050 FIFA World Cup Match 65, Czech Republic v Spain",
+      "2050 FIFA World Cup Match 66, China v Egypt"
+    ],
+    "start time": "+2050-06-14T00:00:00Z",
+    "end time": "+2050-06-26T00:00:00Z"
+  }
+}

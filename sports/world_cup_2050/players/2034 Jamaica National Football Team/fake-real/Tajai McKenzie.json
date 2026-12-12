@@ -1,0 +1,349 @@
+{
+  "Tajai McKenzie": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2019-11-04T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Jamaica": {
+          "start time": "+2019-11-04T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Filton",
+    "height": "1.8 metre",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "country for sport": "Jamaica",
+    "residence": [
+      {
+        "Edinburgh": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Birmingham": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Seville": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Heart of Midlothian F.C.": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Birmingham City F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 133,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Real Betis Balompié": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Jamaica men's national association football team": {
+          "start time": "+2039-03-01T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Heart of Midlothian F.C.": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Birmingham City F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Betis Balompié": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Scottish Premiership": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Jamaica men's national association football team",
+          "number of matches played/races/starts": 9
+        }
+      },
+      {
+        "2048-33 La Liga": {
+          "member of sports team": "Real Betis Balompié",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2049-34 La Liga": {
+          "member of sports team": "Real Betis Balompié",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2043–28 EFL Championship": {
+          "member of sports team": "Birmingham City F.C.",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044–29 EFL Championship": {
+          "member of sports team": "Birmingham City F.C.",
+          "number of matches played/races/starts": 44,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2045–30 EFL Championship": {
+          "member of sports team": "Birmingham City F.C.",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046–31 EFL Championship": {
+          "member of sports team": "Birmingham City F.C.",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2041–26 Scottish Premiership": {
+          "member of sports team": "Heart of Midlothian F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2042–27 Scottish Premiership": {
+          "member of sports team": "Heart of Midlothian F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Jamaica Football Federation Player of the Year": {
+          "point in time": [
+            "+2045-12-00T00:00:00Z",
+            "+2049-12-00T00:00:00Z"
+          ],
+          "conferred by": "Jamaica Football Federation"
+        }
+      },
+      {
+        "EFL Championship Team of the Season": {
+          "point in time": [
+            "+2044-05-00T00:00:00Z"
+          ],
+          "conferred by": "English Football League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2039-08-20T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club football (all competitions)"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "333": {
+          "date of the first one": "+2039-08-05T00:00:00Z",
+          "date of the latest one": "+2050-12-15T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club football (all competitions)"
+        }
+      },
+      {
+        "77": {
+          "date of the first one": "+2039-03-25T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Jamaica men's national association football team"
+        }
+      }
+    ],
+    "spouse": "Kaya Sinclair",
+    "date of marriage": "+2047-07-12T00:00:00Z",
+    "child": [
+      "Zane McKenzie"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "Red Stripe",
+      "Gatorade"
+    ],
+    "social media followers": [
+      {
+        "15000": {
+          "Instagram username": "tajaimckenzie",
+          "point in time": "+2040-07-01T00:00:00Z"
+        }
+      },
+      {
+        "41000": {
+          "Instagram username": "tajaimckenzie",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "130000": {
+          "Instagram username": "tajaimckenzie",
+          "point in time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "390000": {
+          "Instagram username": "tajaimckenzie",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "English",
+    "languages spoken, written or signed": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "religion or worldview": "Christianity",
+    "father": "Michael McKenzie",
+    "mother": "Alicia McKenzie",
+    "work period (start)": "+2037-01-01T00:00:00Z",
+    "footedness": "right-footedness",
+    "ethnic group": "Jamaican British",
+    "Facebook username": "tajaimckenzie",
+    "Instagram username": "tajaimckenzie",
+    "given name": "Tajai",
+    "family name": "McKenzie",
+    "birth name": "Tajai McKenzie",
+    "head coach": [
+      {
+        "Niklas Veleiro": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Birmingham City F.C."
+        }
+      },
+      {
+        "Emil Bermann": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Birmingham City F.C."
+        }
+      },
+      {
+        "Zoran Haldurek": {
+          "start time": "+2046-08-01T00:00:00Z",
+          "end time": "+2047-05-16T00:00:00Z",
+          "member of sports team": "Birmingham City F.C."
+        }
+      },
+      {
+        "Kenji Mendell": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Real Betis Balompié"
+        }
+      },
+      {
+        "Teodor Kastardi": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "member of sports team": "Real Betis Balompié"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Jamaica men's national football team"
+        }
+      }
+    ]
+  }
+}

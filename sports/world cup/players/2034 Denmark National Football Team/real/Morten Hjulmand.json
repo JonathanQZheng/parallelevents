@@ -1,0 +1,449 @@
+{
+  "Morten Hjulmand": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+1999-06-25T00:00:00Z",
+    "place of birth": "Kastrup",
+    "country of citizenship": [
+      {
+        "Kingdom of Denmark": {
+          "start time": "+1999-06-25T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Admira Wacker": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2020-08-31T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "US Lecce": {
+          "start time": "+2021-01-18T00:00:00Z",
+          "end time": "+2023-08-17T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Sporting CP": {
+          "start time": "+2023-08-17T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 152,
+          "number of points/goals/set scored": 8,
+          "sport number": "42"
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 139,
+          "number of points/goals/set scored": 10,
+          "sport number": "8"
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 6,
+          "sport number": "6"
+        }
+      },
+      {
+        "Denmark national under-21 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Denmark men's national association football team": {
+          "start time": "+2022-09-22T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "sport": "association football",
+    "given name": "Morten",
+    "image": {
+      "Morten Hjulmand, Athletic Club 2034.jpg": {
+        "point in time": "+2034-11-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Hjulmand playing for Athletic Club, 2034', 'language': 'en'}",
+          "{'text': 'Morten Hjulmand i Athletic Club, 2034', 'language': 'da'}"
+        ]
+      }
+    },
+    "family name": "Hjulmand",
+    "Scandinavian middle family name": [
+      {
+        "Blom": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Due": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "height": "1.85 metre",
+    "country for sport": "Denmark",
+    "birth name": "{'text': 'Morten Blom Due Hjulmand', 'language': 'da'}",
+    "name in native language": "{'text': 'Morten Hjulmand', 'language': 'da'}",
+    "languages spoken, written or signed": [
+      "Danish",
+      "English",
+      "Portuguese",
+      "Spanish"
+    ],
+    "native language": "Danish",
+    "Instagram username": "mortenhjulmand",
+    "residence": [
+      {
+        "Kastrup": {
+          "start time": "+1999-06-25T00:00:00Z",
+          "end time": "+2018-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Vienna": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2020-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Lecce": {
+          "start time": "+2021-01-18T00:00:00Z",
+          "end time": "+2023-08-17T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2023-08-17T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bilbao": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Sporting CP": {
+          "start time": "+2023-08-17T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      "Denmark men's national association football team"
+    ],
+    "league or competition": [
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2020-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Serie B": {
+          "start time": "+2021-01-18T00:00:00Z",
+          "end time": "+2022-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-08-17T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2023-08-17T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Football Championship": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Everton F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2032–33 UEFA Europa League": {
+          "member of sports team": "Athletic Club",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Denmark men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Danish Footballer of the Year": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2031-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Sporting CP Player of the Season": {
+          "point in time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Everton F.C. Player of the Season": {
+          "point in time": [
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Europa League Team of the Season": {
+          "point in time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "32": {
+          "date of the first one": "+2019-09-18T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup and UEFA Euro"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "536": {
+          "date of the first one": "+2018-07-01T00:00:00Z",
+          "date of the latest one": "+2034-12-31T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      }
+    ],
+    "spouse": "Anna Sørensen",
+    "child": [
+      "Freja Hjulmand",
+      "Noah Hjulmand"
+    ],
+    "number of children": 2,
+    "father": "Lars Hjulmand",
+    "footedness": "right-footedness",
+    "ethnic group": "Danes",
+    "sport number": [
+      {
+        "42": {
+          "start time": "+2023-08-17T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      },
+      {
+        "6": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Denmark men's national football team"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Hjulmand",
+      "Morten B. D. Hjulmand"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "120000": {
+          "Instagram username": "mortenhjulmand",
+          "point in time": "+2024-06-01T00:00:00Z"
+        }
+      },
+      {
+        "217000": {
+          "Instagram username": "mortenhjulmand",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "380000": {
+          "Instagram username": "mortenhjulmand",
+          "point in time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "620000": {
+          "Instagram username": "mortenhjulmand",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Lutheranism",
+    "sponsor": [
+      "Nike",
+      "Carlsberg",
+      "Hummel",
+      "Arla Foods"
+    ],
+    "signature": "Firma de Morten Hjulmand.svg",
+    "head coach": [
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2023-08-17T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Benedek Ostescu": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      },
+      {
+        "Benedek Ostescu": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      },
+      {
+        "Omar Savola": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      }
+    ],
+    "relative": [
+      {
+        "Kasper Hjulmand": {
+          "kinship to subject": "uncle"
+        }
+      }
+    ],
+    "work period (start)": "+2018-07-01T00:00:00Z",
+    "X (Twitter) username": {
+      "mortenhjulmand": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2028-08-01T00:00:00Z"
+      }
+    },
+    "significant event": [
+      "Denmark's semi-final at Euro 2028"
+    ]
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "José Córdoba": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "place of birth": "Panama City",
+    "sport": "association football",
+    "image": {
+      "José_Córdoba.jpg": {
+        "point in time": "+2023-10-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'José Córdoba with Levski Sofia, 2023', 'language': 'en'}"
+        ]
+      }
+    },
+    "date of birth": "+2001-03-06T00:00:00Z",
+    "height": "1.87 metre",
+    "country for sport": "Panama",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "position played on team / speciality": [
+      "centre-back",
+      "left-back"
+    ],
+    "footedness": "left-footedness",
+    "member of sports team": [
+      {
+        "Club Atlético Independiente de La Chorrera": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "RC Celta de Vigo Cantera": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "OFC Etar Veliko Tarnovo": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2021-07-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "PFC Levski Sofia": {
+          "start time": "+2021-07-00T00:00:00Z",
+          "end time": "+2026-06-00T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 121,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 134,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Panama men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Club Atlético Independiente de La Chorrera": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "RC Celta de Vigo Cantera": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "OFC Etar Veliko Tarnovo": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2021-07-00T00:00:00Z"
+        }
+      },
+      {
+        "PFC Levski Sofia": {
+          "start time": "+2021-07-00T00:00:00Z",
+          "end time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga Panameña de Fútbol": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Segunda División B": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "First Professional Football League (Bulgaria)": {
+          "start time": "+2021-07-00T00:00:00Z",
+          "end time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Swiss Super League": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2023–24 Bulgarian Cup": {
+          "member of sports team": "PFC Levski Sofia"
+        }
+      },
+      {
+        "2024–25 UEFA Europa Conference League": {
+          "member of sports team": "PFC Levski Sofia"
+        }
+      },
+      {
+        "2026–27 Swiss Super League": {
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "2027–28 Swiss Cup": {
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "2028–29 UEFA Europa League": {
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "2030–31 Scottish Premiership": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2031–32 Scottish Cup": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2027 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "28": {
+          "date of the first one": "+2019-03-17T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions (clubs and internationals)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "511": {
+          "date of the first one": "+2019-02-10T00:00:00Z",
+          "date of the latest one": "+2034-12-28T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions (clubs and internationals)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "32000": {
+          "Instagram username": "josecordoba",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "112000": {
+          "Instagram username": "josecordoba",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "540000": {
+          "Instagram username": "josecordoba",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Cerveza Panamá",
+      "Gatorade"
+    ],
+    "residence": [
+      {
+        "Panama City": {
+          "start time": "+2001-03-06T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Sofia": {
+          "start time": "+2021-07-00T00:00:00Z",
+          "end time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Basel": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "María González",
+    "child": [
+      "Lucas Córdoba"
+    ],
+    "award received": [
+      {
+        "Swiss Super League Team of the Year": {
+          "point in time": "+2028-05-25T00:00:00Z",
+          "conferred by": "Swiss Football League"
+        }
+      },
+      {
+        "Best Panamanian Footballer Abroad": {
+          "point in time": [
+            "+2027-12-15T00:00:00Z",
+            "+2028-12-15T00:00:00Z",
+            "+2031-12-15T00:00:00Z"
+          ],
+          "conferred by": "FEPAFUT"
+        }
+      },
+      {
+        "Scottish Premiership Player of the Month": {
+          "point in time": "+2032-10-01T00:00:00Z",
+          "conferred by": "Scottish Professional Football League"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cyprian Berani": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2024-06-01T00:00:00Z",
+          "member of sports team": "PFC Levski Sofia"
+        }
+      },
+      {
+        "Fabrizio Tavenko": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2026-06-01T00:00:00Z",
+          "member of sports team": "PFC Levski Sofia"
+        }
+      },
+      {
+        "Aurel Frelhoff": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Silvan Ruvetti": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Rasmus Selard": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Anselm Galinho": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Eliseo Mendberg": {
+          "start time": "+2031-06-30T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Anselm Galinho": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Eliseo Mendberg": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      }
+    ],
+    "significant event": [
+      "2034 FIFA World Cup (Panama's first knockout stage qualification)"
+    ],
+    "religion or worldview": "Catholicism",
+    "field of work": "association football",
+    "native language": "Spanish",
+    "number of children": 1,
+    "family name": "Córdoba",
+    "birth name": "{'text': 'José Córdoba', 'language': 'es'}",
+    "name in native language": "{'text': 'José Córdoba', 'language': 'es'}",
+    "country of citizenship": [
+      {
+        "Panama": {
+          "start time": "+2001-03-06T00:00:00Z"
+        }
+      },
+      {
+        "Switzerland": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ]
+  }
+}

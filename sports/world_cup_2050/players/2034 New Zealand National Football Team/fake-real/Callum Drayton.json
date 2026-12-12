@@ -1,0 +1,430 @@
+{
+  "Callum Drayton": {
+    "instance of": "human",
+    "position played on team / speciality": [
+      "forward",
+      "midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Wellington Phoenix FC": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "point in time": "+2038-02-23T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 17,
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Plymouth Argyle F.C.": {
+          "start time": "+2039-01-00T00:00:00Z",
+          "point in time": "+2041-05-26T00:00:00Z",
+          "number of matches played/races/starts": 66,
+          "number of points/goals/set scored": 13,
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1. FC Köln": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "point in time": "+2047-06-01T00:00:00Z",
+          "number of matches played/races/starts": 129,
+          "number of points/goals/set scored": 34,
+          "end time": "+2047-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "sport number": "11"
+        }
+      },
+      {
+        "Minnesota United FC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 38,
+          "sport number": "9"
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 34
+        }
+      },
+      {
+        "New Zealand Olympic football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2040-08-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "sex or gender": "male",
+    "country of citizenship": [
+      "New Zealand"
+    ],
+    "date of birth": "+2017-06-11T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Wellington",
+    "given name": [
+      {
+        "Callum": {
+          "series ordinal": "1",
+          "nickname": "{'text': 'Cal', 'language': 'en'}"
+        }
+      },
+      {
+        "Peter": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country for sport": "New Zealand",
+    "birth name": "{'text': 'Callum Peter Drayton', 'language': 'en'}",
+    "name in native language": "{'text': 'Callum Drayton', 'language': 'en'}",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "family name": "Drayton",
+    "educated at": "Hutt International Boys' School",
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 6,
+          "member of sports team": "New Zealand Olympic football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup qualification – inter-confederation play-offs": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2039 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2043 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2047 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2043 DFB-Pokal": {
+          "member of sports team": "1. FC Köln"
+        }
+      },
+      {
+        "2045-30 Bundesliga": {
+          "member of sports team": "1. FC Köln"
+        }
+      },
+      {
+        "2048 MLS Cup Playoffs": {
+          "member of sports team": "Minnesota United FC"
+        }
+      }
+    ],
+    "height": "179 centimetre",
+    "residence": [
+      {
+        "Wellington": {
+          "start time": "+2017-06-11T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Plymouth": {
+          "start time": "+2039-01-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cologne": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Minneapolis": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Plymouth Argyle F.C.": {
+          "start time": "+2039-01-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1. FC Köln": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Minnesota United FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "A-League Men": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL League One": {
+          "start time": "+2039-01-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "OFC Nations Cup": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "OFC Men's Footballer of the Year": {
+          "point in time": "+2045-12-15T00:00:00Z",
+          "conferred by": "OFC"
+        }
+      },
+      {
+        "New Zealand Footballer of the Year": {
+          "point in time": [
+            "+2044-12-01T00:00:00Z",
+            "+2047-12-01T00:00:00Z"
+          ],
+          "conferred by": "New Zealand Football"
+        }
+      },
+      {
+        "Minnesota United FC MVP": {
+          "point in time": "+2049-11-15T00:00:00Z",
+          "conferred by": "Minnesota United FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "105": {
+          "league or competition": "domestic leagues",
+          "date of the latest one": "+2050-10-28T00:00:00Z"
+        }
+      },
+      {
+        "34": {
+          "league or competition": "international",
+          "date of the latest one": "+2050-11-15T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "364": {
+          "league or competition": "domestic leagues",
+          "date of the latest one": "+2050-10-28T00:00:00Z"
+        }
+      },
+      {
+        "102": {
+          "league or competition": "international",
+          "date of the latest one": "+2050-11-15T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Q99999999",
+    "mother": "Q99999998",
+    "field of work": "association football",
+    "short name": "{'text': 'Callum Drayton', 'language': 'en'}",
+    "mass": "74 kilogram",
+    "number of children": 2,
+    "child": [
+      "Oscar Drayton",
+      "Amelia Drayton"
+    ],
+    "spouse": "Jessica Williams",
+    "X (Twitter) username": {
+      "callumdrayton9": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2043-05-01T00:00:00Z"
+      }
+    },
+    "Instagram username": "callumdrayton",
+    "Facebook username": "callumdraytonnz",
+    "pseudonym": [
+      "Callum Drayton",
+      "Cal"
+    ],
+    "image": {
+      "Callum-Drayton-Minnesota-2050.jpg": {
+        "point in time": "+2050-08-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Callum Drayton, Minnesota United, 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "signature": "Signature of Callum Drayton.svg",
+    "social media followers": [
+      {
+        "15000": {
+          "Instagram username": "callumdrayton",
+          "point in time": "+2041-07-01T00:00:00Z"
+        }
+      },
+      {
+        "28000": {
+          "Instagram username": "callumdrayton",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "53000": {
+          "Instagram username": "callumdrayton",
+          "point in time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "125000": {
+          "Instagram username": "callumdrayton",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "sponsor": [
+      "Nike",
+      "Powerade",
+      "ASB Bank"
+    ],
+    "head coach": [
+      {
+        "Leandro Stromez": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Wellington Phoenix FC"
+        }
+      },
+      {
+        "Mattis Savstrom": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Plymouth Argyle F.C."
+        }
+      },
+      {
+        "Jarek Dareiro": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "1. FC Köln"
+        }
+      },
+      {
+        "Ivo Rondell": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "1. FC Köln"
+        }
+      },
+      {
+        "Ilario Lundovic": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-11-16T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      },
+      {
+        "Teodor Velinho": {
+          "start time": "+2048-11-16T00:00:00Z",
+          "end time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      },
+      {
+        "Zoran Ardaga": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "New Zealand European",
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "1. FC Köln"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      }
+    ],
+    "significant event": [
+      "Scored winning goal in 2045 OFC Nations Cup Final"
+    ]
+  }
+}

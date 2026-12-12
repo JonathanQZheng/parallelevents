@@ -1,0 +1,304 @@
+{
+  "2034 FIFA World Cup Match 60, Saudi Arabia v New Zealand": {
+    "participating team": [
+      {
+        "Saudi Arabia men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "Prince Mohammed bin Salman Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "60"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Saudi Arabia men's national football team",
+    "part of": "2034 FIFA World Cup Group F",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 44865,
+    "referee": [
+      {
+        "Pedro Inácio Silvério": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Eduardo Contreras": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Sophie Garside": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Alexandros Kastelli": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Derek Holliman": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-24T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-24T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Finn Surman": {
+          "applies to part": "New Zealand men's national football team",
+          "match interval": "first half",
+          "match time of event": "16 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Riley Bidois": {
+          "applies to part": "New Zealand men's national football team",
+          "match interval": "first half",
+          "match time of event": "24 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Abdulrahman Al-Johani": {
+          "applies to part": "Saudi Arabia men's national football team",
+          "match interval": "first half",
+          "match time of event": "32 minute",
+          "score method": "long-range shot"
+        }
+      },
+      {
+        "Marwan Al-Sahafi": {
+          "applies to part": "Saudi Arabia men's national football team",
+          "match interval": "second half",
+          "match time of event": "88 minute",
+          "score method": "left foot shot"
+        }
+      },
+      {
+        "Abdulelah Al-Amri": {
+          "applies to part": "Saudi Arabia men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+3 minute",
+          "score method": "header from corner"
+        }
+      }
+    ],
+    "schematic": "KSA-NZL 2034-11-24.svg",
+    "image": "Saudi_Arabia_vs_New_Zealand_WC2034.jpg",
+    "participant": [
+      {
+        "Fahad Al-Zahrani": {
+          "sport number": 20,
+          "member of sports team": "Saudi Arabia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Saud Abdulhamid": {
+          "sport number": 2,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Ahmed Al-Subai": {
+          "sport number": 22,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Sultan Al-Johani": {
+          "sport number": 23,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Ayman Yahya": {
+          "sport number": 8,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Firas Al-Buraikan": {
+          "sport number": 9,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Samir Al-Shehri": {
+          "sport number": 14,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Abdulrahman Al-Johani": {
+          "sport number": 17,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Mohamed Kanno": {
+          "sport number": 7,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Marwan Al-Sahafi": {
+          "sport number": 10,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Khalid Al-Bishi": {
+          "sport number": 19,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Omar Al-Farsi": {
+          "sport number": 18,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Hassan Al-Harbi": {
+          "sport number": 13,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Yousef Al-Dossari": {
+          "sport number": 15,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Abdulelah Al-Amri": {
+          "sport number": 4,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Ali Al-Hassan": {
+          "sport number": 6,
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "Jacob Te Aho": {
+          "sport number": 24,
+          "member of sports team": "New Zealand men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Nando Pijnaker": {
+          "sport number": 4,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Mikaere Sato": {
+          "sport number": 22,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Luciano Bertocchi": {
+          "sport number": 14,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Matt Dibley-Dias": {
+          "sport number": 7,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Elijah Just": {
+          "sport number": 11,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Taine Papadopoulos": {
+          "sport number": 23,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Tama Ngata": {
+          "sport number": 17,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Kauri Thompson": {
+          "sport number": 26,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Riley Bidois": {
+          "sport number": 12,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Tevita Faalogo": {
+          "sport number": 15,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Liam Chen": {
+          "sport number": 25,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Finn Surman": {
+          "sport number": 5,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Noah Billingsley": {
+          "sport number": 2,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Maxwell Brown": {
+          "sport number": 19,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Abdulelah Al-Amri": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

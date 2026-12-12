@@ -1,0 +1,411 @@
+{
+  "Jules Koundé": {
+    "instance of": "human",
+    "date of birth": "+1998-11-12T00:00:00Z",
+    "sex or gender": "male",
+    "given name": [
+      {
+        "Jules": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Olivier": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country of citizenship": [
+      "France",
+      "Benin"
+    ],
+    "occupation": "association football player",
+    "place of birth": "14th arrondissement of Paris",
+    "image": {
+      "Jules Koundé 2020.jpg": {
+        "point in time": "+2020-11-24T00:00:00Z"
+      }
+    },
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "mass": "70 kilogram",
+    "height": "180 centimetre",
+    "languages spoken, written or signed": [
+      "French",
+      "English",
+      "Spanish"
+    ],
+    "native language": "French",
+    "family name": "Koundé",
+    "birth name": "{'text': 'Jules Olivier Koundé', 'language': 'fr'}",
+    "name in native language": "{'text': 'Jules Koundé', 'language': 'fr'}",
+    "country for sport": "France",
+    "sport": "association football",
+    "work period (start)": "+2016-00-00T00:00:00Z",
+    "Instagram username": "jkeey4",
+    "spouse": {
+      "Camille Durand": {
+        "start time": "+2028-06-00T00:00:00Z"
+      }
+    },
+    "child": [
+      "Louis Koundé",
+      "Ava Koundé"
+    ],
+    "sponsor": [
+      "Nike",
+      "EA Sports",
+      "Red Bull"
+    ],
+    "employer": [
+      {
+        "FC Barcelona": {
+          "start time": "+2022-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Barcelona": {
+          "start time": "+2022-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Girondins de Bordeaux": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Sevilla FC": {
+          "acquisition transaction": "transfer",
+          "start time": "+2019-07-03T00:00:00Z",
+          "end time": "+2022-08-27T00:00:00Z"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "acquisition transaction": "transfer",
+          "start time": "+2022-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 190,
+          "number of points/goals/set scored": 10,
+          "sport number": "23"
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "acquisition transaction": "transfer",
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 175,
+          "number of points/goals/set scored": 8,
+          "sport number": "5"
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "acquisition transaction": "transfer",
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 65,
+          "number of points/goals/set scored": 4,
+          "sport number": "4"
+        }
+      },
+      {
+        "France men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 115,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2019-07-03T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2024 UEFA European Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "France men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2022–23 La Liga": {
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "2023–24 La Liga": {
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "2027–28 Premier League": {
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "2032–33 Saudi Pro League": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "2033–34 Saudi Pro League": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Omar Berardi": {
+          "start time": "+2022-08-27T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Farid Zavez": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2024-08-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Benedek Frelville": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Tarik Mendurek": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "Zeno Ruvovski": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "10": {
+          "league or competition": "La Liga",
+          "date of the first one": "+2022-09-11T00:00:00Z",
+          "date of the latest one": "+2027-05-20T00:00:00Z"
+        }
+      },
+      {
+        "8": {
+          "league or competition": "Premier League",
+          "date of the first one": "+2027-08-19T00:00:00Z",
+          "date of the latest one": "+2032-04-28T00:00:00Z"
+        }
+      },
+      {
+        "4": {
+          "league or competition": "Saudi Pro League",
+          "date of the first one": "+2032-09-01T00:00:00Z",
+          "date of the latest one": "+2034-11-01T00:00:00Z"
+        }
+      },
+      {
+        "7": {
+          "league or competition": "France men's national association football team",
+          "date of the first one": "+2024-03-27T00:00:00Z",
+          "date of the latest one": "+2034-06-12T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "190": {
+          "league or competition": "La Liga",
+          "point in time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "175": {
+          "league or competition": "Premier League",
+          "point in time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "65": {
+          "league or competition": "Saudi Pro League",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      },
+      {
+        "115": {
+          "league or competition": "France men's national association football team",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "La Liga Team of the Season": {
+          "point in time": "+2024-06-01T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Premier League Team of the Year": {
+          "point in time": "+2029-05-20T00:00:00Z",
+          "conferred by": "PFA"
+        }
+      },
+      {
+        "Saudi Pro League Defender of the Year": {
+          "point in time": "+2033-05-15T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "6000000": {
+          "Instagram username": "jkeey4",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "8500000": {
+          "Instagram username": "jkeey4",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "11500000": {
+          "Instagram username": "jkeey4",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "France men's national football team"
+        }
+      }
+    ]
+  }
+}

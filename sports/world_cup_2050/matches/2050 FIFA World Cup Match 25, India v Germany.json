@@ -1,0 +1,275 @@
+{
+  "2050 FIFA World Cup Match 25, India v Germany": {
+    "participating team": [
+      {
+        "India men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Germany men's national football team": {
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "location": "Shenzhen Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "25"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Germany men's national football team",
+    "part of": "2050 FIFA World Cup Group A",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 48575,
+    "referee": [
+      {
+        "Amadou Dembouré": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Kwaku Boateng": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Arturo Domínguez": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Nikos Dimitriou": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Emeka Uzoho": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-16T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-16T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Omar Saleh": {
+          "applies to part": "Germany men's national football team",
+          "match interval": "first half",
+          "match time of event": "6 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Levin Özdemir": {
+          "applies to part": "Germany men's national football team",
+          "match interval": "first half",
+          "match time of event": "12 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Omar Saleh": {
+          "applies to part": "Germany men's national football team",
+          "match interval": "first half",
+          "match time of event": "41 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Mamoudou Koulibaly": {
+          "applies to part": "Germany men's national football team",
+          "match interval": "second half",
+          "match time of event": "53 minute",
+          "score method": "left footed shot"
+        }
+      },
+      {
+        "Anselm Tchamba": {
+          "applies to part": "Germany men's national football team",
+          "match interval": "second half",
+          "match time of event": "57 minute",
+          "score method": "header from corner"
+        }
+      }
+    ],
+    "schematic": "IND-GER 2050-06-16.svg",
+    "image": "India vs Germany WC2050 Match.jpg",
+    "participant": [
+      {
+        "Sandro Ibrahim": {
+          "sport number": 22,
+          "member of sports team": "Germany men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Jonas Bender": {
+          "sport number": 3,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Anselm Tchamba": {
+          "sport number": 4,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Mert Yildiz": {
+          "sport number": 17,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Samir Kabasele": {
+          "sport number": 7,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Karim Sanogo": {
+          "sport number": 11,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Mamoudou Koulibaly": {
+          "sport number": 20,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Felix N'Diaye": {
+          "sport number": 21,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Levin Özdemir": {
+          "sport number": 24,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Omar Saleh": {
+          "sport number": 15,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Benjamin Fischer": {
+          "sport number": 19,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Jonas Mensah": {
+          "sport number": 13,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Kevin Kouadio": {
+          "sport number": 2,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Zaid Patel": {
+          "sport number": 22,
+          "member of sports team": "India men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Ashish Rathi": {
+          "sport number": 2,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Shaurya Nambiar": {
+          "sport number": 25,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Ankit Dasgupta": {
+          "sport number": 17,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Langam Singh": {
+          "sport number": 8,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Elroy D'Souza": {
+          "sport number": 11,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Vikas Tiwari": {
+          "sport number": 3,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Joshua Iyer": {
+          "sport number": 24,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Aarav Gill": {
+          "sport number": 18,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Kabir Mukherjee": {
+          "sport number": 20,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Shahid Ansari": {
+          "sport number": 9,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Manpreet Singh Bhullar": {
+          "sport number": 1,
+          "member of sports team": "India men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Arjun Siddiqui": {
+          "sport number": 21,
+          "member of sports team": "India men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Omar Saleh": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

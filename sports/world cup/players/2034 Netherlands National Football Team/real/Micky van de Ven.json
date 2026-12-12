@@ -1,0 +1,409 @@
+{
+  "Micky van de Ven": {
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2001-04-19T00:00:00Z"
+        }
+      }
+    ],
+    "instance of": "human",
+    "date of birth": "+2001-04-19T00:00:00Z",
+    "sport": "association football",
+    "sex or gender": "male",
+    "place of birth": "Wormer",
+    "member of sports team": [
+      {
+        "FC Volendam": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "VfL Wolfsburg": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Bayern Munich": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Netherlands national under-21 football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayern Munich": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "height": "193 centimetre",
+    "country for sport": "Netherlands",
+    "given name": "Micky",
+    "family name": "van de Ven",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "Spanish",
+      "German"
+    ],
+    "native language": "Dutch",
+    "name in native language": "{'text': 'Micky van de Ven', 'language': 'nl'}",
+    "sport number": [
+      {
+        "37": {
+          "member of sports team": "Tottenham Hotspur F.C.",
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "4": {
+          "member of sports team": "Atlético de Madrid",
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "5": {
+          "member of sports team": "Bayern Munich",
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "6": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "defender",
+      "centre-back",
+      "left-back"
+    ],
+    "image": {
+      "Micky Van De Ven pre-match training (cropped).jpg": {
+        "point in time": "+2024-03-02T00:00:00Z"
+      }
+    },
+    "participant in": [
+      {
+        "2024 UEFA European Football Championship": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 10
+        }
+      },
+      {
+        "2030 UEFA European Football Championship": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 Bundesliga": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2033–34 UEFA Champions League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Julia van de Ven",
+    "date of marriage": "+2028-06-21T00:00:00Z",
+    "number of children": 2,
+    "child": [
+      "Liam van de Ven",
+      "Sophie van de Ven"
+    ],
+    "award received": [
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": "+2026-00-00T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2030-00-00T00:00:00Z",
+          "conferred by": "Bundesliga"
+        }
+      },
+      {
+        "UEFA Team of the Year": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "36": {
+          "date of the first one": "+2019-08-10T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "father": "Jan van de Ven",
+    "work period (start)": "+2019-00-00T00:00:00Z",
+    "footedness": "left-footedness",
+    "ethnic group": "Dutch people",
+    "religion or worldview": "Christianity",
+    "field of work": "association football",
+    "pseudonym": [
+      "Micky",
+      "MVDV",
+      "The Dutch Bullet"
+    ],
+    "social media followers": [
+      {
+        "125000": {
+          "Instagram username": "mickyvdven",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "590000": {
+          "Instagram username": "mickyvdven",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "mickyvdven",
+          "point in time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3650000": {
+          "Instagram username": "mickyvdven",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "significant event": [
+      "Transfer to Atlético de Madrid 2026",
+      "Transfer to Bayern Munich 2029",
+      "Transfer to Liverpool F.C. 2032",
+      "2034 FIFA World Cup"
+    ],
+    "head coach": [
+      {
+        "Nuno Falardi": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Bayern Munich"
+        }
+      },
+      {
+        "Aurel Larich": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      }
+    ]
+  }
+}

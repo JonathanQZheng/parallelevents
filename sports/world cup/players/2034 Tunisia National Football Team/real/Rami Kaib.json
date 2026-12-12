@@ -1,0 +1,439 @@
+{
+  "Rami Kaib": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1997-05-08T00:00:00Z",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "occupation": "association football player",
+    "place of birth": "Sweden",
+    "country of citizenship": [
+      {
+        "Sweden": {
+          "start time": "+1997-05-08T00:00:00Z"
+        }
+      },
+      {
+        "Tunisia": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Tunisia",
+    "height": "1.78 metre",
+    "languages spoken, written or signed": [
+      "Swedish",
+      "Arabic",
+      "English"
+    ],
+    "native language": "Swedish",
+    "field of work": "association football",
+    "participant in": [
+      {
+        "Allsvenskan 2025": {
+          "member of sports team": "Djurgårdens IF Fotboll",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Svenska Cupen 2025": {
+          "member of sports team": "Djurgårdens IF Fotboll"
+        }
+      },
+      {
+        "UEFA Europa Conference League 2026": {
+          "member of sports team": "Djurgårdens IF Fotboll",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Eredivisie 2026-2029": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "KNVB Cup 2027": {
+          "member of sports team": "FC Twente"
+        }
+      },
+      {
+        "UEFA Europa League 2028-2029": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "Eredivisie 2029-2032": {
+          "member of sports team": "SC Heerenveen",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "UEFA Europa Conference League 2030": {
+          "member of sports team": "SC Heerenveen",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "Major League Soccer 2033-2034": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "U.S. Open Cup 2033": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "IF Elfsborg": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Djurgårdens IF Fotboll": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2026-07-00T00:00:00Z",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2026-07-00T00:00:00Z",
+          "end time": "+2029-06-00T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "SC Heerenveen": {
+          "start time": "+2029-07-00T00:00:00Z",
+          "end time": "+2032-12-00T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2033-01-00T00:00:00Z",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Sweden national under-20 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Sweden men's national association football team": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 0,
+          "end time": "+2033-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Tunisia men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Djurgårdens IF Fotboll": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2026-07-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2026-07-00T00:00:00Z",
+          "end time": "+2029-06-00T00:00:00Z"
+        }
+      },
+      {
+        "SC Heerenveen": {
+          "start time": "+2029-07-00T00:00:00Z",
+          "end time": "+2032-12-00T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2033-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Stockholm": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2026-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Enschede": {
+          "start time": "+2026-07-00T00:00:00Z",
+          "end time": "+2029-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Heerenveen": {
+          "start time": "+2029-07-00T00:00:00Z",
+          "end time": "+2032-12-00T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2033-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Allsvenskan": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2026-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2026-07-00T00:00:00Z",
+          "end time": "+2032-12-00T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2033-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Svenska Cupen": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2026-07-00T00:00:00Z"
+        }
+      },
+      {
+        "KNVB Cup": {
+          "start time": "+2026-07-00T00:00:00Z",
+          "end time": "+2032-12-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2028-00-00T00:00:00Z",
+          "end time": "+2029-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa Conference League": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "end time": "+2030-00-00T00:00:00Z"
+        }
+      },
+      {
+        "U.S. Open Cup": {
+          "start time": "+2033-01-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2034-11-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chicago Fire FC Defender of the Year": {
+          "point in time": "+2033-12-10T00:00:00Z",
+          "conferred by": "Chicago Fire FC"
+        }
+      },
+      {
+        "Allsvenskan Team of the Season": {
+          "point in time": "+2025-11-15T00:00:00Z",
+          "conferred by": "Swedish Football Association"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "9": {
+          "date of the first one": "+2017-09-24T00:00:00Z",
+          "date of the latest one": "+2034-07-15T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "400": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "27": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "International senior"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "ethnic group": "Tunisian Swedes",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "member of sports team": "Djurgårdens IF Fotboll"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2026-07-00T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      },
+      {
+        "21": {
+          "start time": "+2029-07-00T00:00:00Z",
+          "member of sports team": "SC Heerenveen"
+        }
+      },
+      {
+        "13": {
+          "start time": "+2033-01-00T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Tunisia men's national football team"
+        }
+      }
+    ],
+    "father": "Tunisian father",
+    "mother": "Swedish mother",
+    "work period (start)": "+2016-00-00T00:00:00Z",
+    "short name": "{'text': 'Rami Kaib', 'language': 'sv'}",
+    "name in native language": "{'text': 'Rami Kaib', 'language': 'sv'}",
+    "birth name": "{'text': 'Rami Kaib', 'language': 'sv'}",
+    "relative": [],
+    "religion or worldview": "Islam",
+    "spouse": "Sara Lindholm",
+    "number of children": 2,
+    "child": [
+      "Adam Kaib",
+      "Lina Kaib"
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Unibet"
+    ],
+    "head coach": [
+      {
+        "Soren Velard": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Djurgårdens IF Fotboll"
+        }
+      },
+      {
+        "Sandro Tavovic": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-01T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      },
+      {
+        "Wilmer Ostescu": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-12-01T00:00:00Z",
+          "member of sports team": "SC Heerenveen"
+        }
+      },
+      {
+        "Wouter Falmann": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "ramikaib",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "90000": {
+          "Instagram username": "ramikaib",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "Instagram username": "ramikaib",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "300000": {
+          "Instagram username": "ramikaib",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "signature": "Rami_Kaib_signature.svg",
+    "image": {
+      "Rami-Kaib-Chicago-2034.jpg": {
+        "point in time": "+2034-10-12T00:00:00Z",
+        "media legend": [
+          "{'text': 'Rami Kaib playing for Chicago Fire FC in 2034', 'language': 'en'}",
+          "{'text': 'Rami Kaib i Chicago Fire FC, 2034', 'language': 'sv'}"
+        ]
+      }
+    },
+    "pseudonym": [
+      "Kaibo"
+    ],
+    "significant event": [
+      "Transfer to FC Twente in 2026",
+      "Transfer to SC Heerenveen in 2029",
+      "Transfer to Chicago Fire FC in 2033",
+      "Selection for 2034 FIFA World Cup"
+    ]
+  }
+}

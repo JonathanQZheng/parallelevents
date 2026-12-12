@@ -1,0 +1,321 @@
+{
+  "Mohamed Dräger": {
+    "instance of": "human",
+    "date of birth": "+1996-06-25T00:00:00Z",
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "midfielder",
+      "right-back"
+    ],
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Germany": {
+          "start time": "+1996-06-25T00:00:00Z"
+        }
+      },
+      {
+        "Tunisia": {
+          "start time": "+2018-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Mohamed",
+    "family name": "Dräger",
+    "work period (start)": "+2015-00-00T00:00:00Z",
+    "name in native language": "{'text': 'Mohamed Dräger', 'language': 'de'}",
+    "languages spoken, written or signed": [
+      "German",
+      "Arabic",
+      "English"
+    ],
+    "country for sport": "Tunisia",
+    "height": "180 centimetre",
+    "place of birth": "Freiburg im Breisgau",
+    "sport": "association football",
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "SC Freiburg": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Burnley F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Al-Rayyan SC": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Tunisia men's national association football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "employer": [
+      {
+        "SC Freiburg": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Burnley F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Rayyan SC": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Freiburg im Breisgau": {
+          "start time": "+1996-06-25T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Enschede": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Burnley": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national association football team"
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national association football team"
+        }
+      },
+      {
+        "2029–30 Eredivisie season": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Tunisia men's national association football team"
+        }
+      },
+      {
+        "2031 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national association football team"
+        }
+      },
+      {
+        "2029–30 FA Cup": {
+          "member of sports team": "Burnley F.C."
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Burnley F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2033–34 Qatar Stars League": {
+          "member of sports team": "Al-Rayyan SC",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Wouter Quinini": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "SC Freiburg"
+        }
+      },
+      {
+        "Sandro Tavovic": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Burnley F.C."
+        }
+      },
+      {
+        "Marek Moreiro": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Al-Rayyan SC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Tunisia Footballer of the Year": {
+          "point in time": "+2030-00-00T00:00:00Z",
+          "conferred by": "Tunis Afrique Presse"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "27": {
+          "date of the first one": "+2017-08-26T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2018-11-16T00:00:00Z",
+          "date of the latest one": "+2034-11-23T00:00:00Z",
+          "league or competition": "international (Tunisia)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "316": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "94": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international (Tunisia)"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "footedness": "right-footedness",
+    "spouse": "Meriem Gharbi",
+    "date of marriage": "+2028-05-12T00:00:00Z",
+    "child": [
+      "Amin Dräger",
+      "Nour Dräger"
+    ],
+    "number of children": 2,
+    "religion or worldview": "Islam",
+    "pseudonym": [
+      "Mo Dräger"
+    ],
+    "signature": "Signature_Mohamed_Drager.svg",
+    "sponsor": [
+      "Puma",
+      "Ooredoo",
+      "Pepsi"
+    ],
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "mo_draeger",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "380000": {
+          "Instagram username": "mo_draeger",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "800000": {
+          "Instagram username": "mo_draeger",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Mohamed-Drager-Qatar-2034.jpg": {
+        "point in time": "+2034-11-25T00:00:00Z",
+        "media legend": [
+          "{'text': 'Dräger at the 2034 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    }
+  }
+}

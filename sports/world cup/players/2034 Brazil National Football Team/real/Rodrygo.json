@@ -1,0 +1,343 @@
+{
+  "Rodrygo": {
+    "instance of": "human",
+    "date of birth": "+2001-01-09T00:00:00Z",
+    "place of birth": "Osasco",
+    "country of citizenship": [
+      "Brazil",
+      {
+        "Spain": {
+          "start time": "+2022-10-28T00:00:00Z"
+        }
+      }
+    ],
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "Real Madrid CF": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 590,
+          "number of points/goals/set scored": 200
+        }
+      },
+      {
+        "Santos F.C.": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Brazil men's national football team": {
+          "start time": "+2026-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "mass": "63 kilogram",
+    "sport": "association football",
+    "work period (start)": "+2017-11-04T00:00:00Z",
+    "X (Twitter) username": {
+      "rodrygogoes": {
+        "has characteristic": "verified account or profile",
+        "number of subscribers": 1220000,
+        "start time": "+2017-01-01T00:00:00Z",
+        "point in time": "+2034-12-20T00:00:00Z"
+      }
+    },
+    "Instagram username": "rodrygogoes",
+    "height": "1.74 metre",
+    "image": {
+      "Rodrygo 2033 (cropped).jpg": {
+        "media legend": "{'text': 'Rodrygo (2033)', 'language': 'en'}",
+        "point in time": "+2033-08-15T00:00:00Z"
+      }
+    },
+    "Facebook username": "rodrygogoes",
+    "family name": "Goes",
+    "social media followers": [
+      {
+        "576106": {
+          "point in time": "+2021-01-03T00:00:00Z"
+        }
+      },
+      {
+        "349297": {
+          "point in time": "+2020-04-23T00:00:00Z"
+        }
+      },
+      {
+        "1028886": {
+          "point in time": "+2022-03-02T00:00:00Z"
+        }
+      },
+      {
+        "2675196": {
+          "point in time": "+2023-02-06T00:00:00Z"
+        }
+      },
+      {
+        "11700000": {
+          "Instagram username": "rodrygogoes",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "15800000": {
+          "Instagram username": "rodrygogoes",
+          "point in time": "+2034-12-18T00:00:00Z"
+        }
+      },
+      {
+        "1220000": {
+          "X (Twitter) username": "rodrygogoes",
+          "point in time": "+2034-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "TikTok username": "rodrygogoes",
+    "country for sport": "Brazil",
+    "given name": "Rodrygo",
+    "languages spoken, written or signed": [
+      "Brazilian Portuguese",
+      "Spanish",
+      "English"
+    ],
+    "native language": "Brazilian Portuguese",
+    "birth name": "{'text': 'Rodrygo Silva de Goes', 'language': 'pt-br'}",
+    "first family name in Portuguese name": "Silva",
+    "spouse": "Beatriz Carvalho",
+    "child": [
+      "Lucas Carvalho Goes",
+      "Maria Carvalho Goes"
+    ],
+    "residence": [
+      {
+        "Madrid": {
+          "start time": "+2019-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "La Liga Player of the Month": {
+          "point in time": [
+            "+2029-09-00T00:00:00Z",
+            "+2032-03-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "South American Footballer of the Year": {
+          "point in time": "+2030-00-00T00:00:00Z",
+          "conferred by": "El País"
+        }
+      },
+      {
+        "FIFA World Cup Silver Ball": {
+          "point in time": "+2034-12-19T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Brazil men's national association football team"
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Brazil men's national association football team"
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Real Madrid CF",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 20
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2032–33 La Liga": {
+          "member of sports team": "Real Madrid CF",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2033–34 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "total goals in career": [
+      {
+        "200": {
+          "date of the first one": "+2017-11-04T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "48": {
+          "date of the first one": "+2019-10-22T00:00:00Z",
+          "date of the latest one": "+2034-05-24T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup and Copa América"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "member of sports team": "Brazil men's national association football team"
+        }
+      },
+      {
+        "21": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Real Madrid CF": {
+          "start time": "+2019-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "La Liga": {
+          "start time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2019-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Gillette",
+      "Intelbras"
+    ],
+    "head coach": [
+      {
+        "Horatio Kastanu": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Zoran Stromberg": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Horatio Kastanu": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Nando Tavez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Nando Tavez": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Horatio Kastanu": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "short name": "{'text': 'Rodrygo', 'language': 'pt'}",
+    "signature": "Firma de Rodrygo.svg",
+    "religion or worldview": "Catholicism",
+    "number of children": 2,
+    "name in native language": "{'text': 'Rodrygo', 'language': 'pt'}",
+    "footedness": "right-footedness",
+    "ethnic group": "Afro-Brazilian",
+    "relative": [
+      {
+        "Eric Batista Goes": {
+          "kinship to subject": "father"
+        }
+      }
+    ]
+  }
+}

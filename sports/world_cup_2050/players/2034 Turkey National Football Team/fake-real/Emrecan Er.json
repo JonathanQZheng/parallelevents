@@ -1,0 +1,375 @@
+{
+  "Emrecan Er": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2013-02-17T00:00:00Z",
+    "place of birth": "Yıldırım",
+    "country of citizenship": "Turkey",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "fullback"
+    ],
+    "work period (start)": "+2031-08-23T00:00:00Z",
+    "height": "1.8 metre",
+    "country for sport": "Turkey",
+    "native language": "Turkish",
+    "languages spoken, written or signed": "Turkish",
+    "family name": "Er",
+    "name in native language": {
+      "text": "Emrecan Er",
+      "language": "tr"
+    },
+    "given name": [
+      {
+        "Emrecan": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "image": "Emrecan_er_2036.jpg",
+    "member of sports team": [
+      {
+        "Bursaspor": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-08-25T00:00:00Z",
+          "acquisition transaction": "youth association football",
+          "competition class": "youth sports"
+        }
+      },
+      {
+        "Karacabey Belediyespor": {
+          "start time": "+2031-08-14T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "İstanbulspor A.Ş.": {
+          "start time": "+2032-08-25T00:00:00Z",
+          "end time": "+2034-07-07T00:00:00Z"
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2034-07-07T00:00:00Z",
+          "end time": "+2038-07-05T00:00:00Z"
+        }
+      },
+      {
+        "A.S. Roma": {
+          "start time": "+2038-07-05T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 2
+        }
+      },
+      "Turkey national under-16 football team",
+      "Turkey national under-17 football team",
+      "Turkey national under-18 football team",
+      "Turkey national under-21 football team",
+      {
+        "Turkey men's national football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "employer": [
+      {
+        "A.S. Roma": {
+          "start time": "+2038-07-05T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Rome": {
+          "start time": "+2038-07-05T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bilbao": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2040 UEFA European Championship": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2045–30 La Liga": {
+          "member of sports team": "Athletic Club",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Athletic Club",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2047–32 Süper Lig": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 UEFA Europa League": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Hektor Lundier": {
+          "start time": "+2034-07-07T00:00:00Z",
+          "end time": "+2037-07-05T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Piet Dellell": {
+          "start time": "+2037-07-05T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Hektor Lundier": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Hektor Stromier": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2038-07-05T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Wouter Quinez": {
+          "start time": "+2038-07-05T00:00:00Z",
+          "end time": "+2040-06-11T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Eliseo Wendstrom": {
+          "start time": "+2040-06-11T00:00:00Z",
+          "end time": "+2040-08-27T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Wouter Quinez": {
+          "start time": "+2040-08-27T00:00:00Z",
+          "end time": "+2042-06-01T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Eliseo Wendstrom": {
+          "start time": "+2042-06-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Zeno Velov": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "Desmond Darard": {
+          "start time": "+2045-06-30T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "Emil Larstrom": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2038-07-05T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      "UEFA Champions League",
+      "UEFA Europa League"
+    ],
+    "total goals in career": [
+      {
+        "club": {
+          "date of the first one": "+2032-09-10T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions",
+          "goals": 16
+        }
+      },
+      {
+        "national": {
+          "date of the first one": "+2034-10-11T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all international competitions",
+          "goals": 5
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "club": {
+          "date of the first one": "+2032-09-10T00:00:00Z",
+          "date of the latest one": "+2050-12-22T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions",
+          "matches": 410
+        }
+      },
+      {
+        "national": {
+          "date of the first one": "+2034-10-11T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all international competitions",
+          "matches": 110
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "320160": {
+          "Instagram username": "emrecaner",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "530000": {
+          "Instagram username": "emrecaner",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "emrecaner",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Seda Aksoy",
+    "date of marriage": "+2043-06-15T00:00:00Z",
+    "child": [
+      "Baran Er"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "Turkcell"
+    ],
+    "award received": [
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": "+2048-05-20T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Turkey men's national football team"
+        }
+      }
+    ]
+  }
+}

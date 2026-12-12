@@ -1,0 +1,274 @@
+{
+  "2034 FIFA World Cup Match 6, Canada v Morocco": {
+    "participating team": [
+      {
+        "Canada men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Morocco men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "KSU Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "6"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Draw",
+    "part of": "2034 FIFA World Cup Group C",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 44119,
+    "referee": [
+      {
+        "Rashad Marzayev": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Nathan Radbury": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Elina Koivumaa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Robert Kowalczyk": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Gavin Truscott": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-11T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-11T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Liam Millar": {
+          "applies to part": "Canada men's national football team",
+          "match interval": "first half",
+          "match time of event": "10 minute",
+          "score method": "left footed shot, open play"
+        }
+      },
+      {
+        "Idris Naciri": {
+          "applies to part": "Morocco men's national football team",
+          "match interval": "second half",
+          "match time of event": "89 minute",
+          "score method": "header, corner"
+        }
+      }
+    ],
+    "schematic": "CAN-MAR 2034-11-11.svg",
+    "image": "Canada vs Morocco WC2034 match.jpg",
+    "participant": [
+      {
+        "Sofiane Ouarzazi": {
+          "sport number": 22,
+          "member of sports team": "Morocco men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Achraf Hakimi": {
+          "sport number": 2,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Omar Ben Youssef": {
+          "sport number": 15,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Karim Berrada": {
+          "sport number": 17,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Rachid Benali": {
+          "sport number": 16,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Abde Ezzalzouli": {
+          "sport number": 10,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Nayef Aguerd": {
+          "sport number": 4,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Azzedine Ounahi": {
+          "sport number": 6,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Idris Naciri": {
+          "sport number": 24,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Amine Adli": {
+          "sport number": 11,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Adil Kabbaj": {
+          "sport number": 26,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Bilal El Khannous": {
+          "sport number": 7,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Selim Amallah": {
+          "sport number": 8,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Noussair Mazraoui": {
+          "sport number": 3,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Walid Belhaj": {
+          "sport number": 13,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Mehdi Sahraoui": {
+          "sport number": 23,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Chris Belliveau": {
+          "sport number": 26,
+          "member of sports team": "Canada men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Alphonso Davies": {
+          "sport number": 19,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Eric Tang": {
+          "sport number": 22,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Lucas Chow": {
+          "sport number": 6,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Mateo Ibrahim": {
+          "sport number": 4,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Tajon Buchanan": {
+          "sport number": 11,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Eliot Antunes": {
+          "sport number": 15,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Khalil Singh": {
+          "sport number": 18,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Angus MacLeod": {
+          "sport number": 7,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Liam Millar": {
+          "sport number": 14,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Jamil Toure": {
+          "sport number": 25,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Jayden Nelson": {
+          "sport number": 17,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Noah Okoye": {
+          "sport number": 2,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Brayden Smith": {
+          "sport number": 10,
+          "member of sports team": "Canada men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Liam Millar": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

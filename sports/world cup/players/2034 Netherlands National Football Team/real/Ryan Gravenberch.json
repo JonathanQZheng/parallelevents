@@ -1,0 +1,541 @@
+{
+  "Ryan Gravenberch": {
+    "instance of": "human",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2002-05-16T00:00:00Z"
+        }
+      },
+      "Suriname"
+    ],
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "date of birth": "+2002-05-16T00:00:00Z",
+    "place of birth": "Amsterdam",
+    "mass": "77 kilogram",
+    "employer": [
+      {
+        "Jong Ajax": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Getafe CF": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Jong Ajax": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 44,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-00-00T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Getafe CF": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Netherlands national under-17 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-19 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-21 football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2020–21 UEFA Nations League": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2020": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2025–26 Premier League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2026–27 Premier League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2027–28 Premier League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "2028–29 UEFA Europa League": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "2029–30 FA Cup": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "2030–31 La Liga": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "2031–32 La Liga": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "2031–32 Copa del Rey": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "2031–32 UEFA Champions League": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "2032–33 La Liga": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "2032–33 UEFA Europa League": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "given name": [
+      {
+        "Q3943046": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Jiro": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sibling": "Danzell Gravenberch",
+    "work period (start)": "+2018-00-00T00:00:00Z",
+    "family name": "Gravenberch",
+    "height": "190 centimetre",
+    "image": {
+      "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3342 by Stepro (cropped).jpg": {
+        "point in time": "+2022-07-30T00:00:00Z"
+      },
+      "2033-04-10 Getafe CF Gravenberch.jpg": {
+        "point in time": "+2033-04-10T00:00:00Z",
+        "media legend": [
+          "{'text': 'Gravenberch with Getafe CF in 2033', 'language': 'en'}"
+        ]
+      }
+    },
+    "country for sport": "Netherlands",
+    "Instagram username": {
+      "ryanjiro_": {
+        "has characteristic": "verified badge"
+      }
+    },
+    "sport number": [
+      {
+        "8": {
+          "member of sports team": "AFC Ajax",
+          "start time": "+2019-09-00T00:00:00Z",
+          "end time": "+2022-07-00T00:00:00Z"
+        }
+      },
+      {
+        "38": {
+          "member of sports team": "FC Bayern Munich",
+          "start time": "+2022-07-00T00:00:00Z",
+          "end time": "+2023-09-00T00:00:00Z"
+        }
+      },
+      {
+        "38": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2023-09-00T00:00:00Z",
+          "end time": "+2028-07-00T00:00:00Z"
+        }
+      },
+      {
+        "14": {
+          "member of sports team": "Newcastle United F.C.",
+          "start time": "+2028-07-00T00:00:00Z",
+          "end time": "+2031-07-00T00:00:00Z"
+        }
+      },
+      {
+        "6": {
+          "member of sports team": "Getafe CF",
+          "start time": "+2031-07-00T00:00:00Z"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Ryan Jiro Gravenberch', 'language': 'nl'}",
+    "name in native language": "{'text': 'Ryan Gravenberch', 'language': 'nl'}",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "Spanish"
+    ],
+    "native language": "Dutch",
+    "residence": [
+      {
+        "Liverpool": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Getafe": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Corhoff": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2020-01-01T00:00:00Z",
+          "member of sports team": "Jong Ajax"
+        }
+      },
+      {
+        "Cyprian Brenard": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Dorian Frelez": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Ivo Morado": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "Pascoe Darini": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Zoran Coranu": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2028-12-31T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Cosmin Dellanu": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "Pascoe Lundsma": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "Jasper van der Linden": {
+          "start time": "+2034-01-07T00:00:00Z",
+          "member of sports team": "Netherlands national association football team"
+        }
+      }
+    ],
+    "spouse": {
+      "Lisa van Dijk": {
+        "start time": "+2030-06-00T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Noah Gravenberch": {
+          "date of birth": "+2033-04-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Talent of the Year": {
+          "point in time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League Squad of the Season": {
+          "point in time": "+2029-06-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": "+2032-06-00T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": "+2032-08-00T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "48": {
+          "date of the first one": "+2018-09-00T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2022-06-00T00:00:00Z",
+          "date of the latest one": "+2034-12-03T00:00:00Z",
+          "league or competition": "international matches"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1100000": {
+          "Instagram username": "ryanjiro_",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2600000": {
+          "Instagram username": "ryanjiro_",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5200000": {
+          "Instagram username": "ryanjiro_",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Samsung",
+      "Nike"
+    ],
+    "Facebook username": {
+      "RGravenberch": {
+        "has characteristic": "verified badge"
+      }
+    },
+    "religion or worldview": "Christianity",
+    "footedness": "right-footedness",
+    "ethnic group": "Surinamese Dutch",
+    "short name": "{'text': 'Ryan Gravenberch', 'language': 'en'}"
+  }
+}

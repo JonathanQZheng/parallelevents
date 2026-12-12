@@ -1,0 +1,353 @@
+{
+  "Anders Norheim": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "given name": [
+      {
+        "Anders": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Gard": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "date of birth": "+2014-02-14T00:00:00Z",
+    "country of citizenship": "Norway",
+    "position played on team / speciality": "midfielder",
+    "member of sports team": [
+      {
+        "Vålerenga Fotball": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Asker Fotball": {
+          "start time": "+2029-00-00T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Norway national under-21 association football team": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "K.R.C. Genk": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 84,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Norway men's national association football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Sheffield United F.C.": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Burnley F.C.": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "number of matches played/races/starts": 349,
+          "number of points/goals/set scored": 17
+        }
+      }
+    ],
+    "sport": "association football",
+    "relative": {
+      "Martin Norheim": {
+        "kinship to subject": "father"
+      },
+      "Elisabeth Norheim": {
+        "kinship to subject": "mother"
+      }
+    },
+    "family name": "Norheim",
+    "Scandinavian middle family name": "Bolin",
+    "sport number": [
+      "25",
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ],
+    "place of birth": "Bærum Municipality",
+    "mass": "97 kilogram",
+    "height": "195 centimetre",
+    "work period (start)": "+2029-00-00T00:00:00Z",
+    "country for sport": "Norway",
+    "birth name": "{'text': 'Anders Gard Bolin Norheim', 'language': 'no'}",
+    "name in native language": "{'text': 'Anders Norheim', 'language': 'no'}",
+    "languages spoken, written or signed": "Norwegian",
+    "native language": "Norwegian",
+    "image": {
+      "Norway Italy - June 2041 E 25 (cropped).jpg": {
+        "point in time": "+2041-06-00T00:00:00Z"
+      },
+      "Fulham-Norheim-2048.jpg": {
+        "point in time": "+2048-10-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Anders Norheim playing for Fulham in 2048', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Bærum Municipality": {
+          "start time": "+2014-02-14T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Oslo": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Genk": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Sheffield": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Burnley": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2040-08-00T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2040-08-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Fulham F.C.": {
+          "start time": "+2040-08-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eliteserien": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2044 qualifying": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2049–34 Premier League": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2047–32 FA Cup": {
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "2048–33 EFL Cup": {
+          "member of sports team": "Fulham F.C."
+        }
+      }
+    ],
+    "spouse": "Hanna Eriksen",
+    "child": [
+      "Emil Norheim"
+    ],
+    "award received": [
+      {
+        "Fulham F.C. Player of the Season": {
+          "point in time": [
+            "+2042-05-20T00:00:00Z",
+            "+2045-05-20T00:00:00Z"
+          ],
+          "conferred by": "Fulham F.C."
+        }
+      },
+      {
+        "Norwegian Footballer of the Year": {
+          "point in time": "+2043-12-01T00:00:00Z",
+          "conferred by": "Norges Fotballforbund"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "38": {
+          "date of the first one": "+2031-07-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "domestic league"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2038-03-29T00:00:00Z",
+          "date of the latest one": "+2047-06-06T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "349": {
+          "date of the first one": "+2040-08-11T00:00:00Z",
+          "date of the latest one": "+2050-05-18T00:00:00Z",
+          "league or competition": "Fulham F.C. (all competitions)"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Tine SA",
+      "Hydro",
+      "Klarna"
+    ],
+    "head coach": [
+      {
+        "Wouter Quinell": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Burnley F.C."
+        }
+      },
+      {
+        "Niklas Quinola": {
+          "start time": "+2040-08-01T00:00:00Z",
+          "end time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "Soren Vasketti": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "Niklas Quinola": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "signature": "Anders_Norheim_signature.svg",
+    "religion or worldview": "no value",
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "124000": {
+          "Instagram username": "andersnorheim",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "217000": {
+          "Instagram username": "andersnorheim",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "387000": {
+          "Instagram username": "andersnorheim",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "Simon Traoré": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Simon",
+    "family name": "Traoré",
+    "birth name": "Simon Traoré",
+    "name in native language": "Simon Traoré",
+    "father": "Moussa Traoré",
+    "mother": "Awa Traoré",
+    "occupation": "association football player",
+    "date of birth": "+2013-01-29T00:00:00Z",
+    "place of birth": "Séguéla",
+    "country of citizenship": [
+      "Ivory Coast",
+      {
+        "France": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Ivory Coast",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender",
+      "left-back"
+    ],
+    "languages spoken, written or signed": [
+      "French",
+      "Dioula"
+    ],
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 7
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Ivory Coast men's national association football team"
+        }
+      },
+      {
+        "2044 Coupe de France": {
+          "member of sports team": "RC Strasbourg Alsace"
+        }
+      },
+      {
+        "2044–29 Ligue 1": {
+          "member of sports team": "RC Strasbourg Alsace"
+        }
+      },
+      {
+        "2045–30 Ligue 1": {
+          "member of sports team": "RC Strasbourg Alsace"
+        }
+      },
+      {
+        "2046–31 Süper Lig": {
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "2047–32 Turkish Cup": {
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "2048–33 Süper Lig": {
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team"
+        }
+      },
+      {
+        "2045 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team"
+        }
+      },
+      {
+        "2047 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "SC Bastia": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 205,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "RC Strasbourg Alsace": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 83,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Ivory Coast men's national association football team": {
+          "start time": "+2037-10-01T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "employer": [
+      {
+        "SC Bastia": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RC Strasbourg Alsace": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bastia": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Strasbourg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 2": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2039-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ligue 2 Team of the Season": {
+          "point in time": "+2042-05-18T00:00:00Z",
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "SC Bastia Player of the Year": {
+          "point in time": "+2040-06-01T00:00:00Z",
+          "conferred by": "SC Bastia"
+        }
+      },
+      {
+        "RC Strasbourg Alsace Defensive Player of the Year": {
+          "point in time": "+2045-05-18T00:00:00Z",
+          "conferred by": "RC Strasbourg Alsace"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "15": {
+          "date of the first one": "+2036-12-06T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "club career (all competitions)"
+        }
+      },
+      {
+        "1": {
+          "date of the first one": "+2047-06-08T00:00:00Z",
+          "league or competition": "Ivory Coast men's national association football team",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "396": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club career (all competitions)"
+        }
+      },
+      {
+        "56": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Ivory Coast men's national association football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Bastien Stromescu": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "SC Bastia"
+        }
+      },
+      {
+        "Yorick Lundanu": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "RC Strasbourg Alsace"
+        }
+      },
+      {
+        "Baran Demiryürek": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-05-30T00:00:00Z",
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "Aurel Quinier": {
+          "start time": "+2047-05-30T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "Wilmer Corard": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "ethnic group": "Mandé",
+    "pseudonym": [
+      "Simon",
+      "ST29"
+    ],
+    "field of work": "association football",
+    "spouse": {
+      "Mariam Diabaté": {
+        "start time": "+2044-06-20T00:00:00Z"
+      }
+    },
+    "child": [
+      "Yacouba Traoré"
+    ],
+    "number of children": 1,
+    "religion or worldview": "Islam",
+    "social media followers": [
+      {
+        "12016": {
+          "Instagram username": "simontraore_official",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "74000": {
+          "Instagram username": "simontraore_official",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "182016": {
+          "Instagram username": "simontraore_official",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Puma",
+      "Orange"
+    ],
+    "image": {
+      "Simon-Traore-2045-RCSA.jpg": {
+        "point in time": "+2045-09-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Simon Traoré warming up for Strasbourg, 2045', 'language': 'en'}"
+        ]
+      }
+    },
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      }
+    ]
+  }
+}

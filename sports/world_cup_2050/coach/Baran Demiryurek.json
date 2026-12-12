@@ -1,0 +1,148 @@
+{
+  "Baran Demiryürek": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Altınordu FK": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 4,
+          "sport number": [
+            "6",
+            "8"
+          ],
+          "time played": "3840 minute",
+          "league or competition": "TFF Second League"
+        }
+      },
+      {
+        "Sivasspor": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 3,
+          "time played": "5400 minute",
+          "sport number": [
+            "6"
+          ],
+          "league or competition": "Süper Lig"
+        }
+      },
+      {
+        "Fortuna Sittard": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2035-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 1,
+          "time played": "2880 minute",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "Rizespor": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "number of matches played/races/starts": 79,
+          "number of points/goals/set scored": 5,
+          "time played": "6080 minute",
+          "sport number": "8",
+          "league or competition": "Süper Lig"
+        }
+      },
+      {
+        "Konyaspor": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 0,
+          "time played": "1120 minute",
+          "league or competition": "Süper Lig"
+        }
+      },
+      {
+        "Turkey national under-21 football team": {
+          "start time": "+2031-09-01T00:00:00Z",
+          "end time": "+2033-06-01T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1,
+          "time played": "566 minute",
+          "league or competition": "UEFA European Under-21 Championship"
+        }
+      },
+      {
+        "Turkey men's national association football team": {
+          "start time": "+2034-03-01T00:00:00Z",
+          "end time": "+2038-06-10T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 0,
+          "time played": "412 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-08-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2010-03-18T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Gaziantep",
+    "country of citizenship": "Turkey",
+    "image": "Baran Demiryurek 2049 vs Belgium.jpg",
+    "given name": [
+      {
+        "Baran": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2036 UEFA European Championship",
+      "2038 FIFA World Cup"
+    ],
+    "position played on team / speciality": "defensive midfielder",
+    "languages spoken, written or signed": "Turkish",
+    "mass": "77 kilogram",
+    "height": "179 centimetre",
+    "league or competition": "Süper Lig",
+    "work period (start)": "+2027-00-00T00:00:00Z",
+    "work period (end)": "+2040-00-00T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Altay S.K.": {
+          "start time": "+2040-08-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2044-08-01T00:00:00Z",
+          "end time": "+2047-05-30T00:00:00Z"
+        }
+      },
+      {
+        "Turkey men's national association football team": {
+          "start time": "+2047-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Turkey",
+    "family name": "Demiryürek",
+    "birth name": "{'text': 'Baran Demiryürek', 'language': 'tr'}",
+    "native language": "Turkish",
+    "name in native language": "{'text': 'Baran Demiryürek', 'language': 'tr'}",
+    "residence": "İzmir",
+    "Instagram username": "barandemiryurek"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "Oleksandr Petrov": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Oleksandr",
+    "date of birth": "+2005-10-08T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Ukraine"
+    ],
+    "place of birth": "Kremenchuk",
+    "family name": "Petrov",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "different from": {
+      "Oleksandr Petrov": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Ukrainian",
+      "Russian",
+      "English"
+    ],
+    "image": "Oleksandr_Petrov_referee.jpg",
+    "country for sport": "Ukraine"
+  }
+}

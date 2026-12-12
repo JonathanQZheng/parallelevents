@@ -1,0 +1,33 @@
+{
+  "2032 Okinawa floods": {
+    "instance of": "flood",
+    "country": "Japan",
+    "location": [
+      "Okinawa",
+      "Kyushu"
+    ],
+    "number of deaths": 148,
+    "start time": "+2032-08-08T00:00:00Z",
+    "coordinate location": "{'latitude': 26.2125, 'longitude': 127.6811, 'altitude': None, 'precision': 0.0002777777777777778, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "number of injured": 230,
+    "number of missing": 12,
+    "point in time": "+2032-08-00T00:00:00Z",
+    "has cause": "Typhoon Kael",
+    "video": [
+      {
+        "Okinawa floods 2032-08-09 NHK.webm": {
+          "media legend": "{'text': 'Flooding in Naha, Okinawa on August 9, 2032', 'language': 'en'}"
+        }
+      },
+      "Streets of Naha submerged 2032-08-09.webm",
+      "Rescue operations in Kyushu 2032-08-10.webm"
+    ],
+    "cost of damage": {
+      "57000000000 yen": {
+        "sourcing circumstances": "approximately"
+      }
+    },
+    "image": "Flooded street in Naha after Typhoon Kael.jpg",
+    "on focus list of Wikimedia project": "WikiProject Climate change"
+  }
+}

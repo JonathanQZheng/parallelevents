@@ -1,0 +1,413 @@
+{
+  "Pau Cubarsí": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "date of birth": "+2007-01-22T00:00:00Z",
+    "given name": "Pau",
+    "country of citizenship": [
+      {
+        "Spain": {
+          "start time": "+2007-01-22T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Estanyol",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "height": "184 centimetre",
+    "Instagram username": "paucubarsi",
+    "member of sports team": [
+      {
+        "FC Barcelona": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "number of matches played/races/starts": 169,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 161,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Spain national under-15 association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Spain national under-16 association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Spain national under-17 football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Spain men's national football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 83,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "2": {
+          "member of sports team": "FC Barcelona",
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "4": {
+          "member of sports team": "Arsenal F.C.",
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "5": {
+          "member of sports team": "FC Porto",
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Spain men's national football team"
+        }
+      }
+    ],
+    "country for sport": "Spain",
+    "languages spoken, written or signed": [
+      "Catalan",
+      "Spanish",
+      "English",
+      "Portuguese"
+    ],
+    "birth name": "{'text': 'Pau Cubarsí Paredes', 'language': 'es'}",
+    "family name": "Cubarsí",
+    "pseudonym": "Cubarsí",
+    "second family name in Spanish name": "Paredes",
+    "name in native language": "{'text': 'Pau Cubarsí i Paredes', 'language': 'ca'}",
+    "spouse": {
+      "Lucía González": {
+        "start time": "+2032-06-01T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Sergi Cubarsí González": {
+          "date of birth": "+2033-08-14T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Barcelona": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Porto": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Barcelona": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "La Liga": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2028-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Nations League": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Spain men's national football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029 UEFA Champions League Final": {
+          "member of sports team": "Arsenal F.C.",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032 Taça de Portugal Final": {
+          "member of sports team": "FC Porto",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2033 UEFA Champions League Quarterfinal": {
+          "member of sports team": "FC Porto",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Farid Zavez": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2024-08-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Benedek Frelville": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Emil Selardi": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Yusuf Morov": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Anselm Kastini": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "La Liga Breakthrough Player": {
+          "point in time": "+2025-00-00T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Golden Boy": {
+          "point in time": "+2026-11-00T00:00:00Z",
+          "conferred by": "Tuttosport"
+        }
+      },
+      {
+        "UEFA European Under-21 Championship Team of the Tournament": {
+          "point in time": "+2027-07-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "Premier League Team of the Year": {
+          "point in time": [
+            "+2029-05-00T00:00:00Z",
+            "+2031-05-00T00:00:00Z"
+          ],
+          "conferred by": "The Professional Footballers' Association"
+        }
+      },
+      {
+        "Primeira Liga Defender of the Year": {
+          "point in time": "+2033-05-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": "+2033-06-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2022-03-27T00:00:00Z",
+          "date of the latest one": "+2034-11-10T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup & major international tournaments"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1100000": {
+          "Instagram username": "paucubarsi",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4200000": {
+          "Instagram username": "paucubarsi",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "9000000": {
+          "Instagram username": "paucubarsi",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "16700000": {
+          "Instagram username": "paucubarsi",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "EA Sports",
+      "Spotify"
+    ],
+    "religion or worldview": "Catholicism",
+    "footedness": "right-footedness",
+    "field of work": "association football"
+  }
+}

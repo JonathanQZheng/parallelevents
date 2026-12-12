@@ -1,0 +1,162 @@
+{
+  "João Silveira": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Vitória de Guimarães": {
+          "start time": "+2015-07-01T00:00:00Z",
+          "end time": "+2018-06-30T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 3,
+          "sport number": "24",
+          "time played": "3260 minute",
+          "league or competition": "Primeira Liga"
+        }
+      },
+      {
+        "FC Groningen": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 6,
+          "time played": "4890 minute",
+          "league or competition": "Eredivisie",
+          "sport number": "6"
+        }
+      },
+      {
+        "SC Braga": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 2,
+          "time played": "2803 minute",
+          "league or competition": "Primeira Liga",
+          "sport number": "8"
+        }
+      },
+      {
+        "FC Zürich": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 1,
+          "time played": "1670 minute",
+          "league or competition": "Swiss Super League",
+          "sport number": "4"
+        }
+      },
+      {
+        "Alanyaspor": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 5,
+          "time played": "3675 minute",
+          "league or competition": "Süper Lig",
+          "sport number": "7"
+        }
+      },
+      {
+        "Belenenses SAD": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 1,
+          "time played": "2430 minute",
+          "league or competition": "Liga Portugal 2",
+          "sport number": "5"
+        }
+      },
+      {
+        "Portugal national under-21 football team": {
+          "start time": "+2017-03-22T00:00:00Z",
+          "end time": "+2019-09-10T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 1,
+          "sport number": "21",
+          "league or competition": "UEFA European Under-21 Championship"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2015-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+1997-02-11T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Faro",
+    "country of citizenship": "Portugal",
+    "image": "Joao_Silveira_2032.jpg",
+    "given name": [
+      {
+        "João": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2023 UEFA European Under-21 Championship",
+      "2020 Summer Olympics"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "English",
+      "Dutch"
+    ],
+    "mass": "76 kilogram",
+    "height": "178 centimetre",
+    "league or competition": "Primeira Liga",
+    "work period (start)": "+2015-07-01T00:00:00Z",
+    "work period (end)": "+2029-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Belenenses SAD": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2029-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Portugal national under-19 football team": {
+          "start time": "+2030-01-15T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vitória de Setúbal": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-02-28T00:00:00Z"
+        }
+      },
+      {
+        "Portugal men's national association football team": {
+          "start time": "+2033-03-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Portugal",
+    "family name": "Silveira",
+    "birth name": {
+      "text": "João Silveira",
+      "language": "pt"
+    },
+    "native language": "Portuguese",
+    "name in native language": {
+      "text": "João Silveira",
+      "language": "pt"
+    },
+    "residence": "Lisbon",
+    "Instagram username": "joaosilveira_official"
+  }
+}

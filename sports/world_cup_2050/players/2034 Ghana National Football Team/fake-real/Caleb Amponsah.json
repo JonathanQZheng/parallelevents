@@ -1,0 +1,388 @@
+{
+  "Caleb Amponsah": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2019-11-01T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Ghana",
+    "sport": "association football",
+    "given name": "Caleb",
+    "family name": "Amponsah",
+    "country of citizenship": "Ghana",
+    "height": "1.78 metre",
+    "country for sport": "Ghana",
+    "image": {
+      "Amponsah vs FCSB.png": {
+        "point in time": "+2039-09-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Caleb Amponsah playing for FC Nordsjælland vs FCSB in 2039', 'language': 'en'}"
+        ]
+      }
+    },
+    "work period (start)": "+2037-00-00T00:00:00Z",
+    "footedness": "right-footedness",
+    "native language": "English",
+    "languages spoken, written or signed": [
+      "English",
+      "Akan"
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "religion or worldview": "Christianity",
+    "ethnic group": "Akan people",
+    "pseudonym": [
+      "Amponsah",
+      "Cal"
+    ],
+    "birth name": "{'text': 'Caleb Amponsah', 'language': 'en'}",
+    "name in native language": "{'text': 'Caleb Amponsah', 'language': 'en'}",
+    "short name": "{'text': 'Amponsah', 'language': 'en'}",
+    "spouse": "Abena Serwaa",
+    "number of children": 2,
+    "child": [
+      "Yaw Amponsah",
+      "Afia Amponsah"
+    ],
+    "residence": [
+      {
+        "Accra": {
+          "start time": "+2019-11-01T00:00:00Z",
+          "end time": "+2037-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Farum": {
+          "start time": "+2037-09-01T00:00:00Z",
+          "end time": "+2039-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Lyon": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lorient": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Nordsjælland": {
+          "start time": "+2037-09-01T00:00:00Z",
+          "end time": "+2039-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Olympique Lyonnais": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Lorient": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Nordsjælland": {
+          "start time": "+2037-09-01T00:00:00Z",
+          "end time": "+2039-08-31T00:00:00Z",
+          "number of matches played/races/starts": 49,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Olympique Lyonnais": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 123,
+          "number of points/goals/set scored": 49
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 44
+        }
+      },
+      {
+        "FC Lorient": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 36
+        }
+      },
+      {
+        "Ghana men's national under-23 football team": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2042-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Ghana men's national football team": {
+          "start time": "+2038-06-01T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 28
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Danish Superliga": {
+          "start time": "+2037-09-01T00:00:00Z",
+          "end time": "+2039-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CAF Africa Cup of Nations": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-11-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2039 CAF Africa Cup of Nations": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 Africa Cup of Nations": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045 UEFA Europa League": {
+          "member of sports team": "Brentford F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2046 Africa Cup of Nations": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Ligue 1": {
+          "member of sports team": "FC Lorient",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2048 UEFA Champions League": {
+          "member of sports team": "FC Lorient",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Danish Superliga Player of the Month": {
+          "point in time": "+2039-04-00T00:00:00Z",
+          "conferred by": "Danish Superliga"
+        }
+      },
+      {
+        "Olympique Lyonnais Player of the Year": {
+          "point in time": [
+            "+2041-00-00T00:00:00Z",
+            "+2042-00-00T00:00:00Z"
+          ],
+          "conferred by": "Olympique Lyonnais"
+        }
+      },
+      {
+        "CAF Young Player of the Year": {
+          "point in time": "+2040-00-00T00:00:00Z",
+          "conferred by": "Confederation of African Football"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": [
+            "+2044-03-00T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "LFP"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "186": {
+          "date of the first one": "+2038-07-24T00:00:00Z",
+          "date of the latest one": "+2050-11-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "28": {
+          "date of the first one": "+2038-09-27T00:00:00Z",
+          "date of the latest one": "+2050-11-27T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international (Ghana)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "750000": {
+          "Instagram username": "calebamponsah",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "calebamponsah",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "calebamponsah",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3400000": {
+          "Instagram username": "calebamponsah",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Puma",
+      "Pepsi",
+      "Gatorade",
+      "MTN"
+    ],
+    "field of work": "association football",
+    "head coach": [
+      {
+        "Idris Quinaga": {
+          "start time": "+2037-09-01T00:00:00Z",
+          "end time": "+2039-08-31T00:00:00Z",
+          "member of sports team": "FC Nordsjælland"
+        }
+      },
+      {
+        "Viggo Vaskssen": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Olympique Lyonnais"
+        }
+      },
+      {
+        "Anselm Quinov": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "Viggo Vaskssen": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Lorient"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Ghana men's national football team"
+        }
+      }
+    ]
+  }
+}

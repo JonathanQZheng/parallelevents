@@ -1,0 +1,479 @@
+{
+  "Arthur Vermeeren": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2005-02-07T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": "Belgium",
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2024-01-26T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Bologna FC 1909": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 63,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Belgium national under-17 association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Belgium national under-18 football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Belgium national under-19 football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Belgium national under-21 football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Belgium men's national football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 10
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Arthur": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Denis": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Vermeeren",
+    "place of birth": "Lier",
+    "image": {
+      "Arthur vermeeren-1691915252.png": {
+        "point in time": "+2023-00-00T00:00:00Z"
+      }
+    },
+    "height": "180 centimetre",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "French",
+      "Italian"
+    ],
+    "native language": "Dutch",
+    "country for sport": "Belgium",
+    "birth name": "{'text': 'Arthur Denis Vermeeren', 'language': 'nl'}",
+    "name in native language": "{'text': 'Arthur Vermeeren', 'language': 'nl'}",
+    "spouse": "Charlotte Janssen",
+    "child": [
+      "Lucas Vermeeren",
+      "Emma Vermeeren"
+    ],
+    "residence": [
+      {
+        "Lier": {
+          "start time": "+2005-02-07T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Antwerp": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2024-01-25T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2024-01-26T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bournemouth": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bologna": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lille": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Royal Antwerp F.C.": {
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2024-01-26T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bologna FC 1909": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2024-01-26T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2028-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025–26 Premier League": {
+          "member of sports team": "AFC Bournemouth",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028–29 Serie A": {
+          "member of sports team": "Bologna FC 1909",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2030–31 Ligue 1": {
+          "member of sports team": "Lille OSC",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2032–33 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2033–34 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Beats by Dre"
+    ],
+    "award received": [
+      {
+        "Belgian Golden Shoe": {
+          "point in time": "+2024-01-00T00:00:00Z",
+          "conferred by": "Het Laatste Nieuws"
+        }
+      },
+      {
+        "AFC Bournemouth Player of the Year": {
+          "point in time": "+2027-05-00T00:00:00Z",
+          "conferred by": "AFC Bournemouth"
+        }
+      },
+      {
+        "Scottish Premiership Player of the Year": {
+          "point in time": "+2033-05-00T00:00:00Z",
+          "conferred by": "Scottish Professional Football League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "34": {
+          "date of the first one": "+2023-03-25T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "club and international senior competitions"
+        }
+      }
+    ],
+    "number of children": 2,
+    "mass": "73 kilogram",
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "arthurvermeeren",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "420000": {
+          "Instagram username": "arthurvermeeren",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1300000": {
+          "Instagram username": "arthurvermeeren",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2600000": {
+          "Instagram username": "arthurvermeeren",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Farid Mendsma": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2024-01-26T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Viggo Falani": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Wouter Ardurek": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Zoran Coranu": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Viggo Falani": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Yusuf Frelinho": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Bologna FC 1909"
+        }
+      },
+      {
+        "Fabrizio Haldstrom": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ]
+  }
+}

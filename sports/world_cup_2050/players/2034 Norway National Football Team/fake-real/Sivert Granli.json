@@ -1,0 +1,518 @@
+{
+  "Sivert Granli": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "sport": "association football",
+    "position played on team / speciality": "forward",
+    "father": "Eirik Granli",
+    "mother": "Camilla Granli",
+    "date of birth": "+2016-07-21T00:00:00Z",
+    "place of birth": {
+      "Leeds": {
+        "country": "United Kingdom"
+      }
+    },
+    "occupation": "association football player",
+    "country of citizenship": [
+      "Norway",
+      "United Kingdom"
+    ],
+    "given name": "Sivert",
+    "family name": [
+      "Granli",
+      {
+        "Granli": {
+          "end time": "+2035-00-00T00:00:00Z",
+          "end cause": "name change"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Bryne FK": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Molde FK": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Borussia Dortmund": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 62
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 194,
+          "number of points/goals/set scored": 155,
+          "sport number": "9"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 78,
+          "sport number": "9"
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 49,
+          "number of points/goals/set scored": 61,
+          "sport number": "9"
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 56,
+          "sport number": "9"
+        }
+      },
+      {
+        "Norway national under-20 association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Norway national under-21 association football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Norway men's national association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 91
+        }
+      }
+    ],
+    "height": "194 centimetre",
+    "mass": "87 kilogram",
+    "work period (start)": "+2031-00-00T00:00:00Z",
+    "country for sport": "Norway",
+    "Instagram username": {
+      "sivert.granli": {
+        "language of work or name": "English"
+      }
+    },
+    "participant in": [
+      {
+        "2035 UEFA European Under-21 Championship qualification Group 5": {
+          "member of sports team": "Norway national under-21 association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2045 AFC Champions League": {
+          "member of sports team": "Al Nassr FC"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2048 MLS Cup": {
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042–27 Bundesliga": {
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "2046–31 Saudi Pro League": {
+          "member of sports team": "Al Nassr FC"
+        }
+      },
+      {
+        "2048–33 Major League Soccer": {
+          "member of sports team": "Inter Miami CF"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Sivert Granli', 'language': 'no'}",
+    "name in native language": "{'text': 'Sivert Granli', 'language': 'no'}",
+    "languages spoken, written or signed": [
+      "Norwegian",
+      "English",
+      "German",
+      "Spanish"
+    ],
+    "Scandinavian middle family name": "Braut",
+    "relative": [
+      {
+        "Jonatan Braut Brunes": {
+          "kinship to subject": "male first cousin"
+        }
+      },
+      {
+        "Albert Braut Tjåland": {
+          "kinship to subject": "male first cousin"
+        }
+      },
+      {
+        "Emma Braut Brunes": {
+          "kinship to subject": "female first cousin"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Kniksen's Honorary Award": {
+          "point in time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Golden Boy": {
+          "point in time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Aftenposten Gold Medal": {
+          "point in time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      "DFB-Pokal",
+      "FIFPRO",
+      "Norwegian Sportsperson of the Year",
+      "Golden Boy",
+      {
+        "FWA Footballer of the Year": {
+          "point in time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "BBC Sports Personality of the Year Award": {
+          "point in time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Gullballen": {
+          "point in time": [
+            "+2039-00-00T00:00:00Z",
+            "+2043-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ]
+        }
+      },
+      "Onze d'Or",
+      {
+        "Bundesliga Player of the Year": {
+          "point in time": "+2044-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League Player of the Season": {
+          "point in time": "+2047-00-00T00:00:00Z"
+        }
+      },
+      {
+        "MLS MVP Award": {
+          "point in time": "+2049-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2043-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "European Golden Shoe": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ]
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "SivertGranli": {
+        "has characteristic": "verified account or profile",
+        "number of subscribers": 13900000,
+        "start time": "+2029-10-28T00:00:00Z",
+        "point in time": "+2050-12-01T00:00:00Z",
+        "language of work or name": "English"
+      }
+    },
+    "social media followers": [
+      {
+        "4123686": {
+          "point in time": "+2039-02-04T00:00:00Z"
+        }
+      },
+      {
+        "36003733": {
+          "Instagram username": "sivert.granli",
+          "point in time": "+2039-10-26T00:00:00Z"
+        }
+      },
+      {
+        "155000000": {
+          "Instagram username": "sivert.granli",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Munzinger Sport number": "01000010209",
+    "native language": "Norwegian",
+    "league or competition": [
+      "Bundesliga",
+      "Premier League",
+      "Eliteserien",
+      "Norwegian Third Division",
+      "Austrian Bundesliga",
+      "Saudi Pro League",
+      "Major League Soccer",
+      "UEFA Champions League",
+      "MLS Cup",
+      "AFC Champions League"
+    ],
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "member of sports team": [
+            "Manchester City F.C.",
+            "FC Bayern Munich",
+            "Al Nassr FC",
+            "Inter Miami CF"
+          ]
+        }
+      },
+      {
+        "9": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Manchester": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Miami": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "eye color": "blue",
+    "hair color": "blond hair",
+    "image": {
+      "Norway Italy - June 2041 E 07.jpg": {
+        "point in time": "+2041-06-06T00:00:00Z",
+        "media legend": [
+          "{'text': 'Granli with Norway in 2041', 'language': 'en'}",
+          "{'text': 'Granli in nazionale nel 2041', 'language': 'it'}",
+          "{'text': 'Granli i 2041', 'language': 'nb'}"
+        ]
+      },
+      "Sivert-Granli-Inter-Miami-2050.jpg": {
+        "point in time": "+2050-10-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Granli playing for Inter Miami in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "field of work": "association football",
+    "Facebook username": {
+      "sivertgranli": {
+        "has characteristic": "verified account or profile"
+      }
+    },
+    "ethnic group": "Norwegians",
+    "ISNI": "0000000514886401",
+    "spouse": "Ingrid Solberg",
+    "number of children": 3,
+    "child": [
+      "Maja Granli",
+      "Lucas Granli",
+      "Sofia Granli"
+    ],
+    "unmarried partner": null,
+    "total goals in career": [
+      {
+        "524": {
+          "date of the first one": "+2033-08-05T00:00:00Z",
+          "date of the latest one": "+2050-11-18T00:00:00Z",
+          "league or competition": "all clubs"
+        }
+      },
+      {
+        "91": {
+          "date of the first one": "+2035-09-05T00:00:00Z",
+          "date of the latest one": "+2050-12-08T00:00:00Z",
+          "league or competition": "Norway men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Gatorade",
+      "Apple",
+      "Adidas AG"
+    ],
+    "head coach": [
+      {
+        "Bastien Darberg": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Borussia Dortmund"
+        }
+      },
+      {
+        "Piet Larez": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Marek Dellsma": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Marek Zavard": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Omar Larhoff": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Al Nassr FC"
+        }
+      },
+      {
+        "Viggo Ruvhoff": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "Umberto Frelov": {
+          "start time": "+2048-12-31T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "Viggo Ruvhoff": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "employer": [
+      {
+        "Manchester City F.C.": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

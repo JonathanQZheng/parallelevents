@@ -1,0 +1,433 @@
+{
+  "Marvin Taylor": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Costa Rica"
+    ],
+    "given name": "Marvin",
+    "family name": "Taylor",
+    "second family name in Spanish name": "Dosmann",
+    "date of birth": "+2017-05-28T00:00:00Z",
+    "place of birth": "Cahuita",
+    "residence": [
+      {
+        "Cahuita": {
+          "start time": "+2017-05-28T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z"
+        }
+      },
+      {
+        "San José": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-07-10T00:00:00Z"
+        }
+      },
+      {
+        "Bruges": {
+          "start time": "+2043-07-10T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Portimão": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "centre-back",
+      "defender"
+    ],
+    "work period (start)": "+2036-09-19T00:00:00Z",
+    "member of sports team": [
+      {
+        "Q17462471": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2036-12-31T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Sporting Football Club": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2037-06-30T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Club Sport Uruguay de Coronado": {
+          "start time": "+2037-08-01T00:00:00Z",
+          "end time": "+2037-12-31T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Deportivo Saprissa": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-07-10T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Club Brugge KV": {
+          "start time": "+2043-07-10T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Portimonense SC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Deportivo Saprissa": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-07-10T00:00:00Z"
+        }
+      },
+      {
+        "Club Brugge KV": {
+          "start time": "+2043-07-10T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Portimonense SC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Costa Rican Primera División": {
+          "member of sports team": "Deportivo Saprissa",
+          "point in time": [
+            "+2038-01-01T00:00:00Z",
+            "+2039-01-01T00:00:00Z",
+            "+2040-01-01T00:00:00Z",
+            "+2041-01-01T00:00:00Z",
+            "+2042-01-01T00:00:00Z",
+            "+2043-01-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "CONCACAF Champions League": {
+          "member of sports team": "Deportivo Saprissa",
+          "point in time": [
+            "+2038-03-01T00:00:00Z",
+            "+2040-03-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "member of sports team": "Club Brugge KV",
+          "point in time": [
+            "+2043-08-01T00:00:00Z",
+            "+2044-01-01T00:00:00Z",
+            "+2045-01-01T00:00:00Z",
+            "+2046-01-01T00:00:00Z",
+            "+2047-01-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "member of sports team": "Club Brugge KV",
+          "point in time": [
+            "+2044-09-01T00:00:00Z",
+            "+2045-09-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Primeira Liga": {
+          "member of sports team": "Portimonense SC",
+          "point in time": [
+            "+2047-08-01T00:00:00Z",
+            "+2048-01-01T00:00:00Z",
+            "+2049-01-01T00:00:00Z",
+            "+2050-01-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": "Portimonense SC",
+          "point in time": [
+            "+2048-09-01T00:00:00Z",
+            "+2049-09-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national association football team",
+          "point in time": [
+            "+2039-06-24T00:00:00Z",
+            "+2041-06-15T00:00:00Z",
+            "+2043-06-10T00:00:00Z",
+            "+2045-06-10T00:00:00Z",
+            "+2047-06-10T00:00:00Z",
+            "+2049-06-10T00:00:00Z"
+          ]
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Pascoe Kasteiro": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Deportivo Saprissa"
+        }
+      },
+      {
+        "Bastien Corado": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2043-07-10T00:00:00Z",
+          "member of sports team": "Deportivo Saprissa"
+        }
+      },
+      {
+        "Cosmin Brenardi": {
+          "start time": "+2043-07-10T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Nando Zavetti": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Xaver Dellard": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Lior Darens": {
+          "start time": "+2047-06-30T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Fabrizio Tavier": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Portimonense SC"
+        }
+      },
+      {
+        "Kenji Brenovic": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Portimonense SC"
+        }
+      }
+    ],
+    "mass": "70 kilogram",
+    "height": "182 centimetre",
+    "sport": "association football",
+    "sport number": [
+      {
+        "28": {
+          "start time": "+2038-01-08T00:00:00Z",
+          "end time": "+2043-07-10T00:00:00Z",
+          "member of sports team": "Deportivo Saprissa"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2043-07-10T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Portimonense SC"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      }
+    ],
+    "Facebook username": "marvin.taylot",
+    "Instagram username": "marvin_taylor_28_05_",
+    "country for sport": "Costa Rica",
+    "total goals in career": [
+      {
+        "11": {
+          "date of the first one": "+2039-06-01T00:00:00Z",
+          "date of the latest one": "+2050-05-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2044-09-12T00:00:00Z",
+          "date of the latest one": "+2049-07-05T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international (Costa Rica)"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "David Taylor"
+    ],
+    "spouse": "Daniela Fernández",
+    "pseudonym": [
+      "Marvin Taylor",
+      "El Muro de Cahuita"
+    ],
+    "league or competition": [
+      {
+        "Costa Rican Primera División": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-07-10T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2043-07-10T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions League": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2043-09-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2048-08-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "CONCACAF Best XI": {
+          "point in time": "+2044-12-19T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Belgian Pro League Team of the Year": {
+          "point in time": "+2045-05-20T00:00:00Z",
+          "conferred by": "Pro League"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "20160": {
+          "Instagram username": "marvin_taylor_28_05_",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "90000": {
+          "Instagram username": "marvin_taylor_28_05_",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "150000": {
+          "Instagram username": "marvin_taylor_28_05_",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "New Balance",
+      "Gatorade"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "image": {
+      "Marvin-Taylor-2050.jpg": {
+        "point in time": "+2050-11-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Marvin Taylor at the 2050 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    }
+  }
+}

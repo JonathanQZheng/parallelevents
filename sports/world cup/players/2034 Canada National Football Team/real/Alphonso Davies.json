@@ -1,0 +1,414 @@
+{
+  "Alphonso Davies": {
+    "instance of": "human",
+    "member of sports team": [
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 40
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 259,
+          "number of points/goals/set scored": 30
+        }
+      },
+      {
+        "FC Bayern Munich II": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Canadian men's national soccer team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 136,
+          "number of points/goals/set scored": 45
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 143,
+          "number of points/goals/set scored": 40
+        }
+      },
+      {
+        "Alphonso Davies": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 30
+        }
+      }
+    ],
+    "date of birth": "+2000-11-02T00:00:00Z",
+    "sex or gender": "male",
+    "place of birth": {
+      "Buduburam": {
+        "located in the administrative territorial entity": "Central Region",
+        "country": "Ghana"
+      }
+    },
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "wing half",
+      "defender",
+      "winger"
+    ],
+    "sport": "association football",
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Alphonso Davies"
+        }
+      },
+      {
+        "19": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national football team"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Canada": {
+          "start time": "+2017-06-06T00:00:00Z"
+        }
+      },
+      "Liberia"
+    ],
+    "height": "183 centimetre",
+    "given name": [
+      {
+        "Alphonso": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Boyle": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country for sport": "Canada",
+    "league or competition": [
+      "Major League Soccer",
+      "USL Championship٢٠١٩",
+      "Bundesliga",
+      {
+        "Serie A": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3286 by Stepro.jpg",
+    "participant in": [
+      {
+        "2017 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2019 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2021 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2023 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2028 UEFA Champions League": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "2028–29 Serie A": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "2029 Coppa Italia": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "2031 Saudi Pro League": {
+          "member of sports team": "Alphonso Davies"
+        }
+      },
+      {
+        "2032 AFC Champions League": {
+          "member of sports team": "Alphonso Davies"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Canada men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "family name": "Davies",
+    "work period (start)": "+2016-00-00T00:00:00Z",
+    "total goals in career": [
+      {
+        "40": {
+          "point in time": "+2018-00-00T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "30": {
+          "point in time": "+2027-06-30T00:00:00Z",
+          "league or competition": "Bundesliga"
+        }
+      },
+      {
+        "40": {
+          "point in time": "+2031-06-30T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "30": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "1": {
+          "date of the first one": "+2020-09-24T00:00:00Z",
+          "date of the latest one": "+2020-09-24T00:00:00Z",
+          "point in time": "+2020-09-25T00:00:00Z",
+          "league or competition": "UEFA Super Cup"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2034-11-11T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      }
+    ],
+    "mass": "75 kilogram",
+    "birth name": "{'text': 'Alphonso Boyle Davies', 'language': 'en'}",
+    "name in native language": "{'text': 'Alphonso Davies', 'language': 'en'}",
+    "award received": [
+      {
+        "Northern Star Award": {
+          "point in time": "+2020-00-00T00:00:00Z",
+          "together with": "Laurent Duvernay-Tardif",
+          "follows": "Bianca Andreescu",
+          "followed by": "Damian Warner"
+        }
+      },
+      {
+        "Canadian Player of the Year": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "Canada Soccer"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ],
+    "Munzinger Sport number": "01000010210",
+    "personal pronoun": "L485",
+    "X (Twitter) username": {
+      "AlphonsoDavies": {
+        "start time": "+2013-10-13T00:00:00Z"
+      }
+    },
+    "Instagram username": "alphonsodavies",
+    "Facebook username": "AlphonsoDavies",
+    "TikTok username": "alphonsodavies",
+    "social media followers": [
+      {
+        "344000": {
+          "point in time": "+2024-01-10T00:00:00Z"
+        }
+      },
+      {
+        "359000": {
+          "point in time": "+2025-01-25T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1850000": {
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2300000": {
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Canadian English",
+      "French"
+    ],
+    "spouse": "Jordyn Huitema",
+    "child": [
+      "Aaliyah Davies"
+    ],
+    "residence": [
+      {
+        "Munich": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Bayern Munich": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Alphonso Davies": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yorick Brenberg": {
+          "start time": "+2021-07-05T00:00:00Z",
+          "end time": "+2023-07-18T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Horatio Laretti": {
+          "start time": "+2023-07-18T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Wilmer Selini": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Silvan Larez": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "Leandro Zavhoff": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Alphonso Davies"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Gatorade",
+      "Huawei"
+    ]
+  }
+}

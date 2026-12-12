@@ -1,0 +1,346 @@
+{
+  "Vitinha": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1999-01-30T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Vale de Cambra",
+    "country of citizenship": "Portugal",
+    "native language": "Portuguese",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "French",
+      "English"
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2022-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "number of matches played/races/starts": 470,
+          "number of points/goals/set scored": 62,
+          "sport number": "17"
+        }
+      },
+      {
+        "Portugal men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 15
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "member of sports team": "Portugal men's national association football team"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+2022-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "footedness": "right-footedness",
+    "height": "172 centimetre",
+    "mass": "64 kilogram",
+    "religion or worldview": "Catholicism",
+    "family name": "Ferreira",
+    "given name": [
+      {
+        "Vítor": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Machado": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Ferreira": {
+          "series ordinal": "3"
+        }
+      },
+      {
+        "Vitinha": {
+          "object of statement has role": "hypocorism"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Vítor Machado Ferreira', 'language': 'pt'}",
+    "short name": "{'text': 'Vitinha', 'language': 'pt'}",
+    "name in native language": "{'text': 'Vitinha', 'language': 'pt'}",
+    "spouse": "Ana Marques",
+    "child": [
+      "Martim Ferreira",
+      "Leonor Ferreira"
+    ],
+    "number of children": 2,
+    "relative": [],
+    "image": {
+      "Vitinha-PSG-2032.jpg": {
+        "point in time": "+2032-08-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Vitinha playing for PSG in 2032', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "vitinha",
+    "Facebook username": "vitinha",
+    "X (Twitter) username": {
+      "vitinha": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2022-07-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "6200000": {
+          "Instagram username": "vitinha",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "9500000": {
+          "Instagram username": "vitinha",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "12300000": {
+          "Instagram username": "vitinha",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "signature": "Vitinha-signature.svg",
+    "pseudonym": [
+      "Vitinha"
+    ],
+    "field of work": "association football",
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2022-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2022-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2022-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2025 Coupe de France Final": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2026 UEFA Champions League Final": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025–26 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2027–28 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2033–34 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ],
+    "position held": {
+      "PSG vice-captain": {
+        "start time": "+2029-08-01T00:00:00Z"
+      }
+    },
+    "head coach": [
+      {
+        "Dorian Corard": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Tarik Delletti": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Valentin Ruvens": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull"
+    ],
+    "total goals in career": [
+      {
+        "62": {
+          "date of the first one": "+2022-08-13T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "470": {
+          "date of the first one": "+2022-08-06T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2034-11-24T00:00:00Z",
+          "date of the latest one": "+2034-12-11T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Ligue 1 Player of the Month": {
+          "point in time": [
+            "+2027-09-00T00:00:00Z",
+            "+2032-04-00T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "UNFP Ligue 1 Player of the Year": {
+          "point in time": "+2031-00-00T00:00:00Z",
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Coupe de France Winner": {
+          "point in time": [
+            "+2025-05-15T00:00:00Z",
+            "+2028-05-12T00:00:00Z"
+          ],
+          "conferred by": "FFF"
+        }
+      },
+      {
+        "Ligue 1 Champion": {
+          "point in time": [
+            "+2027-05-20T00:00:00Z",
+            "+2029-05-20T00:00:00Z",
+            "+2034-05-20T00:00:00Z"
+          ],
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "UEFA Champions League Winner": {
+          "point in time": "+2026-05-29T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "significant event": [
+      "UEFA Champions League Winner 2026"
+    ],
+    "ethnic group": "Portuguese people",
+    "country for sport": "Portugal",
+    "work period (start)": "+2019-05-18T00:00:00Z"
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "Noah Harwood": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-03-12T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Tauranga",
+    "country of citizenship": "New Zealand",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward",
+      "striker"
+    ],
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "height": "185 centimetre",
+    "mass": "78 kilogram",
+    "native language": "English",
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "New Zealand European",
+      "Māori"
+    ],
+    "religion or worldview": "Christianity",
+    "work period (start)": "+2035-01-01T00:00:00Z",
+    "spouse": {
+      "Olivia Bennett": {
+        "start time": "+2044-06-14T00:00:00Z"
+      }
+    },
+    "child": [
+      "Jacob Harwood",
+      "Sophie Harwood"
+    ],
+    "number of children": 2,
+    "residence": [
+      {
+        "Tauranga": {
+          "start time": "+2018-03-12T00:00:00Z",
+          "end time": "+2036-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Wellington": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bern": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Heerenveen": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Kawasaki": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Kawasaki Frontale": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      },
+      {
+        "SC Heerenveen": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z"
+        }
+      },
+      {
+        "BSC Young Boys": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Wellington Phoenix Reserves": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Wellington Phoenix FC": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Kawasaki Frontale": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "SC Heerenveen": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "BSC Young Boys": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "Wellington Phoenix FC": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 37
+        }
+      },
+      {
+        "Wellington Phoenix Reserves": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "start time": "+2038-06-01T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 33
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualifiers": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2044 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045 Swiss Super League": {
+          "member of sports team": "BSC Young Boys",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2048–33 Eredivisie": {
+          "member of sports team": "SC Heerenveen",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2049 J1 League": {
+          "member of sports team": "Kawasaki Frontale",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2043–2050 FIFA World Cup qualifiers": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2048 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "award received": [
+      {
+        "New Zealand Footballer of the Year": {
+          "point in time": [
+            "+2045-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "New Zealand Football"
+        }
+      },
+      {
+        "Swiss Super League Golden Boot": {
+          "point in time": "+2046-00-00T00:00:00Z",
+          "conferred by": "Swiss Football League"
+        }
+      },
+      {
+        "OFC Nations Cup Team of the Tournament": {
+          "point in time": "+2048-00-00T00:00:00Z",
+          "conferred by": "Oceania Football Confederation"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "noahharwood",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "Instagram username": "noahharwood",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "370000": {
+          "Instagram username": "noahharwood",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Noey",
+      "The Bay Bomber"
+    ],
+    "signature": "Signature_of_Noah_Harwood.svg",
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "ASB Bank"
+    ],
+    "country for sport": "New Zealand",
+    "field of work": "association football",
+    "league or competition": [
+      {
+        "J1 League": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Swiss Super League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "A-League Men": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "New Zealand Football Championship": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "141": {
+          "date of the first one": "+2036-11-01T00:00:00Z",
+          "date of the latest one": "+2050-12-15T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "33": {
+          "date of the first one": "+2038-09-23T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "New Zealand men's national football team"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "SC Heerenveen"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Kawasaki Frontale"
+        }
+      },
+      {
+        "12": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "New Zealand men's national football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Leandro Stromez": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z",
+          "member of sports team": "Wellington Phoenix FC"
+        }
+      },
+      {
+        "Jasper L. Windrow": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Wellington Phoenix FC"
+        }
+      },
+      {
+        "Horatio Dellich": {
+          "start time": "+2043-06-30T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Wellington Phoenix FC"
+        }
+      },
+      {
+        "Gideon Dellmann": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "Gaspard Falsma": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "Wendel Galardi": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "SC Heerenveen"
+        }
+      },
+      {
+        "Zeno Quininho": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Kawasaki Frontale"
+        }
+      }
+    ],
+    "Instagram username": "noahharwood",
+    "Facebook username": "NoahHarwoodOfficial",
+    "X (Twitter) username": {
+      "noahharwood9": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2043-09-05T00:00:00Z"
+      }
+    },
+    "image": {
+      "Noah-Harwood-Kawasaki-2050.jpg": {
+        "point in time": "+2050-11-23T00:00:00Z",
+        "media legend": [
+          "{'text': 'Harwood playing for Kawasaki Frontale in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "significant event": [
+      "2050 FIFA World Cup"
+    ],
+    "name in native language": "{'text': 'Noah Harwood', 'language': 'en'}",
+    "birth name": "{'text': 'Noah Harwood', 'language': 'en'}",
+    "short name": "{'text': 'N. Harwood', 'language': 'en'}",
+    "family name": "Harwood"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "Robert Griffiths": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1970-05-12T00:00:00Z",
+    "place of birth": "Cardiff",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "Welsh"
+    ],
+    "native language": "English",
+    "given name": "Robert",
+    "family name": "Griffiths",
+    "occupation": [
+      "politician"
+    ],
+    "position held": [
+      {
+        "Chairperson of Communist Party of Britain": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "elected in": "Party Chair Election",
+          "electoral district": "National",
+          "parliamentary term": "63rd Parliament",
+          "parliamentary group": "Communist Party of Britain",
+          "end cause": "ongoing"
+        }
+      },
+      {
+        "Chief Representative for Communist Party of Britain": {
+          "start time": "+2040-07-04T00:00:00Z",
+          "elected in": "2040 UK general election",
+          "electoral district": "Manchester Central",
+          "parliamentary term": "63rd Parliament",
+          "parliamentary group": "Communist Party of Britain",
+          "end cause": "ongoing"
+        }
+      }
+    ],
+    "member of political party": "Communist Party of Britain",
+    "candidacy in election": [
+      {
+        "63rd UK general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Communist Party of Britain",
+          "votes received": 197
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Bristol"
+    ],
+    "official website": "https://robertgriffiths2040.com",
+    "X (Twitter) username": "RobGriffithsUK",
+    "Facebook username": "RobertGriffithsOfficial",
+    "social media followers": [
+      {
+        "25000": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "35000": {
+          "point in time": "+2040-07-04T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Griffiths": {
+        "start time": "+2001-06-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Freedom of the City of Cardiff"
+  }
+}

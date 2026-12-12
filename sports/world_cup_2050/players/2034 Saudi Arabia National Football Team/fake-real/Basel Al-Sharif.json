@@ -1,0 +1,334 @@
+{
+  "Basel Al-Sharif": {
+    "instance of": "human",
+    "date of birth": "+2017-05-14T00:00:00Z",
+    "given name": "Basel",
+    "family name": "Al-Sharif",
+    "birth name": "Basel Al-Sharif",
+    "name in native language": "باسل الشريف",
+    "father": "Khalid Al-Sharif",
+    "mother": "Layla Al-Sharif",
+    "occupation": "association football player",
+    "place of birth": "Riyadh",
+    "sex or gender": "male",
+    "height": "1.68 metre",
+    "country of citizenship": "Saudi Arabia",
+    "country for sport": "Saudi Arabia",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "sport": "association football",
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 15,
+          "member of sports team": "Saudi Arabia Olympic football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2044 AFC Champions League": {
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2048 AFC Champions League": {
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "2050 Saudi Pro League": {
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Al-Nassr": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 27
+        }
+      },
+      {
+        "Saudi Arabia men's national football team": {
+          "start time": "+2036-11-00T00:00:00Z",
+          "number of matches played/races/starts": 69,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Saudi Arabia national under-23 football team": {
+          "start time": "+2036-01-00T00:00:00Z",
+          "end time": "+2039-12-31T00:00:00Z",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Saudi Arabia Olympic football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2037-12-31T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Al-Ittihad": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 42
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 32
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al-Nassr": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Saudi Pro League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "King Cup": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turkish Cup": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Riyadh": {
+          "start time": "+2017-05-14T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Osric Quinell": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2037-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Kofi Frelado": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Zoran Ostetti": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-12-31T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Omar Larhoff": {
+          "start time": "+2040-12-31T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Osric Ostens": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Zoran Rondini": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "Mattis Quinurek": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "Wouter Torsma": {
+          "start time": "+2047-12-31T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "Emil Larstrom": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      }
+    ],
+    "spouse": "Maha Al-Faraj",
+    "child": [
+      "Omar Al-Sharif",
+      "Amina Al-Sharif"
+    ],
+    "award received": [
+      {
+        "Saudi Pro League Young Player of the Year": {
+          "point in time": "+2042-00-00T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "AFC Champions League Best Forward": {
+          "point in time": "+2046-00-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "127": {
+          "date of the first one": "+2035-12-10T00:00:00Z",
+          "date of the latest one": "+2050-11-18T00:00:00Z",
+          "league or competition": "All senior club competitions"
+        }
+      },
+      {
+        "13": {
+          "date of the first one": "+2043-01-15T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "International, Saudi Arabia men's national football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "100000": {
+          "Instagram username": "baselalsharif",
+          "point in time": "+2041-06-01T00:00:00Z"
+        }
+      },
+      {
+        "450000": {
+          "Instagram username": "baselalsharif",
+          "point in time": "+2044-12-31T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "baselalsharif",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Mobily",
+      "Pepsi"
+    ],
+    "image": [
+      "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2041, Basel Al-Sharif.jpg",
+      "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2041, Basel Al-Sharif lineup.jpg",
+      "Al-Ittihad 2 - 1 Al-Nassr, King Cup Final, 27 May 2046, Basel Al-Sharif celebration.jpg",
+      "Fenerbahce 3 - 0 Trabzonspor, Süper Lig, 12 March 2050, Basel Al-Sharif dribbling.jpg"
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      }
+    ]
+  }
+}

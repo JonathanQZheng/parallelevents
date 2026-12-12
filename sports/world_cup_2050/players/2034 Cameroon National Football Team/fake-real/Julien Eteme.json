@@ -1,0 +1,353 @@
+{
+  "Julien Eteme": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2015-09-04T00:00:00Z",
+    "occupation": "association football player",
+    "given name": {
+      "Julien": {
+        "series ordinal": "1"
+      }
+    },
+    "family name": "Eteme",
+    "place of birth": "Agen",
+    "country of citizenship": [
+      {
+        "France": {
+          "start time": "+2015-09-04T00:00:00Z"
+        }
+      },
+      {
+        "Cameroon": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Cameroon",
+    "native language": "French",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "sport": "association football",
+    "field of work": "association football",
+    "height": "1.78 metre",
+    "mass": "76 kilogram",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "footedness": "right-footedness",
+    "residence": [
+      {
+        "Toulouse": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Eteme asse tfc 2425.png": {
+        "point in time": "+2040-05-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Julien Eteme with Toulouse FC in 2040-25', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Toulouse FC": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 342,
+          "number of points/goals/set scored": 86,
+          "sport number": "9"
+        }
+      },
+      {
+        "Cameroon men's national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 32
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Toulouse FC": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Mélanie Tchami",
+    "child": [
+      "Samuel Eteme",
+      "Julie Eteme"
+    ],
+    "number of children": 2,
+    "participant in": [
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2046 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2039–24 Ligue 1": {
+          "member of sports team": "Toulouse FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2040–25 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2041–26 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2042–27 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2043–28 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2044–29 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2045–30 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2046–31 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2047–32 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2048–33 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2049–34 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2050–35 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Coupe de France (multiple seasons)": {
+          "member of sports team": "Toulouse FC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "86": {
+          "date of the first one": "+2039-09-24T00:00:00Z",
+          "date of the latest one": "+2050-05-18T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "32": {
+          "date of the first one": "+2039-10-13T00:00:00Z",
+          "date of the latest one": "+2050-11-30T00:00:00Z",
+          "league or competition": "Cameroon men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "342": {
+          "point in time": "+2050-05-18T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "94": {
+          "point in time": "+2050-12-18T00:00:00Z",
+          "league or competition": "Cameroon men's national association football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Bastien Pellsma": {
+          "start time": "+2039-06-01T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Mirko Falani": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Paolo Rondov": {
+          "start time": "+2044-06-30T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Farid Lundstrom": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Kenji Stromens": {
+          "start time": "+2047-06-30T00:00:00Z",
+          "end time": "+2048-01-01T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Vitor Corville": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Cameroon Player of the Year": {
+          "point in time": [
+            "+2043-12-15T00:00:00Z",
+            "+2047-12-18T00:00:00Z"
+          ],
+          "conferred by": "Cameroonian Football Federation"
+        }
+      },
+      {
+        "Toulouse FC Player of the Season": {
+          "point in time": [
+            "+2044-05-28T00:00:00Z"
+          ],
+          "conferred by": "Toulouse FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Puma",
+      "Orange Cameroon"
+    ],
+    "signature": "Signature-Julien-Eteme.svg",
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "julieneteme",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "700000": {
+          "Instagram username": "julieneteme",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "julieneteme",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "pseudonym": [
+      "Le Lion d’Agen"
+    ],
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Cameroon men's national football team"
+        }
+      }
+    ]
+  }
+}

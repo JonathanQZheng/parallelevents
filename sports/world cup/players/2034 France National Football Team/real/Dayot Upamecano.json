@@ -1,0 +1,422 @@
+{
+  "Dayot Upamecano": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "France": {
+          "start time": "+2002-11-19T00:00:00Z",
+          "has cause": "collective effect of the acquisition of nationality by a parent"
+        }
+      },
+      {
+        "Senegal": {
+          "has cause": "jus sanguinis"
+        }
+      }
+    ],
+    "date of birth": "+1998-10-27T00:00:00Z",
+    "sport": "association football",
+    "image": "2022-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3244 by Stepro (cropped).jpg",
+    "place of birth": "Évreux",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2023-08-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "13": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "France men's national football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2021-07-05T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2021-07-05T00:00:00Z"
+        }
+      },
+      {
+        "DFL-Supercup": {
+          "start time": "+2021-07-05T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2021-07-05T00:00:00Z"
+        }
+      }
+    ],
+    "height": "186 centimetre",
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship": {
+          "member of sports team": "France national under-21 association football team"
+        }
+      },
+      {
+        "2019 UEFA European Under-21 Championship qualification Group 9": {
+          "member of sports team": "France national under-21 association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA Euro": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2029 UEFA Nations League Finals": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA Euro": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "France men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2025–34 Bundesliga seasons": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 270,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "2025–34 UEFA Champions League seasons": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2025–34 DFB-Pokal seasons": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Liefering": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2015-07-11T00:00:00Z",
+          "end time": "+2017-01-13T00:00:00Z"
+        }
+      },
+      {
+        "RB Leipzig": {
+          "start time": "+2017-01-13T00:00:00Z",
+          "end time": "+2021-07-05T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2021-07-05T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Liefering": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2015-07-11T00:00:00Z",
+          "end time": "+2017-01-13T00:00:00Z",
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "RB Leipzig": {
+          "acquisition transaction": "transfer",
+          "start time": "+2017-01-13T00:00:00Z",
+          "end time": "+2021-07-05T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "acquisition transaction": "transfer",
+          "start time": "+2021-07-05T00:00:00Z",
+          "number of matches played/races/starts": 400,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "France national under-16 association football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-17 association football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-18 association football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z"
+        }
+      },
+      {
+        "France national under-21 association football team": {
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "France men's national association football team": {
+          "start time": "+2020-09-05T00:00:00Z",
+          "number of matches played/races/starts": 152,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "work period (start)": "+2015-00-00T00:00:00Z",
+    "birth name": "{'text': 'Dayotchanculle Oswald Upamecano', 'language': 'fr'}",
+    "name in native language": "{'text': 'Dayot Upamecano', 'language': 'fr'}",
+    "languages spoken, written or signed": [
+      "French",
+      "English",
+      "German"
+    ],
+    "given name": [
+      {
+        "Dayotenculle": {
+          "series ordinal": "1",
+          "nickname": "{'text': 'Dayot', 'language': 'fr'}"
+        }
+      },
+      {
+        "Oswald": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Dayot": {
+          "series ordinal": "1",
+          "object of statement has role": "nickname"
+        }
+      }
+    ],
+    "Munzinger Sport number": "01000010427",
+    "family name": "Upamecano",
+    "native language": "French",
+    "country for sport": "France",
+    "Instagram username": "upamecano",
+    "spouse": {
+      "Aïssata Diallo": {
+        "start time": "+2027-06-20T00:00:00Z"
+      }
+    },
+    "child": [
+      "Mamadou Upamecano",
+      "Fatoumata Upamecano"
+    ],
+    "residence": [
+      {
+        "Munich": {
+          "start time": "+2021-07-05T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": [
+            "+2027-05-30T00:00:00Z",
+            "+2029-05-30T00:00:00Z"
+          ],
+          "conferred by": "DFL"
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": "+2028-05-29T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": "+2026-12-15T00:00:00Z",
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "DFL-Supercup Winner": {
+          "point in time": [
+            "+2025-08-10T00:00:00Z",
+            "+2028-08-12T00:00:00Z"
+          ],
+          "conferred by": "DFL"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "29": {
+          "date of the first one": "+2016-03-18T00:00:00Z",
+          "date of the latest one": "+2034-10-20T00:00:00Z",
+          "league or competition": "Bundesliga"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2021-09-14T00:00:00Z",
+          "date of the latest one": "+2034-06-10T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2022-03-23T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "International"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "400": {
+          "date of the first one": "+2021-07-05T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "FC Bayern Munich (all competitions)"
+        }
+      },
+      {
+        "152": {
+          "date of the first one": "+2020-09-05T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "France men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Orange",
+      "Beats by Dre"
+    ],
+    "religion or worldview": "Islam",
+    "social media followers": [
+      {
+        "900000": {
+          "Instagram username": "upamecano",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1400000": {
+          "Instagram username": "upamecano",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2200000": {
+          "Instagram username": "upamecano",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3500000": {
+          "Instagram username": "upamecano",
+          "point in time": "+2034-12-18T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yorick Brenberg": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Lorcan Selani": {
+          "start time": "+2021-06-30T00:00:00Z",
+          "end time": "+2021-07-05T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2021-07-05T00:00:00Z",
+          "end time": "+2023-07-18T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Horatio Laretti": {
+          "start time": "+2023-07-18T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Wilmer Selini": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Senegalese",
+    "field of work": "association football"
+  }
+}

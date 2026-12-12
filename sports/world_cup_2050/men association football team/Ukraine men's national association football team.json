@@ -1,0 +1,101 @@
+{
+  "Ukraine men's national football team": {
+    "instance of": {
+      "national association football team": {
+        "country for sport": "Ukraine"
+      }
+    },
+    "participant in": [
+      "2006 FIFA World Cup",
+      "UEFA European Championship",
+      "FIFA World Cup",
+      "UEFA Nations League",
+      "Olympic Games",
+      "2050 FIFA World Cup"
+    ],
+    "sport": "association football",
+    "country": "Ukraine",
+    "official name": {
+      "text": "Збірна України з футболу",
+      "language": "uk"
+    },
+    "country for sport": "Ukraine",
+    "inception": "+1991-00-00T00:00:00Z",
+    "home venue": "Olimpiyskiy National Sports Complex",
+    "FIFA country code": "UKR",
+    "ranking": [
+      {
+        "18": {
+          "review score by": "FIFA",
+          "point in time": "+2048-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "24": {
+          "review score by": "FIFA",
+          "point in time": "+2048-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "28": {
+          "review score by": "FIFA",
+          "point in time": "+2049-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "29": {
+          "review score by": "FIFA",
+          "point in time": "+2049-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "27": {
+          "review score by": "FIFA",
+          "point in time": "+2050-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "24": {
+          "review score by": "FIFA",
+          "point in time": "+2050-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Ukrainian Association of Football",
+    "head coach": [
+      {
+        "Viktor Hromovytskyi": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "flag image": "Flag of Ukraine.svg",
+    "team captain": [
+      "Heorhiy Hlushko"
+    ],
+    "logo image": "Logo Fédération Ukraine Football 2016.svg",
+    "on focus list of Wikimedia project": "WikiProject Ukraine",
+    "image": "Ukraine national team in 2012.jpg",
+    "subclass of": "national association football team",
+    "native label": {
+      "text": "Збірна України з футболу",
+      "language": "uk"
+    },
+    "official color": [
+      "yellow",
+      "navy blue"
+    ],
+    "short name": {
+      "text": "Україна",
+      "language": "be-tarask"
+    },
+    "kit supplier": "Joma"
+  }
+}

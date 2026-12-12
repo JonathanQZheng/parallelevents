@@ -1,0 +1,77 @@
+{
+  "Ulster Unionist Party": {
+    "instance of": "political party",
+    "chairperson": [
+      "Reg Empey",
+      {
+        "Doug Beattie": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Alice Thompson": {
+          "start time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Matthew Johnson": {
+          "start time": "+2030-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Colin Reid": {
+          "start time": "+2036-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "official website": {
+      "https://www.uup.org/": {
+        "language of work or name": "English"
+      }
+    },
+    "inception": "+1905-03-03T00:00:00Z",
+    "headquarters location": "Belfast",
+    "sRGB color hex triplet": "9999FF",
+    "country": "United Kingdom",
+    "member of": "European Conservatives and Reformists Party",
+    "political alignment": "centre-right",
+    "social media followers": [
+      {
+        "22216": {
+          "point in time": "+2021-01-05T00:00:00Z"
+        }
+      },
+      {
+        "25956": {
+          "point in time": "+2022-03-01T00:00:00Z"
+        }
+      },
+      {
+        "27578": {
+          "point in time": "+2023-02-12T00:00:00Z"
+        }
+      },
+      {
+        "29000": {
+          "point in time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "31000": {
+          "point in time": "+2030-00-00T00:00:00Z"
+        }
+      },
+      {
+        "33000": {
+          "point in time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "35000": {
+          "point in time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "youth wing": "Young Unionists"
+  }
+}

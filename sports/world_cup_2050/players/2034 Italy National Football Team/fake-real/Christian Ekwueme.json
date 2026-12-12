@@ -1,0 +1,360 @@
+{
+  "Christian Ekwueme": {
+    "instance of": "human",
+    "date of birth": "+2018-11-28T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Italy",
+      "Nigeria"
+    ],
+    "place of birth": "Verona",
+    "sport": "association football",
+    "height": "187 centimetre",
+    "languages spoken, written or signed": [
+      "Italian",
+      "English"
+    ],
+    "position played on team / speciality": [
+      "fullback",
+      "wing-back"
+    ],
+    "given name": {
+      "Christian": {
+        "series ordinal": "2",
+        "object of statement has role": "middle name used as primary given name"
+      }
+    },
+    "country for sport": "Italy",
+    "image": {
+      "Norway Italy - June 2041 A 37 (cropped).jpg": {
+        "point in time": "+2041-06-00T00:00:00Z"
+      },
+      "Ekwueme-2048-MLS-AllStars.jpg": {
+        "point in time": "+2048-07-28T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ekwueme with New York Red Bulls in the 2048 MLS All-Star Game', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Hellas Verona FC": {
+          "start time": "+2036-09-01T00:00:00Z",
+          "end time": "+2037-06-30T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      "Italy national under-17 football team",
+      "Italy national under-18 football team",
+      "Italy national under-19 football team",
+      "Italy national under-20 football team",
+      "Italy national under-21 football team",
+      {
+        "Italy men's national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Udinese Calcio": {
+          "acquisition transaction": "loan",
+          "start time": "+2037-07-00T00:00:00Z",
+          "end time": "+2038-06-00T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Udinese Calcio": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2038-08-00T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2038-08-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z",
+          "number of matches played/races/starts": 117,
+          "number of points/goals/set scored": 15,
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 8,
+          "acquisition transaction": "transfer"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2036-09-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2038-08-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2038-08-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2038-08-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Italy men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044 MLS Cup Playoffs": {
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "2046 MLS All-Star Game": {
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "2039–24 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2042–27 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2048–33 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "2049–34 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Lior Ardmann": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Zoran Galeiro": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Ilario Galovski": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Kasimir Wendenko": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Ilario Galovski": {
+          "start time": "+2046-12-31T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Kasimir Wendenko": {
+          "start time": "+2047-06-30T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Osric Quinell": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Cyprian Lundetti": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      }
+    ],
+    "spouse": "Adaora Nwosu",
+    "child": [
+      "Sofia Ekwueme",
+      "Jacob Ekwueme"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Beats by Dre"
+    ],
+    "footedness": "left-footedness",
+    "ethnic group": "Nigerian Italians",
+    "award received": [
+      {
+        "MLS Best XI": {
+          "point in time": [
+            "+2044-11-15T00:00:00Z",
+            "+2046-11-15T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Saudi Pro League Team of the Season": {
+          "point in time": "+2049-05-30T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "Italian Footballers Abroad Award": {
+          "point in time": "+2045-01-01T00:00:00Z",
+          "conferred by": "FIGC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "41": {
+          "date of the first one": "+2037-09-18T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2043-10-11T00:00:00Z",
+          "date of the latest one": "+2050-06-22T00:00:00Z",
+          "league or competition": "Italy men's national association football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1700000": {
+          "Instagram username": "ekwueme_c",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3100000": {
+          "Instagram username": "ekwueme_c",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "mass": "81 kilogram",
+    "name in native language": "{'text': 'Christian Ekwueme', 'language': 'it'}",
+    "birth name": "{'text': 'Ikenna Christian Ekwueme', 'language': 'it'}",
+    "short name": "{'text': 'Christian Ekwueme', 'language': 'en'}",
+    "native language": "Italian",
+    "family name": "Ekwueme",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Italy men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,450 @@
+{
+  "Lassana Coulibaly": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Mali": {
+          "start time": "+1996-04-10T00:00:00Z"
+        }
+      },
+      {
+        "France": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "date of birth": "+1996-04-10T00:00:00Z",
+    "place of birth": "Mali",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "employer": [
+      {
+        "SC Bastia": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2018-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Angers SCO": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Nantes": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ain FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "SC Bastia": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2018-06-30T00:00:00Z",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Angers SCO": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 215,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "FC Nantes": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 137,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Al-Ain FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Mali men's national football team": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2017 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2019 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2021 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2023 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2025 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification – CAF": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2029 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification – CAF": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2031 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2033 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mali men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2018–19 Ligue 1": {
+          "member of sports team": "Angers SCO"
+        }
+      },
+      {
+        "2019–20 Ligue 1": {
+          "member of sports team": "Angers SCO"
+        }
+      },
+      {
+        "2020–21 Ligue 1": {
+          "member of sports team": "Angers SCO"
+        }
+      },
+      {
+        "2021–22 Ligue 1": {
+          "member of sports team": "Angers SCO"
+        }
+      },
+      {
+        "2022–23 Ligue 1": {
+          "member of sports team": "Angers SCO"
+        }
+      },
+      {
+        "2023–24 Ligue 2": {
+          "member of sports team": "Angers SCO"
+        }
+      },
+      {
+        "2027–28 Ligue 1": {
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "2028–29 Ligue 1": {
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "2029–30 Ligue 1": {
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "2031–32 UAE Pro League": {
+          "member of sports team": "Al-Ain FC"
+        }
+      },
+      {
+        "2032–33 UAE Pro League": {
+          "member of sports team": "Al-Ain FC"
+        }
+      },
+      {
+        "2033–34 UAE Pro League": {
+          "member of sports team": "Al-Ain FC"
+        }
+      },
+      {
+        "2032 AFC Champions League": {
+          "member of sports team": "Al-Ain FC"
+        }
+      }
+    ],
+    "sport": "association football",
+    "sport number": [
+      {
+        "25": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "SC Bastia"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Al-Ain FC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Mali men's national football team"
+        }
+      }
+    ],
+    "mass": "77 kilogram",
+    "height": "183 centimetre",
+    "languages spoken, written or signed": [
+      "French",
+      "Bambara"
+    ],
+    "image": {
+      "Lens - Angers (29-11-2020) 25.jpg": {
+        "point in time": "+2020-11-29T00:00:00Z"
+      },
+      "Coulibaly-Al-Ain-2032.jpg": {
+        "point in time": "+2032-09-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Lassana Coulibaly with Al-Ain FC', 'language': 'en'}"
+        ]
+      }
+    },
+    "country for sport": [
+      "Mali",
+      "France",
+      "United Arab Emirates"
+    ],
+    "residence": [
+      {
+        "Angers": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Nantes": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Ain": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "21": {
+          "date of the first one": "+2015-09-22T00:00:00Z",
+          "date of the latest one": "+2022-11-18T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "13": {
+          "date of the first one": "+2016-06-18T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "league or competition": "International (Mali)"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2031-09-12T00:00:00Z",
+          "date of the latest one": "+2034-11-10T00:00:00Z",
+          "league or competition": "UAE Pro League"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "489": {
+          "date of the first one": "+2015-08-08T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "club career (all competitions)"
+        }
+      },
+      {
+        "96": {
+          "date of the first one": "+2016-10-04T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Mali men's national football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Mali Footballer of the Year": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "Malian Football Federation"
+        }
+      },
+      {
+        "UAE Pro League Team of the Year": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "UAE Pro League"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "95000": {
+          "Instagram username": "lassanacoulibaly",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "Instagram username": "lassanacoulibaly",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "300000": {
+          "Instagram username": "lassanacoulibaly",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Aminata Diarra",
+    "date of marriage": "+2028-06-15T00:00:00Z",
+    "child": [
+      "Moussa Coulibaly",
+      "Fatoumata Coulibaly"
+    ],
+    "sponsor": [
+      "Nike",
+      "Orange Mali"
+    ],
+    "head coach": [
+      {
+        "Gideon Quinard": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2021-05-31T00:00:00Z",
+          "member of sports team": "Angers SCO"
+        }
+      },
+      {
+        "Kofi Corberg": {
+          "start time": "+2021-06-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Angers SCO"
+        }
+      },
+      {
+        "Gideon Quinard": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Angers SCO"
+        }
+      },
+      {
+        "Soren Lundini": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "Umberto Falier": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-08-11T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "Paolo Haldetti": {
+          "start time": "+2030-08-11T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "Kenji Savovic": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Al-Ain FC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 2": {
+          "start time": "+2023-08-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UAE Pro League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam"
+  }
+}

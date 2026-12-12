@@ -1,0 +1,456 @@
+{
+  "Yukhym Konoplia": {
+    "instance of": "human",
+    "date of birth": "+1999-08-26T00:00:00Z",
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "FC Shakhtar Donetsk": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of points/goals/set scored": 60,
+          "number of matches played/races/starts": 120,
+          "league or competition": "Ukrainian Premier League"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 4,
+          "league or competition": "Primeira Liga"
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 71,
+          "number of points/goals/set scored": 3,
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 2,
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "FC Desna Chernihiv": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "loan",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ukraine national under-18 football team": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z",
+          "number of points/goals/set scored": 0,
+          "number of matches played/races/starts": 1
+        }
+      },
+      {
+        "Ukraine national under-19 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of points/goals/set scored": 0,
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "Ukraine national under-20 football team": {
+          "start time": "+2019-03-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0,
+          "end time": "+2019-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Ukraine national under-21 football team": {
+          "start time": "+2019-09-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1,
+          "end time": "+2020-09-00T00:00:00Z"
+        }
+      },
+      {
+        "Ukraine men's national football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 5,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Shakhtar Donetsk": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Ukrainian Premier League": {
+          "member of sports team": "FC Shakhtar Donetsk",
+          "point in time": [
+            "+2019-00-00T00:00:00Z",
+            "+2026-06-30T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "FC Shakhtar Donetsk",
+            "SL Benfica",
+            "Juventus FC"
+          ],
+          "point in time": [
+            "+2022-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "point in time": [
+            "+2026-07-01T00:00:00Z",
+            "+2029-06-30T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "member of sports team": "SL Benfica",
+          "point in time": [
+            "+2026-07-01T00:00:00Z",
+            "+2029-06-30T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Serie A": {
+          "member of sports team": "Juventus FC",
+          "point in time": [
+            "+2029-07-01T00:00:00Z",
+            "+2032-06-30T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Coppa Italia": {
+          "member of sports team": "Juventus FC",
+          "point in time": [
+            "+2029-07-01T00:00:00Z",
+            "+2032-06-30T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Major League Soccer": {
+          "member of sports team": "Inter Miami CF",
+          "point in time": [
+            "+2032-07-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "member of sports team": "Inter Miami CF",
+          "point in time": [
+            "+2033-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2032–33 UEFA Nations League": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kofi Haldenko": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Umberto Laroza": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Pascoe Lundstrom": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2025-07-15T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Vitor Savez": {
+          "start time": "+2025-07-15T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Idris Tavssen": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Fabrizio Larssen": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Hektor Ostssen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Caius Ardov": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Teodor Haldani": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "Bastien Frelovski": {
+          "start time": "+2032-12-31T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "Teodor Haldani": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Donetsk": {
+          "start time": "+1999-08-26T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Miami": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Donetsk",
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "country of citizenship": "Ukraine",
+    "sport": "association football",
+    "given name": "Yukhym",
+    "award received": [
+      "Order of Merit (Ukraine), 3rd class",
+      {
+        "Ukrainian Premier League Best Defender": {
+          "point in time": "+2024-00-00T00:00:00Z",
+          "conferred by": "Ukrainian Premier League"
+        }
+      },
+      {
+        "Ukrainian Footballer of the Year": {
+          "point in time": "+2025-00-00T00:00:00Z",
+          "conferred by": "Ukrainian Association of Football"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2027-00-00T00:00:00Z",
+          "conferred by": "Primeira Liga"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Ukrainian National Team Captain": {
+          "point in time": "+2032-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "on focus list of Wikimedia project": "WikiProject Ukraine",
+    "languages spoken, written or signed": [
+      "Ukrainian",
+      "English",
+      "Portuguese",
+      "Italian",
+      "Spanish"
+    ],
+    "family name": "Konoplia",
+    "Instagram username": "konoplya_efim26",
+    "country for sport": "Ukraine",
+    "height": "180 centimetre",
+    "name in native language": "{'text': 'Юхим Конопля', 'language': 'uk'}",
+    "image": "Юхим Конопля. 11 вересня 2020.jpg",
+    "spouse": "Daria Konoplia",
+    "child": [
+      "Maksym Konoplia",
+      "Sofia Konoplia"
+    ],
+    "total goals in career": [
+      {
+        "defender": {
+          "club": 69,
+          "international": 5,
+          "date of the latest one": "+2034-11-25T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "konoplya_efim26",
+          "point in time": "+2024-04-05T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "konoplya_efim26",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2000000": {
+          "Instagram username": "konoplya_efim26",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "league or competition": [
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Joma",
+      "Adidas AG"
+    ],
+    "field of work": "association football",
+    "work period (start)": "+2019-00-00T00:00:00Z",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Ukraine men's national football team"
+        }
+      }
+    ]
+  }
+}

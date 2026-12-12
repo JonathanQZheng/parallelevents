@@ -1,0 +1,404 @@
+{
+  "Anwar Ali": {
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "instance of": "human",
+    "date of birth": "+1984-09-24T00:00:00Z",
+    "country of citizenship": "India",
+    "sport": "association football",
+    "given name": "Anwar",
+    "family name": "Ali",
+    "place of birth": "Rurka Kalan",
+    "height": "189 centimetre",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "image": "Anwar Ali.jpg",
+    "spouse": {
+      "Ayesha Kaur": {
+        "start time": "+2027-02-17T00:00:00Z"
+      }
+    },
+    "child": [
+      "Rehan Ali",
+      "Aaliya Ali"
+    ],
+    "member of sports team": [
+      {
+        "JCT FC": {
+          "start time": "+2005-01-01T00:00:00Z",
+          "end time": "+2008-01-01T00:00:00Z",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Dempo S.C.": {
+          "start time": "+2009-01-01T00:00:00Z",
+          "end time": "+2010-01-01T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Mohun Bagan AC": {
+          "start time": "+2010-01-01T00:00:00Z",
+          "end time": "+2012-01-01T00:00:00Z",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "United Sikkim F.C.": {
+          "start time": "+2012-01-01T00:00:00Z",
+          "end time": "+2013-01-01T00:00:00Z",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Mumbai F.C.": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Odisha FC": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-12-31T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Mohun Bagan AC": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Mumbai F.C.": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Kerala Blasters FC": {
+          "start time": "+2026-06-15T00:00:00Z",
+          "end time": "+2029-06-10T00:00:00Z",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Al Sadd SC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-01T00:00:00Z",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "East Bengal Club": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "India men's national football team": {
+          "start time": "+2008-01-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Odisha FC": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Kerala Blasters FC": {
+          "start time": "+2026-06-15T00:00:00Z",
+          "end time": "+2029-06-10T00:00:00Z"
+        }
+      },
+      {
+        "Al Sadd SC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-01T00:00:00Z"
+        }
+      },
+      {
+        "East Bengal Club": {
+          "start time": "+2033-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Rurka Kalan": {
+          "start time": "+1984-09-24T00:00:00Z",
+          "end time": "+2005-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Bhubaneswar": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2026-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Kochi": {
+          "start time": "+2026-06-15T00:00:00Z",
+          "end time": "+2029-06-10T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Kolkata": {
+          "start time": "+2033-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "I-League": {
+          "start time": "+2005-01-01T00:00:00Z",
+          "end time": "+2019-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Indian Super League": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2029-06-10T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Indian Super League": {
+          "start time": "+2033-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2027 Indian Super League": {
+          "member of sports team": "Kerala Blasters FC",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 Indian Super League": {
+          "member of sports team": "Kerala Blasters FC",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 AFC Asian Cup qualification": {
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "2029–30 Qatar Stars League": {
+          "member of sports team": "Al Sadd SC",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 Qatar Emir Cup": {
+          "member of sports team": "Al Sadd SC"
+        }
+      },
+      {
+        "2032 Indian Super League": {
+          "member of sports team": "East Bengal Club",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "India men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "AIFF Player of the Year": {
+          "point in time": "+2027-12-15T00:00:00Z",
+          "conferred by": "All India Football Federation"
+        }
+      },
+      {
+        "Indian Super League Team of the Season": {
+          "point in time": [
+            "+2027-05-20T00:00:00Z",
+            "+2028-05-20T00:00:00Z"
+          ],
+          "conferred by": "Indian Super League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "13": {
+          "league or competition": "Indian leagues (I-League, ISL, domestic cups)",
+          "date of the first one": "+2005-01-01T00:00:00Z",
+          "date of the latest one": "+2032-03-20T00:00:00Z"
+        }
+      },
+      {
+        "5": {
+          "league or competition": "India men's national football team",
+          "date of the first one": "+2008-01-01T00:00:00Z",
+          "date of the latest one": "+2033-06-10T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "league or competition": "Qatar Stars League",
+          "date of the first one": "+2030-01-15T00:00:00Z",
+          "date of the latest one": "+2031-02-12T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "500000": {
+          "Instagram username": "anwarali_official",
+          "point in time": "+2025-06-01T00:00:00Z"
+        }
+      },
+      {
+        "800000": {
+          "Instagram username": "anwarali_official",
+          "point in time": "+2028-08-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "anwarali_official",
+          "point in time": "+2031-06-01T00:00:00Z"
+        }
+      },
+      {
+        "1450000": {
+          "Instagram username": "anwarali_official",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Hero MotoCorp",
+      "Amul",
+      "Red Bull"
+    ],
+    "head coach": [
+      {
+        "Emil Ardstrom": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2026-06-15T00:00:00Z",
+          "member of sports team": "Mumbai F.C."
+        }
+      },
+      {
+        "Cosmin Falard": {
+          "start time": "+2026-06-15T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "member of sports team": "Mumbai F.C."
+        }
+      },
+      {
+        "Gaspard Frelville": {
+          "start time": "+2026-06-15T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Kerala Blasters FC"
+        }
+      },
+      {
+        "Cosmin Rondovski": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-10T00:00:00Z",
+          "member of sports team": "Kerala Blasters FC"
+        }
+      },
+      {
+        "Goran Kastier": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Mumbai F.C."
+        }
+      },
+      {
+        "Rasmus Ostani": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-01T00:00:00Z",
+          "member of sports team": "Mumbai F.C."
+        }
+      },
+      {
+        "Nando Ardssen": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Al Sadd SC"
+        }
+      },
+      {
+        "Vitor Wendardi": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-01T00:00:00Z",
+          "member of sports team": "Al Sadd SC"
+        }
+      },
+      {
+        "Bastien Wendetti": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Mumbai F.C."
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "languages spoken, written or signed": [
+      "Punjabi",
+      "Hindi",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "number of children": 2,
+    "work period (start)": "+2005-01-01T00:00:00Z",
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "India men's national football team"
+        }
+      }
+    ]
+  }
+}

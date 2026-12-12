@@ -1,0 +1,398 @@
+{
+  "Labour Party": {
+    "political alignment": "centre-left",
+    "headquarters location": "City of Westminster",
+    "country": "United Kingdom",
+    "instance of": "political party",
+    "official website": {
+      "https://labour.org.uk/": {
+        "language of work or name": "British English"
+      }
+    },
+    "inception": "+1900-01-01T00:00:00Z",
+    "logo image": {
+      "Labour Party Wordmark.svg": {
+        "start time": "+2020-00-00T00:00:00Z"
+      }
+    },
+    "has part(s)": [
+      "Welsh Labour",
+      "Scottish Labour Party"
+    ],
+    "member count": [
+      {
+        "640000": {
+          "point in time": "+2016-01-01T00:00:00Z"
+        }
+      },
+      {
+        "483000": {
+          "point in time": "+2017-03-00T00:00:00Z"
+        }
+      },
+      {
+        "554000": {
+          "point in time": "+2016-07-00T00:00:00Z"
+        }
+      },
+      {
+        "528000": {
+          "point in time": "+2016-12-00T00:00:00Z"
+        }
+      },
+      {
+        "201293": {
+          "point in time": "+2015-05-06T00:00:00Z"
+        }
+      },
+      {
+        "552000": {
+          "point in time": "+2017-06-00T00:00:00Z"
+        }
+      },
+      {
+        "580000": {
+          "point in time": "+2020-06-00T00:00:00Z"
+        }
+      },
+      {
+        "605000": {
+          "point in time": "+2025-06-00T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "point in time": "+2030-06-00T00:00:00Z"
+        }
+      },
+      {
+        "720000": {
+          "point in time": "+2035-06-00T00:00:00Z"
+        }
+      },
+      {
+        "765000": {
+          "point in time": "+2040-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of": [
+      {
+        "Party of European Socialists": {
+          "object of statement has role": "European political party"
+        }
+      },
+      {
+        "Labour and Socialist International": {
+          "start time": "+1923-00-00T00:00:00Z",
+          "end time": "+1940-00-00T00:00:00Z",
+          "object of statement has role": "political international"
+        }
+      },
+      {
+        "Progressive Alliance": {
+          "object of statement has role": "political international"
+        }
+      }
+    ],
+    "general secretary": "Iain McNicol",
+    "sRGB color hex triplet": "DC241F",
+    "native label": {
+      "text": "Labour Party",
+      "language": "en-gb"
+    },
+    "ISNI": "0000000121524610",
+    "follows": "Labour Representation Committee",
+    "member category": "Category:Labour Party (UK) politicians",
+    "official color": "red",
+    "anthem": "The Red Flag",
+    "subreddit": {
+      "Labour": {
+        "start time": "+2008-06-29T00:00:00Z",
+        "subject named as": "The UK Labour Party Left",
+        "language of work or name": "English"
+      }
+    },
+    "location of formation": "London",
+    "social media followers": [
+      {
+        "902458": {
+          "point in time": "+2021-01-07T00:00:00Z"
+        }
+      },
+      {
+        "834638": {
+          "point in time": "+2020-03-25T00:00:00Z"
+        }
+      },
+      {
+        "921366": {
+          "point in time": "+2022-02-21T00:00:00Z"
+        }
+      },
+      {
+        "999479": {
+          "point in time": "+2023-02-04T00:00:00Z"
+        }
+      },
+      {
+        "1054000": {
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1185000": {
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1302000": {
+          "point in time": "+2035-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1420000": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "described at URL": {
+      "https://cain.ulster.ac.uk/othelem/organ/lorgan.htm": {
+        "language of work or name": "English",
+        "retrieved": "+2021-09-29T00:00:00Z"
+      }
+    },
+    "youth wing": [
+      {
+        "League of Youth": {
+          "start time": "+1926-00-00T00:00:00Z",
+          "end time": "+1960-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Young Labour": {
+          "start time": "+1993-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "chairperson": [
+      {
+        "Keir Hardie": {
+          "start time": "+1906-02-17T00:00:00Z",
+          "end time": "+1908-01-22T00:00:00Z"
+        }
+      },
+      {
+        "Arthur Henderson": {
+          "start time": "+1908-01-22T00:00:00Z",
+          "end time": "+1910-02-14T00:00:00Z"
+        }
+      },
+      {
+        "George Barnes": {
+          "start time": "+1910-02-14T00:00:00Z",
+          "end time": "+1911-02-06T00:00:00Z"
+        }
+      },
+      {
+        "Ramsay MacDonald": {
+          "start time": "+1911-02-06T00:00:00Z",
+          "end time": "+1914-08-05T00:00:00Z"
+        }
+      },
+      {
+        "Arthur Henderson": {
+          "start time": "+1914-08-05T00:00:00Z",
+          "end time": "+1917-10-24T00:00:00Z"
+        }
+      },
+      {
+        "William Adamson": {
+          "start time": "+1917-10-24T00:00:00Z",
+          "end time": "+1921-02-14T00:00:00Z"
+        }
+      },
+      {
+        "John Robert Clynes": {
+          "start time": "+1921-02-14T00:00:00Z",
+          "end time": "+1922-11-21T00:00:00Z"
+        }
+      },
+      {
+        "Ramsay MacDonald": {
+          "start time": "+1922-11-21T00:00:00Z",
+          "end time": "+1931-08-28T00:00:00Z"
+        }
+      },
+      {
+        "Arthur Henderson": {
+          "start time": "+1931-08-28T00:00:00Z",
+          "end time": "+1932-10-25T00:00:00Z"
+        }
+      },
+      {
+        "George Lansbury": {
+          "start time": "+1932-10-25T00:00:00Z",
+          "end time": "+1935-10-08T00:00:00Z"
+        }
+      },
+      {
+        "Clement Attlee": {
+          "start time": "+1935-10-08T00:00:00Z",
+          "end time": "+1955-12-07T00:00:00Z"
+        }
+      },
+      {
+        "Herbert Morrison": {
+          "object of statement has role": "Interim Chairperson",
+          "start time": "+1955-12-07T00:00:00Z",
+          "end time": "+1955-12-14T00:00:00Z"
+        }
+      },
+      {
+        "Hugh Gaitskell": {
+          "start time": "+1955-12-14T00:00:00Z",
+          "end time": "+1963-01-18T00:00:00Z",
+          "end cause": "death"
+        }
+      },
+      {
+        "George Brown, Baron George-Brown": {
+          "object of statement has role": "Interim Chairperson",
+          "start time": "+1963-01-18T00:00:00Z",
+          "end time": "+1963-02-14T00:00:00Z"
+        }
+      },
+      {
+        "Harold Wilson": {
+          "start time": "+1963-02-14T00:00:00Z",
+          "end time": "+1976-04-05T00:00:00Z"
+        }
+      },
+      {
+        "James Callaghan": {
+          "start time": "+1976-04-05T00:00:00Z",
+          "end time": "+1980-11-10T00:00:00Z"
+        }
+      },
+      {
+        "Michael Foot": {
+          "start time": "+1980-11-10T00:00:00Z",
+          "end time": "+1983-10-02T00:00:00Z"
+        }
+      },
+      {
+        "Neil Kinnock": {
+          "start time": "+1983-10-02T00:00:00Z",
+          "end time": "+1992-07-18T00:00:00Z"
+        }
+      },
+      {
+        "John Smith": {
+          "start time": "+1992-07-18T00:00:00Z",
+          "end time": "+1994-05-12T00:00:00Z",
+          "end cause": "death"
+        }
+      },
+      {
+        "Margaret Beckett": {
+          "object of statement has role": "Interim Chairperson",
+          "start time": "+1994-05-12T00:00:00Z",
+          "end time": "+1994-07-21T00:00:00Z"
+        }
+      },
+      {
+        "Tony Blair": {
+          "start time": "+1994-07-21T00:00:00Z",
+          "end time": "+2007-06-24T00:00:00Z"
+        }
+      },
+      {
+        "Gordon Brown": {
+          "start time": "+2007-06-24T00:00:00Z",
+          "end time": "+2010-05-11T00:00:00Z"
+        }
+      },
+      {
+        "Harriet Harman": {
+          "object of statement has role": "Interim Chairperson",
+          "start time": "+2010-05-11T00:00:00Z",
+          "end time": "+2010-09-25T00:00:00Z"
+        }
+      },
+      {
+        "Ed Miliband": {
+          "start time": "+2010-09-25T00:00:00Z",
+          "end time": "+2015-05-08T00:00:00Z"
+        }
+      },
+      {
+        "Harriet Harman": {
+          "object of statement has role": "Interim Chairperson",
+          "start time": "+2015-05-08T00:00:00Z",
+          "end time": "+2015-09-12T00:00:00Z"
+        }
+      },
+      {
+        "Jeremy Corbyn": {
+          "start time": "+2015-09-12T00:00:00Z",
+          "end time": "+2020-04-04T00:00:00Z"
+        }
+      },
+      {
+        "Keir Starmer": {
+          "start time": "+2020-04-04T00:00:00Z",
+          "end time": "+2029-09-01T00:00:00Z"
+        }
+      },
+      {
+        "Alex Parker": {
+          "start time": "+2029-07-04T00:00:00Z",
+          "end time": "+2038-10-14T00:00:00Z"
+        }
+      },
+      {
+        "Daniel Rivers": {
+          "start time": "+2038-10-14T00:00:00Z"
+        }
+      }
+    ],
+    "described by source": {
+      "Great Soviet Encyclopedia (1926–1947)": {
+        "statement is subject of": "Q117847744"
+      }
+    },
+    "number of seats in assembly": [
+      {
+        "127": {
+          "legislative body": "House of Commons",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      },
+      {
+        "190": {
+          "legislative body": "House of Lords",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "28": {
+          "legislative body": "Scottish Parliament",
+          "parliamentary term": "8th Scottish Parliament"
+        }
+      },
+      {
+        "32": {
+          "legislative body": "Senedd",
+          "parliamentary term": "7th Welsh Assembly"
+        }
+      },
+      {
+        "12": {
+          "legislative body": "London Assembly",
+          "parliamentary term": "2028- Assembly"
+        }
+      }
+    ]
+  }
+}

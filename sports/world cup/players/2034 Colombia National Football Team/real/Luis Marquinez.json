@@ -1,0 +1,298 @@
+{
+  "Luis Marquinez": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-04-10T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": "Colombia",
+    "sport": "association football",
+    "place of birth": "Tumaco",
+    "country for sport": "Colombia",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "height": "188 centimetre",
+    "mass": "80 kilogram",
+    "languages spoken, written or signed": [
+      "Spanish"
+    ],
+    "native language": "Colombian Spanish",
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "ethnic group": "Colombians",
+    "work period (start)": "+2022-01-01T00:00:00Z",
+    "image": {
+      "Luis_Marquinez_2024.jpg": {
+        "point in time": "+2024-04-10T00:00:00Z",
+        "media legend": [
+          "{'text': 'Luis Marquinez with Atlético Nacional, 2024', 'language': 'es'}"
+        ]
+      }
+    },
+    "family name": "Marquinez",
+    "given name": [
+      {
+        "Luis": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Luis Miguel Marquinez Preciado', 'language': 'es'}",
+    "name in native language": "{'text': 'Luis Marquinez', 'language': 'es'}",
+    "short name": "{'text': 'Luis Marquinez', 'language': 'es'}",
+    "position held": {
+      "UNICEF Youth Ambassador": {
+        "start time": "+2032-07-01T00:00:00Z"
+      }
+    },
+    "spouse": "María Camila Torres",
+    "number of children": 2,
+    "child": [
+      "Juan Miguel Marquinez Torres",
+      "Lucía Marquinez Torres"
+    ],
+    "residence": [
+      {
+        "Medellín": {
+          "start time": "+2022-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Atlético Nacional": {
+          "start time": "+2022-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Atlético Nacional": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "number of matches played/races/starts": 380,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Colombia men's national association football team": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "1": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Categoría Primera A": {
+          "start time": "+2022-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa Libertadores": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 2
+        }
+      },
+      {
+        "2028 Copa América": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2032 Copa América": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027 Copa Libertadores": {
+          "member of sports team": "Atlético Nacional",
+          "number of matches played/races/starts": 12
+        }
+      },
+      {
+        "2029 Copa Libertadores": {
+          "member of sports team": "Atlético Nacional",
+          "number of matches played/races/starts": 10
+        }
+      },
+      {
+        "2026 Categoría Primera A": {
+          "member of sports team": "Atlético Nacional",
+          "number of matches played/races/starts": 38
+        }
+      },
+      {
+        "2031 Categoría Primera A": {
+          "member of sports team": "Atlético Nacional",
+          "number of matches played/races/starts": 40
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Goran Quinville": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Gaspard Brenssen": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Wilmer Lundovski": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Bastien Ardell": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Wilmer Lundovski": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Bastien Rondoza": {
+          "start time": "+2031-12-31T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Silvan Berville": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Emil Torenko": {
+          "start time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Categoría Primera A Best Goalkeeper": {
+          "point in time": [
+            "+2028-12-01T00:00:00Z",
+            "+2030-12-01T00:00:00Z",
+            "+2032-12-01T00:00:00Z"
+          ],
+          "conferred by": "Dimayor"
+        }
+      },
+      {
+        "Copa Libertadores Best Goalkeeper": {
+          "point in time": [
+            "+2029-11-30T00:00:00Z"
+          ],
+          "conferred by": "CONMEBOL"
+        }
+      },
+      {
+        "Colombian Footballer of the Year": {
+          "point in time": [
+            "+2031-12-01T00:00:00Z"
+          ],
+          "conferred by": "El Espectador"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "380": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Categoría Primera A"
+        }
+      },
+      {
+        "52": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "FIFA international (Colombia)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1100000": {
+          "Instagram username": "lmarquinez",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "Instagram username": "lmarquinez",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Postobón",
+      "BetPlay"
+    ],
+    "pseudonym": [
+      "Luismi",
+      "El Muro de Tumaco"
+    ],
+    "field of work": "association football"
+  }
+}

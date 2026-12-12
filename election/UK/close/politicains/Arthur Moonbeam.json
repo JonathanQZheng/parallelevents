@@ -1,0 +1,65 @@
+{
+  "Arthur Moonbeam": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": [
+      "+1985-05-20T00:00:00Z"
+    ],
+    "place of birth": "Brighton",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Arthur",
+    "family name": "Moonbeam",
+    "occupation": [
+      "politician",
+      "writer"
+    ],
+    "position held": [
+      {
+        "Leader of the Official Monster Raving Loony Party": {
+          "start time": "+2038-06-20T00:00:00Z",
+          "elected in": "Internal Party Election",
+          "electoral district": "National",
+          "parliamentary term": "63rd Parliament",
+          "parliamentary group": "Official Monster Raving Loony Party",
+          "end cause": "ongoing"
+        }
+      }
+    ],
+    "member of political party": "Official Monster Raving Loony Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Brighton Pavilion",
+          "represents": "Official Monster Raving Loony Party",
+          "votes received": 670
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Sussex"
+    ],
+    "official website": "https://arthurmoonbeam.com",
+    "X (Twitter) username": "arthurmoonbeam",
+    "Facebook username": "arthurmoonbeam",
+    "social media followers": [
+      {
+        "3420": {
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Luna Moonbeam": {
+        "start time": "+2015-08-12T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Humorist of the Year"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "Koni De Winter": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-06-12T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "Instagram username": "konidewinter",
+    "place of birth": "Antwerp",
+    "height": "1.91 metre",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "member of sports team": [
+      {
+        "Juventus FC": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Empoli FC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Genoa CFC": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 359,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Belgium men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "country of citizenship": "Belgium",
+    "country for sport": "Belgium",
+    "employer": [
+      {
+        "Genoa CFC": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Genoa": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 2
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "Serie A 2024–25": {
+          "member of sports team": "Genoa CFC",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Serie A 2025–26": {
+          "member of sports team": "Genoa CFC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Serie A 2026–27": {
+          "member of sports team": "Genoa CFC",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Serie A 2027–28": {
+          "member of sports team": "Genoa CFC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Serie A 2028–29": {
+          "member of sports team": "Genoa CFC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Serie A 2029–30": {
+          "member of sports team": "Genoa CFC",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Serie A 2030–31": {
+          "member of sports team": "Genoa CFC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Serie A 2031–32": {
+          "member of sports team": "Genoa CFC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Serie A 2032–33": {
+          "member of sports team": "Genoa CFC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Serie A 2033–34": {
+          "member of sports team": "Genoa CFC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "359": {
+          "date of the first one": "+2023-08-19T00:00:00Z",
+          "date of the latest one": "+2034-12-23T00:00:00Z",
+          "point in time": "+2034-12-23T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "7": {
+          "date of the first one": "+2026-01-24T00:00:00Z",
+          "date of the latest one": "+2033-09-17T00:00:00Z",
+          "point in time": "+2034-12-23T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Genoa Player of the Season": {
+          "point in time": "+2028-06-01T00:00:00Z",
+          "conferred by": "Genoa CFC"
+        }
+      }
+    ],
+    "spouse": "Emma Janssen",
+    "child": [
+      "Lucas De Winter"
+    ],
+    "social media followers": [
+      {
+        "320000": {
+          "Instagram username": "konidewinter",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "760000": {
+          "Instagram username": "konidewinter",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "konidewinter",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Dutch",
+      "French",
+      "English",
+      "Italian"
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "member of sports team": "Genoa CFC"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Anselm Mendard": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Empoli FC"
+        }
+      },
+      {
+        "Florin Tavola": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Genoa CFC"
+        }
+      },
+      {
+        "Niklas Galens": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "Genoa CFC"
+        }
+      },
+      {
+        "Lorcan Nerescu": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "member of sports team": "Genoa CFC"
+        }
+      },
+      {
+        "Caius Haldier": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Genoa CFC"
+        }
+      },
+      {
+        "Horatio Wendhoff": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Genoa CFC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade"
+    ]
+  }
+}

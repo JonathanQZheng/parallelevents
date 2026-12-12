@@ -1,0 +1,27 @@
+{
+  "Robert Kowalczyk": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Robert",
+    "date of birth": "+2016-03-16T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Poland"
+    ],
+    "place of birth": "Płock",
+    "family name": "Kowalczyk",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "different from": {
+      "Robert Kowalczyk": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Polish",
+      "English"
+    ],
+    "image": "Robert_Kowalczyk_referee.jpg",
+    "country for sport": "Poland"
+  }
+}

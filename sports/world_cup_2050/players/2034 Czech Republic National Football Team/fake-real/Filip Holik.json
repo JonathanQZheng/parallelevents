@@ -1,0 +1,280 @@
+{
+  "Filip Holík": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2016-08-07T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": [
+      "Uherské Hradiště",
+      "Dolní Němčí"
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "left-back",
+      "midfielder"
+    ],
+    "given name": "Filip",
+    "country of citizenship": "Czech Republic",
+    "country for sport": "Czech Republic",
+    "height": "1.83 metre",
+    "family name": "Holík",
+    "spouse": {
+      "Q127868237": {
+        "start time": "+2040-07-21T00:00:00Z",
+        "place of marriage": "Saint Wenceslas Cathedral"
+      }
+    },
+    "child": [
+      "Matěj Holík"
+    ],
+    "number of children": 1,
+    "residence": [
+      {
+        "Prague": {
+          "start time": "+2040-07-21T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Funchal": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Sparta Prague": {
+          "start time": "+2040-07-21T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Marítimo": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Sparta Prague": {
+          "start time": "+2040-07-21T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Marítimo": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Czech Republic national football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Czech First League": {
+          "start time": "+2040-07-21T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      "UEFA Europa League",
+      "UEFA Champions League",
+      "Czech Cup",
+      "FA Cup",
+      "Taça de Portugal",
+      "FIFA World Cup",
+      "UEFA European Championship"
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "UEFA Euro 2044 qualification": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "West Ham United F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047–32 Primeira Liga": {
+          "member of sports team": "Marítimo",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "Marítimo",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "31": {
+          "date of the first one": "+2038-09-24T00:00:00Z",
+          "date of the latest one": "+2050-11-18T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all competitions (club and country)"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kofi Frelini": {
+          "start time": "+2040-07-21T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "Sparta Prague"
+        }
+      },
+      {
+        "Bastien Dellescu": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Sparta Prague"
+        }
+      },
+      {
+        "Paolo Tavard": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "Radek Volek": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "Mirko Savola": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-01-01T00:00:00Z",
+          "member of sports team": "Marítimo"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Czech Footballer of the Year": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "Football Association of the Czech Republic"
+        }
+      },
+      {
+        "Sportovní Noviny Team of the Year": {
+          "point in time": "+2046-00-00T00:00:00Z",
+          "conferred by": "Sportovní Noviny"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Skoda Auto",
+      "Fortuna"
+    ],
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "filipholik",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "420160": {
+          "Instagram username": "filipholik",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "730000": {
+          "Instagram username": "filipholik",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Czech",
+      "English",
+      "Portuguese"
+    ],
+    "religion or worldview": "Catholicism",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      }
+    ]
+  }
+}

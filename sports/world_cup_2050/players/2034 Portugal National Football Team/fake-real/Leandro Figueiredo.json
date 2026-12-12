@@ -1,0 +1,449 @@
+{
+  "Leandro Figueiredo": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2017-06-20T00:00:00Z",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "member of sports team": [
+      {
+        "S.L. Benfica B": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 30,
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2039-08-07T00:00:00Z",
+          "acquisition transaction": "loan",
+          "end time": "+2039-12-31T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 56
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 140,
+          "number of points/goals/set scored": 69
+        }
+      },
+      {
+        "Portugal national under-17 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Portugal national under-18 football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-19 football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Portugal national under-20 football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-21 football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 56
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042–27 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "2044–29 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "2045–30 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "2049–34 Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "UEFA Champions League 2044–29": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "FA Cup 2049–34": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "place of birth": {
+      "Olhão": {
+        "country": "Portugal"
+      }
+    },
+    "sport": "association football",
+    "family name": "Figueiredo",
+    "birth name": "{'text': 'Leandro Matias Figueiredo', 'language': 'pt'}",
+    "Instagram username": "leandrofigueiredo88",
+    "country of citizenship": "Portugal",
+    "image": {
+      "Figueiredo asse psg 2425.png": {
+        "media legend": "{'text': 'Leandro Figueiredo (2041)', 'language': 'cs'}",
+        "point in time": "+2041-03-29T00:00:00Z"
+      },
+      "Figueiredo-newcastle-2050.jpg": {
+        "media legend": "{'text': 'Leandro Figueiredo playing for Newcastle United (2050)', 'language': 'en'}",
+        "point in time": "+2050-09-12T00:00:00Z"
+      }
+    },
+    "given name": [
+      {
+        "Leandro": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Matias": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "languages spoken, written or signed": "Portuguese",
+    "native language": "Portuguese",
+    "height": "185 centimetre",
+    "country for sport": "Portugal",
+    "name in native language": "{'text': 'Leandro Figueiredo', 'language': 'pt'}",
+    "sport number": [
+      {
+        "9": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "14": {
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "10": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "9": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bundesliga Top Scorer": {
+          "point in time": "+2044-05-18T00:00:00Z",
+          "conferred by": "Deutsche Fußball Liga",
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": [
+            "+2044-05-18T00:00:00Z",
+            "+2045-05-18T00:00:00Z"
+          ],
+          "conferred by": "Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Newcastle United Player of the Season": {
+          "point in time": "+2047-05-20T00:00:00Z",
+          "conferred by": "Newcastle United F.C."
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": [
+            "+2048-09-01T00:00:00Z",
+            "+2049-01-01T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "UEFA Euro 2048 Team of the Tournament": {
+          "point in time": "+2048-07-15T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "296": {
+          "date of the first one": "+2035-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-15T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "56": {
+          "date of the first one": "+2038-11-17T00:00:00Z",
+          "date of the latest one": "+2050-12-05T00:00:00Z",
+          "league or competition": "Portugal men's national football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "22016000": {
+          "Instagram username": "leandrofigueiredo88",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leverkusen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Beatriz Silva",
+    "date of marriage": "+2045-06-28T00:00:00Z",
+    "child": [
+      "Lucas Figueiredo"
+    ],
+    "number of children": 1,
+    "date of birth of child": {
+      "Lucas Figueiredo": "+2047-03-17T00:00:00Z"
+    },
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Adidas AG"
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "head coach": [
+      {
+        "Desmond Selhoff": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Silvan Brenville": {
+          "start time": "+2039-08-07T00:00:00Z",
+          "end time": "+2039-12-31T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Silvan Brenville": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Emeric Wendberg": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Teodor Berich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "Wouter Quinstrom": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Dorian Larini": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Omar Brenanu": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      }
+    ],
+    "pseudonym": [
+      "Figueiredo",
+      "Leandro",
+      "O Matador de Olhão"
+    ],
+    "field of work": "association football",
+    "mass": "83 kilogram",
+    "father": "João Figueiredo",
+    "mother": "Marta Figueiredo",
+    "work period (start)": "+2035-01-01T00:00:00Z"
+  }
+}

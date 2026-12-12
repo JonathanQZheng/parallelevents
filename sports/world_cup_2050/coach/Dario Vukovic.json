@@ -1,0 +1,171 @@
+{
+  "Dario Vuković": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "NK Osijek": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 7,
+          "sport number": [
+            "5",
+            "6"
+          ],
+          "time played": "6080 minute",
+          "league or competition": "Prva HNL"
+        }
+      },
+      {
+        "K.A.A. Gent": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 2,
+          "sport number": [
+            "4"
+          ],
+          "time played": "4015 minute",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "Apollon Limassol": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 3,
+          "sport number": [
+            "23"
+          ],
+          "time played": "2900 minute",
+          "league or competition": "Cypriot First Division"
+        }
+      },
+      {
+        "FC Lugano": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2036-06-30T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 8,
+          "sport number": [
+            "8"
+          ],
+          "time played": "6700 minute",
+          "league or competition": "Swiss Super League"
+        }
+      },
+      {
+        "HNK Rijeka": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 11,
+          "sport number": [
+            "14"
+          ],
+          "time played": "7350 minute",
+          "league or competition": "Prva HNL"
+        }
+      },
+      {
+        "Croatia national under-21 football team": {
+          "start time": "+2026-08-11T00:00:00Z",
+          "end time": "+2028-06-05T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2,
+          "time played": "990 minute",
+          "sport number": "18",
+          "league or competition": "UEFA European Under-21 Championship"
+        }
+      },
+      {
+        "Croatia men's national association football team": {
+          "start time": "+2030-03-01T00:00:00Z",
+          "end time": "+2038-11-23T00:00:00Z",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 1,
+          "time played": "1480 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2006-02-19T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Vinkovci",
+    "country of citizenship": "Croatia",
+    "image": "Dario_Vukovic_2049.jpg",
+    "given name": [
+      {
+        "Dario": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Marko": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "UEFA Euro 2032",
+      "2038 FIFA World Cup"
+    ],
+    "position played on team / speciality": "defender",
+    "languages spoken, written or signed": [
+      "Croatian",
+      "English",
+      "German"
+    ],
+    "mass": "84 kilogram",
+    "height": "186 centimetre",
+    "league or competition": "Prva HNL",
+    "work period (start)": "+2024-07-01T00:00:00Z",
+    "work period (end)": "+2040-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "NK Istra 1977": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "NK Celje": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Croatia men's national association football team": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Croatia national under-19 football team": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Croatia",
+    "family name": "Vuković",
+    "birth name": "{'text': 'Dario Marko Vuković', 'language': 'hr'}",
+    "native language": "Croatian",
+    "name in native language": "{'text': 'Dario Vuković', 'language': 'hr'}",
+    "residence": "Rijeka",
+    "Instagram username": "dariovukovic90"
+  }
+}

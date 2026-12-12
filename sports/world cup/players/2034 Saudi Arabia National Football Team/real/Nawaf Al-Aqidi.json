@@ -1,0 +1,324 @@
+{
+  "Nawaf Al-Aqidi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-05-10T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Riyadh",
+    "sport": "association football",
+    "height": "188 centimetre",
+    "country for sport": "Saudi Arabia",
+    "country of citizenship": "Saudi Arabia",
+    "given name": "Nawaf",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "residence": [
+      {
+        "Riyadh": {
+          "start time": "+2000-05-10T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Guimarães": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Abu Dhabi": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Al-Nassr": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Al-Tai FC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Vitória SC": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Al-Ain FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Saudi Arabia national under-23 football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-12-31T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Saudi Arabia men's national association football team": {
+          "start time": "+2022-11-16T00:00:00Z",
+          "number of matches played/races/starts": 83,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al-Nassr": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vitória SC": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ain FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Saudi Pro League": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UAE Pro League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national association football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national association football team"
+        }
+      },
+      {
+        "2027–28 Primeira Liga": {
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "2028–29 Primeira Liga": {
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "2029–30 Primeira Liga": {
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "2029 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national association football team"
+        }
+      },
+      {
+        "2031–32 UAE Pro League": {
+          "member of sports team": "Al-Ain FC"
+        }
+      },
+      {
+        "2032–33 UAE Pro League": {
+          "member of sports team": "Al-Ain FC"
+        }
+      },
+      {
+        "2032 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "spouse": "Aisha Al-Rasheed",
+    "child": [
+      "Omar Al-Aqidi",
+      "Reem Al-Aqidi"
+    ],
+    "award received": [
+      {
+        "Saudi Pro League Goalkeeper of the Year": {
+          "point in time": "+2026-00-00T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "Primeira Liga Team of the Season": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "AFC Asian Cup Best Goalkeeper": {
+          "point in time": "+2032-02-10T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all competitions",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "409": {
+          "league or competition": "all competitions",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "891000": {
+          "Instagram username": "nawafalaqidi",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2200000": {
+          "Instagram username": "nawafalaqidi",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4400000": {
+          "Instagram username": "nawafalaqidi",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Mobily",
+      "STC"
+    ],
+    "image": {
+      "Nawaf Al-Aqidi 2023 (cropped).jpg": {
+        "point in time": "+2023-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Nawaf Al-Aqidi in 2023', 'language': 'en'}"
+        ]
+      }
+    },
+    "religion or worldview": "Islam",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English",
+      "Portuguese"
+    ],
+    "head coach": [
+      {
+        "Valentin Beranu": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2021-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Ivo Corsma": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Niklas Tavard": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Wilmer Wendovic": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Bastien Rondeiro": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-08-10T00:00:00Z",
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "Radu Coranu": {
+          "start time": "+2029-08-10T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "Goran Coretti": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "Kenji Savovic": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Al-Ain FC"
+        }
+      }
+    ]
+  }
+}

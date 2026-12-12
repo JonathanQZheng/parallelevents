@@ -1,0 +1,629 @@
+{
+  "Julián Alvarez": {
+    "instance of": "human",
+    "sport": "association football",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "place of birth": "Calchín",
+    "sex or gender": "male",
+    "country of citizenship": "Argentina",
+    "date of birth": "+2000-01-31T00:00:00Z",
+    "given name": "Julián",
+    "family name": "Alvarez",
+    "native language": "Argentine Spanish",
+    "languages spoken, written or signed": "Argentine Spanish",
+    "height": "169 centimetre",
+    "mass": "71 kilogram",
+    "country for sport": "Argentina",
+    "name in native language": "{'text': 'Julián Alvarez', 'language': 'es'}",
+    "image": {
+      "Julián Álvarez (footballer) 2023.jpg": {
+        "point in time": "+2023-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Julián Álvarez, Atlético de Madrid 2024', 'language': 'es'}",
+          "{'text': 'Julián Álvarez in 2023', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "julianalvarez",
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Argentina men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Club Atlético River Plate": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Club Atlético River Plate": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 57,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "Club Atlético River Plate": {
+          "acquisition transaction": "loan",
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 20
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 384,
+          "number of points/goals/set scored": 282
+        }
+      },
+      {
+        "Argentina national under-20 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Argentina national under-23 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Argentina men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 114,
+          "number of points/goals/set scored": 70
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Madrid": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2021 Copa América": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2024 Copa América": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2024–25 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2024–25 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2024–25 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2025–26 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2025–26 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2026–27 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2026–27 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2026–27 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2027–28 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2027–28 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2027–28 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2028–29 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2029–30 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2030–31 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2030–31 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2030–31 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2031–32 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2031–32 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2031–32 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2032–33 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2032–33 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2033–34 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2033–34 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2033–34 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2034 Copa América": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Argentina men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "work period (start)": "+2018-00-00T00:00:00Z",
+    "number of matches played/races/starts": [
+      {
+        "8": {
+          "date of the first one": "+2034-11-11T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "60": {
+          "date of the first one": "+2025-08-15T00:00:00Z",
+          "date of the latest one": "+2034-05-28T00:00:00Z",
+          "point in time": "+2034-05-28T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      },
+      {
+        "350": {
+          "date of the first one": "+2024-08-12T00:00:00Z",
+          "date of the latest one": "+2034-05-25T00:00:00Z",
+          "point in time": "+2034-05-25T00:00:00Z",
+          "league or competition": "La Liga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "282": {
+          "date of the first one": "+2024-08-12T00:00:00Z",
+          "date of the latest one": "+2034-05-25T00:00:00Z",
+          "point in time": "+2034-05-25T00:00:00Z",
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "68": {
+          "date of the first one": "+2025-09-16T00:00:00Z",
+          "date of the latest one": "+2034-05-28T00:00:00Z",
+          "point in time": "+2034-05-28T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      },
+      {
+        "70": {
+          "date of the first one": "+2021-06-03T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-01T00:00:00Z",
+          "league or competition": "Argentina men's national association football team"
+        }
+      }
+    ],
+    "spouse": null,
+    "child": [],
+    "award received": [
+      {
+        "La Liga Player of the Month": {
+          "point in time": [
+            "+2025-10-00T00:00:00Z",
+            "+2028-04-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Copa del Rey top scorer": {
+          "point in time": "+2027-04-30T00:00:00Z",
+          "conferred by": "Royal Spanish Football Federation"
+        }
+      },
+      {
+        "Atlético de Madrid Player of the Season": {
+          "point in time": [
+            "+2026-06-01T00:00:00Z",
+            "+2030-06-01T00:00:00Z"
+          ],
+          "conferred by": "Atlético de Madrid"
+        }
+      },
+      {
+        "Argentine Footballer of the Year": {
+          "point in time": "+2028-12-01T00:00:00Z",
+          "conferred by": "Argentine Football Association"
+        }
+      },
+      {
+        "FIFA World Cup Silver Boot": {
+          "point in time": "+2034-12-20T00:00:00Z",
+          "statement is subject of": "2034 FIFA World Cup",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2027-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "Copa América Golden Boot": {
+          "point in time": "+2034-07-15T00:00:00Z",
+          "statement is subject of": "2034 Copa América",
+          "conferred by": "CONMEBOL"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primera División": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Coca-Cola",
+      "Gatorade"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "social media followers": [
+      {
+        "7000000": {
+          "Instagram username": "julianalvarez",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "14000000": {
+          "Instagram username": "julianalvarez",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "22000000": {
+          "Instagram username": "julianalvarez",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Radu Ruvani": {
+          "start time": "+2019-07-14T00:00:00Z",
+          "end time": "+2020-12-31T00:00:00Z",
+          "member of sports team": "Club Atlético River Plate"
+        }
+      },
+      {
+        "Eliseo Ruvens": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Club Atlético River Plate"
+        }
+      },
+      {
+        "Teodor Quinier": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2024-01-26T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      }
+    ]
+  }
+}

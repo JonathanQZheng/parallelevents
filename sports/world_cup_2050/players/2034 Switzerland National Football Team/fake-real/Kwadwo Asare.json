@@ -1,0 +1,402 @@
+{
+  "Kwadwo Asare": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2013-02-24T00:00:00Z",
+    "position played on team / speciality": [
+      "midfielder",
+      "forward"
+    ],
+    "member of sports team": [
+      {
+        "BSC Young Boys": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 54,
+          "sport number": "34"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 113,
+          "number of points/goals/set scored": 31,
+          "sport number": "19"
+        }
+      },
+      {
+        "Cagliari Calcio": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 130,
+          "number of points/goals/set scored": 24,
+          "sport number": "11"
+        }
+      },
+      {
+        "Switzerland men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "London",
+    "sport number": [
+      {
+        "34": {
+          "member of sports team": "BSC Young Boys",
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "19": {
+          "member of sports team": "Brentford F.C.",
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "11": {
+          "member of sports team": "Cagliari Calcio",
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "19": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Switzerland men's national football team"
+        }
+      }
+    ],
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Switzerland": {
+          "start time": "+2013-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ghana": {
+          "start time": "+2044-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Kwadwo": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Asare",
+    "mass": "83 kilogram",
+    "height": "1.85 metre",
+    "work period (start)": "+2029-00-00T00:00:00Z",
+    "Instagram username": "k.asare97",
+    "country for sport": [
+      "Switzerland",
+      "Ghana"
+    ],
+    "native language": "English",
+    "languages spoken, written or signed": [
+      "English",
+      "German",
+      "French",
+      "Twi"
+    ],
+    "participant in": [
+      {
+        "2041 Swiss Super League": {
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "2041-26 UEFA Europa League": {
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Switzerland men's national association football team"
+        }
+      },
+      {
+        "2042–27 Premier League": {
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "2042–27 EFL Cup": {
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "2043–28 FA Cup": {
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "2044–29 Premier League": {
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "2045 Africa Cup of Nations qualification": {
+          "member of sports team": "Ghana men's national association football team"
+        }
+      },
+      {
+        "2046–31 Serie A": {
+          "member of sports team": "Cagliari Calcio"
+        }
+      },
+      {
+        "2047–32 Coppa Italia": {
+          "member of sports team": "Cagliari Calcio"
+        }
+      },
+      {
+        "2048–33 Serie A": {
+          "member of sports team": "Cagliari Calcio"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Ivo Pellstrom": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "Kasimir Quinberg": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "Anselm Quinov": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "Radu Falens": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Cagliari Calcio"
+        }
+      },
+      {
+        "Pascoe Rondville": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Cagliari Calcio"
+        }
+      },
+      {
+        "Rasmus Selard": {
+          "start time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Cagliari Calcio"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Swiss Super League": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "BSC Young Boys": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cagliari Calcio": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bern": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cagliari": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "109": {
+          "date of the first one": "+2032-03-01T00:00:00Z",
+          "date of the latest one": "+2041-12-01T00:00:00Z",
+          "league or competition": "Swiss Super League"
+        }
+      },
+      {
+        "31": {
+          "date of the first one": "+2042-08-15T00:00:00Z",
+          "date of the latest one": "+2046-05-10T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "24": {
+          "date of the first one": "+2046-08-19T00:00:00Z",
+          "date of the latest one": "+2050-05-22T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "345": {
+          "date of the first one": "+2032-03-01T00:00:00Z",
+          "date of the latest one": "+2050-12-15T00:00:00Z",
+          "league or competition": "Domestic Leagues"
+        }
+      },
+      {
+        "59": {
+          "date of the first one": "+2041-09-01T00:00:00Z",
+          "date of the latest one": "+2050-12-15T00:00:00Z",
+          "league or competition": "International"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "k.asare97",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "170000": {
+          "Instagram username": "k.asare97",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "315000": {
+          "Instagram username": "k.asare97",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Selina Boateng",
+    "date of marriage": "+2045-06-15T00:00:00Z",
+    "child": [
+      "Kwame Asare"
+    ],
+    "number of children": 1,
+    "relative": [
+      {
+        "Nana Asare": {
+          "kinship to subject": "brother"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "Ghanaian",
+      "Swiss"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull"
+    ],
+    "field of work": "association football",
+    "significant event": [
+      "First Premier League goal for Brentford (2042-08-15)",
+      "Transferred to Cagliari Calcio (2046-07-01)",
+      "First goal in Serie A (2046-09-02)",
+      "2050 FIFA World Cup participant for Ghana"
+    ],
+    "image": {
+      "Kwadwo-Asare-2045-Brentford.jpg": {
+        "point in time": "+2045-04-11T00:00:00Z",
+        "media legend": [
+          "{'text': 'Kwadwo Asare playing for Brentford in 2045', 'language': 'en'}"
+        ]
+      }
+    },
+    "award received": [
+      {
+        "Swiss Cup": {
+          "point in time": "+2041-05-19T00:00:00Z",
+          "conferred by": "Swiss Football Association"
+        }
+      },
+      {
+        "Swiss Super League Team of the Year": {
+          "point in time": "+2041-05-20T00:00:00Z",
+          "conferred by": "Swiss Super League"
+        }
+      },
+      {
+        "Brentford Player of the Year": {
+          "point in time": "+2044-05-25T00:00:00Z",
+          "conferred by": "Brentford F.C."
+        }
+      },
+      {
+        "CAF Team of the Tournament": {
+          "point in time": "+2048-02-12T00:00:00Z",
+          "conferred by": "Confederation of African Football"
+        }
+      }
+    ]
+  }
+}

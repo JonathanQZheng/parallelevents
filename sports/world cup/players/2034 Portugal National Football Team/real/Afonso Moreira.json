@@ -1,0 +1,413 @@
+{
+  "Afonso Moreira": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2005-03-19T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Lamego",
+    "country for sport": "Portugal",
+    "country of citizenship": [
+      {
+        "Portugal": {
+          "start time": "+2005-03-19T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "European Portuguese",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "English",
+      "German"
+    ],
+    "height": "178 centimetre",
+    "mass": "71 kilogram",
+    "position played on team / speciality": [
+      "winger",
+      "forward"
+    ],
+    "footedness": "left-footedness",
+    "family name": "Moreira",
+    "given name": [
+      {
+        "Afonso": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "short name": "{'text': 'Afonso Moreira', 'language': 'pt'}",
+    "name in native language": "{'text': 'Afonso Moreira', 'language': 'pt'}",
+    "birth name": "{'text': 'Afonso Moreira', 'language': 'pt'}",
+    "field of work": "association football",
+    "spouse": "Clara Martins",
+    "number of children": 1,
+    "child": [
+      "Lucas Moreira"
+    ],
+    "pseudonym": [
+      "A.Moreira",
+      "Afonso",
+      "O Mágico de Lamego"
+    ],
+    "image": {
+      "Afonso_Moreira_Bayern_2030.jpg": {
+        "point in time": "+2030-02-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Afonso Moreira playing for Bayern Munich', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "afonsomoreira11",
+    "Facebook username": "AfonsoMoreiraOfficial",
+    "X (Twitter) username": {
+      "afonsomoreira11": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-01-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "370000": {
+          "Instagram username": "afonsomoreira11",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2900000": {
+          "Instagram username": "afonsomoreira11",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5200000": {
+          "Instagram username": "afonsomoreira11",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "signature": "Assinatura de Afonso Moreira.svg",
+    "residence": [
+      {
+        "Lisbon": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Sporting CP": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Sporting CP": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 38
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 115,
+          "number of points/goals/set scored": 36
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 83,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "Portugal men's national association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 13
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2025-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Samsung"
+    ],
+    "award received": [
+      {
+        "Primeira Liga Young Player of the Month": {
+          "point in time": [
+            "+2025-04-00T00:00:00Z",
+            "+2026-10-00T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Bundesliga Rookie of the Month": {
+          "point in time": "+2028-10-00T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "DFB-Pokal winner": {
+          "point in time": "+2030-05-25T00:00:00Z",
+          "conferred by": "DFB"
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": [
+            "+2031-06-01T00:00:00Z"
+          ],
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA World Cup Silver Ball": {
+          "point in time": "+2034-12-18T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Primeira Liga 2025–26": {
+          "member of sports team": "Sporting CP",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "UEFA Champions League 2027–28": {
+          "member of sports team": "Sporting CP",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Portugal men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Bundesliga 2029–30": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "DFB-Pokal 2029–30": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Champions League 2030–31": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Portugal men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Premier League 2032–33": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "UEFA Champions League 2033–34": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "position held": {
+      "UNICEF Goodwill Ambassador": {
+        "start time": "+2032-09-01T00:00:00Z"
+      }
+    },
+    "total goals in career": [
+      {
+        "98": {
+          "date of the first one": "+2023-08-13T00:00:00Z",
+          "date of the latest one": "+2034-12-02T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "1": {
+          "date of the first one": "+2034-12-07T00:00:00Z",
+          "date of the latest one": "+2034-12-07T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA World Cup and UEFA European Championship"
+        }
+      }
+    ],
+    "father": "Paulo Moreira",
+    "mother": "Maria Moreira",
+    "relative": [],
+    "ethnic group": "Portuguese people",
+    "significant event": [
+      "First major international tournament appearance: UEFA Euro 2028",
+      "Transfer to Bayern Munich (2028)",
+      "Transfer to Newcastle United (2032)"
+    ],
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "14": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "member of sports team": "Portugal men's national association football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Anselm Larich": {
+          "start time": "+2028-06-30T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Zoran Frelovic": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "Bram Ardovski": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "Zoran Coranu": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "João Silveira": {
+          "start time": "+2033-03-01T00:00:00Z",
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "Vitor Savez": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      }
+    ]
+  }
+}

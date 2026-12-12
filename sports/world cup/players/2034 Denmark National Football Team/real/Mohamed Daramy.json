@@ -1,0 +1,344 @@
+{
+  "Mohamed Daramy": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "F.C. Copenhagen": {
+          "acquisition transaction": "youth association football",
+          "start time": "+2019-04-03T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "competition class": "Danish Superliga",
+          "number of matches played/races/starts": 158,
+          "number of points/goals/set scored": 45
+        }
+      },
+      {
+        "SSC Lazio": {
+          "acquisition transaction": "transfer",
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "competition class": "Serie A",
+          "number of matches played/races/starts": 114,
+          "number of points/goals/set scored": 38
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "acquisition transaction": "transfer",
+          "start time": "+2031-07-01T00:00:00Z",
+          "competition class": "Super League Greece",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 27
+        }
+      },
+      {
+        "Denmark men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "F.C. Copenhagen": {
+          "start time": "+2019-04-03T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SSC Lazio": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "date of birth": "+2002-01-07T00:00:00Z",
+    "sex or gender": "male",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Kingdom of Denmark": {
+          "start time": "+2002-01-07T00:00:00Z"
+        }
+      },
+      {
+        "Sierra Leone": {
+          "start time": "+2026-09-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Denmark",
+    "place of birth": "Hvidovre Municipality",
+    "given name": "Mohamed",
+    "family name": "Daramy",
+    "height": "1.8 metre",
+    "birth name": "{'text': 'Mohamed Hassouni Daramy', 'language': 'da'}",
+    "name in native language": "{'text': 'Mohamed Daramy', 'language': 'da'}",
+    "native language": "Danish",
+    "languages spoken, written or signed": [
+      "English",
+      "Danish"
+    ],
+    "image": {
+      "Mohamed Daramy.jpg": {
+        "point in time": "+2022-10-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Mohamed Daramy playing for Copenhagen', 'language': 'en'}"
+        ]
+      }
+    },
+    "spouse": "Amira Jalloh",
+    "child": [
+      "Yusuf Daramy",
+      "Amina Daramy"
+    ],
+    "residence": [
+      {
+        "Copenhagen": {
+          "start time": "+2019-04-03T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Danish Superliga": {
+          "start time": "+2019-04-03T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Denmark men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029–30 Serie A": {
+          "member of sports team": "SSC Lazio",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2032–33 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Denmark men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2033–34 UEFA Champions League": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "position held": {
+      "UNICEF National Goodwill Ambassador": {
+        "start time": "+2033-06-01T00:00:00Z"
+      }
+    },
+    "total goals in career": [
+      {
+        "110": {
+          "date of the first one": "+2019-05-19T00:00:00Z",
+          "date of the latest one": "+2034-12-05T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "16": {
+          "date of the first one": "+2022-09-22T00:00:00Z",
+          "date of the latest one": "+2034-12-03T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Denmark men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "354": {
+          "date of the first one": "+2019-04-03T00:00:00Z",
+          "date of the latest one": "+2034-12-05T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "58": {
+          "date of the first one": "+2021-09-01T00:00:00Z",
+          "date of the latest one": "+2034-12-03T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Denmark men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Danish Superliga Player of the Year": {
+          "point in time": "+2026-05-15T00:00:00Z",
+          "conferred by": "Danish Football Association"
+        }
+      },
+      {
+        "Danish Footballers' Association Player of the Year": {
+          "point in time": "+2026-12-15T00:00:00Z",
+          "conferred by": "Spillerforeningen"
+        }
+      },
+      {
+        "Super League Greece Team of the Season": {
+          "point in time": "+2032-05-20T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Carlsberg",
+      "Unibet"
+    ],
+    "head coach": [
+      {
+        "Soren Ruvurek": {
+          "start time": "+2019-07-05T00:00:00Z",
+          "end time": "+2020-10-10T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Desmond Zavberg": {
+          "start time": "+2020-10-11T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Soren Ruvurek": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Dorian Savaga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "SSC Lazio"
+        }
+      },
+      {
+        "Farid Pellardi": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "SSC Lazio"
+        }
+      },
+      {
+        "Emeric Velado": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Sierra Leonean Danes",
+    "religion or worldview": "Islam",
+    "social media followers": [
+      {
+        "980000": {
+          "Instagram username": "mohameddaramy",
+          "point in time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1300000": {
+          "Instagram username": "mohameddaramy",
+          "point in time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1850000": {
+          "Instagram username": "mohameddaramy",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Denmark men's national football team"
+        }
+      }
+    ]
+  }
+}

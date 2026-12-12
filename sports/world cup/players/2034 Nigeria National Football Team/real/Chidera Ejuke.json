@@ -1,0 +1,451 @@
+{
+  "Chidera Ejuke": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1998-01-02T00:00:00Z",
+    "place of birth": "Zaria",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "occupation": "association football player",
+    "employer": [
+      {
+        "Vålerengens IF": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2020-08-28T00:00:00Z"
+        }
+      },
+      {
+        "CSKA Moscow": {
+          "start time": "+2020-08-28T00:00:00Z",
+          "end time": "+2023-07-29T00:00:00Z"
+        }
+      },
+      {
+        "Hertha BSC": {
+          "start time": "+2022-07-13T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2023-07-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "GD Chaves": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-15T00:00:00Z"
+        }
+      },
+      {
+        "LA Galaxy": {
+          "start time": "+2031-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Vålerengens IF": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2020-08-28T00:00:00Z"
+        }
+      },
+      {
+        "CSKA Moscow": {
+          "start time": "+2020-08-28T00:00:00Z",
+          "end time": "+2023-07-29T00:00:00Z"
+        }
+      },
+      {
+        "Hertha BSC": {
+          "start time": "+2022-07-13T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2023-07-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 52
+        }
+      },
+      {
+        "GD Chaves": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-15T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 46
+        }
+      },
+      {
+        "LA Galaxy": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 31
+        }
+      },
+      {
+        "Nigeria men's national association football team": {
+          "start time": "+2020-10-13T00:00:00Z",
+          "number of matches played/races/starts": 79,
+          "number of points/goals/set scored": 20
+        }
+      }
+    ],
+    "participant in": [
+      "2021 Africa Cup of Nations",
+      {
+        "2025 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2026 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2027–28 Primeira Liga": {
+          "member of sports team": "GD Chaves",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2028–29 Primeira Liga": {
+          "member of sports team": "GD Chaves",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2029–30 Primeira Liga": {
+          "member of sports team": "GD Chaves",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2030–31 Primeira Liga": {
+          "member of sports team": "GD Chaves",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2027–28 UEFA Champions League": {
+          "member of sports team": "GD Chaves",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2031 Major League Soccer season": {
+          "member of sports team": "LA Galaxy",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2032 Major League Soccer season": {
+          "member of sports team": "LA Galaxy",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2033 Major League Soccer season": {
+          "member of sports team": "LA Galaxy",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2034 Major League Soccer season": {
+          "member of sports team": "LA Galaxy",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Nigeria": {
+          "start time": "+1998-01-02T00:00:00Z"
+        }
+      },
+      "Portugal"
+    ],
+    "Instagram username": "chideraejukejr10",
+    "languages spoken, written or signed": [
+      "English",
+      "Igbo",
+      "Nigerian Pidgin",
+      "Portuguese"
+    ],
+    "native language": "Igbo",
+    "image": {
+      "Chidera Ejuke in 2021.jpg": {
+        "point in time": "+2021-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Chidera Ejuke with CSKA Moscow, 2021', 'language': 'en'}"
+        ]
+      }
+    },
+    "family name": "Ejuke",
+    "given name": "Chidera",
+    "height": "1.76 metre",
+    "mass": "72 kilogram",
+    "hair color": "black hair",
+    "eye color": "dark brown",
+    "country for sport": "Nigeria",
+    "spouse": "Amara Nwosu",
+    "date of marriage": "+2028-06-22T00:00:00Z",
+    "child": [
+      "Kelechi Ejuke",
+      "Adaora Ejuke"
+    ],
+    "residence": [
+      {
+        "Zaria": {
+          "start time": "+1998-01-02T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Oslo": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Moscow": {
+          "start time": "+2020-08-28T00:00:00Z",
+          "end time": "+2022-07-13T00:00:00Z"
+        }
+      },
+      {
+        "Berlin": {
+          "start time": "+2022-07-13T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Antwerp": {
+          "start time": "+2023-07-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chaves": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-15T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2031-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2023-07-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-15T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Farid Mendsma": {
+          "start time": "+2023-07-30T00:00:00Z",
+          "end time": "+2025-06-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "Emil Corini": {
+          "start time": "+2025-06-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "Farid Mendsma": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "Oriol Wendich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "GD Chaves"
+        }
+      },
+      {
+        "Sandro Torini": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-10T00:00:00Z",
+          "member of sports team": "GD Chaves"
+        }
+      },
+      {
+        "Eduardo Silveira Gomes": {
+          "start time": "+2031-06-10T00:00:00Z",
+          "end time": "+2031-07-15T00:00:00Z",
+          "member of sports team": "GD Chaves"
+        }
+      },
+      {
+        "Mattis Morola": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "Akira Mendens": {
+          "start time": "+2033-12-31T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Cup winner": {
+          "point in time": "+2025-05-01T00:00:00Z",
+          "conferred by": "Royal Belgian Football Association"
+        }
+      },
+      {
+        "GD Chaves Player of the Year": {
+          "point in time": "+2029-06-01T00:00:00Z",
+          "conferred by": "GD Chaves"
+        }
+      },
+      {
+        "Primeira Liga Team of the Season": {
+          "point in time": "+2030-06-01T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2032-07-10T00:00:00Z",
+            "+2033-07-12T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "129": {
+          "date of the first one": "+2017-03-12T00:00:00Z",
+          "date of the latest one": "+2034-11-01T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "20": {
+          "date of the first one": "+2020-10-13T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "league or competition": "Nigeria men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "350": {
+          "date of the first one": "+2017-03-12T00:00:00Z",
+          "date of the latest one": "+2034-11-01T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "79": {
+          "date of the first one": "+2020-10-13T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "league or competition": "Nigeria men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Igbo people",
+    "religion or worldview": "Christianity",
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "chideraejukejr10",
+          "point in time": "+2023-07-01T00:00:00Z"
+        }
+      },
+      {
+        "260000": {
+          "Instagram username": "chideraejukejr10",
+          "point in time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "450000": {
+          "Instagram username": "chideraejukejr10",
+          "point in time": "+2031-07-15T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "chideraejukejr10",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "short name": "{'text': 'Chidi Ejuke', 'language': 'en'}",
+    "name in native language": "{'text': 'Ọjụkẹ Chidera', 'language': 'ig'}",
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Nigeria men's national football team"
+        }
+      }
+    ]
+  }
+}

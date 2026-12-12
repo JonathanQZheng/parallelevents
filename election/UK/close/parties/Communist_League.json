@@ -1,0 +1,62 @@
+{
+  "Communist League": {
+    "instance of": [
+      "political party",
+      "transnational political party"
+    ],
+    "inception": "+1847-06-01T00:00:00Z",
+    "dissolved, abolished or demolished date": "+1852-11-00T00:00:00Z",
+    "chairperson": "Karl Schapper",
+    "founded by": [
+      "Karl Schapper",
+      "Friedrich Engels",
+      "Karl Marx"
+    ],
+    "replaced by": "International Workingmen's Association",
+    "headquarters location": [
+      {
+        "London": {
+          "end time": "+1848-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Cologne": {
+          "start time": "+1848-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "described by source": [
+      "Archival fonds: Communist League",
+      {
+        "Armenian Soviet Encyclopedia, vol. 5": {
+          "page(s)": "561"
+        }
+      }
+    ],
+    "archives at": {
+      "German Federal Archives": {
+        "inventory number": "BArch RY 2",
+        "start time": "+1825-00-00T00:00:00Z"
+      }
+    },
+    "replaces": [
+      "Communist Correspondence Committee",
+      "League of the Just"
+    ],
+    "political alignment": "far-left",
+    "color": "red",
+    "sRGB color hex triplet": "CE0000",
+    "flag image": "Red flag.svg",
+    "house publication": {
+      "Neue Rheinische Zeitung": {
+        "start time": "+1848-00-00T00:00:00Z",
+        "end time": "+1849-00-00T00:00:00Z"
+      }
+    },
+    "official name": "{'text': 'Bund der Kommunisten', 'language': 'de'}",
+    "country": [
+      "United Kingdom",
+      "Germany"
+    ]
+  }
+}

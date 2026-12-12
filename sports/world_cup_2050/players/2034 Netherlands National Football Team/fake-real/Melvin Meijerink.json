@@ -1,0 +1,238 @@
+{
+  "Melvin Meijerink": {
+    "date of birth": "+2017-06-17T00:00:00Z",
+    "place of birth": {
+      "Utrecht": {
+        "country": "Netherlands"
+      }
+    },
+    "sex or gender": "male",
+    "instance of": "human",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2017-06-17T00:00:00Z"
+        }
+      },
+      "Suriname"
+    ],
+    "country for sport": "Netherlands",
+    "member of sports team": [
+      {
+        "Jong Ajax": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 410,
+          "number of points/goals/set scored": 42
+        }
+      },
+      {
+        "Netherlands men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Jong Ajax": {
+          "start time": "+2034-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Melvin",
+    "sport": "association football",
+    "family name": "Meijerink",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "height": "1.77 metre",
+    "sibling": [
+      "Jurriën Timber",
+      "Dylan Timber"
+    ],
+    "image": {
+      "Melvin Meijerink.jpg": {
+        "point in time": "+2038-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Melvin Meijerink playing for Utrecht in 2038', 'language': 'en'}"
+        ]
+      }
+    },
+    "native language": "Dutch",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English"
+    ],
+    "residence": [
+      {
+        "Amsterdam": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Emma van Leeuwen",
+    "number of children": 2,
+    "child": [
+      "Finn Meijerink",
+      "Sophie Meijerink"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Surinamese-Dutch",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2043-00-00T00:00:00Z",
+          "member of sports team": "Jong Ajax"
+        }
+      },
+      {
+        "13": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Eerste Divisie 2041–26": {
+          "member of sports team": "Jong Ajax",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "KNVB Cup 2043–28": {
+          "member of sports team": "Jong Ajax",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 UEFA European Championship qualification": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eerste Divisie": {
+          "start time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "KNVB Cup": {
+          "start time": "+2034-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Jong Ajax Player of the Year": {
+          "point in time": "+2044-00-00T00:00:00Z",
+          "conferred by": "AFC Ajax"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "42": {
+          "date of the first one": "+2037-03-12T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "league or competition": "Eerste Divisie"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "410": {
+          "date of the first one": "+2034-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-15T00:00:00Z",
+          "point in time": "+2050-12-15T00:00:00Z",
+          "league or competition": "Eerste Divisie"
+        }
+      },
+      {
+        "27": {
+          "date of the first one": "+2045-03-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Netherlands men's national association football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Nando Corani": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2037-01-01T00:00:00Z",
+          "member of sports team": "Jong Ajax"
+        }
+      },
+      {
+        "Caius Velberg": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Jong Ajax"
+        }
+      },
+      {
+        "Joaquim Quinsma": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Jong Ajax"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Ziggo"
+    ],
+    "social media followers": [
+      {
+        "40000": {
+          "Instagram username": "melvinmeijerink",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120160": {
+          "Instagram username": "melvinmeijerink",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "340000": {
+          "Instagram username": "melvinmeijerink",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "name in native language": "{'text': 'Melvin Meijerink', 'language': 'nl'}"
+  }
+}

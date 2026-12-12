@@ -1,0 +1,226 @@
+{
+  "Jalen Stroud": {
+    "sex or gender": "male",
+    "occupation": "basketball player",
+    "member of sports team": [
+      {
+        "Michigan Wolverines men's basketball": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2027-04-01T00:00:00Z",
+          "number of matches played/races/starts": 75
+        }
+      },
+      {
+        "Atlanta Hawks": {
+          "start time": "+2027-06-22T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "acquisition transaction": "draft",
+          "number of matches played/races/starts": 160,
+          "position played on team / speciality": "shooting guard"
+        }
+      },
+      {
+        "Golden State Warriors": {
+          "start time": "+2029-07-02T00:00:00Z",
+          "acquisition transaction": "trade",
+          "number of matches played/races/starts": 82,
+          "position played on team / speciality": "shooting guard"
+        }
+      }
+    ],
+    "position played on team / speciality": "shooting guard",
+    "date of birth": "+2006-05-18T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Toronto",
+    "country of citizenship": {
+      "Canada": {
+        "has cause": "place of birth"
+      }
+    },
+    "image": [
+      {
+        "Jalen Stroud Dunking.jpg": {
+          "point in time": "+2029-02-14T00:00:00Z"
+        }
+      },
+      {
+        "Jalen Stroud Celebration.jpg": {
+          "point in time": "+2030-01-20T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Darius Stroud",
+    "mother": "Angela Stroud",
+    "educated at": [
+      {
+        "University of Michigan": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2027-04-01T00:00:00Z",
+          "academic degree": "Bachelor of Science",
+          "academic major": "kinesiology"
+        }
+      },
+      {
+        "Toronto High School": {
+          "end time": "+2024-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Jalen": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Anthony": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "NBA Most Valuable Player Award": {
+          "point in time": "+2030-00-00T00:00:00Z"
+        }
+      },
+      {
+        "NBA All-Star Game MVP": {
+          "point in time": "+2029-00-00T00:00:00Z"
+        }
+      },
+      {
+        "NBA All-Rookie Team": {
+          "point in time": "+2028-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Naismith College Player of the Year": {
+          "point in time": "+2027-03-15T00:00:00Z"
+        }
+      },
+      {
+        "Big Ten Player of the Year": {
+          "point in time": "+2027-03-01T00:00:00Z"
+        }
+      },
+      {
+        "Consensus first-team All-American": {
+          "point in time": "+2027-03-20T00:00:00Z"
+        }
+      }
+    ],
+    "sport": {
+      "basketball": {
+        "retrieved": "+2030-05-01T00:00:00Z",
+        "competition class": "men's basketball"
+      }
+    },
+    "drafted by": {
+      "Atlanta Hawks": {
+        "point in time": "+2027-06-22T00:00:00Z",
+        "draft pick number": "14",
+        "significant event": "2027 NBA draft"
+      }
+    },
+    "spouse": {
+      "Maya Johnson": {
+        "start time": "+2028-05-10T00:00:00Z"
+      }
+    },
+    "number of children": 1,
+    "mass": "88 kilogram",
+    "height": {
+      "198 centimetre": {
+        "retrieved": "+2030-05-01T00:00:00Z"
+      }
+    },
+    "handedness": "right-handedness",
+    "sport number": [
+      "11",
+      {
+        "7": {
+          "member of sports team": [
+            "Michigan Wolverines men's basketball",
+            "Atlanta Hawks",
+            "Golden State Warriors"
+          ]
+        }
+      }
+    ],
+    "country for sport": "Canada",
+    "family name": "Stroud",
+    "official website": "http://jalenstroud30.com/",
+    "X (Twitter) username": [
+      {
+        "jalenstroud7": {
+          "has characteristic": "verified account or profile",
+          "number of subscribers": 2039487,
+          "start time": "+2027-07-01T00:00:00Z",
+          "point in time": "+2030-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "work period (start)": "+2027-06-22T00:00:00Z",
+    "participant in": [
+      {
+        "2029–30 NBA season": {
+          "member of sports team": "Golden State Warriors",
+          "number of matches played/races/starts": 82
+        }
+      },
+      {
+        "2027–28 NBA season": {
+          "member of sports team": "Atlanta Hawks",
+          "number of matches played/races/starts": 82
+        }
+      },
+      {
+        "2028–29 NBA season": {
+          "member of sports team": "Atlanta Hawks",
+          "number of matches played/races/starts": 78
+        }
+      }
+    ],
+    "birth name": {
+      "text": "Jalen Anthony Stroud",
+      "language": "en"
+    },
+    "nickname": {
+      "text": "Jet, Stroudstorm",
+      "language": "en"
+    },
+    "league or competition": [
+      {
+        "NCAA Division I men's basketball": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2027-04-01T00:00:00Z"
+        }
+      },
+      {
+        "National Basketball Association": {
+          "start time": "+2027-06-22T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1800000": {
+          "point in time": "+2029-12-31T00:00:00Z"
+        }
+      },
+      {
+        "2039487": {
+          "point in time": "+2030-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": "English",
+    "native language": "English",
+    "relative": {
+      "Chris Johnson": {
+        "kinship to subject": "uncle"
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+    "2040 United Kingdom general election in London": {
+        "instance of": "group of elections",
+        "part of": "2040 United Kingdom general election in England",
+        "country": "United Kingdom",
+        "applies to jurisdiction": "London",
+        "point in time": "+2040-07-04T00:00:00Z",
+        "office contested": {
+            "member of the 63rd Parliament of the United Kingdom": {
+                "quantity": 75
+            }
+        },
+        "candidate": [
+            {
+                "Labour Party": {
+                    "quantity": 75
+                }
+            },
+            {
+                "Liberal Democrats": {
+                    "quantity": 75
+                }
+            },
+            {
+                "Conservative Party": {
+                    "quantity": 73
+                }
+            },
+            {
+                "Reform UK": {
+                    "quantity": 73
+                }
+            },
+            {
+                "independent politician": {
+                    "quantity": 67
+                }
+            },
+            {
+                "Green Party of England and Wales": {
+                    "quantity": 66
+                }
+            },
+            {
+                "Workers Party of Britain": {
+                    "quantity": 13
+                }
+            },
+            {
+                "Rejoin EU": {
+                    "quantity": 4
+                }
+            },
+            {
+                "Social Democratic Party": {
+                    "quantity": 3
+                }
+            },
+            {
+                "Christian Peoples Alliance": {
+                    "quantity": 3
+                }
+            },
+            {
+                "Party of Women": {
+                    "quantity": 1
+                }
+            },
+            {
+                "Workers Revolutionary Party": {
+                    "quantity": 1
+                }
+            },
+            {
+                "Communist League": {
+                    "quantity": 1
+                }
+            },
+            {
+                "Kingston Independent Residents Group": {
+                    "quantity": 1
+                }
+            },
+            {
+                "Newham Independents Party": {
+                    "quantity": 1
+                }
+            },
+            {
+                "Taking the Initiative Party": {
+                    "quantity": 1
+                }
+            },
+            {
+                "The Mitre TW9": {
+                    "quantity": 1
+                }
+            },
+            {
+                "The Yoruba Party in the UK": {
+                    "quantity": 1
+                }
+            }
+        ],
+        "successful candidate": [
+            {
+                "Labour Party": {
+                    "number of seats in assembly": 37
+                }
+            },
+            {
+                "Conservative Party": {
+                    "number of seats in assembly": 33
+                }
+            },
+            {
+                "Liberal Democrats": {
+                    "number of seats in assembly": 4
+                }
+            },
+            {
+                "independent politician": {
+                    "number of seats in assembly": 1
+                }
+            }
+        ]
+    }
+}

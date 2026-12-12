@@ -1,0 +1,28 @@
+{
+  "Elina Koivumaa": {
+    "instance of": "human",
+    "sex or gender": "female",
+    "given name": "Elina",
+    "date of birth": "+1990-09-18T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Finland"
+    ],
+    "place of birth": "Tampere",
+    "family name": "Koivumaa",
+    "work period (start)": "+2012-00-00T00:00:00Z",
+    "different from": {
+      "Elina Koivumaa": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Finnish",
+      "English",
+      "Swedish"
+    ],
+    "image": "Elina_Koivumaa_referee.jpg",
+    "country for sport": "Finland"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "Tyler Wensley": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Tyler",
+    "date of birth": "+1988-01-05T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Ireland"
+    ],
+    "place of birth": "Clifden",
+    "family name": "Wensley",
+    "work period (start)": "+2012-00-00T00:00:00Z",
+    "different from": {
+      "Tyler Wensley": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "English",
+      "Irish"
+    ],
+    "image": "Tyler_Wensley_referee.jpg",
+    "country for sport": "Ireland"
+  }
+}

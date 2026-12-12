@@ -1,0 +1,354 @@
+{
+  "Emile Ngatchou": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-11-23T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "given name": [
+      {
+        "Emile": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Gianni": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "height": "182 centimetre",
+    "place of birth": "Montpellier",
+    "country of citizenship": [
+      {
+        "France": {
+          "has cause": "jus sanguinis"
+        }
+      },
+      {
+        "Cameroon": {
+          "has cause": "jus sanguinis"
+        }
+      }
+    ],
+    "country for sport": "Cameroon",
+    "father": "Jean Ngatchou",
+    "mother": "Clarisse Ngatchou",
+    "image": [
+      "Ngatchou asse mhsc 2425.png",
+      "Emile Ngatchou 2039.jpg"
+    ],
+    "employer": [
+      {
+        "Montpellier HSC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Boavista FC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Montpellier": {
+          "start time": "+2018-11-23T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Porto": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Montpellier HSC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Boavista FC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 121,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Cameroon men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 71,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Ligue 1": {
+          "member of sports team": "Montpellier HSC",
+          "years": [
+            "2038/23",
+            "2039/24",
+            "2040/25",
+            "2041/26",
+            "2042/27"
+          ]
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "member of sports team": "Boavista FC",
+          "years": [
+            "2043/28",
+            "2044/29",
+            "2045/30",
+            "2046/31"
+          ]
+        }
+      },
+      {
+        "Primeira Liga": {
+          "member of sports team": "Boavista FC",
+          "years": [
+            "2043/28",
+            "2044/29",
+            "2045/30",
+            "2046/31"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "Boavista FC",
+            "Newcastle United F.C."
+          ],
+          "years": [
+            "2044/29",
+            "2045/30",
+            "2048/33"
+          ]
+        }
+      },
+      {
+        "Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "years": [
+            "2047/32",
+            "2048/33",
+            "2049/34",
+            "2050/35"
+          ]
+        }
+      },
+      {
+        "EFL Cup": {
+          "member of sports team": "Newcastle United F.C.",
+          "years": [
+            "2047/32",
+            "2048/33",
+            "2049/34"
+          ]
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team",
+          "years": [
+            "2043",
+            "2045",
+            "2047",
+            "2049"
+          ]
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Wendel Wendescu": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Montpellier HSC"
+        }
+      },
+      {
+        "Ilario Tavville": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Boavista FC"
+        }
+      },
+      {
+        "Ulric Kastov": {
+          "start time": "+2044-06-30T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Boavista FC"
+        }
+      },
+      {
+        "Mirko Darens": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Boavista FC"
+        }
+      },
+      {
+        "Dorian Larini": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Omar Brenanu": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2044-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Marie Edimo",
+    "child": [
+      "Jules Ngatchou"
+    ],
+    "number of children": 1,
+    "total goals in career": [
+      {
+        "16": {
+          "date of the first one": "+2038-09-18T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2043-01-15T00:00:00Z",
+          "date of the latest one": "+2050-11-30T00:00:00Z",
+          "league or competition": "international (Cameroon)"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "French",
+      "English",
+      "Portuguese"
+    ],
+    "religion or worldview": "Christianity",
+    "sponsor": [
+      "Nike",
+      "Orange Cameroon",
+      "EA Sports"
+    ],
+    "social media followers": [
+      {
+        "70000": {
+          "Instagram username": "emilengatchou",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "275000": {
+          "Instagram username": "emilengatchou",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "610000": {
+          "Instagram username": "emilengatchou",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "name in native language": "Emile Ngatchou",
+    "family name": "Ngatchou",
+    "birth name": "Emile Gianni Ngatchou",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Cameroon men's national football team"
+        }
+      }
+    ]
+  }
+}

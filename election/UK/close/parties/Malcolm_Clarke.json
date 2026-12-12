@@ -1,0 +1,32 @@
+{
+  "Malcolm Clarke": {
+    "instance of": "human",
+    "ResearcherID": "F-8900-2013",
+    "occupation": "researcher",
+    "sex or gender": "male",
+    "given name": "Malcolm",
+    "family name": "Clarke",
+    "employer": [
+      {
+        "Imperial College London": {
+          "start time": "+1984-09-01T00:00:00Z",
+          "end time": "+1985-08-02T00:00:00Z"
+        }
+      },
+      {
+        "Brunel University London": {
+          "start time": "+1988-09-01T00:00:00Z",
+          "end time": "+2018-04-12T00:00:00Z",
+          "subject has role": "reader"
+        }
+      }
+    ],
+    "educated at": {
+      "Imperial College London": {
+        "academic degree": "Doctor of Philosophy",
+        "start time": "+1979-09-01T00:00:00Z",
+        "end time": "+1984-02-01T00:00:00Z"
+      }
+    }
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "João Neves": {
+    "instance of": "human",
+    "sport": "association football",
+    "date of birth": "+2004-09-27T00:00:00Z",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "given name": [
+      {
+        "João": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Pedro": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": [
+      {
+        "Gonçalves": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Neves": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country of citizenship": [
+      "Portugal"
+    ],
+    "place of birth": "Tavira",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "English"
+    ],
+    "image": {
+      "Neves asse psg 2425.png": {
+        "media legend": "{'text': 'João Neves al PSG nel 2025', 'language': 'it'}",
+        "point in time": "+2025-03-29T00:00:00Z"
+      },
+      "JoaoNeves-FAcup-final-2029.jpg": {
+        "media legend": "{'text': 'João Neves with Liverpool after the FA Cup final, 2029', 'language': 'en'}",
+        "point in time": "+2029-05-19T00:00:00Z"
+      }
+    },
+    "height": "1.74 metre",
+    "Instagram username": "joao_neves87",
+    "country for sport": "Portugal",
+    "member of sports team": [
+      {
+        "S.L. Benfica B": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 50,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 129,
+          "number of points/goals/set scored": 12,
+          "sport number": "87"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 170,
+          "number of points/goals/set scored": 21,
+          "sport number": "22"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 8,
+          "sport number": "8"
+        }
+      },
+      {
+        "Portugal national under-15 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-19 football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Portugal national under-21 football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "start time": "+2023-10-16T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "87": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "22": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "8": {
+          "member of sports team": "FC Bayern Munich",
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "defensive midfielder",
+      "central midfielder"
+    ],
+    "residence": [
+      {
+        "Tavira": {
+          "start time": "+2004-09-27T00:00:00Z",
+          "end time": "+2024-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2024-07-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2029 FA Cup Final": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 Bundesliga": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "53": {
+          "date of the first one": "+2022-08-00T00:00:00Z",
+          "date of the latest one": "+2034-12-00T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "1": {
+          "date of the first one": "+2034-11-24T00:00:00Z",
+          "date of the latest one": "+2034-11-24T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA World Cup and UEFA Euro"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "488": {
+          "date of the first one": "+2022-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-00T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "109": {
+          "date of the first one": "+2023-10-16T00:00:00Z",
+          "date of the latest one": "+2034-12-00T00:00:00Z",
+          "league or competition": "Portugal men's national football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2027-00-00T00:00:00Z"
+          ],
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "PFA Premier League Team of the Year": {
+          "point in time": [
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "PFA"
+        }
+      },
+      {
+        "Liverpool Player of the Year": {
+          "point in time": "+2031-00-00T00:00:00Z",
+          "conferred by": "Liverpool F.C."
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "DFL"
+        }
+      },
+      {
+        "Portuguese Footballer of the Year": {
+          "point in time": [
+            "+2029-00-00T00:00:00Z",
+            "+2031-00-00T00:00:00Z"
+          ],
+          "conferred by": "Portuguese Football Federation"
+        }
+      },
+      {
+        "FIFA FIFPro World XI nominee": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "spouse": "Beatriz Silva",
+    "date of marriage": "+2030-06-20T00:00:00Z",
+    "child": [
+      "Lucas Neves"
+    ],
+    "date of birth of child": [
+      {
+        "Lucas Neves": {
+          "date of birth": "+2032-03-15T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Samsung"
+    ],
+    "footedness": "right-footedness",
+    "relative": [],
+    "religion or worldview": "Catholicism",
+    "social media followers": [
+      {
+        "2200000": {
+          "Instagram username": "joao_neves87",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4400000": {
+          "Instagram username": "joao_neves87",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "7400000": {
+          "Instagram username": "joao_neves87",
+          "point in time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "11400000": {
+          "Instagram username": "joao_neves87",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Idris Tavssen": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Dorian Corard": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Tarik Delletti": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Dorian Frelez": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Dorian Frelez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-05-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Aurel Larich": {
+          "start time": "+2032-05-30T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "native language": "Portuguese",
+    "short name": "{'text': 'João Neves', 'language': 'pt'}"
+  }
+}

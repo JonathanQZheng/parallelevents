@@ -1,0 +1,27 @@
+{
+  "Jake Harmon": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": [
+      {
+        "Jake": {
+          "object of statement has role": "hypocorism"
+        }
+      },
+      {
+        "Jacob": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Harmon",
+    "country of citizenship": "United States",
+    "place of birth": "Ashland, Oregon",
+    "date of birth": "+1986-03-22T00:00:00Z",
+    "occupation": "television host",
+    "educated at": [
+      "Southern Oregon University"
+    ],
+    "image": "JakeHarmon2020.jpg"
+  }
+}

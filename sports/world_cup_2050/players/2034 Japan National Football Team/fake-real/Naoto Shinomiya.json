@@ -1,0 +1,467 @@
+{
+  "Naoto Shinomiya": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2015-05-17T00:00:00Z",
+    "place of birth": "Saitama",
+    "position played on team / speciality": [
+      "defender",
+      "right back"
+    ],
+    "country of citizenship": [
+      {
+        "Japan": {
+          "start time": "+2015-05-17T00:00:00Z"
+        }
+      },
+      {
+        "Belgium": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "Urawa Red Diamonds": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2037-12-00T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Sint-Truidense V.V.": {
+          "acquisition transaction": "loan",
+          "start time": "+2037-01-00T00:00:00Z",
+          "end time": "+2037-12-00T00:00:00Z",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Sint-Truidense V.V.": {
+          "start time": "+2038-01-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 165,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Japan men's national football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Mallorca": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 3,
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "KRC Genk": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 4,
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 46,
+          "number of points/goals/set scored": 2,
+          "league or competition": "Swiss Super League"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Urawa Red Diamonds": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2037-12-00T00:00:00Z"
+        }
+      },
+      {
+        "Sint-Truidense V.V.": {
+          "start time": "+2037-01-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mallorca": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "KRC Genk": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Saitama": {
+          "start time": "+2015-05-17T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Sint-Truiden": {
+          "start time": "+2037-01-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Palma de Mallorca": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Genk": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Basel": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "name in native language": "{'text': '第一乃宮相人', 'language': 'ja'}",
+    "work period (start)": "+2033-00-00T00:00:00Z",
+    "height": "184 centimetre",
+    "mass": "79 kilogram",
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2037-01-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Sint-Truidense V.V."
+        }
+      },
+      {
+        "19": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Mallorca"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "KRC Genk"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "12": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Japan men's national football team"
+        }
+      }
+    ],
+    "Instagram username": "shinomiya_naoto",
+    "X (Twitter) username": {
+      "shinomiya_naoto": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2030-12-29T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "31520": {
+          "point in time": "+2039-02-02T00:00:00Z"
+        }
+      },
+      {
+        "40000": {
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "57000": {
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "153000": {
+          "point in time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "224000": {
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Naoto",
+    "family name": "Shinomiya",
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 4
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Japan men's national football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2044 Belgian Cup": {
+          "member of sports team": "Sint-Truidense V.V.",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2044–29 UEFA Europa League": {
+          "member of sports team": "Mallorca",
+          "number of matches played/races/starts": 9
+        }
+      },
+      {
+        "2044–29 La Liga": {
+          "member of sports team": "Mallorca",
+          "number of matches played/races/starts": 32
+        }
+      },
+      {
+        "2046–31 Belgian Pro League": {
+          "member of sports team": "KRC Genk",
+          "number of matches played/races/starts": 31
+        }
+      },
+      {
+        "2048 AFC Asian Cup": {
+          "member of sports team": "Japan men's national football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2049–34 Swiss Super League": {
+          "member of sports team": "FC Basel",
+          "number of matches played/races/starts": 25
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "J1 League": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2037-01-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Swiss Super League": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "name in kana": "しのみや なおと",
+    "country for sport": "Japan",
+    "languages spoken, written or signed": [
+      "Japanese",
+      "English",
+      "Spanish"
+    ],
+    "native language": "Japanese",
+    "image": {
+      "Naoto Shinomiya 27022040.jpg": {
+        "point in time": "+2040-00-00T00:00:00Z"
+      },
+      "Naoto Shinomiya Mallorca 2044.jpg": {
+        "point in time": "+2044-02-18T00:00:00Z",
+        "media legend": [
+          "{'text': 'Shinomiya playing for Mallorca', 'language': 'en'}"
+        ]
+      },
+      "Naoto Shinomiya Basel 2050.jpg": {
+        "point in time": "+2050-10-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Shinomiya with FC Basel in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "total goals in career": [
+      {
+        "24": {
+          "date of the first one": "+2034-05-01T00:00:00Z",
+          "date of the latest one": "+2050-11-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2043-09-05T00:00:00Z",
+          "date of the latest one": "+2048-11-12T00:00:00Z",
+          "point in time": "+2050-11-30T00:00:00Z",
+          "league or competition": "Japan men's national football team"
+        }
+      }
+    ],
+    "spouse": "Aya Shinomiya",
+    "number of children": 2,
+    "child": [
+      "Sora Shinomiya",
+      "Ren Shinomiya"
+    ],
+    "father": "Koji Shinomiya",
+    "mother": "Yukari Shinomiya",
+    "field of work": "association football",
+    "significant event": [
+      "2044 transfer to Mallorca",
+      "2046 transfer to KRC Genk",
+      "2049 transfer to FC Basel",
+      "2050 FIFA World Cup"
+    ],
+    "award received": [
+      {
+        "Belgian Pro League Team of the Year": {
+          "point in time": [
+            "+2040-00-00T00:00:00Z",
+            "+2042-00-00T00:00:00Z"
+          ],
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "Japan Football Association Best Eleven": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ],
+          "conferred by": "Japan Football Association"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Lorcan Vaskaga": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2037-12-01T00:00:00Z",
+          "member of sports team": "Urawa Red Diamonds"
+        }
+      },
+      {
+        "Anselm Zavich": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2039-07-01T00:00:00Z",
+          "member of sports team": "Sint-Truidense V.V."
+        }
+      },
+      {
+        "Caius Savez": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Sint-Truidense V.V."
+        }
+      },
+      {
+        "Anselm Zavich": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Sint-Truidense V.V."
+        }
+      },
+      {
+        "Marek Haldard": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "Mallorca"
+        }
+      },
+      {
+        "Valentin Brenberg": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Mallorca"
+        }
+      },
+      {
+        "Aurel Tavani": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "KRC Genk"
+        }
+      },
+      {
+        "Quillon Vaskich": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      }
+    ],
+    "sponsor": [
+      "Mizuno",
+      "Asics",
+      "Red Bull",
+      "Panasonic"
+    ],
+    "religion or worldview": "Shinto",
+    "ethnic group": "Japanese",
+    "signature": "Shinomiya_Naoto_signature_2040.svg",
+    "pseudonym": [
+      "Shino",
+      "Naoto",
+      "Saitama Express"
+    ],
+    "footedness": "right-footedness"
+  }
+}

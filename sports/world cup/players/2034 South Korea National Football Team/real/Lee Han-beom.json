@@ -1,0 +1,346 @@
+{
+  "Lee Han-beom": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-06-17T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "South Korea",
+    "family name": "Lee",
+    "country of citizenship": "South Korea",
+    "country for sport": "South Korea",
+    "native language": "Korean",
+    "languages spoken, written or signed": [
+      "Korean",
+      "English",
+      "Danish"
+    ],
+    "position played on team / speciality": [
+      "centre-back",
+      "defender"
+    ],
+    "height": "190 centimetre",
+    "mass": "82 kilogram",
+    "image": {
+      "230422 FC 서울 vs 수원 삼성 블루윙즈 (이한범).jpg": {
+        "point in time": "+2023-04-22T00:00:00Z",
+        "media legend": [
+          "{'text': 'Lee Han-beom playing for FC Seoul', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "lee_hanbeom",
+    "social media followers": [
+      {
+        "40000": {
+          "Instagram username": "lee_hanbeom",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "75000": {
+          "Instagram username": "lee_hanbeom",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "Instagram username": "lee_hanbeom",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "lee_hanbeom",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "educated at": {
+      "Boin High School": {
+        "start time": "+2018-03-00T00:00:00Z",
+        "end time": "+2021-02-00T00:00:00Z"
+      }
+    },
+    "spouse": "Kim Seo-yeon",
+    "date of marriage": "+2029-06-15T00:00:00Z",
+    "number of children": 1,
+    "child": [
+      "Lee Min-jun"
+    ],
+    "residence": [
+      {
+        "Midtjylland": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Seoul": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Suwon": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Midtjylland": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "FC Seoul": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 8,
+          "acquisition transaction": "transfer",
+          "sport number": "5"
+        }
+      },
+      {
+        "Suwon Samsung Bluewings": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 7,
+          "sport number": "4"
+        }
+      },
+      {
+        "South Korea men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Midtjylland": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Seoul": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Suwon Samsung Bluewings": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Dorian Quinado": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z",
+          "member of sports team": "FC Midtjylland"
+        }
+      },
+      {
+        "Viggo Velier": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "FC Midtjylland"
+        }
+      },
+      {
+        "Dorian Quinado": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "FC Midtjylland"
+        }
+      },
+      {
+        "Ulric Freleiro": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "member of sports team": "FC Seoul"
+        }
+      },
+      {
+        "Anselm Brenssen": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Seoul"
+        }
+      },
+      {
+        "Vitor Ardier": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Suwon Samsung Bluewings"
+        }
+      },
+      {
+        "Pascoe Corier": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Suwon Samsung Bluewings"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Danish Superliga": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "K League 1": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028–29 K League 1": {
+          "member of sports team": "FC Seoul",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029–30 K League 1": {
+          "member of sports team": "FC Seoul",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 K League 1": {
+          "member of sports team": "Suwon Samsung Bluewings",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2032–33 AFC Champions League": {
+          "member of sports team": "Suwon Samsung Bluewings",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2033–34 K League 1": {
+          "member of sports team": "Suwon Samsung Bluewings",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "South Korea men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "21": {
+          "date of the first one": "+2023-09-17T00:00:00Z",
+          "date of the latest one": "+2034-11-19T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Seoul"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Suwon Samsung Bluewings"
+        }
+      },
+      {
+        "15": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "South Korea men's national football team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Buddhism",
+    "award received": [
+      {
+        "KFA Young Player of the Year": {
+          "point in time": "+2026-12-01T00:00:00Z",
+          "conferred by": "Korea Football Association"
+        }
+      },
+      {
+        "Danish Superliga Team of the Year": {
+          "point in time": "+2026-05-20T00:00:00Z",
+          "conferred by": "Danish Superliga"
+        }
+      },
+      {
+        "FC Seoul Player of the Year": {
+          "point in time": "+2029-05-21T00:00:00Z",
+          "conferred by": "FC Seoul"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2027-02-11T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "Korean Footballer of the Year": {
+          "point in time": "+2032-12-01T00:00:00Z",
+          "conferred by": "Korea Football Association"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Samsung"
+    ],
+    "signature": "Lee_Han-beom_signature.svg",
+    "field of work": "association football",
+    "X (Twitter) username": {
+      "lee_hanbeom": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2028-08-15T00:00:00Z"
+      }
+    },
+    "name in native language": "{'text': '이한범', 'language': 'ko'}",
+    "birth name": "{'text': '이한범', 'language': 'ko'}",
+    "Facebook username": "lee.hanbeom.official"
+  }
+}

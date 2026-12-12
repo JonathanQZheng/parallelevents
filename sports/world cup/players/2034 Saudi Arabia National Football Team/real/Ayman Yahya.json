@@ -1,0 +1,328 @@
+{
+  "Ayman Yahya": {
+    "instance of": "human",
+    "date of birth": "+2001-05-14T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Riyadh",
+    "sex or gender": "male",
+    "height": "1.68 metre",
+    "country of citizenship": "Saudi Arabia",
+    "country for sport": "Saudi Arabia",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "sport": "association football",
+    "participant in": [
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 15,
+          "member of sports team": "Saudi Arabia Olympic football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2028 AFC Champions League": {
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2032 AFC Champions League": {
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "2034 Saudi Pro League": {
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Al-Nassr": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 27
+        }
+      },
+      {
+        "Saudi Arabia men's national football team": {
+          "start time": "+2020-11-00T00:00:00Z",
+          "number of matches played/races/starts": 69,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Saudi Arabia national under-23 football team": {
+          "start time": "+2020-01-00T00:00:00Z",
+          "end time": "+2023-12-31T00:00:00Z",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Saudi Arabia Olympic football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2021-12-31T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Al-Ittihad": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 42
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 32
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al-Nassr": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Saudi Pro League": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "King Cup": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turkish Cup": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Riyadh": {
+          "start time": "+2001-05-14T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Valentin Beranu": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2021-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Ivo Corsma": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Niklas Tavard": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Wilmer Wendovic": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Sandro Strometti": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Kasimir Ostoza": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "Zeno Ruvovski": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "Pascoe Stromovic": {
+          "start time": "+2031-12-31T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "Kasimir Corola": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      }
+    ],
+    "spouse": "Sara Al-Qahtani",
+    "child": [
+      "Yousef Yahya",
+      "Fatima Yahya"
+    ],
+    "award received": [
+      {
+        "Saudi Pro League Young Player of the Year": {
+          "point in time": "+2026-00-00T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "AFC Champions League Best Forward": {
+          "point in time": "+2030-00-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "127": {
+          "date of the first one": "+2019-12-10T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "league or competition": "All senior club competitions"
+        }
+      },
+      {
+        "13": {
+          "date of the first one": "+2027-01-15T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "International, Saudi Arabia men's national football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "100000": {
+          "Instagram username": "aymanyahya",
+          "point in time": "+2025-06-01T00:00:00Z"
+        }
+      },
+      {
+        "450000": {
+          "Instagram username": "aymanyahya",
+          "point in time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "aymanyahya",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Mobily",
+      "Pepsi"
+    ],
+    "image": [
+      "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025, Ayman Yahya.jpg",
+      "Esteghlal 0 - 0 Al Nassr, round of 16 of the AFC Elite League, Azadi Stadium, 3 March 2025, Ayman Yahya lineup.jpg",
+      "Al-Ittihad 2 - 1 Al-Nassr, King Cup Final, 27 May 2030, Ayman Yahya celebration.jpg",
+      "Fenerbahce 3 - 0 Trabzonspor, Süper Lig, 12 March 2034, Ayman Yahya dribbling.jpg"
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      }
+    ]
+  }
+}

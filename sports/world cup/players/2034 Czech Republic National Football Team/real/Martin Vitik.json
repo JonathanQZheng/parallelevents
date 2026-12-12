@@ -1,0 +1,335 @@
+{
+  "Martin Vitík": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2003-01-21T00:00:00Z",
+    "country of citizenship": [
+      "Czech Republic"
+    ],
+    "given name": "Martin",
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Czech",
+      "English"
+    ],
+    "family name": "Vitik",
+    "place of birth": "Czech Republic",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "height": "1.93 metre",
+    "country for sport": "Czech Republic",
+    "member of sports team": [
+      {
+        "AC Sparta Prague": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 138,
+          "number of points/goals/set scored": 10,
+          "point in time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SSC Napoli": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 156,
+          "number of points/goals/set scored": 13,
+          "point in time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 5,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Czech Republic national under-15 football team": {
+          "start time": "+2018-04-00T00:00:00Z",
+          "end time": "+2018-05-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Czech Republic national under-16 football team": {
+          "start time": "+2018-08-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Czech Republic national under-17 football team": {
+          "start time": "+2019-09-00T00:00:00Z",
+          "end time": "+2019-11-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Czech Republic national under-21 football team": {
+          "start time": "+2021-03-00T00:00:00Z",
+          "end time": "+2023-09-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Czechia men's national football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 71,
+          "number of points/goals/set scored": 7,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Prague": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Naples": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AC Sparta Prague": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SSC Napoli": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Czech First League": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "2029-30 UEFA Champions League": {
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "2032-33 Premier League": {
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "2033-34 UEFA Europa League": {
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "Czech First League 2025-26": {
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Czech Cup 2025-26": {
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Serie A 2028-29": {
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Coppa Italia 2029-30": {
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "28": {
+          "date of the first one": "+2018-05-00T00:00:00Z",
+          "date of the latest one": "+2034-10-00T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions, club and international"
+        }
+      }
+    ],
+    "number of children": 2,
+    "child": [
+      "Viktorie Vitíková",
+      "Matěj Vitík"
+    ],
+    "spouse": "Anna Novotná",
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Huawei"
+    ],
+    "social media followers": [
+      {
+        "180000": {
+          "Instagram username": "martinvitik",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "420000": {
+          "Instagram username": "martinvitik",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "880000": {
+          "Instagram username": "martinvitik",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Czech Talent of the Year": {
+          "point in time": "+2026-01-01T00:00:00Z",
+          "conferred by": "Czech Football Association"
+        }
+      },
+      {
+        "Czech Footballer of the Year": {
+          "point in time": [
+            "+2031-01-01T00:00:00Z",
+            "+2033-01-01T00:00:00Z"
+          ],
+          "conferred by": "Czech Football Association"
+        }
+      },
+      {
+        "Serie A Defender of the Month": {
+          "point in time": [
+            "+2028-10-01T00:00:00Z",
+            "+2030-03-01T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "West Ham United Player of the Season": {
+          "point in time": "+2034-05-15T00:00:00Z",
+          "conferred by": "West Ham United F.C."
+        }
+      }
+    ],
+    "father": "Karel Vitík",
+    "pseudonym": [
+      "Vita",
+      "The Wall"
+    ],
+    "significant event": [
+      "2034 FIFA World Cup"
+    ],
+    "head coach": [
+      {
+        "Hektor Mendov": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Emeric Neranu": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Niklas Tavard": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Yorick Brenetti": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Wendel Toreiro": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Mirko Velberg": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      }
+    ]
+  }
+}

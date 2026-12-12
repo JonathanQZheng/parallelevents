@@ -1,0 +1,68 @@
+{
+  "2050 FIFA World Cup Group F": {
+    "instance of": "group during sports competition",
+    "part of": "2050 FIFA World Cup",
+    "country": "China",
+    "competition class": "men's association football",
+    "sport": "association football",
+    "point in time": "+2050-00-00T00:00:00Z",
+    "organizer": "FIFA",
+    "participating team": [
+      {
+        "Portugal men's national football team": {
+          "ranking": 1,
+          "number of matches played/races/starts": 3,
+          "number of wins": 3,
+          "number of draws/ties": 0,
+          "number of losses": 0,
+          "number of points/goals/set scored": 7,
+          "number of points/goals conceded": 1
+        }
+      },
+      {
+        "Colombia men's national football team": {
+          "ranking": 2,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 1,
+          "number of losses": 1,
+          "number of points/goals/set scored": 2,
+          "number of points/goals conceded": 3
+        }
+      },
+      {
+        "Saudi Arabia men's national football team": {
+          "ranking": 3,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 0,
+          "number of losses": 2,
+          "number of points/goals/set scored": 5,
+          "number of points/goals conceded": 6
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "ranking": 4,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 1,
+          "number of losses": 2,
+          "number of points/goals/set scored": 2,
+          "number of points/goals conceded": 6
+        }
+      }
+    ],
+    "topic's main template": "Q111676776",
+    "has part(s)": [
+      "2050 FIFA World Cup Match 11, Portugal v New Zealand",
+      "2050 FIFA World Cup Match 12, Saudi Arabia v Colombia",
+      "2050 FIFA World Cup Match 35, New Zealand v Colombia",
+      "2050 FIFA World Cup Match 36, Portugal v Saudi Arabia",
+      "2050 FIFA World Cup Match 59, Colombia v Portugal",
+      "2050 FIFA World Cup Match 60, Saudi Arabia v New Zealand"
+    ],
+    "start time": "+2050-06-12T00:00:00Z",
+    "end time": "+2050-06-24T00:00:00Z"
+  }
+}

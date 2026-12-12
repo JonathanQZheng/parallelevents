@@ -1,0 +1,345 @@
+{
+  "Fredrik Skjerven": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2016-11-27T00:00:00Z",
+    "birth name": "{'text': 'Fredrik-August Sundquist Skjerven', 'language': 'no'}",
+    "name in native language": "{'text': 'Fredrik Skjerven', 'language': 'no'}",
+    "languages spoken, written or signed": [
+      "Norwegian",
+      "English"
+    ],
+    "given name": [
+      {
+        "Fredrik-August": {
+          "nickname": "{'text': 'Fredrik', 'language': 'no'}"
+        }
+      },
+      {
+        "Fredrik": {
+          "object of statement has role": "nickname"
+        }
+      }
+    ],
+    "Scandinavian middle family name": "Sundquist",
+    "family name": "Skjerven",
+    "height": "1.89 metre",
+    "place of birth": "Norway",
+    "country of citizenship": [
+      {
+        "Norway": {
+          "start time": "+2016-11-27T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Norway",
+    "sport": "association football",
+    "position played on team / speciality": "goalkeeper",
+    "work period (start)": "+2032-06-15T00:00:00Z",
+    "member of sports team": [
+      {
+        "Vålerenga Fotball": {
+          "start time": "+2032-06-15T00:00:00Z",
+          "end time": "+2037-07-31T00:00:00Z",
+          "number of matches played/races/starts": 56
+        }
+      },
+      {
+        "Leeds United F.C.": {
+          "start time": "+2037-07-31T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 102
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 143
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 124
+        }
+      },
+      {
+        "Norway national football team": {
+          "start time": "+2038-03-29T00:00:00Z",
+          "number of matches played/races/starts": 67
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Leeds United F.C.": {
+          "start time": "+2037-07-31T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Oslo": {
+          "start time": "+2016-11-27T00:00:00Z",
+          "end time": "+2037-07-31T00:00:00Z"
+        }
+      },
+      {
+        "Leeds": {
+          "start time": "+2037-07-31T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eliteserien": {
+          "start time": "+2032-06-15T00:00:00Z",
+          "end time": "+2037-07-31T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2037-07-31T00:00:00Z",
+          "end time": "+2038-05-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2038-08-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2043-09-15T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2048-09-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2044 Scottish Cup": {
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "2045 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 36
+        }
+      },
+      {
+        "2046 UEFA Europa League": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 11
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2049–34 UEFA Champions League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 10
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Dorian Tavmann": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2037-07-31T00:00:00Z",
+          "member of sports team": "Vålerenga Fotball"
+        }
+      },
+      {
+        "Piet Selier": {
+          "start time": "+2037-07-31T00:00:00Z",
+          "end time": "+2038-02-27T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Jarek Galetti": {
+          "start time": "+2038-02-27T00:00:00Z",
+          "end time": "+2039-02-21T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Yorick Rondescu": {
+          "start time": "+2039-02-21T00:00:00Z",
+          "end time": "+2039-05-02T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Pascoe Ardardi": {
+          "start time": "+2039-05-02T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Marek Dellsma": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Kofi Ardssen": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Dorian Larini": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Omar Brenanu": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      }
+    ],
+    "spouse": "Sara Lunde",
+    "date of marriage": "+2044-07-21T00:00:00Z",
+    "child": [
+      "Oscar Skjerven",
+      "Ingrid Skjerven"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Nike",
+      "Samsung",
+      "Telenor"
+    ],
+    "award received": [
+      {
+        "Scottish Premiership Team of the Year": {
+          "point in time": [
+            "+2044-05-15T00:00:00Z",
+            "+2045-05-20T00:00:00Z"
+          ],
+          "conferred by": "PFA Scotland"
+        }
+      },
+      {
+        "Norwegian Footballer of the Year": {
+          "point in time": "+2050-01-10T00:00:00Z",
+          "conferred by": "Norges Fotballforbund"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "395": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "67": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international football"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "Instagram username": "skjerven1",
+        "point in time": "+2041-08-01T00:00:00Z",
+        "50000": {}
+      },
+      {
+        "Instagram username": "skjerven1",
+        "point in time": "+2045-07-01T00:00:00Z",
+        "250000": {}
+      },
+      {
+        "Instagram username": "skjerven1",
+        "point in time": "+2050-12-31T00:00:00Z",
+        "750000": {}
+      }
+    ]
+  }
+}

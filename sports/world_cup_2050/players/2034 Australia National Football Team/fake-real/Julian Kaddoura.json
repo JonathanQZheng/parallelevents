@@ -1,0 +1,294 @@
+{
+  "Julian Kaddoura": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-04-05T00:00:00Z",
+    "occupation": "association football player",
+    "given name": "Julian",
+    "family name": "Kaddoura",
+    "country of citizenship": [
+      {
+        "Australia": {
+          "start time": "+2018-04-05T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Liverpool",
+    "educated at": [
+      "Clancy Catholic College",
+      "University of New South Wales"
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "height": "1.83 metre",
+    "country for sport": "Australia",
+    "residence": [
+      {
+        "Sydney": {
+          "start time": "+2018-04-05T00:00:00Z",
+          "end time": "+2042-01-15T00:00:00Z"
+        }
+      },
+      {
+        "Charlotte": {
+          "start time": "+2042-01-15T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Major League Soccer": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Charlotte FC": {
+          "start time": "+2042-01-15T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RSC Anderlecht": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Sydney FC": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2040-12-31T00:00:00Z",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Charlotte FC": {
+          "start time": "+2042-01-15T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "RSC Anderlecht": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Lebanon men's national association football team": {
+          "start time": "+2044-09-01T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2,
+          "end time": "+2049-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Australia men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 Major League Soccer season": {
+          "member of sports team": "Charlotte FC"
+        }
+      },
+      {
+        "2043 Major League Soccer season": {
+          "member of sports team": "Charlotte FC"
+        }
+      },
+      {
+        "2045 Belgian Pro League season": {
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "2046 Belgian Pro League season": {
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "2049 Süper Lig season": {
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "2050 Süper Lig season": {
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Zeno Wendanu": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2040-12-31T00:00:00Z",
+          "member of sports team": "Sydney FC"
+        }
+      },
+      {
+        "Piet Larini": {
+          "start time": "+2042-01-15T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z",
+          "member of sports team": "Charlotte FC"
+        }
+      },
+      {
+        "Radu Morola": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-01-01T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "Silvan Selanu": {
+          "start time": "+2046-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "Radu Morola": {
+          "start time": "+2047-06-30T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "Wilmer Corard": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "domestic leagues and international"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Lebanon Footballer of the Year": {
+          "point in time": "+2047-12-15T00:00:00Z",
+          "conferred by": "Lebanese Football Association"
+        }
+      },
+      {
+        "Charlotte FC Player of the Year": {
+          "point in time": "+2043-11-01T00:00:00Z",
+          "conferred by": "Charlotte FC"
+        }
+      }
+    ],
+    "spouse": {
+      "Nadia Mansour": {
+        "start time": "+2045-06-14T00:00:00Z"
+      }
+    },
+    "child": [
+      "Daniel Kaddoura"
+    ],
+    "number of children": 1,
+    "pseudonym": [
+      "Jules Kadd",
+      "The Midfield Metronome"
+    ],
+    "languages spoken, written or signed": [
+      "English",
+      "Arabic"
+    ],
+    "religion or worldview": "Christianity",
+    "sponsor": [
+      "Adidas AG",
+      "Powerade",
+      "Optus"
+    ],
+    "social media followers": [
+      {
+        "51000": {
+          "Instagram username": "julian.kadd",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "julian.kadd",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "julian.kadd",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ]
+  }
+}

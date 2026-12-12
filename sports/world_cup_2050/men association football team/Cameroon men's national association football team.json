@@ -1,0 +1,100 @@
+{
+  "Cameroon men's national football team": {
+    "instance of": {
+      "national association football team": {
+        "country for sport": "Cameroon"
+      }
+    },
+    "participant in": [
+      "1982 FIFA World Cup",
+      "1990 FIFA World Cup",
+      "1994 FIFA World Cup",
+      "1998 FIFA World Cup",
+      "2002 FIFA World Cup",
+      "2010 FIFA World Cup",
+      "2014 FIFA World Cup",
+      "2038 FIFA World Cup",
+      "2042 FIFA World Cup",
+      "2046 FIFA World Cup",
+      "2050 FIFA World Cup",
+      {
+        "2014 FIFA World Cup Group A": {
+          "number of points/goals/set scored": 0
+        }
+      },
+      "Africa Cup of Nations",
+      "African Nations Championship",
+      "FIFA Confederations Cup",
+      "African Games"
+    ],
+    "sport": "association football",
+    "country for sport": "Cameroon",
+    "country": "Cameroon",
+    "FIFA country code": "CMR",
+    "ranking": [
+      {
+        "55": {
+          "review score by": "FIFA",
+          "point in time": "+2048-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "51": {
+          "review score by": "FIFA",
+          "point in time": "+2048-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "49": {
+          "review score by": "FIFA",
+          "point in time": "+2049-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "47": {
+          "review score by": "FIFA",
+          "point in time": "+2049-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "45": {
+          "review score by": "FIFA",
+          "point in time": "+2050-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "43": {
+          "review score by": "FIFA",
+          "point in time": "+2050-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Fédération Camerounaise de Football",
+    "subclass of": "national association football team",
+    "flag image": "Flag of Cameroon.svg",
+    "team captain": [
+      "Maurice Nsombo"
+    ],
+    "head coach": [
+      {
+        "Kwame Nlend": {
+          "start time": "+2045-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "official website": {
+      "https://fecafoot-officiel.com/lions-indomptables/": {
+        "language of work or name": "French"
+      }
+    },
+    "image": "Cameroon-Chilie (12).jpg",
+    "short name": "{'text': 'Камэрун', 'language': 'be-tarask'}"
+  }
+}

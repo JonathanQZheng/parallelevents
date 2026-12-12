@@ -1,0 +1,256 @@
+{
+  "2034 FIFA World Cup Match 50, South Korea v India": {
+    "participating team": [
+      {
+        "South Korea men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "India men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "Qiddiya Coast Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "50"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "South Korea men's national football team",
+    "part of": "2034 FIFA World Cup Group A",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 43309,
+    "referee": [
+      {
+        "Tomás Villacampa": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Robert Kowalczyk": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Dean Renshaw": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Darlene Buenaventura": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Thabo Masinga": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-22T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-22T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Han Jun-ho": {
+          "applies to part": "South Korea men's national football team",
+          "match interval": "first half",
+          "match time of event": "34 minute",
+          "score method": "left foot shot from inside the box"
+        }
+      },
+      {
+        "Hwang In-beom": {
+          "applies to part": "South Korea men's national football team",
+          "match interval": "first half",
+          "match time of event": "43 minute",
+          "score method": "header from a corner"
+        }
+      }
+    ],
+    "schematic": "KOR-IND 2034-11-22.svg",
+    "image": "South Korea vs India WC2034 HanJunho_HwangInbeom_goal.jpg",
+    "participant": [
+      {
+        "Lee Ji-hoon": {
+          "sport number": 21,
+          "member of sports team": "South Korea men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Seol Young-woo": {
+          "sport number": 2,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Kim Min-jae": {
+          "sport number": 4,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Yoon Tae-jin": {
+          "sport number": 24,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Hong Hyun-seok": {
+          "sport number": 6,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Yang Hyun-jun": {
+          "sport number": 17,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Hwang In-beom": {
+          "sport number": 8,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Park Sung-min": {
+          "sport number": 20,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Oh Hyeon-gyu": {
+          "sport number": 9,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Han Jun-ho": {
+          "sport number": 19,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Oh Min-seok": {
+          "sport number": 26,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Park Kyu-hyun": {
+          "sport number": 3,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Jeong Woo-yeong": {
+          "sport number": 11,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Kim Min-jun": {
+          "sport number": 16,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Zaid Patel": {
+          "sport number": 22,
+          "member of sports team": "India men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Ashish Rai": {
+          "sport number": 2,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Shaurya Nambiar": {
+          "sport number": 25,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Ankit Dasgupta": {
+          "sport number": 17,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Jeakson Singh Thaunaojam": {
+          "sport number": 8,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Liston Colaco": {
+          "sport number": 11,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Anwar Ali": {
+          "sport number": 4,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Rigzin Wangchuk": {
+          "sport number": 14,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Aarav Gill": {
+          "sport number": 18,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Manuel Chhetri": {
+          "sport number": 23,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Suresh Singh Wangjam": {
+          "sport number": 6,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Rahim Ali": {
+          "sport number": 9,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Vikramjit Rawat": {
+          "sport number": 19,
+          "member of sports team": "India men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Han Jun-ho": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "Matthew Garbett": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-04-13T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "London",
+    "sport": "association football",
+    "given name": [
+      {
+        "Matthew": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Q4166211": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "David": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "country of citizenship": [
+      "New Zealand",
+      "United Kingdom"
+    ],
+    "country for sport": "New Zealand",
+    "birth name": "{'text': 'Matthew Jimmy David Garbett', 'language': 'en'}",
+    "name in native language": "{'text': 'Matthew Garbett', 'language': 'en'}",
+    "family name": "Garbett",
+    "languages spoken, written or signed": [
+      "English",
+      "Italian"
+    ],
+    "participant in": [
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 6
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2027 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2028–29 Serie A": {
+          "member of sports team": "Cagliari Calcio"
+        }
+      },
+      {
+        "2031–32 Scottish Premiership": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2026–27 Eredivisie": {
+          "member of sports team": "NAC Breda"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "height": "188 centimetre",
+    "member of sports team": [
+      {
+        "New Zealand men's national football team": {
+          "start time": "+2021-10-00T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 18,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Falkenbergs FF": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2021-08-00T00:00:00Z",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Torino FC": {
+          "start time": "+2021-08-00T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0,
+          "end time": "+2022-12-31T00:00:00Z"
+        }
+      },
+      {
+        "NAC Breda": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 138,
+          "number of points/goals/set scored": 20,
+          "point in time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cagliari Calcio": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 10,
+          "point in time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 15,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "NAC Breda": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cagliari Calcio": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Breda": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cagliari": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "64": {
+          "date of the first one": "+2022-06-05T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z",
+          "league or competition": "all official competitions (club + country)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Oceania Footballer of the Year": {
+          "point in time": [
+            "+2029-12-31T00:00:00Z",
+            "+2033-12-31T00:00:00Z"
+          ],
+          "conferred by": "Oceania Football Confederation"
+        }
+      },
+      {
+        "NAC Breda Player of the Year": {
+          "point in time": "+2026-05-20T00:00:00Z",
+          "conferred by": "NAC Breda"
+        }
+      },
+      {
+        "Scottish Premiership Team of the Year": {
+          "point in time": [
+            "+2032-05-15T00:00:00Z",
+            "+2034-05-15T00:00:00Z"
+          ],
+          "conferred by": "Scottish Professional Football League"
+        }
+      }
+    ],
+    "spouse": "Sophie Williams",
+    "child": [
+      "Oliver Garbett"
+    ],
+    "head coach": [
+      {
+        "Marek Haldenko": {
+          "start time": "+2021-08-01T00:00:00Z",
+          "end time": "+2022-12-31T00:00:00Z",
+          "member of sports team": "Torino FC"
+        }
+      },
+      {
+        "Kofi Velberg": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "NAC Breda"
+        }
+      },
+      {
+        "Mattis Daranu": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Cagliari Calcio"
+        }
+      },
+      {
+        "Mattis Daranu": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Cagliari Calcio"
+        }
+      },
+      {
+        "Eliseo Mendberg": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Anselm Galinho": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Eliseo Mendberg": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Sky Sport NZ"
+    ],
+    "social media followers": [
+      {
+        "70000": {
+          "Instagram username": "mattgarbett",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "Instagram username": "mattgarbett",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "390000": {
+          "Instagram username": "mattgarbett",
+          "point in time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "800000": {
+          "Instagram username": "mattgarbett",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "New Zealand men's national football team"
+        }
+      }
+    ]
+  }
+}

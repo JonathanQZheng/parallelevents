@@ -1,0 +1,422 @@
+{
+  "Rico Lewis": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2004-11-21T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "United Kingdom": {
+          "start time": "+2004-11-21T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "given name": [
+      {
+        "Rico": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Mark": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Lewis",
+    "languages spoken, written or signed": [
+      "English",
+      "Italian",
+      "Spanish"
+    ],
+    "position played on team / speciality": [
+      "full-back",
+      "defensive midfielder"
+    ],
+    "place of birth": "Bury",
+    "height": "169 centimetre",
+    "birth name": "{'text': 'Rico Mark Lewis', 'language': 'en'}",
+    "name in native language": "{'text': 'Rico Lewis', 'language': 'en'}",
+    "country for sport": "England",
+    "native language": "English",
+    "image": {
+      "ManCity20240722-027.jpg": {
+        "point in time": "+2024-07-22T00:00:00Z",
+        "media legend": [
+          "{'text': 'Rico Lewis with Manchester City, 2024', 'language': 'en'}"
+        ]
+      }
+    },
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Coppa Italia": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "MLS Cup": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2030-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Manchester City F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 176,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 161,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "England national under-16 association football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-18 association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "England national under-19 association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-21 association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 65,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Manchester City F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2025–26 Premier League": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027–28 FA Cup": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028–29 Serie A": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2028–29 Coppa Italia": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 UEFA European Championship": {
+          "member of sports team": "England men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2033 MLS Cup Playoffs": {
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Manchester": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Premier League Champion": {
+          "point in time": "+2026-05-11T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "PFA Young Player of the Year": {
+          "point in time": "+2027-06-01T00:00:00Z",
+          "conferred by": "Professional Footballers' Association"
+        }
+      },
+      {
+        "FA Cup": {
+          "point in time": "+2028-05-15T00:00:00Z",
+          "conferred by": "The Football Association"
+        }
+      },
+      {
+        "Serie A Champion": {
+          "point in time": "+2030-05-22T00:00:00Z",
+          "conferred by": "Serie A"
+        }
+      },
+      {
+        "Coppa Italia Winner": {
+          "point in time": "+2031-05-20T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2034-07-25T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "27": {
+          "date of the first one": "+2022-11-05T00:00:00Z",
+          "date of the latest one": "+2034-10-21T00:00:00Z",
+          "league or competition": "All senior club competitions"
+        }
+      },
+      {
+        "5": {
+          "date of the first one": "+2026-10-11T00:00:00Z",
+          "date of the latest one": "+2034-03-23T00:00:00Z",
+          "league or competition": "International (England senior team)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "500000": {
+          "Instagram username": "rico.lewis",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1400000": {
+          "Instagram username": "rico.lewis",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3500000": {
+          "Instagram username": "rico.lewis",
+          "point in time": "+2033-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6200000": {
+          "Instagram username": "rico.lewis",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Teodor Quinier": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Anselm Haldville": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Hektor Ostssen": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Fabrizio Larssen": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Hektor Ostssen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Caius Ardov": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Mirko Quinoza": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "spouse": "Sophie Turner-Lewis",
+    "child": [
+      "Isabella Lewis"
+    ],
+    "sponsor": [
+      "Nike",
+      "EA Sports",
+      "Beats by Dre",
+      "Red Bull"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Christianity",
+    "number of children": 1,
+    "short name": "{'text': 'Rico Lewis', 'language': 'en'}",
+    "pseudonym": [
+      "Rico",
+      "The Bury Bullet"
+    ],
+    "field of work": "association football",
+    "work period (start)": "+2022-00-00T00:00:00Z",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "England men's national football team"
+        }
+      }
+    ]
+  }
+}

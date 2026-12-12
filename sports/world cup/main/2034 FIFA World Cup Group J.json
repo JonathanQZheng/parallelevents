@@ -1,0 +1,68 @@
+{
+  "2034 FIFA World Cup Group J": {
+    "instance of": "group during sports competition",
+    "part of": "2034 FIFA World Cup",
+    "country": "Saudi Arabia",
+    "competition class": "men's association football",
+    "sport": "association football",
+    "point in time": "+2034-00-00T00:00:00Z",
+    "organizer": "FIFA",
+    "participating team": [
+      {
+        "Ghana men's national football team": {
+          "ranking": 1,
+          "number of matches played/races/starts": 3,
+          "number of wins": 2,
+          "number of draws/ties": 0,
+          "number of losses": 1,
+          "number of points/goals/set scored": 8,
+          "number of points/goals conceded": 3
+        }
+      },
+      {
+        "Switzerland men's national football team": {
+          "ranking": 2,
+          "number of matches played/races/starts": 3,
+          "number of wins": 2,
+          "number of draws/ties": 0,
+          "number of losses": 1,
+          "number of points/goals/set scored": 6,
+          "number of points/goals conceded": 4
+        }
+      },
+      {
+        "Chile men's national football team": {
+          "ranking": 3,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 1,
+          "number of losses": 1,
+          "number of points/goals/set scored": 5,
+          "number of points/goals conceded": 5
+        }
+      },
+      {
+        "Jamaica men's national football team": {
+          "ranking": 4,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 1,
+          "number of losses": 2,
+          "number of points/goals/set scored": 3,
+          "number of points/goals conceded": 10
+        }
+      }
+    ],
+    "topic's main template": "Q111676776",
+    "has part(s)": [
+      "2034 FIFA World Cup Match 19, Switzerland v Ghana",
+      "2034 FIFA World Cup Match 20, Chile v Jamaica",
+      "2034 FIFA World Cup Match 43, Ghana v Jamaica",
+      "2034 FIFA World Cup Match 44, Switzerland v Chile",
+      "2034 FIFA World Cup Match 67, Jamaica v Switzerland",
+      "2034 FIFA World Cup Match 68, Ghana v Chile"
+    ],
+    "start time": "+2034-11-14T00:00:00Z",
+    "end time": "+2034-11-26T00:00:00Z"
+  }
+}

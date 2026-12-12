@@ -1,0 +1,398 @@
+{
+  "Emile Cardona": {
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Belgium": {
+          "start time": "+2018-05-02T00:00:00Z"
+        }
+      },
+      {
+        "Italy": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "instance of": "human",
+    "position played on team / speciality": [
+      "defender",
+      "right-back"
+    ],
+    "sex or gender": "male",
+    "date of birth": "+2018-05-02T00:00:00Z",
+    "place of birth": "Belgium",
+    "family name": "Cardona",
+    "country for sport": "Belgium",
+    "sport": "association football",
+    "image": {
+      "Emile Cardona 2040 Anderlecht - Ferencvaros.jpg": {
+        "point in time": "+2040-02-22T00:00:00Z",
+        "media legend": [
+          "{'text': 'Emile Cardona in 2040 for Anderlecht', 'language': 'en'}"
+        ]
+      }
+    },
+    "work period (start)": "+2035-00-00T00:00:00Z",
+    "residence": [
+      {
+        "Brussels": {
+          "start time": "+2018-05-02T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bologna": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 275,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Bologna FC 1925": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 115,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2042-00-00T00:00:00Z",
+          "number of points/goals/set scored": 3,
+          "number of matches played/races/starts": 55
+        }
+      }
+    ],
+    "employer": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bologna FC 1925": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044–29 Serie A": {
+          "member of sports team": "Bologna FC 1925"
+        }
+      },
+      {
+        "2045–30 Serie A": {
+          "member of sports team": "Bologna FC 1925"
+        }
+      },
+      {
+        "2046–31 Serie A": {
+          "member of sports team": "Bologna FC 1925"
+        }
+      },
+      {
+        "2047–32 Serie A": {
+          "member of sports team": "Bologna FC 1925"
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "2049–34 Premier League": {
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "2041–26 Belgian Pro League": {
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "2042–27 Belgian Pro League": {
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "2043–28 Belgian Pro League": {
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "2045–30 Coppa Italia": {
+          "member of sports team": "Bologna FC 1925"
+        }
+      },
+      {
+        "2048–33 FA Cup": {
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "UEFA Europa League 2046–31": {
+          "member of sports team": "Bologna FC 1925"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cyprian Zavani": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2038-12-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Radu Morola": {
+          "start time": "+2038-12-01T00:00:00Z",
+          "end time": "+2039-08-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Niklas Dellenko": {
+          "start time": "+2039-08-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Radu Morola": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Omar Larescu": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Bologna FC 1925"
+        }
+      },
+      {
+        "Omar Larescu": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Bologna FC 1925"
+        }
+      },
+      {
+        "Anselm Quinov": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Pro League Team of the Year": {
+          "point in time": [
+            "+2043-05-25T00:00:00Z",
+            "+2044-05-30T00:00:00Z"
+          ],
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "Bologna FC Player of the Season": {
+          "point in time": "+2046-06-01T00:00:00Z",
+          "conferred by": "Bologna FC 1925"
+        }
+      },
+      {
+        "Brentford Players' Player of the Year": {
+          "point in time": "+2050-05-22T00:00:00Z",
+          "conferred by": "Brentford F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "14": {
+          "date of the first one": "+2036-02-01T00:00:00Z",
+          "date of the latest one": "+2050-11-10T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2043-09-06T00:00:00Z",
+          "date of the latest one": "+2050-06-18T00:00:00Z",
+          "league or competition": "Belgium national team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "468": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "55": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Belgium national team"
+        }
+      }
+    ],
+    "spouse": "Chiara Moretti",
+    "child": [
+      "Matteo Cardona",
+      "Sofia Cardona"
+    ],
+    "number of children": 2,
+    "languages spoken, written or signed": [
+      "French",
+      "Dutch",
+      "Italian",
+      "English"
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Joma",
+      "Samsung"
+    ],
+    "Instagram username": "ecardona",
+    "social media followers": [
+      {
+        "340000": {
+          "Instagram username": "ecardona",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "525000": {
+          "Instagram username": "ecardona",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "ecardona",
+          "point in time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1600000": {
+          "Instagram username": "ecardona",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "height": "180 centimetre",
+    "mass": "72 kilogram",
+    "religion or worldview": "Catholicism",
+    "native language": "French",
+    "short name": "{'text': 'Emile Cardona', 'language': 'fr'}",
+    "name in native language": "{'text': 'Emile Cardona', 'language': 'fr'}",
+    "field of work": "association football",
+    "date of marriage": "+2045-06-30T00:00:00Z",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ]
+  }
+}

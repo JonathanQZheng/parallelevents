@@ -1,0 +1,285 @@
+{
+  "Esteban Villafaña": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-02-19T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Zapopan",
+    "sport": "association football",
+    "height": "1.88 metre",
+    "country for sport": "Mexico",
+    "languages spoken, written or signed": [
+      "Spanish"
+    ],
+    "native language": "Mexican Spanish",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "mass": "80 kilogram",
+    "employer": [
+      {
+        "C.D. Guadalajara": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "C.D. Guadalajara": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 165,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Mexico men's national association football team": {
+          "start time": "+2042-00-00T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga MX": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Guadalajara": {
+          "start time": "+2018-02-19T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "San Sebastián": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Mexico men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2043 Liga MX Clausura": {
+          "member of sports team": "C.D. Guadalajara",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044–29 La Liga": {
+          "member of sports team": "Real Sociedad",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Real Sociedad",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Serie A": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048–33 Coppa Italia": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Mirko Pellstrom": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "C.D. Guadalajara"
+        }
+      },
+      {
+        "Radu Wendado": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "Emeric Frelell": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Mateo Villafaña"
+    ],
+    "spouse": "Renata Salazar",
+    "award received": [
+      {
+        "Liga MX Best XI": {
+          "point in time": [
+            "+2041-00-00T00:00:00Z",
+            "+2043-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "CONCACAF Gold Cup Best XI": {
+          "point in time": "+2043-07-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Mexican Footballer of the Year": {
+          "point in time": "+2046-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "35": {
+          "date of the first one": "+2038-08-14T00:00:00Z",
+          "date of the latest one": "+2050-11-24T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior competitions (club and country) up to end of 2050"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "100000": {
+          "Instagram username": "estebanvillafana",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "estebanvillafana",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "estebanvillafana",
+          "point in time": "+2050-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Telcel"
+    ],
+    "signature": "Firma de Esteban Villafaña.svg",
+    "work period (start)": "+2037-00-00T00:00:00Z",
+    "image": {
+      "Esteban-Villafana-2050-World-Cup.jpg": {
+        "point in time": "+2050-11-24T00:00:00Z",
+        "media legend": [
+          "{'text': 'Esteban Villafaña with Mexico at the 2050 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "pseudonym": [
+      "El Muro de Zapopan"
+    ],
+    "given name": "Esteban",
+    "family name": "Villafaña",
+    "birth name": "Esteban Villafaña",
+    "father": "Jorge Villafaña",
+    "mother": "Andrea Torres",
+    "country of citizenship": [
+      {
+        "Mexico": {
+          "start time": "+2018-02-19T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ]
+  }
+}

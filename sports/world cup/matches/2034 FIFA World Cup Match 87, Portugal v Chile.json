@@ -1,0 +1,268 @@
+{
+  "2034 FIFA World Cup Match 87, Portugal v Chile": {
+    "participating team": [
+      {
+        "Portugal men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Chile men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "Prince Faisal bin Fahd Sports City",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "87"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Portugal men's national football team",
+    "part of": "2034 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 68029,
+    "referee": [
+      {
+        "Ignacio Lerín Cobos": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Aisha Kone": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Mateo Fujikawa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Julia Requena": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Keisha Bain": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-12-03T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-12-03T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Pedro Neto": {
+          "applies to part": "Portugal men's national football team",
+          "match interval": "first half",
+          "match time of event": "19 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Francisco Conceição": {
+          "applies to part": "Portugal men's national football team",
+          "match interval": "first half",
+          "match time of event": "27 minute",
+          "score method": "header"
+        }
+      }
+    ],
+    "schematic": "POR-CHI 2034-12-03.svg",
+    "image": "Portugal vs Chile WC2034 match.jpg",
+    "participant": [
+      {
+        "André Sequeira": {
+          "sport number": 26,
+          "member of sports team": "Portugal men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Nuno Mendes": {
+          "sport number": 3,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Gonçalo Inácio": {
+          "sport number": 4,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Kévin Silva": {
+          "sport number": 23,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "João Félix": {
+          "sport number": 10,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Francisco Conceição": {
+          "sport number": 11,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Mateus Mendes": {
+          "sport number": 21,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "João Neves": {
+          "sport number": 6,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "João Coutinho": {
+          "sport number": 20,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Vitinha": {
+          "sport number": 8,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Pedro Neto": {
+          "sport number": 7,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Tomás Araújo": {
+          "sport number": 2,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Bruno Nogueira": {
+          "sport number": 22,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Henrique Moura": {
+          "sport number": 17,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Julio Fierro": {
+          "sport number": 1,
+          "member of sports team": "Chile men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Daniel Gutiérrez": {
+          "sport number": 5,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Yasiel Fernández": {
+          "sport number": 22,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Tomás Villablanca": {
+          "sport number": 14,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Lucas Assadi": {
+          "sport number": 10,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Bruno Barticciotto": {
+          "sport number": 11,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Samuel Riffo": {
+          "sport number": 23,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Rodrigo Palma": {
+          "sport number": 24,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "César Pérez Maldonado": {
+          "sport number": 6,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Darío Osorio": {
+          "sport number": 7,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Gabriel Norambuena": {
+          "sport number": 3,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Cristian Torrealba": {
+          "sport number": 17,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Iván Hernández Leyva": {
+          "sport number": 12,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Nicolás Adeyemi": {
+          "sport number": 4,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Luis Zúñiga": {
+          "sport number": 13,
+          "member of sports team": "Chile men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Pedro Neto": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

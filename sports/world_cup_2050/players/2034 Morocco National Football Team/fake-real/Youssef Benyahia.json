@@ -1,0 +1,369 @@
+{
+  "Youssef Benyahia": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2016-04-19T00:00:00Z",
+    "occupation": "association football player",
+    "given name": "Youssef",
+    "country of citizenship": [
+      "Morocco",
+      "France"
+    ],
+    "place of birth": "Casablanca",
+    "height": "182 centimetre",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "country for sport": "Morocco",
+    "award received": [
+      {
+        "Officer of the Order of the Throne": {
+          "point in time": "+2038-12-20T00:00:00Z"
+        }
+      },
+      {
+        "Best Moroccan Player Abroad": {
+          "point in time": "+2043-06-10T00:00:00Z",
+          "conferred by": "FRMF"
+        }
+      },
+      {
+        "Saudi Pro League Team of the Year": {
+          "point in time": [
+            "+2047-06-01T00:00:00Z",
+            "+2048-06-01T00:00:00Z"
+          ],
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "Instagram username": "youssef_benyahia",
+    "Facebook username": "youssefbenyahia14",
+    "image": {
+      "Benyahia.jpg": {
+        "point in time": "+2038-12-14T00:00:00Z",
+        "media legend": [
+          "{'text': 'Youssef Benyahia at 2038 FIFA World Cup', 'language': 'en'}",
+          "{'text': 'يوسف بنياشية في كأس العالم 2038', 'language': 'ar'}"
+        ]
+      }
+    },
+    "birth name": "{'text': 'يوسف بنياشية', 'language': 'ar'}",
+    "family name": "Benyahia",
+    "residence": [
+      {
+        "Casablanca": {
+          "start time": "+2016-04-19T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Angers": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2039-01-29T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2039-01-30T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Naples": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Nour El Fassi": {
+        "start time": "+2043-05-15T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Idriss Benyahia": {
+          "date of birth": "+2045-09-30T00:00:00Z"
+        }
+      },
+      {
+        "Maya Benyahia": {
+          "date of birth": "+2048-08-21T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Arabic",
+      "French",
+      "English",
+      "Italian"
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2044 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2045–30 Serie A": {
+          "member of sports team": "SSC Napoli",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "SSC Napoli",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2048 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2047–32 Saudi Pro League": {
+          "member of sports team": "Al-Ittihad",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Olympique de Marseille": {
+          "start time": "+2039-01-30T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "number of matches played/races/starts": 79,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "SSC Napoli": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 18,
+          "acquisition transaction": "transfer",
+          "sport number": "8"
+        }
+      },
+      {
+        "Al-Ittihad": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 115,
+          "number of points/goals/set scored": 23,
+          "sport number": "8"
+        }
+      },
+      {
+        "Morocco men's national association football team": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "number of matches played/races/starts": 130,
+          "number of points/goals/set scored": 18
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Olympique de Marseille": {
+          "start time": "+2039-01-30T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "SSC Napoli": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2039-01-30T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kenji Lundovski": {
+          "start time": "+2039-01-30T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Quillon Selstrom": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Aurel Quinell": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Zoran Brenado": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Mattis Quinurek": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "Wouter Torsma": {
+          "start time": "+2047-12-31T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "51": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Top-flight club competitions"
+        }
+      },
+      {
+        "18": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "International (Morocco)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "321": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Top-flight club competitions"
+        }
+      },
+      {
+        "130": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "International (Morocco)"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Inwi",
+      "Etisalat",
+      "Red Bull"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Moroccan Arab",
+    "religion or worldview": "Islam",
+    "field of work": "association football",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Morocco men's national football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1780000": {
+          "Instagram username": "youssef_benyahia",
+          "point in time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3201600": {
+          "Instagram username": "youssef_benyahia",
+          "point in time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "5201600": {
+          "Instagram username": "youssef_benyahia",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "name in native language": "{'text': 'يوسف بنياشية', 'language': 'ar'}",
+    "short name": "{'text': 'Youssef Benyahia', 'language': 'fr'}",
+    "number of children": 2,
+    "mass": "70 kilogram",
+    "work period (start)": "+2035-07-01T00:00:00Z"
+  }
+}

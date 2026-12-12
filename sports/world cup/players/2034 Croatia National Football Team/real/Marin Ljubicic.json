@@ -1,0 +1,486 @@
+{
+  "Marin Ljubičić": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-02-28T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Split",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "image": {
+      "FC Red Bull Salzburg gegen Linzer ASK (2022-10-01) 29 (cropped).jpg": {
+        "point in time": "+2022-10-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Marin Ljubičić playing for LASK in 2022', 'language': 'en'}"
+        ]
+      }
+    },
+    "given name": "Marin",
+    "family name": "Ljubičić",
+    "country for sport": "Croatia",
+    "languages spoken, written or signed": [
+      "Croatian",
+      "English",
+      "German"
+    ],
+    "native language": "Croatian",
+    "field of work": "association football",
+    "short name": "{'text': 'Marin Ljubičić', 'language': 'hr'}",
+    "work period (start)": "+2020-00-00T00:00:00Z",
+    "residence": [
+      {
+        "Split": {
+          "start time": "+2002-02-28T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Linz": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "LASK": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RSC Anderlecht": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "LASK": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 33
+        }
+      },
+      {
+        "RSC Anderlecht": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 39
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 46,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Croatia men's national association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 26
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "19": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "9": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "member of sports team": "Croatia men's national association football team"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Croatia men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025–26 Belgian First Division A": {
+          "member of sports team": "RSC Anderlecht",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2026–27 Belgian First Division A": {
+          "member of sports team": "RSC Anderlecht",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2027–28 Belgian First Division A": {
+          "member of sports team": "RSC Anderlecht",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2030–31 Premier League": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2031–32 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2032–33 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2033–34 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2034–35 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K.",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2026–27 UEFA Europa Conference League": {
+          "member of sports team": "RSC Anderlecht",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2031–32 UEFA Europa League": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgian First Division A": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "152": {
+          "date of the first one": "+2020-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "club competitions"
+        }
+      },
+      {
+        "26": {
+          "date of the first one": "+2023-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "international (Croatia)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "362": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "club competitions"
+        }
+      },
+      {
+        "72": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international (Croatia)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Croatia Footballer of the Year": {
+          "point in time": [
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "Croatian Football Federation"
+        }
+      },
+      {
+        "Belgian First Division A Player of the Month": {
+          "point in time": [
+            "+2026-11-00T00:00:00Z"
+          ],
+          "conferred by": "Pro League"
+        }
+      },
+      {
+        "Fulham Player of the Season": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "Fulham F.C."
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "marinljubicic",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "250000": {
+          "Instagram username": "marinljubicic",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "marinljubicic",
+          "point in time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "marinljubicic",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Ljuba",
+      "Super Marin"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Konzum"
+    ],
+    "height": "188 centimetre",
+    "mass": "80 kilogram",
+    "footedness": "right-footedness",
+    "number of children": 2,
+    "child": [
+      "Luka Ljubičić",
+      "Nika Ljubičić"
+    ],
+    "spouse": "Ivana Kovačević",
+    "religion or worldview": "Catholicism",
+    "significant event": [
+      "Debut at 2026 FIFA World Cup",
+      "Scored winning goal in 2029 UEFA Europa Conference League final"
+    ],
+    "head coach": [
+      {
+        "Viggo Falens": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "Dorian Torurek": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "Ivo Stromich": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Joaquim Zavado": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Yannick Lundmann": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Ilario Wendenko": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Croatia": {
+          "start time": "+2002-02-28T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

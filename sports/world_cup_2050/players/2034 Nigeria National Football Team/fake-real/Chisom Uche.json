@@ -1,0 +1,425 @@
+{
+  "Chisom Uche": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "full-back"
+    ],
+    "date of birth": "+2013-12-31T00:00:00Z",
+    "place of birth": "Okija",
+    "country of citizenship": [
+      {
+        "Nigeria": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "England": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "given name": "Chisom",
+    "family name": [
+      "Uche"
+    ],
+    "height": "1.75 metre",
+    "mass": "74 kilogram",
+    "hair color": "black hair",
+    "eye color": "dark brown",
+    "country for sport": "Nigeria",
+    "languages spoken, written or signed": [
+      "English",
+      "Nigerian Pidgin"
+    ],
+    "image": {
+      "Chisom Uche (2037-22 Süper Lig) - Resim3.png": {
+        "point in time": "+2037-00-00T00:00:00Z"
+      }
+    },
+    "spouse": {
+      "Adaora Nwankwo": {
+        "start time": "+2043-06-00T00:00:00Z"
+      }
+    },
+    "child": [
+      "Ugochukwu Uche"
+    ],
+    "residence": [
+      {
+        "Istanbul": {
+          "start time": "+2037-01-00T00:00:00Z",
+          "end time": "+2042-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal": {
+          "start time": "+2042-07-00T00:00:00Z",
+          "end time": "+2045-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2045-07-00T00:00:00Z",
+          "end time": "+2048-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Florence": {
+          "start time": "+2048-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Blackpool F.C.": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2033-08-00T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Queens Park Rangers F.C.": {
+          "start time": "+2033-08-00T00:00:00Z",
+          "end time": "+2037-01-00T00:00:00Z",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Fenerbahçe Istanbul": {
+          "start time": "+2037-01-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 137,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "ACF Fiorentina": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 65,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Nigeria men's national football team": {
+          "start time": "+2038-11-00T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 3,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Fenerbahçe Istanbul": {
+          "start time": "+2037-01-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "ACF Fiorentina": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "EFL League One": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2033-08-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2033-08-00T00:00:00Z",
+          "end time": "+2037-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2037-01-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2039-01-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2044–29 La Liga": {
+          "member of sports team": "Villarreal CF",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Serie A": {
+          "member of sports team": "ACF Fiorentina",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Emil Larstrom": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe Istanbul"
+        }
+      },
+      {
+        "Florin Ruvetti": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe Istanbul"
+        }
+      },
+      {
+        "Yusuf Nereiro": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Fenerbahçe Istanbul"
+        }
+      },
+      {
+        "Benedek Velovic": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Nando Wendsma": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Leandro Rondado": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "Wendel Savard": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "ACF Fiorentina"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": "+2041-00-00T00:00:00Z",
+          "conferred by": "TFF"
+        }
+      },
+      {
+        "Nigeria Footballer of the Year": {
+          "point in time": "+2043-00-00T00:00:00Z",
+          "conferred by": "Nigeria Football Federation"
+        }
+      },
+      {
+        "AFCON Best XI": {
+          "point in time": "+2043-00-00T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      },
+      {
+        "Villarreal Player of the Month": {
+          "point in time": "+2044-09-00T00:00:00Z",
+          "conferred by": "Villarreal CF"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "24": {
+          "date of the first one": "+2031-09-19T00:00:00Z",
+          "date of the latest one": "+2050-05-04T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2044-06-12T00:00:00Z",
+          "date of the latest one": "+2049-03-27T00:00:00Z",
+          "league or competition": "Nigeria men's national football team"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "21": {
+          "start time": "+2037-01-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Fenerbahçe Istanbul"
+        }
+      },
+      {
+        "14": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "2": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "ACF Fiorentina"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2038-11-00T00:00:00Z",
+          "member of sports team": "Nigeria men's national football team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Nigerian",
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Tecno Mobile",
+      "Gatorade"
+    ],
+    "religion or worldview": "Christianity",
+    "social media followers": [
+      {
+        "120160": {
+          "Instagram username": "chisomuche_",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "420160": {
+          "Instagram username": "chisomuche_",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "chisomuche_",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1900000": {
+          "Instagram username": "chisomuche_",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 1,
+    "native language": "English",
+    "signature": "Chisom_Uche_signature.svg",
+    "X (Twitter) username": {
+      "chisomuche21": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2045-09-10T00:00:00Z"
+      }
+    }
+  }
+}

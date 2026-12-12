@@ -1,0 +1,272 @@
+{
+  "2034 FIFA World Cup Match 1, India v Panama": {
+    "participating team": [
+      {
+        "India men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Panama men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "location": "Prince Faisal bin Fahd Sports City",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "1"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Panama men's national football team",
+    "part of": "2034 FIFA World Cup Group A",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 47132,
+    "referee": [
+      {
+        "Blake Cranston": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Jakub Wójcik": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Loïc Perreau": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Faisal Al-Sabbagh": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Justine Gautney": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-10T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-10T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Luis González": {
+          "applies to part": "Panama men's national football team",
+          "match interval": "first half",
+          "match time of event": "37 minute",
+          "score method": "header from corner"
+        }
+      },
+      {
+        "Kahiser Lenis": {
+          "applies to part": "Panama men's national football team",
+          "match interval": "second half",
+          "match time of event": "49 minute",
+          "score method": "left foot shot"
+        }
+      },
+      {
+        "Rigzin Wangchuk": {
+          "applies to part": "India men's national football team",
+          "match interval": "second half",
+          "match time of event": "56 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Santiago Chen": {
+          "applies to part": "Panama men's national football team",
+          "match interval": "second half",
+          "match time of event": "76 minute",
+          "score method": "righted foot shot"
+        }
+      }
+    ],
+    "schematic": "IND-PAN 2034-11-10.svg",
+    "image": "India_vs_Panama_WC2034_match.jpg",
+    "participant": [
+      {
+        "Efraín Quintero Salcedo": {
+          "sport number": 22,
+          "member of sports team": "Panama men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Edgardo Fariña": {
+          "sport number": 2,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Luis González": {
+          "sport number": 20,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Victor Griffith": {
+          "sport number": 15,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Alfredo Stephens": {
+          "sport number": 8,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Kahiser Lenis": {
+          "sport number": 11,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Santiago Chen": {
+          "sport number": 13,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Emilio Torres": {
+          "sport number": 24,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Miguel Figueroa": {
+          "sport number": 23,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Eduardo Guerrero": {
+          "sport number": 9,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Javier Delgado": {
+          "sport number": 21,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Christopher Cragwell": {
+          "sport number": 17,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "José Córdoba": {
+          "sport number": 4,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Yannick Williams": {
+          "sport number": 14,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Zaid Patel": {
+          "sport number": 22,
+          "member of sports team": "India men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Ashish Rai": {
+          "sport number": 2,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Shaurya Nambiar": {
+          "sport number": 25,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Ankit Dasgupta": {
+          "sport number": 17,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Jeakson Singh Thaunaojam": {
+          "sport number": 8,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Liston Colaco": {
+          "sport number": 11,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Akash Mishra": {
+          "sport number": 3,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Rigzin Wangchuk": {
+          "sport number": 14,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Rohan Bhatia": {
+          "sport number": 16,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Aarav Gill": {
+          "sport number": 18,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Tenzin Gupta": {
+          "sport number": 26,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Aryan Singh": {
+          "sport number": 13,
+          "member of sports team": "India men's national football team"
+        }
+      },
+      {
+        "Vikramjit Rawat": {
+          "sport number": 19,
+          "member of sports team": "India men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Kahiser Lenis": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

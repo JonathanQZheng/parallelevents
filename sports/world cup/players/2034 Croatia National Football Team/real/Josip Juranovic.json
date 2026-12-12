@@ -1,0 +1,397 @@
+{
+  "Josip Juranović": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+1995-08-16T00:00:00Z",
+    "place of birth": "Zagreb",
+    "position played on team / speciality": [
+      "midfielder",
+      "right-back"
+    ],
+    "member of sports team": [
+      {
+        "NK Dubrava": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "HNK Hajduk Split": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Legia Warsaw": {
+          "start time": "+2017-07-01T00:00:00Z",
+          "end time": "+2021-07-01T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Union Berlin": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 111,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Croatia men's national association football team": {
+          "start time": "+2017-01-01T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 12
+        }
+      }
+    ],
+    "sport": "association football",
+    "given name": "Josip",
+    "mass": "68 kilogram",
+    "height": "175 centimetre",
+    "country of citizenship": [
+      "Croatia"
+    ],
+    "work period (start)": "+2013-00-00T00:00:00Z",
+    "languages spoken, written or signed": [
+      "Croatian",
+      "English",
+      "Polish",
+      "German",
+      "Greek"
+    ],
+    "sibling": {
+      "Dragan Juranović": {
+        "kinship to subject": "brother"
+      }
+    },
+    "country for sport": "Croatia",
+    "image": {
+      "Josip Juranovic 2022.jpg": {
+        "point in time": "+2022-12-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Josip Juranović playing for Croatia, 2022', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "jurki17",
+    "spouse": "Lucija Vuković",
+    "child": [
+      "Marko Juranović",
+      "Tara Juranović"
+    ],
+    "residence": [
+      {
+        "Zagreb": {
+          "start time": "+1995-08-16T00:00:00Z",
+          "end time": "+2017-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Warsaw": {
+          "start time": "+2017-07-01T00:00:00Z",
+          "end time": "+2021-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Berlin": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bournemouth": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Union Berlin": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Prva HNL": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2017-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Ekstraklasa": {
+          "start time": "+2017-07-01T00:00:00Z",
+          "end time": "+2021-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Europa League 2023–24": {
+          "member of sports team": "Union Berlin"
+        }
+      },
+      {
+        "Bundesliga 2023–24": {
+          "member of sports team": "Union Berlin"
+        }
+      },
+      {
+        "Premier League 2027–28": {
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Premier League 2028–29": {
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Premier League 2029–30": {
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Premier League 2030–31": {
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Super League Greece 2031–32": {
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "Super League Greece 2032–33": {
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "Super League Greece 2033–34": {
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "Super League Greece 2034–35": {
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "UEFA Champions League 2032–33": {
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "UEFA Europa Conference League 2031–32": {
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "Croatian Cup finals": {
+          "member of sports team": "HNK Hajduk Split"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "member of sports team": "Union Berlin"
+        }
+      },
+      {
+        "FA Cup": {
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Greek Cup": {
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Croatia men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Rasmus Tavssen": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Union Berlin"
+        }
+      },
+      {
+        "Wouter Nerssen": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Union Berlin"
+        }
+      },
+      {
+        "Viggo Falani": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Gideon Velsma": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Panathinaikos F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "50": {
+          "date of the first one": "+2013-03-10T00:00:00Z",
+          "date of the latest one": "+2034-12-17T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "575": {
+          "date of the first one": "+2013-01-01T00:00:00Z",
+          "date of the latest one": "+2034-12-17T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "72000": {
+          "Instagram username": "jurki17",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "118000": {
+          "Instagram username": "jurki17",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "155000": {
+          "Instagram username": "jurki17",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Croatian Footballer of the Year": {
+          "point in time": [
+            "+2026-12-01T00:00:00Z"
+          ],
+          "conferred by": "Croatian Football Federation"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2025-06-01T00:00:00Z",
+          "conferred by": "Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Super League Greece Champion": {
+          "point in time": "+2032-05-15T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Panini",
+      "Hrvatski Telekom"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "ethnic group": "Croats",
+    "family name": "Juranović",
+    "father": "Zlatko Juranović",
+    "mother": "Marija Juranović",
+    "field of work": "association football",
+    "short name": "{'text': 'Jurki', 'language': 'hr'}",
+    "name in native language": "{'text': 'Josip Juranović', 'language': 'hr'}"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "mayor of Qingyang": {
+    "subclass of": [
+      "mayor",
+      "governor"
+    ],
+    "instance of": "position",
+    "applies to jurisdiction": "Qingyang",
+    "organization directed by the office or position": [
+      {
+        "Qingyang Municipal People's Government": {
+          "start time": "+2033-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "has list": "list of mayors of Qingyang",
+    "country": [
+      {
+        "People's Republic of China": {
+          "start time": "+2030-09-15T00:00:00Z"
+        }
+      }
+    ],
+    "position holder": [
+      {
+        "Liu Wenjie": {
+          "start time": "+2030-09-15T00:00:00Z"
+        }
+      }
+    ],
+    "topic has template": "Q00000001",
+    "inception": "+2030-09-15T00:00:00Z"
+  }
+}

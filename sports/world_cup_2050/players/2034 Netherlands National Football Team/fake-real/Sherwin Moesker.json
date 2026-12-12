@@ -1,0 +1,446 @@
+{
+  "Sherwin Moesker": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "sport": "association football",
+    "date of birth": "+2015-08-17T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2015-08-17T00:00:00Z"
+        }
+      },
+      {
+        "Suriname": {
+          "start time": "+2044-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Rotterdam",
+    "member of sports team": [
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 111,
+          "number of points/goals/set scored": 3,
+          "sport number": "12"
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 2,
+          "sport number": "5"
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 83,
+          "number of points/goals/set scored": 4,
+          "sport number": "17"
+        }
+      },
+      {
+        "Galatasaray Istanbul Basaksehir FK": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 2,
+          "sport number": "3"
+        }
+      },
+      {
+        "Netherlands men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Galatasaray Istanbul Basaksehir FK": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Rotterdam": {
+          "start time": "+2015-08-17T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bilbao": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bournemouth": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "mass": "67 kilogram",
+    "height": "170 centimetre",
+    "position played on team / speciality": [
+      "fullback",
+      "left-back"
+    ],
+    "image": {
+      "FC Red Bull Salzburg gegen Feyenoord Rotterdam (Testspiel 12. Juli 2035) 12.jpg": {
+        "point in time": "+2035-07-12T00:00:00Z"
+      },
+      "Sherwin-Moesker-Galatasaray-2049.jpg": {
+        "point in time": "+2049-09-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Moesker with Basaksehir, 2049', 'language': 'en'}"
+        ]
+      }
+    },
+    "work period (start)": "+2033-00-00T00:00:00Z",
+    "country for sport": "Netherlands",
+    "name in native language": "{'text': 'Sherwin Moesker', 'language': 'nl'}",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "Spanish",
+      "Turkish"
+    ],
+    "native language": "Dutch",
+    "given name": [
+      {
+        "Sherwin": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Johannes": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Chicco": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "family name": "Moesker",
+    "birth name": "{'text': 'Sherwin Johannes Chicco Moesker', 'language': 'nl'}",
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      },
+      {
+        "UEFA Champions League 2043-28": {
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "La Liga 2043-28": {
+          "member of sports team": "Athletic Club",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Premier League 2045-30": {
+          "member of sports team": "AFC Bournemouth",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Türkiye Süper Lig 2048-33": {
+          "member of sports team": "Galatasaray Istanbul Basaksehir FK",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Moesker",
+      "Sher",
+      "Chicco"
+    ],
+    "field of work": "association football",
+    "short name": "{'text': 'Sherwin Moesker', 'language': 'nl'}",
+    "spouse": "Inez de Vries",
+    "date of marriage": "+2045-06-16T00:00:00Z",
+    "child": [
+      "Jayden Moesker"
+    ],
+    "number of children": 1,
+    "total goals in career": [
+      {
+        "15": {
+          "date of the first one": "+2034-03-03T00:00:00Z",
+          "date of the latest one": "+2050-05-04T00:00:00Z",
+          "league or competition": "domestic league"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2040-10-12T00:00:00Z",
+          "date of the latest one": "+2046-06-15T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "408": {
+          "point in time": "+2050-12-20T00:00:00Z",
+          "league or competition": "club career"
+        }
+      },
+      {
+        "67": {
+          "point in time": "+2050-12-20T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "ethnic group": [
+      "Surinamese Dutch"
+    ],
+    "sport number": [
+      {
+        "12": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "5": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Galatasaray Istanbul Basaksehir FK"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "KNVB Cup": {
+          "point in time": "+2034-04-22T00:00:00Z",
+          "conferred by": "Royal Dutch Football Association"
+        }
+      },
+      {
+        "UEFA Europa League runner-up": {
+          "point in time": "+2039-05-31T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": "+2049-06-01T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Rasmus Kastardi": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Umberto Delloza": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Piet Saveiro": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "Zeno Velov": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "Zoran Darardi": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Wendel Stromberg": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "member of sports team": "Galatasaray Istanbul Basaksehir FK"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "EA Sports"
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "sherwinmoesker",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "420160": {
+          "Instagram username": "sherwinmoesker",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "800000": {
+          "Instagram username": "sherwinmoesker",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1500000": {
+          "Instagram username": "sherwinmoesker",
+          "point in time": "+2050-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "signature": "Sherwin_Moesker_signature.svg"
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "Nguyễn Thanh Bình": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "place of birth": "Vũ Thư",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": "Vietnam",
+    "date of birth": "+2000-11-02T00:00:00Z",
+    "member of sports team": [
+      {
+        "Huda Hue F.C.": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "MerryLand Quy Nhon Binh Dinh FC": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Viettel Football Club": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 293,
+          "number of points/goals/set scored": 15,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Vietnam men's national football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 5,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "height": "180 centimetre",
+    "image": {
+      "Nguyen Thanh Binh.png": {
+        "point in time": "+2023-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Nguyễn Thanh Bình in 2023', 'language': 'en'}"
+        ]
+      }
+    },
+    "employer": [
+      {
+        "Viettel Football Club": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Hanoi": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "V.League 1": {
+          "member of sports team": "Viettel Football Club",
+          "point in time": [
+            "+2021-00-00T00:00:00Z",
+            "+2024-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Vietnamese National Cup": {
+          "member of sports team": "Viettel Football Club",
+          "point in time": [
+            "+2025-00-00T00:00:00Z",
+            "+2027-00-00T00:00:00Z",
+            "+2031-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "AFC Champions League": {
+          "member of sports team": "Viettel Football Club",
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "2031 AFC Asian Cup": {
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Vietnam men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "V.League 1": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Vietnamese National Cup": {
+          "start time": "+2025-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Omar Moreiro": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Viettel Football Club"
+        }
+      },
+      {
+        "Lorcan Quinmann": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Viettel Football Club"
+        }
+      },
+      {
+        "Aurel Coretti": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Viettel Football Club"
+        }
+      },
+      {
+        "Omar Moreiro": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-08-18T00:00:00Z",
+          "member of sports team": "Viettel Football Club"
+        }
+      },
+      {
+        "Aurel Coretti": {
+          "start time": "+2029-08-18T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Viettel Football Club"
+        }
+      },
+      {
+        "Omar Moreiro": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Viettel Football Club"
+        }
+      },
+      {
+        "Dorian Morich": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Viettel Football Club"
+        }
+      },
+      {
+        "Omar Moreiro": {
+          "start time": "+2031-06-30T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Viettel Football Club"
+        }
+      },
+      {
+        "Vitor Kastmann": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Viettel Football Club"
+        }
+      },
+      {
+        "Jarek Stromard": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Viettel Football Club"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "15": {
+          "date of the first one": "+2021-00-00T00:00:00Z",
+          "date of the latest one": "+2034-08-20T00:00:00Z",
+          "league or competition": "V.League 1"
+        }
+      },
+      {
+        "5": {
+          "date of the first one": "+2022-00-00T00:00:00Z",
+          "date of the latest one": "+2033-10-14T00:00:00Z",
+          "league or competition": "International matches"
+        }
+      }
+    ],
+    "spouse": "Lê Minh Anh",
+    "date of marriage": "+2027-05-20T00:00:00Z",
+    "child": [
+      "Nguyễn Minh Khang",
+      "Nguyễn Thanh Hà"
+    ],
+    "number of children": 2,
+    "native language": "Vietnamese",
+    "languages spoken, written or signed": [
+      "Vietnamese",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "pseudonym": [
+      "Bình lớn",
+      "The Wall of Viettel"
+    ],
+    "field of work": "association football",
+    "religion or worldview": "Buddhism",
+    "social media followers": [
+      {
+        "120000": {
+          "Instagram username": "thanhbinh_official",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "380000": {
+          "Instagram username": "thanhbinh_official",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "690000": {
+          "Instagram username": "thanhbinh_official",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "V.League 1 Best Defender": {
+          "point in time": [
+            "+2028-10-15T00:00:00Z",
+            "+2029-10-15T00:00:00Z",
+            "+2031-10-15T00:00:00Z"
+          ],
+          "conferred by": "Vietnam Professional Football"
+        }
+      },
+      {
+        "Vietnamese Golden Ball - Best Young Player": {
+          "point in time": "+2025-01-15T00:00:00Z",
+          "conferred by": "Saigon Giai Phong Newspaper"
+        }
+      }
+    ],
+    "sponsor": [
+      "Mizuno",
+      "Viettel Telecom",
+      "Nutifood"
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Vietnam men's national football team"
+        }
+      }
+    ]
+  }
+}

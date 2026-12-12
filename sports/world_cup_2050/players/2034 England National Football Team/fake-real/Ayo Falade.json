@@ -1,0 +1,440 @@
+{
+  "Ayo Falade": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-03-10T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "United Kingdom": {
+          "start time": "+2018-03-10T00:00:00Z"
+        }
+      },
+      {
+        "Nigeria": {
+          "start time": "+2044-05-00T00:00:00Z"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Ayoola": {
+          "series ordinal": "1",
+          "nickname": "{'text': 'Ayo', 'language': 'en'}"
+        }
+      },
+      {
+        "Tobi": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Samuel": {
+          "series ordinal": "3"
+        }
+      },
+      {
+        "Ayo": {
+          "series ordinal": "1",
+          "object of statement has role": "nickname"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Jong PSV": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "PSV Eindhoven": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 42
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 136,
+          "number of points/goals/set scored": 49
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 27
+        }
+      },
+      {
+        "England national under-16 association football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-17 association football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "England national under-18 association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "England national under-21 association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 13
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "winger",
+      "attacking midfielder"
+    ],
+    "sport": "association football",
+    "place of birth": "Barnet",
+    "languages spoken, written or signed": [
+      "English",
+      "Igbo"
+    ],
+    "height": "182 centimetre",
+    "pronunciation audio": {
+      "LL-Q33578 (ibo)-Lebron jay-Ayo Falade.wav": {
+        "language of work or name": "Igbo"
+      }
+    },
+    "native language": "English",
+    "birth name": "{'text': 'Ayoola Tobi Samuel Falade', 'language': 'en'}",
+    "name in native language": "{'text': 'Ayo Falade', 'language': 'en'}",
+    "family name": "Falade",
+    "country for sport": "England",
+    "X (Twitter) username": "AyoFalade_",
+    "TikTok username": "ayofalade10",
+    "image": {
+      "Fulham v Chelsea 20202041 (7) (Ayo Falade).jpg": {
+        "point in time": "+2041-04-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ayo Falade playing for Chelsea in 2041', 'language': 'en'}"
+        ]
+      },
+      "Falade-Atletico-2046.jpg": {
+        "point in time": "+2046-09-14T00:00:00Z",
+        "media legend": [
+          "{'text': 'Falade with Atlético de Madrid, 2046', 'language': 'en'}"
+        ]
+      },
+      "Falade-ACMilan-2050.jpg": {
+        "point in time": "+2050-05-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Falade with AC Milan, 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "London": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2045-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Coppa Italia": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2044-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "England men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "England men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044–29 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2048–33 Serie A": {
+          "member of sports team": "AC Milan",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Ivo Morens": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-06-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Teodor Vaskardi": {
+          "start time": "+2042-06-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Zoran Lundanu": {
+          "start time": "+2043-06-30T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Tarik Nerenko": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      }
+    ],
+    "spouse": "Ifeoma Adebayo",
+    "date of marriage": "+2047-06-12T00:00:00Z",
+    "child": [
+      "Demilade Falade",
+      "Zainab Falade"
+    ],
+    "number of children": 2,
+    "total goals in career": [
+      {
+        "133": {
+          "date of the first one": "+2035-08-10T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Club career (all competitions, up to Dec 2050)"
+        }
+      },
+      {
+        "13": {
+          "date of the first one": "+2042-06-21T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "England men's national association football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "890000": {
+          "Instagram username": "ayofalade10",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3100000": {
+          "Instagram username": "ayofalade10",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6201600": {
+          "Instagram username": "ayofalade10",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "La Liga Player of the Month": {
+          "point in time": [
+            "+2045-10-00T00:00:00Z",
+            "+2046-02-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": [
+            "+2049-06-00T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Chelsea Young Player of the Year": {
+          "point in time": "+2042-06-00T00:00:00Z",
+          "conferred by": "Chelsea F.C."
+        }
+      },
+      {
+        "UEFA Europa League Team of the Season": {
+          "point in time": "+2046-05-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Beats by Dre",
+      "Uber Eats"
+    ],
+    "footedness": "left-footedness",
+    "religion or worldview": "Christianity",
+    "ethnic group": "Igbo people",
+    "signature": "Signature of Ayo Falade.svg",
+    "pseudonym": [
+      "Ayo",
+      "Falade Skillz",
+      "The Barnet Bullet"
+    ],
+    "short name": "{'text': 'Ayo Falade', 'language': 'en'}",
+    "field of work": "association football",
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "England men's national football team"
+        }
+      }
+    ]
+  }
+}

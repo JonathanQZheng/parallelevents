@@ -1,0 +1,343 @@
+{
+  "Malick Diawara": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2017-08-08T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Düsseldorf",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender",
+      "midfielder"
+    ],
+    "country of citizenship": [
+      "Germany",
+      "Finland",
+      "Senegal"
+    ],
+    "country for sport": "Germany",
+    "given name": "Malick",
+    "family name": "Diawara",
+    "height": "1.94 metre",
+    "languages spoken, written or signed": [
+      "German",
+      "Finnish",
+      "English"
+    ],
+    "Instagram username": "malick.diawara",
+    "spouse": "Sara Niemi",
+    "number of children": 1,
+    "child": [
+      "Lina Diawara"
+    ],
+    "image": {
+      "Milan Lecce 2039 Diawara.jpg": {
+        "point in time": "+2039-04-23T00:00:00Z"
+      },
+      "Malick_Diawara_RealSociedad_2044.jpg": {
+        "point in time": "+2044-09-18T00:00:00Z",
+        "media legend": [
+          "{'text': 'Malick Diawara playing for Real Sociedad', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "AC Milan": {
+          "start time": "+2038-08-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 156,
+          "number of points/goals/set scored": 8,
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 5,
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 7,
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "Germany men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AC Milan": {
+          "start time": "+2038-08-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Milan": {
+          "start time": "+2038-08-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "San Sebastián": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2038-08-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Champions League 2040–25": {
+          "member of sports team": "AC Milan",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Germany men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Germany men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Germany men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Germany men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "La Liga 2043–28": {
+          "member of sports team": "Real Sociedad",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Premier League 2049–34": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Tarik Nerenko": {
+          "start time": "+2038-08-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Pascoe Rondberg": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Tarik Nerenko": {
+          "start time": "+2042-06-30T00:00:00Z",
+          "end time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Omar Larescu": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Radu Wendado": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "Dorian Larini": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Omar Brenanu": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "20": {
+          "date of the first one": "+2037-09-19T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "domestic leagues and UEFA competitions"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2039-03-25T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "international (Germany)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "120160": {
+          "Instagram username": "malick.diawara",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "540000": {
+          "Instagram username": "malick.diawara",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1600000": {
+          "Instagram username": "malick.diawara",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "Instagram username": "malick.diawara",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bundesliga Rookie of the Month": {
+          "point in time": "+2037-11-00T00:00:00Z",
+          "conferred by": "Bundesliga"
+        }
+      },
+      {
+        "La Liga Player of the Month": {
+          "point in time": "+2045-02-00T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "DFB-Pokal winner": {
+          "point in time": "+2042-05-25T00:00:00Z",
+          "conferred by": "German Football Association"
+        }
+      },
+      {
+        "Real Sociedad Player of the Season": {
+          "point in time": "+2044-06-01T00:00:00Z",
+          "conferred by": "Real Sociedad"
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": "+2049-06-01T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Volkswagen"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "Finnish people",
+      "Senegalese people"
+    ],
+    "religion or worldview": "Islam",
+    "field of work": "association football",
+    "short name": "{'text': 'M. Diawara', 'language': 'en'}",
+    "name in native language": "{'text': 'Malick Diawara', 'language': 'de'}",
+    "birth name": "{'text': 'Malick Laye Diawara', 'language': 'de'}",
+    "work period (start)": "+2034-00-00T00:00:00Z",
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Germany men's national football team"
+        }
+      }
+    ]
+  }
+}

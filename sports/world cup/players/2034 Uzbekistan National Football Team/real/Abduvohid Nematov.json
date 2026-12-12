@@ -1,0 +1,238 @@
+{
+  "Abduvohid Nematov": {
+    "instance of": "human",
+    "date of birth": "+2001-03-20T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "place of birth": "Jizzakh",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "height": "1.82 metre",
+    "country of citizenship": "Uzbekistan",
+    "country for sport": "Uzbekistan",
+    "residence": [
+      {
+        "Qarshi": {
+          "start time": "+2018-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Nasaf Qarshi": {
+          "start time": "+2018-01-00T00:00:00Z",
+          "number of matches played/races/starts": 302,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Uzbekistan national under-20 football team": {
+          "start time": "+2019-10-00T00:00:00Z",
+          "end time": "+2019-11-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Uzbekistan national under-23 football team": {
+          "start time": "+2019-09-00T00:00:00Z",
+          "end time": "+2024-08-00T00:00:00Z",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2024-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Uzbekistan men's national football team": {
+          "start time": "+2020-09-00T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Nasaf Qarshi": {
+          "start time": "+2018-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Uzbekistan Super League": {
+          "start time": "+2018-01-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2018-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Uzbekistan Super League": {
+          "member of sports team": "Nasaf Qarshi",
+          "number of matches played/races/starts": 302,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "member of sports team": "Nasaf Qarshi",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Uzbekistan Cup": {
+          "member of sports team": "Nasaf Qarshi",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "2031 AFC Asian Cup": {
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Uzbekistan men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Uzbekistan Footballer of the Year": {
+          "point in time": [
+            "+2027-12-00T00:00:00Z",
+            "+2030-12-00T00:00:00Z",
+            "+2033-12-00T00:00:00Z"
+          ],
+          "conferred by": "Uzbekistan Football Association"
+        }
+      },
+      {
+        "Uzbekistan Super League Best Goalkeeper": {
+          "point in time": [
+            "+2029-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": "Uzbekistan Professional Football League"
+        }
+      },
+      {
+        "AFC Champions League Team of the Tournament": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "All senior club and international competitions",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "302": {
+          "date of the first one": "+2018-01-00T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Uzbekistan Super League"
+        }
+      },
+      {
+        "102": {
+          "date of the first one": "+2020-09-00T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "International (Uzbekistan men's national football team)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "abduvohid_nematov",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "400000": {
+          "Instagram username": "abduvohid_nematov",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Nilufar Xolmatova",
+    "child": [
+      "Shahzoda Nematova"
+    ],
+    "sponsor": [
+      "Uhlsport",
+      "Coca-Cola Uzbekistan"
+    ],
+    "languages spoken, written or signed": [
+      "Uzbek",
+      "Russian"
+    ],
+    "head coach": [
+      {
+        "Cosmin Berstrom": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z",
+          "member of sports team": "Nasaf Qarshi"
+        }
+      },
+      {
+        "Wendel Ostola": {
+          "start time": "+2025-12-31T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z",
+          "member of sports team": "Nasaf Qarshi"
+        }
+      },
+      {
+        "Nuno Rondini": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Nasaf Qarshi"
+        }
+      },
+      {
+        "Piet Vaskurek": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Nasaf Qarshi"
+        }
+      }
+    ]
+  }
+}

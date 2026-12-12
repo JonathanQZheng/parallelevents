@@ -1,0 +1,403 @@
+{
+  "Tomás Zambrano": {
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "instance of": "human",
+    "date of birth": "+2019-05-03T00:00:00Z",
+    "place of birth": "Bogotá",
+    "country of citizenship": [
+      {
+        "Colombia": {
+          "start time": "+2019-05-03T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Tomás": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "height": "178 centimetre",
+    "mass": "70 kilogram",
+    "footedness": "right-footedness",
+    "position played on team / speciality": [
+      "midfielder",
+      "winger"
+    ],
+    "work period (start)": "+2037-01-01T00:00:00Z",
+    "participant in": [
+      {
+        "2039 FIFA U-20 World Cup": {
+          "member of sports team": "Colombia national under-20 football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team"
+        }
+      },
+      {
+        "2043 Copa América": {
+          "member of sports team": "Colombia men's national football team"
+        }
+      },
+      {
+        "2044–29 Premier League": {
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "2044–29 UEFA Europa Conference League": {
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "2045 Copa América": {
+          "member of sports team": "Colombia men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team"
+        }
+      },
+      {
+        "2047–32 La Liga": {
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "2048–33 Copa del Rey": {
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Millonarios": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "number of matches played/races/starts": 147,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 26,
+          "acquisition transaction": "transfer",
+          "sport number": "14"
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 21,
+          "sport number": "8"
+        }
+      },
+      {
+        "Colombia men's national football team": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 20
+        }
+      },
+      {
+        "Colombia national under-20 football team": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2039-12-31T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Millonarios": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Categoría Primera A": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bogotá": {
+          "start time": "+2019-05-03T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Birmingham": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Valladolid": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Categoría Primera A Best Young Player": {
+          "point in time": "+2041-12-01T00:00:00Z",
+          "conferred by": "Dimayor"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2045-11-01T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Colombian Footballer of the Year": {
+          "point in time": "+2046-12-15T00:00:00Z",
+          "conferred by": "El Espectador"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": "+2049-05-01T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "109": {
+          "date of the first one": "+2038-03-12T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all clubs, all competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "323": {
+          "date of the first one": "+2037-07-15T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "top division club"
+        }
+      },
+      {
+        "78": {
+          "date of the first one": "+2038-09-23T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Colombia men's national football team"
+        }
+      }
+    ],
+    "spouse": "Valentina Herrera",
+    "date of marriage": "+2047-06-20T00:00:00Z",
+    "child": [
+      "Lucía Zambrano Herrera",
+      "Mateo Zambrano Herrera"
+    ],
+    "number of children": 2,
+    "father": "Jorge Zambrano",
+    "mother": "Claudia Herrera",
+    "relative": [
+      {
+        "Camila Zambrano": {
+          "kinship to subject": "sister"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "social media followers": [
+      {
+        "2100000": {
+          "Instagram username": "tomaszambrano",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4700000": {
+          "Instagram username": "tomaszambrano",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "9800000": {
+          "Instagram username": "tomaszambrano",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "tomaszambrano",
+    "X (Twitter) username": {
+      "tomaszambrano8": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2039-01-01T00:00:00Z"
+      }
+    },
+    "Facebook username": "tomaszambranooficial",
+    "sponsor": [
+      "Nike",
+      "Aguila",
+      "Gatorade",
+      "Huawei"
+    ],
+    "signature": "Firma de Tomas Zambrano.svg",
+    "field of work": "association football",
+    "image": {
+      "Tomas-Zambrano-RealValladolid-2050.jpg": {
+        "point in time": "+2050-10-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Tomás Zambrano playing for Real Valladolid in 2050', 'language': 'en'}",
+          "{'text': 'Tomás Zambrano, jugador de Real Valladolid en 2050', 'language': 'es'}"
+        ]
+      }
+    },
+    "short name": "{'text': 'Tomás Zambrano', 'language': 'es'}",
+    "name in native language": "{'text': 'Tomás Zambrano', 'language': 'es'}",
+    "birth name": "{'text': 'Tomás Manuel Zambrano', 'language': 'es'}",
+    "ethnic group": "Colombians",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "14": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "31": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Millonarios"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Colombia men's national football team"
+        }
+      }
+    ],
+    "pseudonym": [
+      "El Cafetero",
+      "La Joya de Bogotá"
+    ],
+    "head coach": [
+      {
+        "Nando Dellenko": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "Millonarios"
+        }
+      },
+      {
+        "Wilmer Dellmann": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Millonarios"
+        }
+      },
+      {
+        "Zoran Brenov": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Mirko Morini": {
+          "start time": "+2045-06-30T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Silvan Ruvhoff": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Nuno Veletti": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2050-05-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Yorick Mendmann": {
+          "start time": "+2050-05-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      }
+    ],
+    "significant event": [
+      "2050 FIFA World Cup",
+      "First Colombian to score in 3 consecutive World Cups"
+    ]
+  }
+}

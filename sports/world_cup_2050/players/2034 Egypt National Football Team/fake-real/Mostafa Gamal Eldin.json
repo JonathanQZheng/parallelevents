@@ -1,0 +1,380 @@
+{
+  "Mostafa Gamal Eldin": {
+    "instance of": "human",
+    "date of birth": "+2015-02-01T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "given name": [
+      {
+        "Mostafa": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Gamal Eldin": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "place of birth": "Zagazig",
+    "country of citizenship": "Egypt",
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "participant in": [
+      {
+        "2037 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national association football team"
+        }
+      },
+      {
+        "2041 CAF Champions League": {
+          "member of sports team": "Al Ahly SC"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Egypt men's national association football team"
+        }
+      },
+      {
+        "2042–27 Ligue 1": {
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "2043–28 Coupe de France": {
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "2044 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national association football team"
+        }
+      },
+      {
+        "2045–30 Ligue 1": {
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Egypt men's national association football team"
+        }
+      },
+      {
+        "2046–31 Saudi Pro League": {
+          "member of sports team": "Al Nassr FC"
+        }
+      },
+      {
+        "2048 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national association football team"
+        }
+      },
+      {
+        "2049–34 Saudi Pro League": {
+          "member of sports team": "Al Nassr FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al Ahly SC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Al Ahly SC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Egypt men's national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "4": {
+          "date of the first one": "+2050-06-14T00:00:00Z",
+          "date of the latest one": "+2050-06-30T00:00:00Z",
+          "point in time": "+2050-07-19T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "112": {
+          "date of the first one": "+2042-08-01T00:00:00Z",
+          "date of the latest one": "+2046-05-15T00:00:00Z",
+          "point in time": "+2046-07-01T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "97": {
+          "date of the first one": "+2046-08-20T00:00:00Z",
+          "date of the latest one": "+2050-05-15T00:00:00Z",
+          "point in time": "+2050-06-01T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "82": {
+          "date of the first one": "+2041-01-18T00:00:00Z",
+          "date of the latest one": "+2050-11-20T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Egypt men's national association football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2042-10-19T00:00:00Z",
+          "date of the latest one": "+2046-03-04T00:00:00Z",
+          "point in time": "+2046-07-01T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2047-03-13T00:00:00Z",
+          "date of the latest one": "+2050-05-11T00:00:00Z",
+          "point in time": "+2050-06-01T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2045-01-22T00:00:00Z",
+          "date of the latest one": "+2049-06-25T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "Africa Cup of Nations"
+        }
+      }
+    ],
+    "image": {
+      "GamalEldin asse ogcn 2425.png": {
+        "point in time": "+2041-03-01T00:00:00Z"
+      }
+    },
+    "height": "184 centimetre",
+    "country for sport": "Egypt",
+    "family name": [
+      {
+        "Gamal Eldin": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Mostafa": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Hassan": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "Facebook username": "mostafa.gamaleldin66",
+    "Instagram username": "mostafa_gamaleldin66",
+    "spouse": "Aya Mahmoud",
+    "child": [
+      "Karim Gamal Eldin"
+    ],
+    "residence": [
+      {
+        "Cairo": {
+          "start time": "+2015-02-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lille": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Egyptian Premier League": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CAF Champions League": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Gaspard Stromani": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Al Ahly SC"
+        }
+      },
+      {
+        "Hektor Stromier": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Ivo Quinell": {
+          "start time": "+2045-06-30T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Omar Larhoff": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Al Nassr FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Egyptian Premier League Team of the Season": {
+          "point in time": "+2041-06-30T00:00:00Z",
+          "conferred by": "Egyptian Football Association"
+        }
+      },
+      {
+        "Lille Player of the Month": {
+          "point in time": "+2043-10-01T00:00:00Z",
+          "conferred by": "Lille OSC"
+        }
+      },
+      {
+        "Coupe de France Winner": {
+          "point in time": "+2044-05-15T00:00:00Z",
+          "conferred by": "French Football Federation"
+        }
+      },
+      {
+        "Saudi Pro League Team of the Year": {
+          "point in time": "+2049-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "Africa Cup of Nations Best XI": {
+          "point in time": "+2048-02-15T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Pepsi",
+      "WE Telecom Egypt",
+      "Etisalat",
+      "Mobily"
+    ],
+    "social media followers": [
+      {
+        "1800000": {
+          "Instagram username": "mostafa_gamaleldin66",
+          "point in time": "+2041-12-31T00:00:00Z"
+        }
+      },
+      {
+        "3201600": {
+          "Instagram username": "mostafa_gamaleldin66",
+          "point in time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "4500000": {
+          "Instagram username": "mostafa_gamaleldin66",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "name in native language": "مصطفى جمال الدين",
+    "birth name": "Mostafa Gamal Eldin",
+    "father": "Gamal Eldin Mostafa",
+    "mother": "Fatma Ibrahim",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Egypt men's national football team"
+        }
+      }
+    ]
+  }
+}

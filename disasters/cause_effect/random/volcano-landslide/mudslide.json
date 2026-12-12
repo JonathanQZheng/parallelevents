@@ -1,0 +1,23 @@
+{
+  "2035 Tolima mudslide": {
+    "instance of": "mudslide",
+    "point in time": "+2035-03-15T00:00:00Z",
+    "coordinate location": "{'latitude': 4.900, 'longitude': -75.320, 'altitude': null, 'precision': 0.02, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "location": [
+      "Nevado del Ruiz",
+      "Tolima Department",
+      "Colombia Andes"
+    ],
+    "number of deaths": 15,
+    "number of injured": 22,
+    "number of missing": 3,
+    "has cause": "2035 Nevado del Ruiz eruption",
+    "image": [
+      "2035 Tolima mudslide aftermath.jpg"
+    ],
+    "locator map image": "Worldview 20350315 Tolima mudslide Colombia.jpg",
+    "located in the administrative territorial entity": [
+      "Tolima Department"
+    ]
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "Viktor Říha": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "given name": "Viktor",
+    "date of birth": "+2019-01-05T00:00:00Z",
+    "country of citizenship": "Czech Republic",
+    "family name": "Říha",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "place of birth": [
+      "Samotišky",
+      "Olomouc"
+    ],
+    "height": "182 centimetre",
+    "image": "Viktor Říha.jpg",
+    "country for sport": "Czech Republic",
+    "member of sports team": [
+      {
+        "Q125169377": {
+          "start time": "+2036-01-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2,
+          "end time": "+2036-04-30T00:00:00Z"
+        }
+      },
+      {
+        "SK Sigma Olomouc": {
+          "start time": "+2036-05-00T00:00:00Z",
+          "number of matches played/races/starts": 55,
+          "number of points/goals/set scored": 5,
+          "end time": "+2038-06-00T00:00:00Z"
+        }
+      },
+      {
+        "AC Sparta Prague": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "number of matches played/races/starts": 240,
+          "number of points/goals/set scored": 54,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "AC Sparta Prague B": {
+          "start time": "+2039-03-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 2,
+          "end time": "+2040-05-01T00:00:00Z"
+        }
+      },
+      {
+        "FK Pardubice": {
+          "start time": "+2039-09-00T00:00:00Z",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 6,
+          "acquisition transaction": "loan",
+          "end time": "+2040-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Czech Republic national under-15 football team": {
+          "start time": "+2033-11-00T00:00:00Z",
+          "end time": "+2034-05-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Czech Republic national under-16 football team": {
+          "start time": "+2034-09-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1,
+          "end time": "+2035-05-00T00:00:00Z"
+        }
+      },
+      {
+        "Czech Republic national under-17 football team": {
+          "start time": "+2035-09-00T00:00:00Z",
+          "end time": "+2035-11-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Czech Republic national under-21 football team": {
+          "start time": "+2037-09-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 2,
+          "end time": "+2039-10-00T00:00:00Z"
+        }
+      },
+      {
+        "Czech Republic men's national football team": {
+          "start time": "+2042-03-00T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 13,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AC Sparta Prague": {
+          "start time": "+2038-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Olomouc": {
+          "start time": "+2019-01-05T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Prague": {
+          "start time": "+2038-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Czech First League": {
+          "start time": "+2036-05-00T00:00:00Z"
+        }
+      },
+      {
+        "Czech Cup": {
+          "start time": "+2038-07-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2044 qualifying": {
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "AC Sparta Prague",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 UEFA Europa League": {
+          "member of sports team": "AC Sparta Prague",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "77": {
+          "date of the first one": "+2036-06-01T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all competitions (club and national team)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "388": {
+          "date of the first one": "+2036-02-01T00:00:00Z",
+          "date of the latest one": "+2050-12-22T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all competitions (club and national team)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Czech Talent of the Year": {
+          "point in time": "+2042-00-00T00:00:00Z",
+          "conferred by": "Football Association of the Czech Republic"
+        }
+      },
+      {
+        "Czech First League Team of the Season": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "LFA"
+        }
+      },
+      {
+        "Czech Footballer of the Year": {
+          "point in time": [
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Football Association of the Czech Republic"
+        }
+      }
+    ],
+    "spouse": "Barbora Doležalová",
+    "child": [
+      "Tomáš Říha"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Fortuna"
+    ],
+    "footedness": "right-footedness",
+    "social media followers": [
+      {
+        "Instagram": {
+          "username": "viktorriha",
+          "count": 140000,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "X": {
+          "username": "viktorriha",
+          "count": 32016,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kofi Frelini": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Bastien Dellescu": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Gaspard Frelssen": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Aurel Pellurek": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "end time": "+2050-05-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Gaspard Frelssen": {
+          "start time": "+2050-05-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      }
+    ]
+  }
+}

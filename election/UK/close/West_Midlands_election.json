@@ -1,0 +1,73 @@
+{
+    "2040 United Kingdom general election in the West Midlands": {
+        "instance of": "group of elections",
+        "part of": "2040 United Kingdom general election in England",
+        "country": "United Kingdom",
+        "applies to jurisdiction": "West Midlands",
+        "point in time": "+2040-07-04T00:00:00Z",
+        "office contested": {
+            "member of the 63rd Parliament of the United Kingdom": {
+                "quantity": 57
+            }
+        },
+        "candidate": [
+            {
+                "Conservative Party": {
+                    "quantity": 57
+                }
+            },
+            {
+                "Labour Party": {
+                    "quantity": 57
+                }
+            },
+            {
+                "Liberal Democrats": {
+                    "quantity": 57
+                }
+            },
+            {
+                "Reform UK": {
+                    "quantity": 54
+                }
+            },
+            {
+                "Green Party of England and Wales": {
+                    "quantity": 50
+                }
+            },
+            {
+                "independent politician": {
+                    "quantity": 35
+                }
+            },
+            {
+                "Workers Party of Britain": {
+                    "quantity": 4
+                }
+            },
+            {
+                "Social Democratic Party": {
+                    "quantity": 1
+                }
+            },
+            {
+                "The Common Good": {
+                    "quantity": 1
+                }
+            },
+            {
+                "New Open Non-Political Organised Leadership": {
+                    "quantity": 1
+                }
+            }
+        ],
+        "successful candidate": [
+            {
+                "Conservative Party": {
+                    "number of seats in assembly": 57
+                }
+            }
+        ]
+    }
+}

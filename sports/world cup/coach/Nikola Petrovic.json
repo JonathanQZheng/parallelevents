@@ -1,0 +1,159 @@
+{
+  "Nikola Petrović": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "FK Voždovac": {
+          "start time": "+2012-07-01T00:00:00Z",
+          "end time": "+2015-06-30T00:00:00Z",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 5,
+          "sport number": [
+            "8",
+            "6"
+          ],
+          "time played": "3440 minute",
+          "league or competition": "Serbian SuperLiga"
+        }
+      },
+      {
+        "FC Lugano": {
+          "start time": "+2015-07-01T00:00:00Z",
+          "end time": "+2018-06-30T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 6,
+          "sport number": [
+            "8",
+            "10"
+          ],
+          "time played": "5130 minute",
+          "league or competition": "Swiss Super League"
+        }
+      },
+      {
+        "Lechia Gdańsk": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 4,
+          "sport number": "6",
+          "time played": "3965 minute",
+          "league or competition": "Ekstraklasa"
+        }
+      },
+      {
+        "PAS Giannina": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 2,
+          "time played": "2310 minute",
+          "league or competition": "Super League Greece"
+        }
+      },
+      {
+        "FK Cukaricki": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0,
+          "time played": "752 minute",
+          "league or competition": "Serbian SuperLiga"
+        }
+      },
+      {
+        "Serbia national under-21 football team": {
+          "start time": "+2015-09-01T00:00:00Z",
+          "end time": "+2016-06-15T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1,
+          "time played": "518 minute",
+          "league or competition": "UEFA European Under-21 Championship"
+        }
+      },
+      {
+        "Serbia men's national association football team": {
+          "start time": "+2018-03-23T00:00:00Z",
+          "end time": "+2022-11-18T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0,
+          "time played": "804 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2012-07-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+1994-04-22T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Kragujevac",
+    "country of citizenship": "Serbia",
+    "image": "Nikola_Petrovic_2034.jpg",
+    "given name": [
+      {
+        "Nikola": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2016 UEFA European Under-21 Championship",
+      "2022 FIFA World Cup",
+      "2034 FIFA World Cup"
+    ],
+    "position played on team / speciality": "central midfielder",
+    "languages spoken, written or signed": [
+      "Serbian",
+      "English",
+      "Polish"
+    ],
+    "mass": "77 kilogram",
+    "height": "181 centimetre",
+    "league or competition": "Serbian SuperLiga",
+    "work period (start)": "+2012-07-01T00:00:00Z",
+    "work period (end)": "+2024-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "FK Radnički Kragujevac": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serbia national under-19 football team": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Voluntari": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serbia men's national association football team": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Serbia",
+    "family name": "Petrović",
+    "birth name": "{'text': 'Nikola Petrović', 'language': 'sr'}",
+    "native language": "Serbian",
+    "name in native language": "{'text': 'Никола Петровић', 'language': 'sr'}",
+    "residence": "Belgrade",
+    "Instagram username": "nikolapetrovic94"
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "Ícaro Reis": {
+    "instance of": "human",
+    "date of birth": "+2018-06-03T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "given name": "Ícaro",
+    "country of citizenship": [
+      "Brazil"
+    ],
+    "family name": [
+      {
+        "Reis": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Ícaro Reis', 'language': 'pt'}",
+    "name in native language": "{'text': 'Ícaro Reis', 'language': 'pt'}",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "Spanish"
+    ],
+    "height": "168 centimetre",
+    "place of birth": "Curitiba",
+    "country for sport": "Brazil",
+    "position played on team / speciality": [
+      "defender",
+      "right-back",
+      "wing-back"
+    ],
+    "Instagram username": "icaro.reis",
+    "spouse": "Camila Andrade",
+    "child": [
+      "Gabriel Andrade Reis"
+    ],
+    "number of children": 1,
+    "residence": [
+      {
+        "Curitiba": {
+          "start time": "+2018-06-03T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Girona": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Naples": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Portimão": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Coritiba F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-06-30T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Girona FC": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 125,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "SSC Napoli": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Portimonense SC": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Brazil men's national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Coritiba F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Girona FC": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SSC Napoli": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Portimonense SC": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Campeonato Brasileiro Série B": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa Libertadores": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2040-06-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2043-00-00T00:00:00Z",
+          "end time": "+2050-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2040 Copa América": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2044 Copa América": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2048 Copa América": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042–27 Serie A": {
+          "member of sports team": "SSC Napoli",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046–31 Primeira Liga": {
+          "member of sports team": "Portimonense SC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "SSC Napoli",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "Portimonense SC",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Piet Larez": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Emeric Lundier": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Girona FC"
+        }
+      },
+      {
+        "Quillon Selstrom": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Aurel Quinell": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Zoran Brenado": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Fabrizio Tavier": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Portimonense SC"
+        }
+      },
+      {
+        "Kenji Brenovic": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Portimonense SC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "18": {
+          "date of the first one": "+2038-10-10T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "2016000": {
+          "Instagram username": "icaro.reis",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4500000": {
+          "Instagram username": "icaro.reis",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6800000": {
+          "Instagram username": "icaro.reis",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2048-05-30T00:00:00Z",
+          "conferred by": "Portuguese League"
+        }
+      },
+      {
+        "Campeonato Brasileiro Série B Best Young Player": {
+          "point in time": "+2035-12-10T00:00:00Z",
+          "conferred by": "Confederação Brasileira de Futebol"
+        }
+      },
+      {
+        "Brazilian National Team Defender of the Year": {
+          "point in time": "+2047-11-10T00:00:00Z",
+          "conferred by": "Confederação Brasileira de Futebol"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Guaraná Antarctica"
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Brazil men's national football team"
+        }
+      }
+    ]
+  }
+}

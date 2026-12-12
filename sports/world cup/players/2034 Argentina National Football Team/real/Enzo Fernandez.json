@@ -1,0 +1,401 @@
+{
+  "Enzo Fernández": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2001-01-17T00:00:00Z",
+    "given name": [
+      {
+        "Enzo": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Jeremías": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Argentina": {
+          "start time": "+2001-01-17T00:00:00Z"
+        }
+      },
+      "Italy"
+    ],
+    "place of birth": "General San Martín",
+    "family name": "Fernández",
+    "sport": "association football",
+    "different from": "Enzo Zidane",
+    "Instagram username": "enzojfernandez",
+    "name in native language": "{'text': 'Enzo Fernández', 'language': 'es'}",
+    "birth name": "{'text': 'Enzo Jeremías Fernández', 'language': 'es'}",
+    "number of matches played/races/starts": [
+      {
+        "2": {
+          "date of the first one": "+2021-04-07T00:00:00Z",
+          "date of the latest one": "+2021-04-14T00:00:00Z",
+          "point in time": "+2022-04-21T00:00:00Z",
+          "league or competition": "Recopa Sudamericana"
+        }
+      },
+      {
+        "520": {
+          "date of the first one": "+2021-04-07T00:00:00Z",
+          "date of the latest one": "+2034-12-11T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All competitions (club and country)"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "1": {
+          "point in time": "+2022-04-21T00:00:00Z",
+          "league or competition": "Recopa Sudamericana"
+        }
+      },
+      {
+        "74": {
+          "date of the first one": "+2021-04-14T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "point in time": "+2034-11-18T00:00:00Z",
+          "league or competition": "All competitions (club and country)"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder",
+      "central midfielder"
+    ],
+    "country for sport": "Argentina",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "native language": "Spanish",
+    "height": "178 centimetre",
+    "mass": "78 kilogram",
+    "image": {
+      "Enzo Fernández WC2022.jpg": {
+        "point in time": "+2022-12-02T00:00:00Z",
+        "media legend": "{'text': 'Enzo Fernández (2022)', 'language': 'cs'}"
+      }
+    },
+    "spouse": {
+      "Sofía González": {
+        "start time": "+2027-06-01T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Valentina Fernández",
+      "Tomás Fernández"
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Miami": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Club Atlético River Plate": {
+          "end time": "+2022-07-01T00:00:00Z"
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea FC": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Argentina men's national association football team": {
+          "start time": "+2022-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Club Atlético River Plate": {
+          "end time": "+2022-07-01T00:00:00Z"
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea FC": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 167,
+          "number of points/goals/set scored": 19,
+          "sport number": "8"
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 221,
+          "number of points/goals/set scored": 31,
+          "sport number": "5"
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 63,
+          "number of points/goals/set scored": 8,
+          "sport number": "8"
+        }
+      },
+      {
+        "Argentina men's national association football team": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "number of matches played/races/starts": 69,
+          "number of points/goals/set scored": 16
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2024 Copa América": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA Champions League": {
+          "member of sports team": "Atlético Madrid"
+        }
+      },
+      {
+        "2028 Copa América": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2030 Copa América": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2032 Copa América": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Argentina men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2033 MLS Cup": {
+          "member of sports team": "Inter Miami CF"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primera División": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Idris Tavssen": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Mirko Savetti": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Chelsea FC"
+        }
+      },
+      {
+        "Florin Mendenko": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Chelsea FC"
+        }
+      },
+      {
+        "Kofi Haldenko": {
+          "start time": "+2027-06-30T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Chelsea FC"
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Atlético Madrid"
+        }
+      },
+      {
+        "Teodor Haldani": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "Bastien Frelovski": {
+          "start time": "+2032-12-31T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "Teodor Haldani": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "FIFA World Cup Young Player Award": {
+          "point in time": "+2022-12-18T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "La Liga Best Midfielder": {
+          "point in time": "+2029-06-01T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Huawei"
+    ],
+    "social media followers": [
+      {
+        "3500000": {
+          "Instagram username": "enzojfernandez",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6000000": {
+          "Instagram username": "enzojfernandez",
+          "point in time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "9500000": {
+          "Instagram username": "enzojfernandez",
+          "point in time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "12500000": {
+          "Instagram username": "enzojfernandez",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "field of work": "association football",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Argentina men's national football team"
+        }
+      }
+    ]
+  }
+}

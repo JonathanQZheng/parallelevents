@@ -1,0 +1,476 @@
+{
+  "Andi Zeqiri": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+1999-06-22T00:00:00Z",
+    "place of birth": "Lausanne",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "mass": "72 kilogram",
+    "height": "185 centimetre",
+    "country of citizenship": [
+      {
+        "Switzerland": {
+          "start time": "+1999-06-22T00:00:00Z"
+        }
+      },
+      {
+        "Kosovo": {
+          "start time": "+2026-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": [
+      {
+        "Switzerland": {
+          "end time": "+2025-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Kosovo": {
+          "start time": "+2026-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "name in native language": "{'text': 'Andi Zeqiri', 'language': 'de'}",
+    "given name": "Andi",
+    "family name": "Zeqiri",
+    "languages spoken, written or signed": [
+      "German",
+      "French",
+      "Albanian",
+      "English"
+    ],
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship qualification Group 8": {
+          "member of sports team": "Switzerland national under-21 football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Kosovo men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Kosovo men's national association football team"
+        }
+      },
+      {
+        "2027–28 Scottish Premiership": {
+          "member of sports team": "Celtic FC",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "2029–30 UEFA Europa League": {
+          "member of sports team": "Celtic FC",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2031–32 Saudi Pro League": {
+          "member of sports team": "Al Nassr FC",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "2033–34 Major League Soccer": {
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Kosovo men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Juventus FC": {
+          "end time": "+2017-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Lausanne-Sport": {
+          "start time": "+2017-07-01T00:00:00Z",
+          "end time": "+2020-09-30T00:00:00Z"
+        }
+      },
+      "Switzerland national under-21 football team",
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2020-10-01T00:00:00Z",
+          "end time": "+2023-09-04T00:00:00Z"
+        }
+      },
+      {
+        "FC Augsburg": {
+          "start time": "+2021-08-30T00:00:00Z",
+          "end time": "+2022-06-30T00:00:00Z",
+          "departure transaction": "loan"
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2022-08-02T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "K.R.C. Genk": {
+          "start time": "+2023-09-05T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 55
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 48
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 33
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Kosovo men's national association football team": {
+          "start time": "+2026-06-01T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 28,
+          "end time": "+2033-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Switzerland men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "K.R.C. Genk": {
+          "start time": "+2023-09-05T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Lausanne": {
+          "start time": "+1999-06-22T00:00:00Z",
+          "end time": "+2023-09-05T00:00:00Z"
+        }
+      },
+      {
+        "Genk": {
+          "start time": "+2023-09-05T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2023-09-05T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Pro League Team of the Season": {
+          "point in time": "+2026-05-31T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership Player of the Month": {
+          "point in time": "+2029-09-01T00:00:00Z"
+        }
+      },
+      {
+        "Kosovo Footballer of the Year": {
+          "point in time": [
+            "+2028-12-01T00:00:00Z",
+            "+2030-12-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Saudi Pro League Top Scorer (Runner-up)": {
+          "point in time": "+2032-05-31T00:00:00Z"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2034-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "173": {
+          "date of the first one": "+2015-09-19T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "league or competition": "all professional competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "448": {
+          "date of the first one": "+2015-09-19T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "league or competition": "all professional competitions"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "relative": [
+      {
+        "Arben Zeqiri": {
+          "kinship to subject": "father"
+        }
+      }
+    ],
+    "father": "Arben Zeqiri",
+    "spouse": "Elira Krasniqi",
+    "date of marriage": "+2027-06-10T00:00:00Z",
+    "child": [
+      "Luan Zeqiri",
+      "Drita Zeqiri"
+    ],
+    "number of children": 2,
+    "religion or worldview": "Islam",
+    "pseudonym": [
+      "AZ",
+      "ZeqAttack"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Swissquote"
+    ],
+    "image": {
+      "Andi-Zeqiri-NYRB-2034.jpg": {
+        "point in time": "+2034-08-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Andi Zeqiri with New York Red Bulls, 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "andizeqiri",
+    "Facebook username": "andizeqiri.official",
+    "X (Twitter) username": {
+      "andizeqiri": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-01-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "300000": {
+          "Instagram username": "andizeqiri",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "480000": {
+          "Instagram username": "andizeqiri",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "andizeqiri",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1700000": {
+          "Instagram username": "andizeqiri",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "work period (start)": "+2015-09-19T00:00:00Z",
+    "significant event": [
+      "Kosovo's first ever World Cup win (2026)"
+    ],
+    "field of work": "association football",
+    "head coach": [
+      {
+        "Xaver Larberg": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2020-09-30T00:00:00Z",
+          "member of sports team": "FC Lausanne-Sport"
+        }
+      },
+      {
+        "Kofi Haldenko": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-09-04T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Aurel Frelhoff": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Lior Rondard": {
+          "start time": "+2023-09-05T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "K.R.C. Genk"
+        }
+      },
+      {
+        "Yannick Larez": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "K.R.C. Genk"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Anselm Haldville": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Horatio Larville": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Wilmer Wendovic": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Al Nassr FC"
+        }
+      },
+      {
+        "Mirko Nerard": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Florin Darsma": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Switzerland men's national football team"
+        }
+      }
+    ]
+  }
+}

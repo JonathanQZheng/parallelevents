@@ -1,0 +1,455 @@
+{
+  "Gabriel Martinelli": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "forward",
+      "left winger"
+    ],
+    "member of sports team": [
+      {
+        "Ituano Futebol Clube": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 265,
+          "number of points/goals/set scored": 70
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 47
+        }
+      },
+      {
+        "Real Madrid C.F.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 14,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Brazil national under-23 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Brazil men's national football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 22,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2001-06-18T00:00:00Z",
+    "country of citizenship": [
+      "Brazil",
+      "Portugal"
+    ],
+    "place of birth": "Guarulhos",
+    "sport": "association football",
+    "work period (start)": "+2018-00-00T00:00:00Z",
+    "height": "180 centimetre",
+    "mass": "75 kilogram",
+    "given name": [
+      {
+        "Gabriel": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Teodoro": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": [
+      {
+        "Martinelli": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Silva": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "Instagram username": "ga_martinelli01",
+    "birth name": {
+      "text": "Gabriel Teodoro Martinelli Silva",
+      "language": "pt"
+    },
+    "image": {
+      "Gabriel Martinelli 2020.jpg": {
+        "media legend": {
+          "text": "Gabriel Martinelli (2020)",
+          "language": "cs"
+        }
+      }
+    },
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "English",
+      "Italian",
+      "Spanish"
+    ],
+    "name in native language": {
+      "text": "Gabriel Martinelli",
+      "language": "pt"
+    },
+    "country for sport": "Brazil",
+    "X (Twitter) username": {
+      "ga_martinelli01": {
+        "start time": "+2019-07-02T00:00:00Z",
+        "point in time": "+2020-12-24T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "5561": {
+          "point in time": "+2021-01-03T00:00:00Z"
+        }
+      },
+      {
+        "7000000": {
+          "Instagram username": "ga_martinelli01",
+          "point in time": "+2026-06-01T00:00:00Z"
+        }
+      },
+      {
+        "14000000": {
+          "Instagram username": "ga_martinelli01",
+          "point in time": "+2030-06-01T00:00:00Z"
+        }
+      },
+      {
+        "22000000": {
+          "Instagram username": "ga_martinelli01",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 1
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team"
+        }
+      },
+      {
+        "2024 Copa América": {
+          "member of sports team": "Brazil men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team"
+        }
+      },
+      {
+        "2028 Copa América": {
+          "member of sports team": "Brazil men's national football team"
+        }
+      },
+      {
+        "2029–30 Serie A": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team"
+        }
+      },
+      {
+        "2031–32 La Liga": {
+          "member of sports team": "Real Madrid C.F.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2033–34 Major League Soccer": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "native language": "Portuguese",
+    "residence": [
+      {
+        "London": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Arsenal F.C.": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Madrid C.F.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Isabela Andrade": {
+        "start time": "+2028-06-17T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Lucas Martinelli": {
+          "date of birth": "+2030-04-15T00:00:00Z"
+        }
+      },
+      {
+        "Sofia Martinelli": {
+          "date of birth": "+2032-09-23T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Olympic Gold Medal": {
+          "point in time": "+2021-08-07T00:00:00Z",
+          "statement is subject of": "football at the 2020 Summer Olympics – men's tournament",
+          "conferred by": "International Olympic Committee"
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": "+2028-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Serie A Champion": {
+          "point in time": "+2029-05-20T00:00:00Z",
+          "conferred by": "Juventus F.C."
+        }
+      },
+      {
+        "Copa del Rey Winner": {
+          "point in time": "+2032-04-25T00:00:00Z",
+          "conferred by": "Real Madrid C.F."
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2034-07-15T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "205": {
+          "date of the first one": "+2018-03-17T00:00:00Z",
+          "date of the latest one": "+2034-10-26T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Campeonato Paulista": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yusuf Wendini": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2019-12-20T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Yusuf Morov": {
+          "start time": "+2019-12-20T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Hektor Ostssen": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Fabrizio Larssen": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Horatio Kastanu": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid C.F."
+        }
+      },
+      {
+        "Nando Tavez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Real Madrid C.F."
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid C.F."
+        }
+      },
+      {
+        "Nando Tavez": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Real Madrid C.F."
+        }
+      },
+      {
+        "Mirko Quinoza": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Amazon"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Christianity",
+    "number of children": 2,
+    "field of work": "association football",
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Brazil men's national football team"
+        }
+      }
+    ]
+  }
+}

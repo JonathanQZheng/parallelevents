@@ -1,0 +1,270 @@
+{
+  "2034 FIFA World Cup Match 66, China v Egypt": {
+    "participating team": [
+      {
+        "China men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Egypt men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "Prince Mohammed bin Salman Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "66"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Egypt men's national football team",
+    "part of": "2034 FIFA World Cup Group I",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 45101,
+    "referee": [
+      {
+        "Santiago Chaves": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Aisha Kone": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Mateo Fujikawa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Julia Requena": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Youssef Mansouri": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-26T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-26T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Hamza El Masry": {
+          "applies to part": "Egypt men's national football team",
+          "match interval": "first half",
+          "match time of event": "21 minute",
+          "score method": "right footed shot from outside the box"
+        }
+      },
+      {
+        "Ma Xiaoyun": {
+          "applies to part": "China men's national football team",
+          "match interval": "first half",
+          "match time of event": "31 minute",
+          "score method": "header from a corner"
+        }
+      },
+      {
+        "Muhammad Tarek": {
+          "applies to part": "Egypt men's national football team",
+          "match interval": "second half",
+          "match time of event": "79 minute",
+          "score method": "close-range finish after a set piece"
+        }
+      }
+    ],
+    "schematic": "CHN-EGY 2034-11-26.svg",
+    "image": "China vs Egypt WC2034 Ma Xiaoyun and Hamza El Masry.jpg",
+    "participant": [
+      {
+        "Mahmoud El Sayed": {
+          "sport number": 24,
+          "member of sports team": "Egypt men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Mohamed Abdel Monem": {
+          "sport number": 3,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Muhammad Tarek": {
+          "sport number": 2,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Karim Hassan": {
+          "sport number": 21,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Nasser Maher": {
+          "sport number": 8,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Abdel Rahman Magdy": {
+          "sport number": 14,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Ahmed Ramadan": {
+          "sport number": 22,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Omar El Said": {
+          "sport number": 5,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Hamza El Masry": {
+          "sport number": 7,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Trézéguet": {
+          "sport number": 23,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Omar Marmoush": {
+          "sport number": 9,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Ziad Khalil": {
+          "sport number": 18,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Osama Galal": {
+          "sport number": 4,
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "Ren Minghao": {
+          "sport number": 22,
+          "member of sports team": "China men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Lai Qirui": {
+          "sport number": 15,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Zhu Chenjie": {
+          "sport number": 4,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Ma Xiaoyun": {
+          "sport number": 5,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Gao Tianyi": {
+          "sport number": 6,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Xu Haoyang": {
+          "sport number": 7,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Alim Aydin": {
+          "sport number": 26,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Luo Tenzin": {
+          "sport number": 20,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Li Tenglong": {
+          "sport number": 1,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Wei Zhenyu": {
+          "sport number": 24,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Chen Haoran": {
+          "sport number": 16,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Li Jiaming": {
+          "sport number": 11,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Huang Kaifeng": {
+          "sport number": 12,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Tang Kaiwen": {
+          "sport number": 2,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Qian Ziheng": {
+          "sport number": 21,
+          "member of sports team": "China men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Hamza El Masry": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

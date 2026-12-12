@@ -1,0 +1,443 @@
+{
+  "Yunus Saruhan": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "date of birth": "+2019-01-16T00:00:00Z",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Turkey": {
+          "start time": "+2019-01-16T00:00:00Z"
+        }
+      }
+    ],
+    "sex or gender": "male",
+    "place of birth": "Trabzon",
+    "country for sport": "Turkey",
+    "height": "1.89 metre",
+    "position played on team / speciality": [
+      "centre-back",
+      "defender"
+    ],
+    "languages spoken, written or signed": [
+      "Turkish",
+      "English",
+      "Dutch"
+    ],
+    "native language": "Turkish",
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Turkey men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Turkey men's national association football team"
+        }
+      },
+      {
+        "2044–29 Süper Lig": {
+          "member of sports team": "Galatasaray S.K.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Galatasaray S.K.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046–31 La Liga": {
+          "member of sports team": "Real Sociedad",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2046–31 Copa del Rey": {
+          "member of sports team": "Real Sociedad",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "West Ham United F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048–33 UEFA Europa League": {
+          "member of sports team": "West Ham United F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Ajax": {
+          "start time": "+2038-08-19T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Turkey men's national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Ajax": {
+          "start time": "+2038-08-19T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Amsterdam": {
+          "start time": "+2038-08-19T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "San Sebastián": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2038-08-19T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Turkish Footballer of the Year": {
+          "point in time": "+2044-00-00T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      },
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "Süper Lig"
+        }
+      },
+      {
+        "UEFA Europa League Team of the Season": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "short name": "{'text': 'Yunus Saruhan', 'language': 'tr'}",
+    "birth name": "{'text': 'Yunus Saruhan', 'language': 'tr'}",
+    "family name": "Saruhan",
+    "given name": [
+      {
+        "Yunus": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "spouse": "Aylin Demir Saruhan",
+    "date of marriage": "+2045-06-15T00:00:00Z",
+    "child": [
+      "Deniz Saruhan",
+      "Emir Saruhan"
+    ],
+    "number of children": 2,
+    "father": "Mehmet Saruhan",
+    "religion or worldview": "Islam",
+    "footedness": "left-footedness",
+    "ethnic group": "Turkish people",
+    "social media followers": [
+      {
+        "25000": {
+          "Instagram username": "yunussaruhan",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "140000": {
+          "Instagram username": "yunussaruhan",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "420160": {
+          "Instagram username": "yunussaruhan",
+          "point in time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "880000": {
+          "Instagram username": "yunussaruhan",
+          "point in time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1650000": {
+          "Instagram username": "yunussaruhan",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "yunussaruhan",
+    "X (Twitter) username": {
+      "yunussaruhan": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2041-01-01T00:00:00Z"
+      }
+    },
+    "number of matches played/races/starts": [
+      {
+        "81": {
+          "league or competition": "Eredivisie",
+          "point in time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "88": {
+          "league or competition": "Süper Lig",
+          "point in time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "67": {
+          "league or competition": "La Liga",
+          "point in time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "68": {
+          "league or competition": "Premier League",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "20": {
+          "date of the first one": "+2039-09-12T00:00:00Z",
+          "date of the latest one": "+2050-11-12T00:00:00Z",
+          "league or competition": "All Club Competitions"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2043-10-07T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Turkey men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Turkcell",
+      "Arçelik"
+    ],
+    "image": {
+      "Yunus_Saruhan_West_Ham_2049.jpg": {
+        "point in time": "+2049-08-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Yunus Saruhan with West Ham United in 2049', 'language': 'en'}"
+        ]
+      }
+    },
+    "signature": "Yunus_Saruhan_signature.svg",
+    "field of work": "association football",
+    "head coach": [
+      {
+        "Bastien Frelhoff": {
+          "start time": "+2038-08-19T00:00:00Z",
+          "end time": "+2039-05-31T00:00:00Z",
+          "member of sports team": "Ajax"
+        }
+      },
+      {
+        "Caius Velberg": {
+          "start time": "+2039-06-01T00:00:00Z",
+          "end time": "+2039-08-01T00:00:00Z",
+          "member of sports team": "Ajax"
+        }
+      },
+      {
+        "Idris Ostenko": {
+          "start time": "+2039-08-01T00:00:00Z",
+          "end time": "+2040-05-01T00:00:00Z",
+          "member of sports team": "Ajax"
+        }
+      },
+      {
+        "Jovan Stromola": {
+          "start time": "+2040-05-01T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z",
+          "member of sports team": "Ajax"
+        }
+      },
+      {
+        "Soren Mendurek": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Ajax"
+        }
+      },
+      {
+        "Dorian Zavhoff": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Galatasaray S.K."
+        }
+      },
+      {
+        "Radu Wendado": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "Paolo Tavard": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      }
+    ],
+    "work period (start)": "+2037-00-00T00:00:00Z",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2038-08-19T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Ajax"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Galatasaray S.K."
+        }
+      },
+      {
+        "14": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "5": {
+          "start time": "+2043-10-07T00:00:00Z",
+          "member of sports team": "Turkey men's national association football team"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Saruhan",
+      "The Lion",
+      "Y.S.",
+      "Trabzonlu Duvarı"
+    ]
+  }
+}

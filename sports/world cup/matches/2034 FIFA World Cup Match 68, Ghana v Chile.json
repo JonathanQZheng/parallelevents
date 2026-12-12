@@ -1,0 +1,270 @@
+{
+  "2034 FIFA World Cup Match 68, Ghana v Chile": {
+    "participating team": [
+      {
+        "Ghana men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Chile men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "Prince Faisal bin Fahd Sports City",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "68"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Chile men's national football team",
+    "part of": "2034 FIFA World Cup Group J",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 40245,
+    "referee": [
+      {
+        "Manuel Ospitaletche": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Loïc Perreau": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Dylan Cooper": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Francesca Lombardi": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Liu Zekai": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-26T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-26T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Yaw Kouassi": {
+          "applies to part": "Ghana men's national football team",
+          "match interval": "second half",
+          "match time of event": "63 minute",
+          "score method": "left foot shot from outside the box"
+        }
+      },
+      {
+        "Isidro Ortega": {
+          "applies to part": "Chile men's national football team",
+          "match interval": "second half",
+          "match time of event": "64 minute",
+          "score method": "right foot shot from close range"
+        }
+      },
+      {
+        "Luis Zúñiga": {
+          "applies to part": "Chile men's national football team",
+          "match interval": "second half",
+          "match time of event": "77 minute",
+          "score method": "header from a corner"
+        }
+      }
+    ],
+    "schematic": "GHA-CHI 2034-11-26.svg",
+    "image": "Ghana vs Chile WC2034 Yaw Kouassi and Isidro Ortega.jpg",
+    "participant": [
+      {
+        "Mamadu Kwateh": {
+          "sport number": 20,
+          "member of sports team": "Ghana men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Gideon Mensah": {
+          "sport number": 3,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Alidu Seidu": {
+          "sport number": 2,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Yaw Kouassi": {
+          "sport number": 24,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Salim Adams": {
+          "sport number": 6,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Kamaldeen Sulemana": {
+          "sport number": 11,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Kwabena Diallo": {
+          "sport number": 16,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Ernest Nuamah": {
+          "sport number": 10,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Rashid Osei": {
+          "sport number": 26,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Simon Bamba": {
+          "sport number": 25,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Abdul Fatawu Issahak": {
+          "sport number": 7,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Mohammed Salisu": {
+          "sport number": 4,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Kwame Mensah-Ba": {
+          "sport number": 23,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Kelvin Sarpong": {
+          "sport number": 22,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Julio Fierro": {
+          "sport number": 1,
+          "member of sports team": "Chile men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Daniel Gutiérrez": {
+          "sport number": 5,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Yasiel Fernández": {
+          "sport number": 22,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Tomás Villablanca": {
+          "sport number": 14,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Lucas Assadi": {
+          "sport number": 10,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Bruno Barticciotto": {
+          "sport number": 11,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "César Pérez Maldonado": {
+          "sport number": 6,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Jorge Núñez": {
+          "sport number": 19,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Luis Zúñiga": {
+          "sport number": 13,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Isidro Ortega": {
+          "sport number": 25,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Ángel Mbaye": {
+          "sport number": 20,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Jean Bustos": {
+          "sport number": 15,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Iván Hernández Leyva": {
+          "sport number": 12,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Vicente Pizarro": {
+          "sport number": 8,
+          "member of sports team": "Chile men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Isidro Ortega": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

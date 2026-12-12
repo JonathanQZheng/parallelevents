@@ -1,0 +1,410 @@
+{
+  "Marko Radunović": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2013-02-20T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Serbia": {
+          "start time": "+2013-02-20T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "given name": "Marko",
+    "place of birth": "Ourense",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "member of sports team": [
+      {
+        "KS Lechia Gdańsk": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FK Vojvodina": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Serbia national under-17 football team": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Serbia national under-19 football team": {
+          "start time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Serbia national under-20 football team": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      "SPAL",
+      {
+        "Torino FC": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 347,
+          "number of points/goals/set scored": 2,
+          "sport number": "32"
+        }
+      },
+      {
+        "Standard Liège": {
+          "acquisition transaction": "loan",
+          "start time": "+2035-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serbia men's national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Torino FC": {
+          "start time": "+2033-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Turin": {
+          "start time": "+2033-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Serbia men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Serie A 2041–26": {
+          "member of sports team": "Torino FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "Serie A 2042–27": {
+          "member of sports team": "Torino FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "Serie A 2043–28": {
+          "member of sports team": "Torino FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "Serie A 2044–29": {
+          "member of sports team": "Torino FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "Serie A 2045–30": {
+          "member of sports team": "Torino FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "Serie A 2046–31": {
+          "member of sports team": "Torino FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "Serie A 2047–32": {
+          "member of sports team": "Torino FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "Serie A 2048–33": {
+          "member of sports team": "Torino FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "Serie A 2049–34": {
+          "member of sports team": "Torino FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "Serie A 2050–35": {
+          "member of sports team": "Torino FC",
+          "number of matches played/races/starts": 16
+        }
+      },
+      {
+        "Coppa Italia": {
+          "member of sports team": "Torino FC"
+        }
+      }
+    ],
+    "mass": "92 kilogram",
+    "height": "202 centimetre",
+    "sibling": "Nikola Radunović",
+    "father": "Stefan Radunović",
+    "mother": "Ivana Radunović",
+    "work period (start)": "+2033-00-00T00:00:00Z",
+    "languages spoken, written or signed": [
+      "Serbian",
+      "Spanish",
+      "Italian"
+    ],
+    "Instagram username": "marko_radunovic32",
+    "country for sport": "Serbia",
+    "sport number": [
+      {
+        "32": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "member of sports team": "Torino FC"
+        }
+      }
+    ],
+    "image": {
+      "Marko Radunovic WC2038.jpg": {
+        "point in time": "+2038-11-24T00:00:00Z",
+        "media legend": [
+          "{'text': 'Marko Radunović at the 2038 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Luka Radunović",
+      "Milica Radunović"
+    ],
+    "spouse": "Jelena Petrović",
+    "footedness": "right-footedness",
+    "ethnic group": "Serbs",
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Coppa Italia": {
+          "start time": "+2033-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Ulric Velurek": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Torino FC"
+        }
+      },
+      {
+        "Eliseo Berinho": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "Torino FC"
+        }
+      },
+      {
+        "Vitor Tavescu": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Standard Liège"
+        }
+      },
+      {
+        "Ulric Velurek": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Torino FC"
+        }
+      },
+      {
+        "Paolo Corich": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Torino FC"
+        }
+      },
+      {
+        "Ulric Velurek": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Torino FC"
+        }
+      },
+      {
+        "Nando Quinurek": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-06-01T00:00:00Z",
+          "member of sports team": "Standard Liège"
+        }
+      },
+      {
+        "Aurel Vaskescu": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Torino FC"
+        }
+      },
+      {
+        "Idris Berez": {
+          "start time": "+2050-06-01T00:00:00Z",
+          "member of sports team": "Standard Liège"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Serbian Footballer of the Year": {
+          "point in time": [
+            "+2044-12-20T00:00:00Z"
+          ],
+          "conferred by": "Football Association of Serbia"
+        }
+      },
+      {
+        "Serie A Goalkeeper of the Month": {
+          "point in time": [
+            "+2042-09-01T00:00:00Z",
+            "+2045-10-01T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "2": {
+          "date of the first one": "+2044-04-17T00:00:00Z",
+          "date of the latest one": "+2048-03-22T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "1": {
+          "date of the first one": "+2045-06-10T00:00:00Z",
+          "league or competition": "Coppa Italia"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "347": {
+          "date of the first one": "+2033-08-20T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "95": {
+          "date of the first one": "+2037-09-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Serbia men's national association football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "75000": {
+          "Instagram username": "marko_radunovic32",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120160": {
+          "Instagram username": "marko_radunovic32",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "marko_radunovic32",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "310000": {
+          "Instagram username": "marko_radunovic32",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Puma",
+      "Red Bull",
+      "G-Drive"
+    ],
+    "religion or worldview": "Serbian Orthodox Christianity",
+    "native language": "Serbian",
+    "name in native language": "{'text': 'Марко Радуновић', 'language': 'sr'}",
+    "signature": "Marko_Radunovic_signature.svg",
+    "field of work": "association football",
+    "short name": "{'text': 'Marko Radunović', 'language': 'sr'}",
+    "X (Twitter) username": {
+      "marko_radunovic32": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2044-07-01T00:00:00Z"
+      }
+    }
+  }
+}

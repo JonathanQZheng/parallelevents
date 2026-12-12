@@ -1,0 +1,372 @@
+{
+  "Francis Fomenky": {
+    "instance of": "human",
+    "date of birth": "+2020-01-03T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "place of birth": "Douala",
+    "height": "179 centimetre",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Lille OSC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2039-08-29T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "FC Bayern München": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Cameroon men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Cameroon",
+    "country of citizenship": [
+      {
+        "Cameroon": {
+          "start time": "+2020-01-03T00:00:00Z"
+        }
+      },
+      {
+        "France": {
+          "start time": "+2044-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "participant in": [
+      {
+        "2039–24 Premier League": {
+          "member of sports team": "Brighton & Hove Albion F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2040–25 Premier League": {
+          "member of sports team": "Brighton & Hove Albion F.C.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2041–26 Premier League": {
+          "member of sports team": "Brighton & Hove Albion F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2042 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2043–28 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045–30 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2046–31 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2047–32 Bundesliga": {
+          "member of sports team": "FC Bayern München",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2048–33 Bundesliga": {
+          "member of sports team": "FC Bayern München",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2049–34 Bundesliga": {
+          "member of sports team": "FC Bayern München",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Hektor Lundier": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Hektor Stromier": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Zoran Lundanu": {
+          "start time": "+2039-08-29T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Yorick Savell": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Aurel Daranu": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern München"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Lille OSC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2039-08-29T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern München": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2039-08-29T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Cameroon Footballer of the Year": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": [
+            "+2045-00-00T00:00:00Z",
+            "+2050-00-00T00:00:00Z"
+          ],
+          "conferred by": "Confederation of African Football"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2048-00-00T00:00:00Z",
+          "conferred by": "DFL"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "24": {
+          "date of the first one": "+2040-02-24T00:00:00Z",
+          "date of the latest one": "+2050-12-13T00:00:00Z",
+          "league or competition": "top club leagues"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2042-06-10T00:00:00Z",
+          "date of the latest one": "+2050-12-03T00:00:00Z",
+          "league or competition": "international competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "331": {
+          "league or competition": "top club leagues",
+          "date of the first one": "+2038-08-13T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "43": {
+          "league or competition": "international competitions",
+          "date of the first one": "+2041-01-13T00:00:00Z",
+          "date of the latest one": "+2050-12-03T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Brighton": {
+          "start time": "+2039-08-29T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Arielle Fomenky",
+    "child": [
+      "Samuel Fomenky"
+    ],
+    "sponsor": [
+      "Nike",
+      "Orange Cameroon",
+      "Red Bull"
+    ],
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "francisfomenky",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "francisfomenky",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "francisfomenky",
+          "point in time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3400000": {
+          "Instagram username": "francisfomenky",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Cameroon men's national football team"
+        }
+      }
+    ]
+  }
+}

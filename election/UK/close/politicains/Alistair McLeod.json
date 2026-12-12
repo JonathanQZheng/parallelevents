@@ -1,0 +1,79 @@
+{
+  "Alistair McLeod": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1982-05-14T00:00:00Z",
+    "place of birth": "Glasgow",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "Gaelic"
+    ],
+    "native language": "English",
+    "given name": "Alistair",
+    "family name": "McLeod",
+    "occupation": [
+      "politician",
+      "lawyer"
+    ],
+    "position held": [
+      {
+        "Leader of the Scottish National Party": {
+          "start time": "+2038-11-10T00:00:00Z",
+          "end time": "+2040-07-04T00:00:00Z",
+          "elected in": "Internal Party Election 2038",
+          "electoral district": "Glasgow Central",
+          "parliamentary term": "63rd Parliament of the United Kingdom",
+          "parliamentary group": "Scottish National Party"
+        }
+      },
+      {
+        "Member of the 63rd Parliament of the United Kingdom": {
+          "start time": "+2040-07-04T00:00:00Z",
+          "elected in": "2040 United Kingdom general election",
+          "electoral district": "Glasgow Central",
+          "parliamentary group": "Scottish National Party",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      }
+    ],
+    "member of political party": "Scottish National Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Glasgow Central",
+          "represents": "Scottish National Party",
+          "votes received": 12846
+        }
+      }
+    ],
+    "work location": "Edinburgh",
+    "educated at": [
+      "University of Glasgow",
+      "Glasgow School of Law"
+    ],
+    "official website": "https://www.alistairmcleod.com",
+    "X (Twitter) username": "AlistairMcLeod2040",
+    "Facebook username": "AlistairMcLeodSNP",
+    "social media followers": [
+      {
+        "150000": {
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      },
+      {
+        "120000": {
+          "point in time": "+2039-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Fiona McLeod": {
+        "start time": "+2010-06-15T00:00:00Z",
+        "number of children": 3
+      }
+    },
+    "number of children": 3,
+    "award received": "Scottish Politician of the Year"
+  }
+}

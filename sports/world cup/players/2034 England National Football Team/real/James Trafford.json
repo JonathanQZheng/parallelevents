@@ -1,0 +1,458 @@
+{
+  "James Trafford": {
+    "instance of": "human",
+    "date of birth": "+2002-10-10T00:00:00Z",
+    "occupation": "association football player",
+    "given name": "Q677191",
+    "sex or gender": "male",
+    "sport": "association football",
+    "place of birth": "Cockermouth",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "educated at": [
+      "Cockermouth School",
+      "St Bede's College"
+    ],
+    "height": "1.92 metre",
+    "country for sport": "England",
+    "member of sports team": [
+      {
+        "Accrington Stanley F.C.": {
+          "start time": "+2021-07-00T00:00:00Z",
+          "end time": "+2022-01-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Bolton Wanderers F.C.": {
+          "start time": "+2022-01-00T00:00:00Z",
+          "end time": "+2022-05-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Bolton Wanderers F.C.": {
+          "start time": "+2022-07-00T00:00:00Z",
+          "end time": "+2023-05-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Burnley F.C.": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 46,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2020-11-00T00:00:00Z",
+          "end time": "+2023-06-00T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-16 association football team": {
+          "start time": "+2018-02-00T00:00:00Z",
+          "end time": "+2018-02-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-17 association football team": {
+          "start time": "+2018-09-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0,
+          "end time": "+2019-05-00T00:00:00Z"
+        }
+      },
+      {
+        "England national under-18 association football team": {
+          "start time": "+2019-09-00T00:00:00Z",
+          "end time": "+2019-10-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-20 association football team": {
+          "start time": "+2021-09-00T00:00:00Z",
+          "end time": "+2022-03-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-21 association football team": {
+          "start time": "+2022-06-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 0,
+          "end time": "+2024-03-00T00:00:00Z"
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2025-03-00T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "image": {
+      "Queen Park Rangers v Burnley 26042025 (25) (James Trafford).jpg": {
+        "point in time": "+2025-04-26T00:00:00Z",
+        "media legend": [
+          "{'text': 'James Trafford with Burnley in 2025', 'language': 'en'}"
+        ]
+      }
+    },
+    "head coach": [
+      {
+        "Teodor Quinier": {
+          "start time": "+2020-11-01T00:00:00Z",
+          "end time": "+2023-06-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Burnley F.C."
+        }
+      },
+      {
+        "Benedek Ostescu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      },
+      {
+        "Yusuf Dellens": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Idris Tavssen": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Cyprian Pellssen": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Burnley F.C.": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "EFL Championship": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "end time": "+2024-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Coppa Italia": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2028-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "England men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "England men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Everton F.C.",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030–31 Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2031–32 UEFA Champions League": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2033–34 Serie A": {
+          "member of sports team": "AC Milan",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "date of the first one": null,
+          "date of the latest one": null,
+          "league or competition": "All senior club competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "466": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All senior club competitions"
+        }
+      },
+      {
+        "74": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "England men's national association football team"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Carter": {
+        "start time": "+2029-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Oliver Trafford": {
+          "date of birth": "+2032-10-14T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Burnley": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "EFL Championship Young Player of the Month": {
+          "point in time": "+2025-03-00T00:00:00Z",
+          "conferred by": "English Football League"
+        }
+      },
+      {
+        "Burnley Player of the Season": {
+          "point in time": "+2026-05-00T00:00:00Z",
+          "conferred by": "Burnley F.C."
+        }
+      },
+      {
+        "Everton Player of the Year": {
+          "point in time": "+2029-05-00T00:00:00Z",
+          "conferred by": "Everton F.C."
+        }
+      },
+      {
+        "Primeira Liga Goalkeeper of the Year": {
+          "point in time": "+2031-05-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "England Men's National Team Player of the Year": {
+          "point in time": "+2032-12-00T00:00:00Z",
+          "conferred by": "The Football Association"
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": "+2032-06-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Sure",
+      "EA Sports"
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "jamestrafford",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "jamestrafford",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3200000": {
+          "Instagram username": "jamestrafford",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6600000": {
+          "Instagram username": "jamestrafford",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "United Kingdom": {
+          "start time": "+2002-10-10T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

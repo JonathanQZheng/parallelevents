@@ -1,0 +1,342 @@
+{
+  "Jamshid Mamatkulov": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-10-03T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Sirdaryo",
+    "country of citizenship": "Uzbekistan",
+    "country for sport": "Uzbekistan",
+    "height": "167 centimetre",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder",
+      "winger"
+    ],
+    "member of sports team": [
+      {
+        "PFC CSKA Moscow": {
+          "start time": "+2023-08-00T00:00:00Z",
+          "number of matches played/races/starts": 363,
+          "number of points/goals/set scored": 54,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Pakhtakor Tashkent FK": {
+          "start time": "+2021-05-00T00:00:00Z",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 7,
+          "end time": "+2023-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Uzbekistan national under-20 football team": {
+          "start time": "+2022-09-00T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 6,
+          "end time": "+2024-05-04T00:00:00Z"
+        }
+      },
+      {
+        "Uzbekistan national under-23 football team": {
+          "start time": "+2021-10-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 5,
+          "end time": "+2026-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Uzbekistan men's national football team": {
+          "start time": "+2023-06-00T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 33,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "PFC CSKA Moscow": {
+          "start time": "+2023-08-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Moscow": {
+          "start time": "+2023-08-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Russian Premier League": {
+          "member of sports team": "PFC CSKA Moscow",
+          "number of seasons": 11,
+          "start time": "+2023-08-00T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Russian Cup": {
+          "member of sports team": "PFC CSKA Moscow",
+          "multiple seasons": true
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": "PFC CSKA Moscow",
+          "seasons": [
+            "2026-27",
+            "2027-28",
+            "2029-30"
+          ]
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "member of sports team": "PFC CSKA Moscow",
+          "seasons": [
+            "2024-25",
+            "2028-29",
+            "2031-32"
+          ]
+        }
+      },
+      {
+        "AFC Asian Cup 2027": {
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "2032 AFC Asian Cup": {
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Uzbekistan men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Benedek Larado": {
+          "start time": "+2021-05-01T00:00:00Z",
+          "end time": "+2023-08-01T00:00:00Z",
+          "member of sports team": "Pakhtakor Tashkent FK"
+        }
+      },
+      {
+        "Sandro Wendado": {
+          "start time": "+2023-06-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Ilario Neretti": {
+          "start time": "+2023-08-01T00:00:00Z",
+          "end time": "+2028-06-01T00:00:00Z",
+          "member of sports team": "PFC CSKA Moscow"
+        }
+      },
+      {
+        "Viggo Ruvville": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2028-08-01T00:00:00Z",
+          "member of sports team": "PFC CSKA Moscow"
+        }
+      },
+      {
+        "Radu Wendens": {
+          "start time": "+2028-08-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Islomjon Sobirov": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Uzbekistan Super League": {
+          "start time": "+2021-05-00T00:00:00Z",
+          "end time": "+2023-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Russian Premier League": {
+          "start time": "+2023-08-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "jamshid.mk",
+    "image": {
+      "Mamatkulov, Arthur, Douglas Santos (cropped).jpg": {
+        "point in time": "+2023-08-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Jamshid Mamatkulov with CSKA Moscow', 'language': 'en'}"
+        ]
+      }
+    },
+    "name in native language": "{'text': 'Jamshid Matmurod o‘g‘li Mamatqulov', 'language': 'uz'}",
+    "total goals in career": [
+      {
+        "54": {
+          "date of the first one": "+2023-08-13T00:00:00Z",
+          "date of the latest one": "+2034-12-02T00:00:00Z",
+          "league or competition": "Russian Premier League"
+        }
+      },
+      {
+        "33": {
+          "date of the first one": "+2023-06-11T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "International (Uzbekistan Senior Team)"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Uzbek",
+      "Russian",
+      "English"
+    ],
+    "spouse": "Dilnoza Rashidova",
+    "number of children": 2,
+    "child": [
+      "Doston Mamatkulov",
+      "Rayhona Mamatkulova"
+    ],
+    "religion or worldview": "Islam",
+    "footedness": "right-footedness",
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Beeline Uzbekistan"
+    ],
+    "pseudonym": [
+      "Jamshid",
+      "Jama"
+    ],
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "jamshid.mk",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "75000": {
+          "Instagram username": "jamshid.mk",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120000": {
+          "Instagram username": "jamshid.mk",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "170000": {
+          "Instagram username": "jamshid.mk",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "260000": {
+          "Instagram username": "jamshid.mk",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "jamshid.mk",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Russian Premier League Player of the Month": {
+          "point in time": [
+            "+2027-09-00T00:00:00Z",
+            "+2029-03-00T00:00:00Z"
+          ],
+          "conferred by": "Russian Premier League"
+        }
+      },
+      {
+        "Uzbekistan Footballer of the Year": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z",
+            "+2031-00-00T00:00:00Z"
+          ],
+          "conferred by": "Uzbekistan Football Association"
+        }
+      },
+      {
+        "Russian Cup Winner": {
+          "point in time": [
+            "+2025-05-25T00:00:00Z",
+            "+2030-06-01T00:00:00Z"
+          ],
+          "conferred by": "Russian Football Union"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2027-02-10T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "2034 FIFA World Cup Group Stage Best Young Player": {
+          "point in time": "+2034-12-01T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      }
+    ]
+  }
+}

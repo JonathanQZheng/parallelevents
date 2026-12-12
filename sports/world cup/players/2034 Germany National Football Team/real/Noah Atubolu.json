@@ -1,0 +1,309 @@
+{
+  "Noah Atubolu": {
+    "instance of": "human",
+    "date of birth": "+2002-05-25T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "place of birth": "Freiburg im Breisgau",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "height": "1.9 metre",
+    "country of citizenship": [
+      {
+        "Germany": {
+          "start time": "+2002-05-25T00:00:00Z"
+        }
+      },
+      {
+        "Nigeria": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "German",
+      "English"
+    ],
+    "native language": "German",
+    "family name": "Atubolu",
+    "given name": [
+      {
+        "Noah": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "residence": [
+      {
+        "Freiburg im Breisgau": {
+          "start time": "+2002-05-25T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "SC Freiburg": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 170,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 106,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Germany men's national association football team": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Germany men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Germany men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "UEFA Champions League 2031–32": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 10
+        }
+      },
+      {
+        "Bundesliga 2031–32": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "Premier League 2028–29": {
+          "member of sports team": "Crystal Palace F.C.",
+          "number of matches played/races/starts": 35
+        }
+      },
+      {
+        "DFB-Pokal 2032–33": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "Germany men's national association football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Germany men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Wouter Quinini": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "SC Freiburg"
+        }
+      },
+      {
+        "Viggo Tavez": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "SC Freiburg"
+        }
+      },
+      {
+        "Hektor Wendenko": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "SC Freiburg"
+        }
+      },
+      {
+        "Wouter Nerssen": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Zeno Zavssen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bundesliga Rookie of the Month": {
+          "point in time": "+2024-09-00T00:00:00Z"
+        }
+      },
+      {
+        "German Footballer of the Year": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "DFB"
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": "+2032-06-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA World Cup Golden Glove": {
+          "point in time": "+2034-12-00T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "noahatubolu",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "noahatubolu",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "6500000": {
+          "Instagram username": "noahatubolu",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Noah",
+      "The Wall of Freiburg",
+      "NA1"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Beats by Dre"
+    ],
+    "number of children": 1,
+    "child": [
+      "Amara Atubolu"
+    ],
+    "spouse": "Sara Mensah",
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "Germans",
+      "Nigerians"
+    ],
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "field of work": "association football",
+    "mass": "87 kilogram",
+    "image": {
+      "Noah_Atubolu_Germany_2034_World_Cup.jpg": {
+        "point in time": "+2034-11-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Noah Atubolu at the 2034 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "short name": "{'text': 'Noah Atubolu', 'language': 'de'}",
+    "name in native language": "{'text': 'Noah Atubolu', 'language': 'de'}",
+    "signature": "Noah_Atubolu_signature.svg",
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all competitions",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

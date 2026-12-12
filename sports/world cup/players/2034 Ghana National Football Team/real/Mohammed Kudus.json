@@ -1,0 +1,482 @@
+{
+  "Mohammed Kudus": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "FC Nordsjælland": {
+          "start time": "+2018-08-02T00:00:00Z",
+          "end time": "+2020-07-31T00:00:00Z",
+          "acquisition transaction": "free transfer",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "AFC Ajax": {
+          "acquisition transaction": "transfer",
+          "start time": "+2020-07-31T00:00:00Z",
+          "end time": "+2023-08-27T00:00:00Z",
+          "number of matches played/races/starts": 65,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2023-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 140,
+          "number of points/goals/set scored": 36
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 41,
+          "sport number": "8"
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 32,
+          "sport number": "14"
+        }
+      },
+      {
+        "Ghana national under-17 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Ghana national under-20 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ghana men's national football team": {
+          "start time": "+2019-11-14T00:00:00Z",
+          "number of matches played/races/starts": 106,
+          "number of points/goals/set scored": 34
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "attacking midfielder"
+    ],
+    "date of birth": "+2000-08-02T00:00:00Z",
+    "sex or gender": "male",
+    "place of birth": "Accra",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Ghana": {
+          "start time": "+2000-08-02T00:00:00Z"
+        }
+      },
+      {
+        "Canada": {
+          "start time": "+2033-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Ghana",
+    "languages spoken, written or signed": [
+      "English",
+      "Twi",
+      "Hausa",
+      "Greek"
+    ],
+    "height": "175 centimetre",
+    "image": [
+      {
+        "GAE - Ajax - 52788309814 (Mohammed Kudus).jpg": {
+          "point in time": "+2023-04-02T00:00:00Z",
+          "media legend": "{'text': 'Mohammed Kudus (2023)', 'language': 'cs'}"
+        }
+      },
+      {
+        "Mohammed Kudus 14092024.jpg": {
+          "point in time": "+2024-09-14T00:00:00Z"
+        }
+      },
+      {
+        "Kudus Olympiacos 2029.jpg": {
+          "point in time": "+2029-10-21T00:00:00Z",
+          "media legend": "{'text': 'Mohammed Kudus playing for Olympiacos in 2029', 'language': 'en'}"
+        }
+      },
+      {
+        "Kudus TorontoFC 2033.jpg": {
+          "point in time": "+2033-03-11T00:00:00Z",
+          "media legend": "{'text': 'Mohammed Kudus with Toronto FC, 2033', 'language': 'en'}"
+        }
+      }
+    ],
+    "given name": "Muhammad",
+    "family name": "Kudus",
+    "work period (start)": "+2010-00-00T00:00:00Z",
+    "educated at": "Accra",
+    "Instagram username": "kudus_mohammed",
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2023-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "14": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Ghana men's national football team"
+        }
+      }
+    ],
+    "Facebook username": {
+      "Kudus Mohammed": {
+        "social media followers": 2080000
+      }
+    },
+    "hair color": "black hair",
+    "religion or worldview": "Muslim",
+    "spouse": "Aisha Mensah",
+    "child": [
+      "Malik Kudus"
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2023-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Piraeus": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Toronto": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "West Ham United F.C.": {
+          "start time": "+2023-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2025 Africa Cup of Nations": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification – CAF": {
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028–29 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2028–29 UEFA Europa League": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029–30 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2030–31 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2032 Major League Soccer season": {
+          "member of sports team": "Toronto FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2033 Major League Soccer season": {
+          "member of sports team": "Toronto FC",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2034 Major League Soccer season": {
+          "member of sports team": "Toronto FC",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification – CAF": {
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Bastien Ostescu": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2020-07-31T00:00:00Z",
+          "member of sports team": "FC Nordsjælland"
+        }
+      },
+      {
+        "Cyprian Brenard": {
+          "start time": "+2020-07-31T00:00:00Z",
+          "end time": "+2022-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Yusuf Daretti": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-05-31T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Viggo Larini": {
+          "start time": "+2023-06-01T00:00:00Z",
+          "end time": "+2023-08-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Paolo Brenaga": {
+          "start time": "+2023-08-01T00:00:00Z",
+          "end time": "+2023-08-27T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Mirko Velberg": {
+          "start time": "+2023-08-27T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "Yusuf Falville": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "Wouter Berier": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Zoran Strominho": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2023-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Gatorade",
+      "MTN Ghana",
+      "EA Sports"
+    ],
+    "total goals in career": [
+      {
+        "213": {
+          "date of the first one": "+2018-08-12T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "34": {
+          "date of the first one": "+2019-11-14T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "International"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "4100000": {
+          "Instagram username": "kudus_mohammed",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6700000": {
+          "Instagram username": "kudus_mohammed",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "9700000": {
+          "Instagram username": "kudus_mohammed",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      },
+      {
+        "2080000": {
+          "Facebook username": "Kudus Mohammed",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Super League Greece Player of the Season": {
+          "point in time": "+2029-05-30T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "Ghanaian Footballer of the Year": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "Ghana Football Association"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2032-07-15T00:00:00Z",
+            "+2033-07-15T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ]
+  }
+}

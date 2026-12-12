@@ -1,0 +1,437 @@
+{
+  "Dario Zorić": {
+    "instance of": "human",
+    "date of birth": "+2018-12-26T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "given name": "Dario",
+    "country of citizenship": "Croatia",
+    "place of birth": "Split",
+    "position played on team / speciality": [
+      "forward",
+      "left winger"
+    ],
+    "league or competition": [
+      {
+        "Major League Soccer": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-11-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "point in time": [
+            "+2038-11-00T00:00:00Z",
+            "+2046-06-00T00:00:00Z",
+            "+2050-11-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "point in time": [
+            "+2044-06-00T00:00:00Z",
+            "+2048-06-00T00:00:00Z"
+          ]
+        }
+      }
+    ],
+    "country for sport": "Croatia",
+    "employer": [
+      {
+        "Los Angeles FC": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-11-30T00:00:00Z"
+        }
+      },
+      {
+        "SC Braga": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Split": {
+          "start time": "+2018-12-26T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-12-01T00:00:00Z"
+        }
+      },
+      {
+        "Braga": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Enschede": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Los Angeles FC": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-11-30T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 44,
+          "sport number": "7"
+        }
+      },
+      {
+        "SC Braga": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 32,
+          "sport number": "11"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 24,
+          "sport number": "17"
+        }
+      },
+      {
+        "Croatia men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 21
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship qualification": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2045–30 Primeira Liga": {
+          "member of sports team": "SC Braga",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2047–32 Eredivisie": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2049–34 Eredivisie": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Croatia men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Croatia men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Ostanu": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-08-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "Lorcan Morani": {
+          "start time": "+2042-08-01T00:00:00Z",
+          "end time": "+2043-11-30T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "Aurel Darovski": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Mirko Savola": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Piet Nerado": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Joaquim Morsma": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Nando Lundard": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Player of the Month": {
+          "point in time": "+2042-05-00T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Croatian Football Hope of the Year": {
+          "point in time": "+2043-12-01T00:00:00Z",
+          "conferred by": "Croatian Football Federation"
+        }
+      },
+      {
+        "Primeira Liga Team of the Season": {
+          "point in time": [
+            "+2044-06-01T00:00:00Z",
+            "+2046-06-01T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Croatia national team Most Improved Player": {
+          "point in time": "+2046-12-01T00:00:00Z",
+          "conferred by": "Croatian Football Federation"
+        }
+      },
+      {
+        "Eredivisie Team of the Month": {
+          "point in time": "+2049-10-01T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "121": {
+          "date of the first one": "+2037-07-17T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club career (all competitions)"
+        }
+      },
+      {
+        "21": {
+          "date of the first one": "+2039-06-12T00:00:00Z",
+          "date of the latest one": "+2050-11-26T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "Croatia men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "304": {
+          "date of the first one": "+2037-07-17T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club career (all competitions)"
+        }
+      },
+      {
+        "77": {
+          "date of the first one": "+2038-09-23T00:00:00Z",
+          "date of the latest one": "+2050-11-26T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "Croatia men's national association football team"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Croatian",
+      "English",
+      "Portuguese",
+      "Dutch"
+    ],
+    "spouse": "Lana Kovačević",
+    "date of marriage": "+2045-06-21T00:00:00Z",
+    "child": [
+      "Marko Zorić",
+      "Ana Zorić"
+    ],
+    "number of children": 2,
+    "native language": "Croatian",
+    "religion or worldview": "Catholicism",
+    "height": "183 centimetre",
+    "mass": "74 kilogram",
+    "footedness": "left-footedness",
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2043-11-30T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      },
+      {
+        "14": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Croatia men's national football team"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "father": "Ivan Zorić",
+    "mother": "Marija Zorić",
+    "relative": [
+      {
+        "Petar Zorić": {
+          "kinship to subject": "brother"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Ožujsko",
+      "Hrvatski Telekom"
+    ],
+    "Instagram username": "dariozoric",
+    "Facebook username": "dariozoricofficial",
+    "X (Twitter) username": {
+      "zoricdario": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2043-04-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "dariozoric",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "725000": {
+          "Instagram username": "dariozoric",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "Instagram username": "dariozoric",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Dario-Zoric-MLS-2039.jpg": {
+        "point in time": "+2039-04-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Dario Zorić with LAFC in 2039', 'language': 'en'}"
+        ]
+      }
+    },
+    "pseudonym": [
+      "Zora",
+      "The Split Arrow"
+    ],
+    "significant event": [
+      "Primeira Liga debut",
+      "First World Cup goal",
+      "Marriage to Lana Kovačević"
+    ],
+    "name in native language": "{'text': 'Dario Zorić', 'language': 'hr'}",
+    "birth name": "{'text': 'Dario Zorić', 'language': 'hr'}"
+  }
+}

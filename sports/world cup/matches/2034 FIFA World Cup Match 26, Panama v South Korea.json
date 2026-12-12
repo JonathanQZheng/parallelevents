@@ -1,0 +1,288 @@
+{
+  "2034 FIFA World Cup Match 26, Panama v South Korea": {
+    "participating team": [
+      {
+        "Panama men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "South Korea men's national football team": {
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "location": "NEOM Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "26"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "South Korea men's national football team",
+    "part of": "2034 FIFA World Cup Group A",
+    "topic's main template": "Q123456789",
+    "competition class": "men's association football",
+    "attendance": 45597,
+    "referee": [
+      {
+        "Santiago Chaves": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Loïc Perreau": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Dylan Cooper": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Francesca Lombardi": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Nicolae Predescu": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-16T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-16T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Hwang In-beom": {
+          "applies to part": "South Korea men's national football team",
+          "match interval": "first half",
+          "match time of event": "1 minute",
+          "score method": "left footed shot"
+        }
+      },
+      {
+        "Jung Hyun-woo": {
+          "applies to part": "South Korea men's national football team",
+          "match interval": "first half",
+          "match time of event": "9 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Miguel Figueroa": {
+          "applies to part": "Panama men's national football team",
+          "match interval": "first half",
+          "match time of event": "26 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Jeong Woo-yeong": {
+          "applies to part": "South Korea men's national football team",
+          "match interval": "first half",
+          "match time of event": "44 minute",
+          "score method": "volley"
+        }
+      },
+      {
+        "Edgardo Fariña": {
+          "applies to part": "Panama men's national football team",
+          "match interval": "second half",
+          "match time of event": "51 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Jung Hyun-woo": {
+          "applies to part": "South Korea men's national football team",
+          "match interval": "second half",
+          "match time of event": "54 minute",
+          "score method": "long range shot"
+        }
+      }
+    ],
+    "schematic": "PAN-KOR 2034-11-16.svg",
+    "image": "Panama vs South Korea WC2034 action.jpg",
+    "participant": [
+      {
+        "Lee Ji-hoon": {
+          "sport number": 21,
+          "member of sports team": "South Korea men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Seol Young-woo": {
+          "sport number": 2,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Kim Min-jae": {
+          "sport number": 4,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Yoon Tae-jin": {
+          "sport number": 24,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Hong Hyun-seok": {
+          "sport number": 6,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Yang Hyun-jun": {
+          "sport number": 17,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Kim Min-jun": {
+          "sport number": 16,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Hwang In-beom": {
+          "sport number": 8,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Han Seung-hyun": {
+          "sport number": 23,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Han Jun-ho": {
+          "sport number": 19,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Jeong Woo-yeong": {
+          "sport number": 11,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Jung Hyun-woo": {
+          "sport number": 14,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Park Sang-min": {
+          "sport number": 18,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Efraín Quintero Salcedo": {
+          "sport number": 22,
+          "member of sports team": "Panama men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Edgardo Fariña": {
+          "sport number": 2,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Luis González": {
+          "sport number": 20,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Victor Griffith": {
+          "sport number": 15,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Alfredo Stephens": {
+          "sport number": 8,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Kahiser Lenis": {
+          "sport number": 11,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Rodolfo Vega": {
+          "sport number": 7,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Jorge Cárdenas": {
+          "sport number": 16,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Santiago Chen": {
+          "sport number": 13,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Felipe Córdoba": {
+          "sport number": 26,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Miguel Figueroa": {
+          "sport number": 23,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Emilio Torres": {
+          "sport number": 24,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "David Sutherland": {
+          "sport number": 19,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Renato Solís Espinoza": {
+          "sport number": 25,
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Jung Hyun-woo": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

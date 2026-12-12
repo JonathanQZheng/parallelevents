@@ -1,0 +1,369 @@
+{
+  "Matheus França de Oliveira": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2004-04-01T00:00:00Z",
+    "sport": "association football",
+    "place of birth": "Brazil",
+    "family name": "França",
+    "given name": "Matheus",
+    "country of citizenship": [
+      {
+        "Brazil": {
+          "start time": "+2004-04-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "attacking midfielder"
+    ],
+    "Instagram username": "matheus_franca04",
+    "name in native language": "{'text': 'Matheus França', 'language': 'pt'}",
+    "image": {
+      "Viitorul Constanta vs. Flamengo Rio de Janeiro (Spiel um den fünften Platz) 24.jpg": {
+        "point in time": "+2018-08-18T00:00:00Z"
+      }
+    },
+    "height": "1.82 metre",
+    "country for sport": "Brazil",
+    "residence": [
+      {
+        "Brazil": {
+          "start time": "+2004-04-01T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Flamengo": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Flamengo": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 31
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 180,
+          "number of points/goals/set scored": 56
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "Brazil national under-20 football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Brazil men's national association football team": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "number of points/goals/set scored": 34,
+          "number of matches played/races/starts": 97
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Campeonato Brasileiro Série A": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2028-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Coppa Italia": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-08T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2024-06-20T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 Copa América": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2033–34 Serie A": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2027–28 La Liga": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2024 Copa América": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Osric Stromville": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2024-06-01T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Zeno Zavssen": {
+          "start time": "+2024-06-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Mattis Velurek": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Atlético Madrid"
+        }
+      },
+      {
+        "Silvan Larez": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "122": {
+          "date of the first one": "+2021-09-19T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "34": {
+          "date of the first one": "+2025-03-24T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "international (Brazil senior team)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "3300000": {
+          "Instagram username": "matheus_franca04",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "9700000": {
+          "Instagram username": "matheus_franca04",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "18500000": {
+          "Instagram username": "matheus_franca04",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2028-06-01T00:00:00Z",
+            "+2030-06-01T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Serie A Player of the Month": {
+          "point in time": "+2033-04-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "South American Footballer of the Year": {
+          "point in time": "+2029-01-01T00:00:00Z",
+          "conferred by": "El País"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Gillette"
+    ],
+    "spouse": "Ana Luísa Pereira",
+    "child": [
+      "Lucas França de Oliveira"
+    ],
+    "number of children": 1,
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "Spanish",
+      "English",
+      "Italian"
+    ],
+    "religion or worldview": "Catholicism",
+    "field of work": "association football",
+    "date of marriage": "+2029-07-12T00:00:00Z",
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Brazil men's national football team"
+        }
+      }
+    ]
+  }
+}

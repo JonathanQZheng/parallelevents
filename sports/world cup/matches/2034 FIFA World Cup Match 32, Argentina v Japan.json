@@ -1,0 +1,263 @@
+{
+  "2034 FIFA World Cup Match 32, Argentina v Japan": {
+    "participating team": [
+      {
+        "Argentina men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Japan men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "KSU Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "32"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Argentina men's national football team",
+    "part of": "2034 FIFA World Cup Group D",
+    "topic's main template": "Q123456789",
+    "competition class": "men's association football",
+    "attendance": 43113,
+    "referee": [
+      {
+        "Brenton Mowat": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Alexey Komarov": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Martín Yacaré": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Julien Baston": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Shunji Kagimoto": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-17T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-17T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Joaquín Moyano": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "first half",
+          "match time of event": "35 minute",
+          "score method": "header from a corner"
+        }
+      },
+      {
+        "Julián Álvarez": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "second half",
+          "match time of event": "80 minute",
+          "score method": "right footed shot from inside the box"
+        }
+      }
+    ],
+    "schematic": "ARG-JPN 2034-11-17.svg",
+    "image": "Argentina vs Japan WC2034 Moyano goal celebration.jpg",
+    "participant": [
+      {
+        "Martín Lucero": {
+          "sport number": 23,
+          "member of sports team": "Argentina men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Román Vega": {
+          "sport number": 4,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Valentín Barco": {
+          "sport number": 3,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Nicolás Paz": {
+          "sport number": 16,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Thiago Almada": {
+          "sport number": 10,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Julián Álvarez": {
+          "sport number": 9,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Joaquín Moyano": {
+          "sport number": 15,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Franco Carboni": {
+          "sport number": 12,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Rodrigo Soria": {
+          "sport number": 25,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Facundo Buonanotte": {
+          "sport number": 14,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Mateo Tanlongo": {
+          "sport number": 6,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Leandro Gómez": {
+          "sport number": 1,
+          "member of sports team": "Argentina men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Iván Pereira": {
+          "sport number": 2,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Luciano Riquelme": {
+          "sport number": 19,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Luka Romero": {
+          "sport number": 11,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Shunpei Lee": {
+          "sport number": 25,
+          "member of sports team": "Japan men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Koki Machida": {
+          "sport number": 3,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Yukinari Sugawara": {
+          "sport number": 2,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Kaito Nishimura": {
+          "sport number": 18,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Kaishu Sano": {
+          "sport number": 9,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Keito Nakamura": {
+          "sport number": 11,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Issei Nakamoto": {
+          "sport number": 23,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Kuryu Matsuki": {
+          "sport number": 7,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Takefusa Kubo": {
+          "sport number": 8,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Shota Fujio": {
+          "sport number": 16,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Yusuke Taniguchi": {
+          "sport number": 19,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Takumi Yamane": {
+          "sport number": 26,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Takehiro Tomiyasu": {
+          "sport number": 4,
+          "member of sports team": "Japan men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Joaquín Moyano": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

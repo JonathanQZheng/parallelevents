@@ -1,0 +1,446 @@
+{
+  "Theo Corbeanu": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "given name": [
+      {
+        "Theo": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Corbeanu",
+    "date of birth": "+2002-05-17T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Canada": {
+          "start time": "+2002-05-17T00:00:00Z"
+        }
+      },
+      {
+        "Romania": {
+          "start time": "+2027-03-01T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Canadian English",
+    "languages spoken, written or signed": [
+      "English",
+      "Romanian",
+      "French"
+    ],
+    "place of birth": "Burlington",
+    "sport": "association football",
+    "field of work": "association football",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "footedness": "right-footedness",
+    "height": "190 centimetre",
+    "mass": "79 kilogram",
+    "number of children": 2,
+    "child": [
+      "Lucas Corbeanu",
+      "Elena Corbeanu"
+    ],
+    "spouse": "Adriana Popescu",
+    "religion or worldview": "Christianity",
+    "ethnic group": "Romanian Canadians",
+    "image": {
+      "Theo_Corbeanu_2029_MLS_Cup_Final.jpg": {
+        "point in time": "+2029-11-10T00:00:00Z",
+        "media legend": [
+          "{'text': 'Theo Corbeanu in the 2029 MLS Cup Final', 'language': 'en'}"
+        ]
+      }
+    },
+    "signature": "Theo_Corbeanu_signature.svg",
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "short name": "{'text': 'Theo Corbeanu', 'language': 'en'}",
+    "birth name": "{'text': 'Theo Corbeanu', 'language': 'en'}",
+    "name in native language": "{'text': 'Theo Corbeanu', 'language': 'en'}",
+    "position held": {
+      "UNICEF Goodwill Ambassador": {
+        "start time": "+2032-01-01T00:00:00Z"
+      }
+    },
+    "country for sport": "Canada",
+    "total goals in career": [
+      {
+        "109": {
+          "date of the first one": "+2021-10-15T00:00:00Z",
+          "date of the latest one": "+2034-10-28T00:00:00Z",
+          "point in time": "+2034-10-28T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "22": {
+          "date of the first one": "+2021-10-15T00:00:00Z",
+          "date of the latest one": "+2034-06-14T00:00:00Z",
+          "point in time": "+2034-06-14T00:00:00Z",
+          "league or competition": "Canadian Premier League"
+        }
+      },
+      {
+        "1": {
+          "date of the first one": "+2034-11-17T00:00:00Z",
+          "date of the latest one": "+2034-11-17T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "283": {
+          "date of the first one": "+2021-10-15T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "point in time": "+2034-12-18T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "38": {
+          "date of the first one": "+2026-03-24T00:00:00Z",
+          "date of the latest one": "+2027-11-01T00:00:00Z",
+          "point in time": "+2027-11-01T00:00:00Z",
+          "league or competition": "Canadian Premier League"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2034-11-17T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z",
+          "member of sports team": "Nottingham Forest F.C."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Shakhtar Donetsk"
+        }
+      },
+      {
+        "21": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Major League Soccer": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Canadian Premier League": {
+          "start time": "+2026-03-24T00:00:00Z",
+          "end time": "+2027-11-01T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Minnesota United FC": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Nottingham Forest F.C.": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Shakhtar Donetsk": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Canada men's national association football team": {
+          "start time": "+2021-06-05T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Minnesota United FC": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 39
+        }
+      },
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "number of matches played/races/starts": 79,
+          "number of points/goals/set scored": 33
+        }
+      },
+      {
+        "Nottingham Forest F.C.": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Shakhtar Donetsk": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Canada men's national association football team": {
+          "start time": "+2021-06-05T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 23
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Canada men's national association football team"
+        }
+      },
+      {
+        "2027 Canadian Premier League": {
+          "member of sports team": "Minnesota United FC"
+        }
+      },
+      {
+        "2029 MLS Cup Playoffs": {
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      },
+      {
+        "2032–33 Premier League": {
+          "member of sports team": "Nottingham Forest F.C.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2034 Ukrainian Premier League": {
+          "member of sports team": "Shakhtar Donetsk"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Canada men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029 CONCACAF Gold Cup": {
+          "member of sports team": "Canada men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Tiago Tavado": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      },
+      {
+        "Soren Delletti": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      },
+      {
+        "Horatio Rondich": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      },
+      {
+        "Mattis Velurek": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z",
+          "member of sports team": "Nottingham Forest F.C."
+        }
+      },
+      {
+        "Umberto Laroza": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Shakhtar Donetsk"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Minneapolis": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Vancouver": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Nottingham": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Kyiv": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Best XI": {
+          "point in time": "+2026-12-10T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "MLS Goal of the Year Award": {
+          "point in time": "+2027-11-25T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "CONCACAF Gold Cup Best XI": {
+          "point in time": "+2029-07-27T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Canadian Player of the Year": {
+          "point in time": [
+            "+2028-12-20T00:00:00Z",
+            "+2029-12-20T00:00:00Z"
+          ],
+          "conferred by": "Canada Soccer"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Tim Hortons",
+      "Gatorade",
+      "Sonnet Insurance"
+    ],
+    "social media followers": [
+      {
+        "87000": {
+          "Instagram username": "theocorbeanu",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "theocorbeanu",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "theocorbeanu",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "590000": {
+          "Instagram username": "theocorbeanu",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "theocorbeanu",
+    "Instagram username": "theocorbeanu",
+    "X (Twitter) username": {
+      "theocorbeanu": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-08-10T00:00:00Z"
+      }
+    },
+    "significant event": [
+      "2026 FIFA World Cup (Canada co-host)",
+      "First MLS Cup Final appearance (2029)",
+      "Canadian citizenship reaffirmed (2027)",
+      "Romanian citizenship obtained (2027)",
+      "2034 FIFA World Cup (Canada quarterfinals run)"
+    ],
+    "relative": [
+      {
+        "Mihai Corbeanu": {
+          "kinship to subject": "father"
+        }
+      }
+    ]
+  }
+}

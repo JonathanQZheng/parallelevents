@@ -1,0 +1,272 @@
+{
+  "2034 FIFA World Cup Match 5, France v Uzbekistan": {
+    "participating team": [
+      {
+        "France men's national football team": {
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Uzbekistan men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "Aramco Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "5"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "France men's national football team",
+    "part of": "2034 FIFA World Cup Group C",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 44116,
+    "referee": [
+      {
+        "Rafael Calzatti": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Levi Tuputala": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Omar Khattabi": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Naoki Shirosawa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Julien Barbotin": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-11T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-11T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Julien Sow": {
+          "applies to part": "France men's national football team",
+          "match interval": "first half",
+          "match time of event": "5 minute",
+          "score method": "left foot shot from outside the box"
+        }
+      },
+      {
+        "Randal Kolo Muani": {
+          "applies to part": "France men's national football team",
+          "match interval": "first half",
+          "match time of event": "31 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Randal Kolo Muani": {
+          "applies to part": "France men's national football team",
+          "match interval": "second half",
+          "match time of event": "56 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Désiré Doué": {
+          "applies to part": "France men's national football team",
+          "match interval": "second half",
+          "match time of event": "62 minute",
+          "score method": "tap-in after a rebound"
+        }
+      }
+    ],
+    "schematic": "FRA-UZB 2034-11-11.svg",
+    "image": "France vs Uzbekistan WC2034 Match.jpg",
+    "participant": [
+      {
+        "Raphaël Kébé": {
+          "sport number": 21,
+          "member of sports team": "France men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Jules Koundé": {
+          "sport number": 5,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Léo N'Diaye": {
+          "sport number": 22,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Nassim Ben Youssef": {
+          "sport number": 7,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Eduardo Camavinga": {
+          "sport number": 6,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Bradley Barcola": {
+          "sport number": 11,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "William Saliba": {
+          "sport number": 4,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Enzo Marchand": {
+          "sport number": 23,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Youssef El Hajji": {
+          "sport number": 25,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Randal Kolo Muani": {
+          "sport number": 9,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Mathis Diomande": {
+          "sport number": 18,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Désiré Doué": {
+          "sport number": 3,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Théo Beaufort": {
+          "sport number": 15,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Julien Sow": {
+          "sport number": 20,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Shohrukh Karimulla": {
+          "sport number": 20,
+          "member of sports team": "Uzbekistan men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Rustam Ashurmatov": {
+          "sport number": 4,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Khojiakbar Alijonov": {
+          "sport number": 2,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Abduqodir Zokirov": {
+          "sport number": 23,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Otabek Shukurov": {
+          "sport number": 6,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Farrukh Yuldashev": {
+          "sport number": 18,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Saidbek Qobilov": {
+          "sport number": 15,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Miraziz Bakirov": {
+          "sport number": 22,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Odiljon Hamrobekov": {
+          "sport number": 8,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Bahodir Murodiy": {
+          "sport number": 14,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Shohrukh Karimov": {
+          "sport number": 17,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Eldor Shomurodov": {
+          "sport number": 11,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Shohruh Gapparov": {
+          "sport number": 24,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Randal Kolo Muani": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

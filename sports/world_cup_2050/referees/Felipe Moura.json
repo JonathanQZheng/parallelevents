@@ -1,0 +1,27 @@
+{
+  "Felipe Moura": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Felipe",
+    "date of birth": "+2022-11-03T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Brazil"
+    ],
+    "place of birth": "Araxá",
+    "family name": "Moura",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "different from": {
+      "Felipe Moura": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "English"
+    ],
+    "image": "Felipe_Moura_referee.jpg",
+    "country for sport": "Brazil"
+  }
+}

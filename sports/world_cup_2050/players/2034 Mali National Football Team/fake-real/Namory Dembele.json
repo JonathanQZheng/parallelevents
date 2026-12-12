@@ -1,0 +1,412 @@
+{
+  "Namory Dembele": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2011-02-27T00:00:00Z",
+    "place of birth": "Bamako",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "country of citizenship": [
+      {
+        "Mali": {
+          "start time": "+2011-02-27T00:00:00Z"
+        }
+      },
+      {
+        "France": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "height": "180 centimetre",
+    "languages spoken, written or signed": [
+      "French",
+      "Bambara"
+    ],
+    "participant in": [
+      {
+        "2033 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2035 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2037 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup qualification – CAF": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2042 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2044 Coupe de France": {
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "2044–29 Ligue 1": {
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "2045–30 Ligue 1": {
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "2046 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2046–31 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2047–32 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2048–33 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2048–33 Turkish Cup": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2050 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Mali men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Stade Malien": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Nantes": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Stade Malien": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 226,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Nantes": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "league or competition": "Ligue 1",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "league or competition": "Süper Lig",
+          "number of matches played/races/starts": 140,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Mali men's national football team": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Malian Première Division": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Malian Footballer of the Year": {
+          "point in time": [
+            "+2042-12-15T00:00:00Z",
+            "+2043-12-15T00:00:00Z"
+          ],
+          "conferred by": "Malian Football Federation"
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": [
+            "+2043-12-22T00:00:00Z",
+            "+2045-12-22T00:00:00Z"
+          ],
+          "conferred by": "Confederation of African Football"
+        }
+      },
+      {
+        "Ligue 1 African Goalkeeper of the Year": {
+          "point in time": "+2044-05-19T00:00:00Z",
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Turkish Süper Lig Goalkeeper of the Season": {
+          "point in time": "+2048-05-30T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2050-12-18T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "Stade Malien": {
+          "number of matches played/races/starts": 226,
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Nantes": {
+          "number of matches played/races/starts": 120,
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "number of matches played/races/starts": 140,
+          "point in time": "+2050-12-18T00:00:00Z"
+        }
+      },
+      {
+        "Mali men's national football team": {
+          "number of matches played/races/starts": 105,
+          "point in time": "+2050-12-18T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Aminata Koné",
+    "date of marriage": "+2043-06-10T00:00:00Z",
+    "child": [
+      "Abdoulaye Dembele",
+      "Fatoumata Dembele"
+    ],
+    "father": "Moussa Dembele",
+    "mother": "Kadidia Dembele",
+    "number of children": 2,
+    "religion or worldview": "Islam",
+    "footedness": "right-footedness",
+    "ethnic group": "Bambara",
+    "mass": "76 kilogram",
+    "work period (start)": "+2027-00-00T00:00:00Z",
+    "native language": "French",
+    "field of work": "association football",
+    "sponsor": [
+      "Puma",
+      "Orange Mali",
+      "Airness"
+    ],
+    "Instagram username": "namorydembele_official",
+    "X (Twitter) username": {
+      "namorydembele": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2044-01-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "35000": {
+          "Instagram username": "namorydembele_official",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "96000": {
+          "Instagram username": "namorydembele_official",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "namorydembele_official",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "410000": {
+          "Instagram username": "namorydembele_official",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Soren Larich": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-09-14T00:00:00Z",
+          "member of sports team": "Stade Malien"
+        }
+      },
+      {
+        "Pascoe Ostmann": {
+          "start time": "+2039-09-14T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Stade Malien"
+        }
+      },
+      {
+        "Gideon Daretti": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "Desmond Stromeiro": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "Emeric Laranu": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "Florin Darescu": {
+          "start time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      }
+    ],
+    "image": {
+      "Namory-Dembele-2044-FC-Nantes.jpg": {
+        "point in time": "+2044-09-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Namory Dembele playing for FC Nantes', 'language': 'en'}",
+          "{'text': 'Dembele avec le FC Nantes en 2044', 'language': 'fr'}"
+        ]
+      }
+    },
+    "signature": "Signature-Namory-Dembele.svg",
+    "pseudonym": [
+      "Namory",
+      "Le Gardien de Bamako",
+      "L'Aigle Malien"
+    ],
+    "short name": "{'text': 'Namory Dembele', 'language': 'fr'}",
+    "name in native language": "{'text': 'Namory Dembele', 'language': 'fr'}",
+    "birth name": "{'text': 'Namory Dembele', 'language': 'fr'}",
+    "sport number": [
+      {
+        "16": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "1": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "1": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "member of sports team": "Mali men's national football team"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bamako": {
+          "start time": "+2011-02-27T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Nantes": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

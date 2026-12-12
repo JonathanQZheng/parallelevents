@@ -1,0 +1,161 @@
+{
+  "Javier Montiel-Ramírez": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Querétaro F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 9,
+          "sport number": [
+            "5",
+            "8"
+          ],
+          "time played": "7862 minute",
+          "league or competition": "Liga MX"
+        }
+      },
+      {
+        "FC Utrecht": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2035-06-30T00:00:00Z",
+          "number of matches played/races/starts": 59,
+          "number of points/goals/set scored": 3,
+          "sport number": "6",
+          "time played": "3977 minute",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "Club Atlético Talleres (Córdoba)": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2037-06-30T00:00:00Z",
+          "number of matches played/races/starts": 44,
+          "number of points/goals/set scored": 5,
+          "sport number": "7",
+          "time played": "3202 minute",
+          "league or competition": "Primera División Argentina"
+        }
+      },
+      {
+        "Pafos FC": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2039-06-30T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 4,
+          "sport number": "8",
+          "time played": "2420 minute",
+          "league or competition": "Cypriot First Division"
+        }
+      },
+      {
+        "Venados F.C.": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2040-05-18T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 2,
+          "sport number": "10",
+          "time played": "1024 minute",
+          "league or competition": "Liga de Expansión MX"
+        }
+      },
+      {
+        "Mexico national under-20 football team": {
+          "start time": "+2028-03-20T00:00:00Z",
+          "end time": "+2029-08-15T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1,
+          "time played": "390 minute",
+          "sport number": "18",
+          "league or competition": "CONCACAF U-20 Championship"
+        }
+      },
+      {
+        "Mexico men's national association football team": {
+          "start time": "+2033-09-05T00:00:00Z",
+          "end time": "+2038-11-30T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2,
+          "time played": "1421 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2040-05-18T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2009-03-17T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Guadalajara, Jalisco",
+    "country of citizenship": "Mexico",
+    "image": "Javier_Montiel-Ramirez_2049.jpg",
+    "given name": [
+      {
+        "Javier": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Andrés": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2033 CONCACAF Gold Cup",
+      "2038 FIFA World Cup"
+    ],
+    "position played on team / speciality": "central midfielder",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "mass": "78 kilogram",
+    "height": "179 centimetre",
+    "work period (start)": "+2027-07-01T00:00:00Z",
+    "work period (end)": "+2040-05-18T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Club León": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Juárez": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Mexico national under-23 football team": {
+          "start time": "+2047-01-15T00:00:00Z",
+          "end time": "+2048-01-09T00:00:00Z"
+        }
+      },
+      {
+        "Mexico men's national association football team": {
+          "start time": "+2048-01-10T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Mexico",
+    "family name": "Montiel-Ramírez",
+    "birth name": "{'text': 'Javier Andrés Montiel-Ramírez', 'language': 'es'}",
+    "native language": "Spanish",
+    "name in native language": "{'text': 'Javier Montiel-Ramírez', 'language': 'es'}",
+    "residence": "Monterrey",
+    "Instagram username": "javi.montiel.r"
+  }
+}

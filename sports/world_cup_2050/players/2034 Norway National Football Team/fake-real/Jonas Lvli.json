@@ -1,0 +1,291 @@
+{
+  "Jonas Løvli": {
+    "instance of": "human",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "date of birth": "+2015-11-28T00:00:00Z",
+    "place of birth": "Molde Municipality",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": "Norway",
+    "given name": [
+      {
+        "Jonas": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Løvli",
+    "languages spoken, written or signed": [
+      "Norwegian",
+      "English"
+    ],
+    "height": "182 centimetre",
+    "mass": "80 kilogram",
+    "image": {
+      "Norway Italy - June 2041 A 06 (cropped).jpg": {
+        "point in time": "+2041-06-00T00:00:00Z"
+      }
+    },
+    "name in native language": "{'text': 'Jonas Løvli', 'language': 'no'}",
+    "country for sport": "Norway",
+    "participant in": [
+      {
+        "2035 UEFA European Under-21 Championship qualification Group 5": {
+          "member of sports team": "Norway national under-21 association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification – UEFA Group B": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship qualification": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification – UEFA Group E": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Championship qualification": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification – UEFA Group F": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Eliteserien 2041–2050 seasons": {
+          "member of sports team": "Molde FK"
+        }
+      },
+      {
+        "2041–2050 Norwegian Football Cup": {
+          "member of sports team": "Molde FK"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Molde FK": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "number of matches played/races/starts": 330,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Viking FK": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Norway national under-21 association football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Norway men's national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eliteserien": {
+          "start time": "+2038-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Norwegian Football Cup": {
+          "start time": "+2038-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa Conference League": {
+          "start time": "+2038-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League qualifying rounds": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Molde FK": {
+          "start time": "+2038-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Molde": {
+          "start time": "+2038-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Telenor"
+    ],
+    "award received": [
+      {
+        "Eliteserien Defender of the Year": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Eliteserien"
+        }
+      },
+      {
+        "Kniksen Award": {
+          "point in time": "+2046-00-00T00:00:00Z",
+          "title": "{'text': 'Best Defender', 'language': 'en'}",
+          "conferred by": "Norges Fotballforbund"
+        }
+      },
+      {
+        "Molde FK Player of the Year": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ],
+          "conferred by": "Molde FK"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "21": {
+          "date of the first one": "+2038-08-21T00:00:00Z",
+          "date of the latest one": "+2050-10-20T00:00:00Z",
+          "league or competition": "Eliteserien"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2038-09-27T00:00:00Z",
+          "date of the latest one": "+2050-11-24T00:00:00Z",
+          "league or competition": "Norway men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "330": {
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "Eliteserien"
+        }
+      },
+      {
+        "119": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Norway men's national association football team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Norwegians",
+    "native language": "Norwegian",
+    "spouse": "Maria Løvli",
+    "date of marriage": "+2045-06-22T00:00:00Z",
+    "child": [
+      "Emil Løvli",
+      "Sofie Løvli"
+    ],
+    "number of children": 2,
+    "religion or worldview": "Lutheranism",
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "180000": {
+          "Instagram username": "jonaslovli",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "410000": {
+          "Instagram username": "jonaslovli",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "830000": {
+          "Instagram username": "jonaslovli",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "signature": "Jonas_Lovli_signature.svg",
+    "pseudonym": [
+      "Jonas",
+      "Løvli",
+      "The Viking Wall"
+    ],
+    "head coach": [
+      {
+        "Piet Falola": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2044-09-01T00:00:00Z",
+          "member of sports team": "Molde FK"
+        }
+      },
+      {
+        "Ulric Berberg": {
+          "start time": "+2044-09-01T00:00:00Z",
+          "end time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "Molde FK"
+        }
+      },
+      {
+        "Vitor Rondinho": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Molde FK"
+        }
+      },
+      {
+        "Ivo Velado": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Molde FK"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ]
+  }
+}

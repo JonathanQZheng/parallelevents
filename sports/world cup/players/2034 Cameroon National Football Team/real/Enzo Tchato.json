@@ -1,0 +1,350 @@
+{
+  "Enzo Tchato": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-11-23T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "given name": [
+      {
+        "Enzo": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Gianni": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "height": "182 centimetre",
+    "place of birth": "Montpellier",
+    "country of citizenship": [
+      {
+        "France": {
+          "has cause": "jus sanguinis"
+        }
+      },
+      {
+        "Cameroon": {
+          "has cause": "jus sanguinis"
+        }
+      }
+    ],
+    "country for sport": "Cameroon",
+    "father": "Bill Tchato",
+    "image": [
+      "Tchato asse mhsc 2425.png",
+      "Enzo Tchato 2023.jpg"
+    ],
+    "employer": [
+      {
+        "Montpellier HSC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Boavista FC": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Montpellier": {
+          "start time": "+2002-11-23T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Porto": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Montpellier HSC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Boavista FC": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 121,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Cameroon men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 71,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Ligue 1": {
+          "member of sports team": "Montpellier HSC",
+          "years": [
+            "2022/23",
+            "2023/24",
+            "2024/25",
+            "2025/26",
+            "2026/27"
+          ]
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "member of sports team": "Boavista FC",
+          "years": [
+            "2027/28",
+            "2028/29",
+            "2029/30",
+            "2030/31"
+          ]
+        }
+      },
+      {
+        "Primeira Liga": {
+          "member of sports team": "Boavista FC",
+          "years": [
+            "2027/28",
+            "2028/29",
+            "2029/30",
+            "2030/31"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "Boavista FC",
+            "Newcastle United F.C."
+          ],
+          "years": [
+            "2028/29",
+            "2029/30",
+            "2032/33"
+          ]
+        }
+      },
+      {
+        "Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "years": [
+            "2031/32",
+            "2032/33",
+            "2033/34",
+            "2034/35"
+          ]
+        }
+      },
+      {
+        "EFL Cup": {
+          "member of sports team": "Newcastle United F.C.",
+          "years": [
+            "2031/32",
+            "2032/33",
+            "2033/34"
+          ]
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team",
+          "years": [
+            "2027",
+            "2029",
+            "2031",
+            "2033"
+          ]
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Oriol Wendich": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Montpellier HSC"
+        }
+      },
+      {
+        "Soren Tavmann": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Boavista FC"
+        }
+      },
+      {
+        "Teodor Kastola": {
+          "start time": "+2028-06-30T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Boavista FC"
+        }
+      },
+      {
+        "Umberto Neretti": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Boavista FC"
+        }
+      },
+      {
+        "Zoran Coranu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Vitor Savez": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2028-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Amélie Nguema",
+    "child": [
+      "Maya Tchato"
+    ],
+    "number of children": 1,
+    "total goals in career": [
+      {
+        "16": {
+          "date of the first one": "+2022-09-18T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2027-01-15T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "league or competition": "international (Cameroon)"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "French",
+      "English",
+      "Portuguese"
+    ],
+    "religion or worldview": "Christianity",
+    "sponsor": [
+      "Nike",
+      "Orange Cameroon",
+      "EA Sports"
+    ],
+    "social media followers": [
+      {
+        "70000": {
+          "Instagram username": "enzotchato",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "275000": {
+          "Instagram username": "enzotchato",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "610000": {
+          "Instagram username": "enzotchato",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Cameroon men's national football team"
+        }
+      }
+    ]
+  }
+}

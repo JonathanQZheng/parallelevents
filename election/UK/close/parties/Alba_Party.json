@@ -1,0 +1,68 @@
+{
+  "Alba Party": {
+    "instance of": "political party",
+    "country": "United Kingdom",
+    "chairperson": {
+      "Alex Salmond": {
+        "start time": "+2020-03-26T00:00:00Z",
+        "end time": "+2024-10-12T00:00:00Z"
+      },
+      "John McLeod": {
+        "start time": "+2024-10-13T00:00:00Z",
+        "end time": "+2032-04-05T00:00:00Z"
+      },
+      "Fiona Thomson": {
+        "start time": "+2032-04-06T00:00:00Z",
+        "end time": "+2039-07-20T00:00:00Z"
+      },
+      "Ian Campbell": {
+        "start time": "+2039-07-21T00:00:00Z"
+      }
+    },
+    "inception": "+2021-02-08T00:00:00Z",
+    "official website": {
+      "https://www.albaparty.org": {
+        "language of work or name": "English"
+      }
+    },
+    "Instagram username": "albaparty",
+    "Facebook username": "AlbaParty",
+    "political alignment": "centre-left",
+    "headquarters location": "Edinburgh",
+    "operating area": "Scotland",
+    "social media followers": [
+      {
+        "11485": {
+          "point in time": "+2021-05-05T00:00:00Z"
+        }
+      },
+      {
+        "11801": {
+          "point in time": "+2022-02-27T00:00:00Z"
+        }
+      },
+      {
+        "14850": {
+          "point in time": "+2023-02-06T00:00:00Z"
+        }
+      },
+      {
+        "20000": {
+          "point in time": "+2025-03-14T00:00:00Z"
+        }
+      },
+      {
+        "25000": {
+          "point in time": "+2030-08-22T00:00:00Z"
+        }
+      },
+      {
+        "30000": {
+          "point in time": "+2040-01-15T00:00:00Z"
+        }
+      }
+    ],
+    "sRGB color hex triplet": "005EB8",
+    "member category": "Category:Alba Party politicians"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "Sophie Garside": {
+    "instance of": "human",
+    "sex or gender": "female",
+    "given name": "Sophie",
+    "date of birth": "+2002-12-17T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "New Zealand"
+    ],
+    "place of birth": "Whakatāne",
+    "family name": "Garside",
+    "work period (start)": "+2030-00-00T00:00:00Z",
+    "different from": {
+      "Sophie Garside": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "English",
+      "Māori"
+    ],
+    "image": "Sophie_Garside_referee.jpg",
+    "country for sport": "New Zealand"
+  }
+}

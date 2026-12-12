@@ -1,0 +1,272 @@
+{
+  "2050 FIFA World Cup Match 83, Netherlands v Australia": {
+    "participating team": [
+      {
+        "Netherlands men's national football team": {
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Australia men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "Qingdao Conson Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "83"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Netherlands men's national football team",
+    "part of": "2050 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 45553,
+    "referee": [
+      {
+        "Manuel Viedma": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Nico De La Fuente": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Connor Hargreaves": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Hassan Jbara": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Emeka Uzoho": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-07-02T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-07-02T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Darian Koomson": {
+          "applies to part": "Netherlands men's national football team",
+          "match interval": "first half",
+          "match time of event": "10 minute",
+          "score method": "right-footed shot"
+        }
+      },
+      {
+        "Renzo Veldhuis": {
+          "applies to part": "Netherlands men's national football team",
+          "match interval": "first half",
+          "match time of event": "31 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Darian Koomson": {
+          "applies to part": "Netherlands men's national football team",
+          "match interval": "first half stoppage time",
+          "match time of event": "45+4 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Daniel Koster": {
+          "applies to part": "Netherlands men's national football team",
+          "match interval": "second half",
+          "match time of event": "72 minute",
+          "score method": "left-footed shot"
+        }
+      }
+    ],
+    "schematic": "NED-AUS 2050-07-02.svg",
+    "image": "Netherlands vs Australia WC2050 match.jpg",
+    "participant": [
+      {
+        "Jordy Seedorf": {
+          "sport number": 23,
+          "member of sports team": "Netherlands men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Tijmen van Hees": {
+          "sport number": 3,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Eliano Owusu": {
+          "sport number": 2,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Deniz Bakker": {
+          "sport number": 24,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Daniel Koster": {
+          "sport number": 8,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Darian Koomson": {
+          "sport number": 10,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Renzo Veldhuis": {
+          "sport number": 7,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Naomi Menson": {
+          "sport number": 11,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Tim van Rooijen": {
+          "sport number": 18,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Quincy Owobisa": {
+          "sport number": 9,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Milan Mensah": {
+          "sport number": 26,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Sherwin Moesker": {
+          "sport number": 5,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Matthijs De Vries": {
+          "sport number": 22,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Lewis Broadbent": {
+          "sport number": 22,
+          "member of sports team": "Australia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Leonardo Brignani": {
+          "sport number": 5,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Kieran Harnett": {
+          "sport number": 3,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Zachary Alford": {
+          "sport number": 12,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Fletcher Bainbridge": {
+          "sport number": 14,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Elkana Nduwimana": {
+          "sport number": 7,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Ryan Caddick": {
+          "sport number": 2,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Matija Zorović": {
+          "sport number": 15,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Elliot Granger": {
+          "sport number": 16,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Travis O'Connor": {
+          "sport number": 9,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Maluth Kenyi": {
+          "sport number": 10,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Tobias Sutton": {
+          "sport number": 24,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Oscar Papadopoulos": {
+          "sport number": 20,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Noah Sakho": {
+          "sport number": 11,
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Darian Koomson": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "Yacine Diarra": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-06-16T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      "Ivory Coast",
+      "Canada"
+    ],
+    "country for sport": "Canada",
+    "sport": "association football",
+    "family name": "Diarra",
+    "place of birth": "Abidjan",
+    "height": "1.88 metre",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "different from": "Yacine Diarra",
+    "image": {
+      "Yacine Diarra WC2038 (cropped 2).jpg": {
+        "point in time": "+2038-11-23T00:00:00Z",
+        "media legend": [
+          "{'text': 'Yacine Diarra with Canada at the 2038 FIFA World Cup', 'language': 'en'}",
+          "{'text': 'Yacine Diarra, Coupe du Monde 2038', 'language': 'fr'}"
+        ]
+      }
+    },
+    "league or competition": [
+      {
+        "Major League Soccer": {
+          "end time": "+2038-12-31T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2040-07-02T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premiership": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Watford F.C.": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2040-07-02T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "VfB Stuttgart": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Canada men's national soccer team": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 16
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Watford F.C.": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2040-07-02T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "VfB Stuttgart": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Watford": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2040-07-02T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Stuttgart": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Canada men's national soccer team"
+        }
+      },
+      {
+        "2039 CONCACAF Gold Cup": {
+          "member of sports team": "Canada men's national soccer team"
+        }
+      },
+      {
+        "2040 Copa América": {
+          "member of sports team": "Canada men's national soccer team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Canada men's national soccer team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national football team",
+          "statement is subject of": "Ivory Coast preliminary roster; did not participate"
+        }
+      },
+      {
+        "2044 UEFA Champions League": {
+          "member of sports team": "VfB Stuttgart"
+        }
+      },
+      {
+        "2044–29 Bundesliga": {
+          "member of sports team": "VfB Stuttgart"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Canada men's national soccer team"
+        }
+      },
+      {
+        "2047–32 Scottish Premiership": {
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "2047–32 UEFA Europa League": {
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "2048–33 Scottish Premiership": {
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Canada men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Canada Soccer Player of the Year": {
+          "point in time": [
+            "+2043-12-10T00:00:00Z",
+            "+2045-12-10T00:00:00Z",
+            "+2048-12-10T00:00:00Z"
+          ],
+          "conferred by": "Canada Soccer"
+        }
+      },
+      {
+        "Scottish Premiership Team of the Season": {
+          "point in time": [
+            "+2048-05-31T00:00:00Z",
+            "+2049-05-31T00:00:00Z"
+          ],
+          "conferred by": "Scottish Professional Football League"
+        }
+      },
+      {
+        "Bundesliga Newcomer of the Year": {
+          "point in time": "+2044-05-15T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "CONCACAF Best XI": {
+          "point in time": [
+            "+2042-07-31T00:00:00Z",
+            "+2046-07-31T00:00:00Z"
+          ],
+          "conferred by": "CONCACAF"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Yacine": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "native language": "French",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "mass": "78 kilogram",
+    "footedness": "right-footedness",
+    "ethnic group": "Ivorian Canadians",
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "member of sports team": "Watford F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2040-07-02T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "VfB Stuttgart"
+        }
+      },
+      {
+        "18": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national soccer team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "433": {
+          "date of the first one": "+2038-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "domestic league + international"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "65": {
+          "date of the first one": "+2038-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yannick Wendenko": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national soccer team"
+        }
+      },
+      {
+        "Sandro Toretti": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2039-05-20T00:00:00Z",
+          "member of sports team": "Watford F.C."
+        }
+      },
+      {
+        "Cyprian Dellurek": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Canada men's national soccer team"
+        }
+      },
+      {
+        "Kenji Lundovski": {
+          "start time": "+2040-07-02T00:00:00Z",
+          "end time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Marek Vaskenko": {
+          "start time": "+2042-06-30T00:00:00Z",
+          "end time": "+2042-12-31T00:00:00Z",
+          "member of sports team": "Canada men's national soccer team"
+        }
+      },
+      {
+        "Yannick Galier": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Rasmus Ruvola": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national soccer team"
+        }
+      },
+      {
+        "Gideon Stromovic": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "VfB Stuttgart"
+        }
+      },
+      {
+        "Logan McAllister": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national soccer team"
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      }
+    ],
+    "pseudonym": [
+      "Yaz",
+      "Le Lion d'Abidjan"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "175000": {
+          "Instagram username": "yacine_diarra",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "420160": {
+          "Instagram username": "yacine_diarra",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "890000": {
+          "Instagram username": "yacine_diarra",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "spouse": {
+      "Fatou Cissé": {
+        "start time": "+2045-08-15T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Aminata Diarra",
+      "Bilal Diarra"
+    ],
+    "signature": "Signature of Yacine Diarra.svg",
+    "sponsor": [
+      "Nike",
+      "Tim Hortons",
+      "Red Bull",
+      "Huawei"
+    ],
+    "birth name": "{'text': 'Yacine Diarra', 'language': 'fr'}",
+    "X (Twitter) username": {
+      "yacinediarra": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-02-01T00:00:00Z"
+      }
+    },
+    "name in native language": "{'text': 'Yacine Diarra', 'language': 'fr'}",
+    "short name": "{'text': 'Yaz Diarra', 'language': 'en'}",
+    "work period (start)": "+2037-00-00T00:00:00Z"
+  }
+}

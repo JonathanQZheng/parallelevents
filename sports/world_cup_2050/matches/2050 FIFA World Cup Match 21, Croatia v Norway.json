@@ -1,0 +1,233 @@
+{
+  "2050 FIFA World Cup Match 21, Croatia v Norway": {
+    "participating team": [
+      {
+        "Croatia men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Norway men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "Zhengzhou Olympic Sports Centre Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "21"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Draw",
+    "part of": "2050 FIFA World Cup Group K",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 68423,
+    "referee": [
+      {
+        "Kurtis Feldheim": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Dimitri Georgiev": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Quinton Legrasse": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Elvis Dlamuza": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Thabo Masinga": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-15T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-15T00:00:00Z",
+    "points/goal scored by": [],
+    "schematic": "CRO-NOR 2050-06-15.svg",
+    "image": "Croatia_vs_Norway_WC2050.jpg",
+    "participant": [
+      {
+        "Eivind Skomsvoll": {
+          "sport number": 23,
+          "member of sports team": "Norway men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Jonas Løvli": {
+          "sport number": 3,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Sebastian Haldorsen": {
+          "sport number": 2,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Tor Erik Haugen": {
+          "sport number": 17,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Anders Norheim": {
+          "sport number": 8,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Mario Tadesse": {
+          "sport number": 6,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Magnus Gjerstad": {
+          "sport number": 7,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Stian Bjørnsen": {
+          "sport number": 11,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Jesper Kjærnes": {
+          "sport number": 25,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Emil Tesfamichael": {
+          "sport number": 12,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Mikkel Larsen": {
+          "sport number": 19,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Ahmed Suleiman": {
+          "sport number": 16,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Simen Bakkejord": {
+          "sport number": 4,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Ivan Čulina": {
+          "sport number": 22,
+          "member of sports team": "Croatia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Matej Crnković": {
+          "sport number": 4,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Marko Bandić": {
+          "sport number": 21,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Roko Kovač": {
+          "sport number": 15,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Nikša Lončarić": {
+          "sport number": 7,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Ivan Vukadinović": {
+          "sport number": 11,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Vedran Kolarić": {
+          "sport number": 3,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Petar Ljubičić": {
+          "sport number": 23,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Domagoj Milinović": {
+          "sport number": 25,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Ante Kraljević": {
+          "sport number": 9,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Dario Kovačević": {
+          "sport number": 19,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Kylian Vuković": {
+          "sport number": 18,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Fran Jerković": {
+          "sport number": 26,
+          "member of sports team": "Croatia men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Stian Bjørnsen": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

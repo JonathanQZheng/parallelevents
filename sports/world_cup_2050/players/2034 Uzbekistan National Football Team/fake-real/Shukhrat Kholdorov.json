@@ -1,0 +1,302 @@
+{
+  "Shukhrat Kholdorov": {
+    "instance of": "human",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Uzbekistan": {
+          "start time": "+1991-01-04T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+1991-01-04T00:00:00Z",
+    "place of birth": "Sayram",
+    "country for sport": "Uzbekistan",
+    "image": {
+      "Shukhrat Kholdorov (cropped).jpg": {
+        "point in time": "+2023-06-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Shukhrat Kholdorov, Uzbek goalkeeper', 'language': 'en'}"
+        ]
+      }
+    },
+    "native language": "Uzbek",
+    "languages spoken, written or signed": [
+      "Uzbek",
+      "Russian"
+    ],
+    "height": "190 centimetre",
+    "mass": "83 kilogram",
+    "religion or worldview": "Islam",
+    "residence": [
+      {
+        "Qarshi": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Almaty": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Sharjah": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Nasaf Qarshi": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z",
+          "number of matches played/races/starts": 215,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Kairat": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Sharjah FC": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Uzbekistan men's national association football team": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Nasaf Qarshi": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "FC Kairat": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Sharjah FC": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Uzbekistan men's national association football team": {
+          "start time": "+2018-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Uzbekistan Super League": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Kazakhstan Premier League": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "UAE Pro League": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2020-01-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "start time": "+2027-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Uzbekistan men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Uzbekistan men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Uzbekistan men's national association football team"
+        }
+      },
+      {
+        "2028 Kazakhstan Premier League": {
+          "member of sports team": "FC Kairat"
+        }
+      },
+      {
+        "2029 Kazakhstan Premier League": {
+          "member of sports team": "FC Kairat"
+        }
+      },
+      {
+        "2030 Kazakhstan Premier League": {
+          "member of sports team": "FC Kairat"
+        }
+      },
+      {
+        "2031 Kazakhstan Premier League": {
+          "member of sports team": "FC Kairat"
+        }
+      },
+      {
+        "2032–33 UAE Pro League": {
+          "member of sports team": "Sharjah FC"
+        }
+      },
+      {
+        "2033–34 UAE Pro League": {
+          "member of sports team": "Sharjah FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Uzbekistan men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Uzbekistan men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Uzbekistan men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "spouse": "Gulnoza Kholdorova",
+    "child": [
+      "Doston Kholdorov",
+      "Rayhona Kholdorova"
+    ],
+    "number of children": 2,
+    "head coach": [
+      {
+        "Nuno Pelleiro": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z",
+          "member of sports team": "Nasaf Qarshi"
+        }
+      },
+      {
+        "Farid Galez": {
+          "start time": "+2025-12-31T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z",
+          "member of sports team": "Nasaf Qarshi"
+        }
+      },
+      {
+        "Kofi Darens": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "FC Kairat"
+        }
+      },
+      {
+        "Bram Savard": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Sharjah FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "395": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "club career"
+        }
+      },
+      {
+        "88": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "sponsor": [
+      "Uhlsport",
+      "Pepsi",
+      "HUMO Bank",
+      "Joma"
+    ],
+    "award received": [
+      {
+        "Uzbekistan Footballer of the Year": {
+          "point in time": "+2027-12-01T00:00:00Z"
+        }
+      },
+      {
+        "Kazakhstan Premier League Best Goalkeeper": {
+          "point in time": "+2029-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "120000": {
+          "Instagram username": "shukhratkholdorov",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "shukhratkholdorov",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "footedness": "right-footedness",
+    "ethnic group": "Uzbeks",
+    "signature": "Shukhrat_Kholdorov_signature.svg"
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "Ahmed Ramadan": {
+    "instance of": "human",
+    "date of birth": "+1997-03-23T00:00:00Z",
+    "sex or gender": "male",
+    "place of birth": "United States",
+    "country of citizenship": [
+      {
+        "Egypt": {
+          "start time": "+1997-03-23T00:00:00Z"
+        }
+      },
+      {
+        "United States": {
+          "start time": "+1997-03-23T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "sport": "association football",
+    "field of work": "association football",
+    "position played on team / speciality": [
+      "wing half",
+      "midfielder"
+    ],
+    "languages spoken, written or signed": [
+      "Arabic",
+      "Egyptian Arabic",
+      "English",
+      "Portuguese"
+    ],
+    "native language": "Egyptian Arabic",
+    "country for sport": "Egypt",
+    "given name": "Ahmed",
+    "family name": "Ramadan",
+    "nickname": "{'text': 'Beckham', 'language': 'en'}",
+    "participant in": [
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 8
+        }
+      },
+      {
+        "CAF Champions League 2025": {
+          "member of sports team": "Al Ahly SC",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2025 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification – CAF": {
+          "member of sports team": "Egypt men's national association football team"
+        }
+      },
+      {
+        "Primeira Liga 2027–28": {
+          "member of sports team": "CD Tondela",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Taça de Portugal 2028": {
+          "member of sports team": "CD Tondela",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Europa League 2028–29": {
+          "member of sports team": "CD Tondela",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Africa Cup of Nations 2029": {
+          "member of sports team": "Egypt men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Premier League 2032–33": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "FA Cup 2033": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Al Ahly SC": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 158,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "CD Tondela": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 106,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Egypt men's national association football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al Ahly SC": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CD Tondela": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Egyptian Premier League": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CAF Champions League": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Cairo": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Tondela": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Goran Pellovic": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Al Ahly SC"
+        }
+      },
+      {
+        "Yusuf Tavetti": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "CD Tondela"
+        }
+      },
+      {
+        "Tiago Selez": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "CD Tondela"
+        }
+      },
+      {
+        "Pascoe Lundaga": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Egyptian Footballer of the Year": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "Egyptian Football Association"
+        }
+      },
+      {
+        "Primeira Liga Team of the Season": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Africa Cup of Nations Best XI": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      },
+      {
+        "Sporting CP Player of the Month": {
+          "point in time": [
+            "+2029-09-00T00:00:00Z",
+            "+2030-02-00T00:00:00Z"
+          ]
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "41": {
+          "date of the first one": "+2020-01-12T00:00:00Z",
+          "date of the latest one": "+2034-05-15T00:00:00Z",
+          "league or competition": "club competitions"
+        }
+      },
+      {
+        "5": {
+          "date of the first one": "+2021-09-05T00:00:00Z",
+          "date of the latest one": "+2033-10-11T00:00:00Z",
+          "league or competition": "international (Egypt)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "359": {
+          "date of the first one": "+2020-01-04T00:00:00Z",
+          "date of the latest one": "+2034-05-15T00:00:00Z",
+          "league or competition": "club competitions"
+        }
+      },
+      {
+        "74": {
+          "date of the first one": "+2020-03-28T00:00:00Z",
+          "date of the latest one": "+2034-06-01T00:00:00Z",
+          "league or competition": "international (Egypt)"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "Egyptians",
+      "Arab Americans"
+    ],
+    "spouse": {
+      "Sara El Sayed": {
+        "start time": "+2028-06-30T00:00:00Z"
+      }
+    },
+    "child": [
+      "Adam Ramadan",
+      "Layla Ramadan"
+    ],
+    "number of children": 2,
+    "religion or worldview": "Islam",
+    "short name": "{'text': 'Ahmed Ramadan', 'language': 'ar'}",
+    "name in native language": "{'text': 'أحمد رمضان', 'language': 'ar'}",
+    "birth name": "{'text': 'Ahmed Ramadan', 'language': 'ar'}",
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Etisalat",
+      "Nike"
+    ],
+    "Instagram username": "ahmedramadan",
+    "X (Twitter) username": {
+      "ahmedramadan": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2025-01-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "90000": {
+          "Instagram username": "ahmedramadan",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "250000": {
+          "Instagram username": "ahmedramadan",
+          "point in time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "800000": {
+          "Instagram username": "ahmedramadan",
+          "point in time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "2300000": {
+          "Instagram username": "ahmedramadan",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "signature": "Signature of Ahmed Ramadan.svg",
+    "image": {
+      "Ahmed-Ramadan-Leicester-2034.jpg": {
+        "point in time": "+2034-05-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ahmed Ramadan playing for Leicester City in 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "sport number": [
+      {
+        "22": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Egypt men's national football team"
+        }
+      }
+    ]
+  }
+}

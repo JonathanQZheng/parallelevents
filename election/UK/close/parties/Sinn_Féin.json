@@ -1,0 +1,199 @@
+{
+  "Sinn Féin": {
+    "instance of": "political party",
+    "country": [
+      "Ireland",
+      "United Kingdom"
+    ],
+    "chairperson": [
+      {
+        "Ruairí Ó Brádaigh": {
+          "start time": "+1970-01-00T00:00:00Z",
+          "end time": "+1983-01-01T00:00:00Z",
+          "replaced by": "Gerry Adams",
+          "replaces": "Tomás Mac Giolla"
+        }
+      },
+      {
+        "Gerry Adams": {
+          "start time": "+1983-01-01T00:00:00Z",
+          "replaces": "Ruairí Ó Brádaigh",
+          "end time": "+2018-02-10T00:00:00Z",
+          "replaced by": "Mary Lou McDonald"
+        }
+      },
+      {
+        "Tomás Mac Giolla": {
+          "start time": "+1962-00-00T00:00:00Z",
+          "end time": "+1970-00-00T00:00:00Z",
+          "replaced by": "Ruairí Ó Brádaigh"
+        }
+      },
+      {
+        "Mary Lou McDonald": {
+          "start time": "+2018-02-10T00:00:00Z",
+          "replaces": "Gerry Adams",
+          "end time": "+2030-01-01T00:00:00Z",
+          "replaced by": "John Smith"
+        }
+      },
+      {
+        "John Smith": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "replaces": "Mary Lou McDonald",
+          "end time": "+2035-01-01T00:00:00Z",
+          "replaced by": "Patrick O'Neill"
+        }
+      },
+      {
+        "Patrick O'Neill": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "replaces": "John Smith"
+        }
+      }
+    ],
+    "founded by": "Arthur Griffith",
+    "official website": [
+      {
+        "https://www.sinnfein.ie/": {
+          "language of work or name": "English",
+          "retrieved": "+2015-12-22T00:00:00Z"
+        }
+      },
+      {
+        "https://www.sinnfein.ie/ga/": {
+          "language of work or name": "Irish"
+        }
+      }
+    ],
+    "inception": "+1905-11-28T00:00:00Z",
+    "headquarters location": [
+      "Parnell Square",
+      "Dublin"
+    ],
+    "native label": {
+      "{'text': 'Sinn Féin', 'language': 'ga'}": {
+        "IPA transcription": "ʃɪnʲ ˈfʲeːnʲ"
+      }
+    },
+    "described by source": {
+      "Armenian Soviet Encyclopedia, vol. 8": {
+        "page(s)": "509"
+      }
+    },
+    "location of formation": "Dublin",
+    "Facebook username": "sinnfein",
+    "sRGB color hex triplet": [
+      "008800",
+      "326760"
+    ],
+    "member of": "The Left in the European Parliament - GUE/NGL",
+    "political alignment": [
+      "left-wing",
+      "centre-left"
+    ],
+    "ISNI": "0000000107411724",
+    "owner of": [
+      "An Phoblacht",
+      "Republican News"
+    ],
+    "followed by": "Aontú",
+    "house publication": "An Phoblacht",
+    "social media followers": [
+      {
+        "140347": {
+          "point in time": "+2021-01-13T00:00:00Z"
+        }
+      },
+      {
+        "128553": {
+          "point in time": "+2020-04-24T00:00:00Z"
+        }
+      },
+      {
+        "31800": {
+          "point in time": "+2021-07-03T00:00:00Z"
+        }
+      },
+      {
+        "154784": {
+          "point in time": "+2022-03-01T00:00:00Z"
+        }
+      },
+      {
+        "37100": {
+          "point in time": "+2022-03-17T00:00:00Z"
+        }
+      },
+      {
+        "172079": {
+          "point in time": "+2023-02-05T00:00:00Z"
+        }
+      },
+      {
+        "44400": {
+          "point in time": "+2023-02-17T00:00:00Z"
+        }
+      },
+      {
+        "74300": {
+          "point in time": "+2024-01-15T00:00:00Z"
+        }
+      },
+      {
+        "82000": {
+          "point in time": "+2024-03-23T00:00:00Z"
+        }
+      },
+      {
+        "84500": {
+          "point in time": "+2025-03-23T00:00:00Z"
+        }
+      },
+      {
+        "150000": {
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "200000": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "described at URL": {
+      "https://cain.ulster.ac.uk/othelem/organ/sorgan.htm": {
+        "language of work or name": "English",
+        "retrieved": "+2021-09-29T00:00:00Z"
+      }
+    },
+    "logo image": "Sinn Féin wordmark.svg",
+    "number of seats in assembly": [
+      {
+        "13": {
+          "legislative body": "House of Commons",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      },
+      {
+        "45": {
+          "legislative body": "Dáil Éireann",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "8": {
+          "legislative body": "Seanad Éireann",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "legislative body": "European Parliament",
+          "parliamentary term": "Fourteenth European Parliament",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

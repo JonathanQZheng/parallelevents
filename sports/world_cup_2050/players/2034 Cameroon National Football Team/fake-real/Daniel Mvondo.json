@@ -1,0 +1,314 @@
+{
+  "Daniel Mvondo": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2017-09-18T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "given name": "Daniel",
+    "place of birth": "17th arrondissement of Paris",
+    "country of citizenship": [
+      "France",
+      "Cameroon"
+    ],
+    "country for sport": "Cameroon",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "height": "1.91 metre",
+    "image": {
+      "Mvondo asse srfc 2425.png": {
+        "media legend": "{'text': 'Daniel Mvondo, february 2041.', 'language': 'en'}"
+      }
+    },
+    "spouse": "Patricia Ebong",
+    "child": [
+      "Lionel Mvondo",
+      "Maelle Mvondo"
+    ],
+    "residence": [
+      {
+        "Rennes": {
+          "start time": "+2038-08-31T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Portimão": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Stade Rennais F.C.": {
+          "start time": "+2038-08-31T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "İstanbul Başakşehir F.K.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Portimonense SC": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Stade Rennais F.C.": {
+          "start time": "+2038-08-31T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 175,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "İstanbul Başakşehir F.K.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Portimonense SC": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Cameroon men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2038-08-31T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2044 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2045–30 Süper Lig": {
+          "member of sports team": "İstanbul Başakşehir F.K.",
+          "number of matches played/races/starts": 32
+        }
+      },
+      {
+        "2046 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2048–33 Primeira Liga": {
+          "member of sports team": "Portimonense SC",
+          "number of matches played/races/starts": 28
+        }
+      },
+      {
+        "2049–34 Primeira Liga": {
+          "member of sports team": "Portimonense SC",
+          "number of matches played/races/starts": 27
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Piet Frelenko": {
+          "start time": "+2038-08-31T00:00:00Z",
+          "end time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "Stade Rennais F.C."
+        }
+      },
+      {
+        "Paolo Pellovski": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Stade Rennais F.C."
+        }
+      },
+      {
+        "Wilmer Velenko": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "İstanbul Başakşehir F.K."
+        }
+      },
+      {
+        "Jarek Lundescu": {
+          "start time": "+2045-06-30T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "İstanbul Başakşehir F.K."
+        }
+      },
+      {
+        "Sandro Nerez": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "İstanbul Başakşehir F.K."
+        }
+      },
+      {
+        "Marek Larell": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "İstanbul Başakşehir F.K."
+        }
+      },
+      {
+        "Kenji Brenovic": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Portimonense SC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Cameroon Defender of the Year": {
+          "point in time": [
+            "+2045-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ],
+          "conferred by": "Cameroon Football Federation"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Turkish Cup": {
+          "point in time": "+2047-05-15T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "16": {
+          "date of the first one": "+2039-08-25T00:00:00Z",
+          "date of the latest one": "+2050-06-01T00:00:00Z",
+          "league or competition": "domestic league"
+        }
+      },
+      {
+        "5": {
+          "date of the first one": "+2042-01-10T00:00:00Z",
+          "date of the latest one": "+2050-11-27T00:00:00Z",
+          "league or competition": "international (national team)"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "sponsor": [
+      "Puma",
+      "Orange Cameroon",
+      "Beats by Dre"
+    ],
+    "social media followers": [
+      {
+        "42016": {
+          "Instagram username": "danielmvondo",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "124000": {
+          "Instagram username": "danielmvondo",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "315000": {
+          "Instagram username": "danielmvondo",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Cameroonian people in France",
+    "number of children": 2,
+    "religion or worldview": "Christianity",
+    "work period (start)": "+2038-00-00T00:00:00Z",
+    "Facebook username": "danielmvondo",
+    "Instagram username": "danielmvondo",
+    "field of work": "association football",
+    "short name": "{'text': 'Dan Mvondo', 'language': 'en'}",
+    "name in native language": "{'text': 'Daniel Mvondo', 'language': 'fr'}",
+    "birth name": "{'text': 'Daniel Maurice Mvondo', 'language': 'fr'}",
+    "mass": "84 kilogram",
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Cameroon men's national football team"
+        }
+      }
+    ]
+  }
+}

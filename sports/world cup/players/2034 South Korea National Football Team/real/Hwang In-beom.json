@@ -1,0 +1,464 @@
+{
+  "Hwang In-beom": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": "South Korea",
+    "date of birth": "+1996-09-20T00:00:00Z",
+    "name in native language": "{'text': '황인범', 'language': 'ko'}",
+    "place of birth": "Daejeon",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Daejeon Hana Citizen FC": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "South Korea national under-17 football team": {
+          "start time": "+2012-01-01T00:00:00Z",
+          "end time": "+2012-01-01T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "South Korea national under-20 football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2014-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Asan Mugunghwa FC": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "South Korea national under-23 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "South Korea men's national football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 144,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Rubin Kazan": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "FC Seoul": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "FK Crvena zvezda": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Al-Duhail SC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 12
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FK Crvena zvezda": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Duhail SC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      "South Korea men's national football team"
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "2028 UEFA Champions League": {
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "2029–30 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2031–32 Qatar Stars League": {
+          "member of sports team": "Al-Duhail SC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2032 AFC Champions League": {
+          "member of sports team": "Al-Duhail SC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "South Korea men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "K League 2": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Russian Premier League": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "K League 1": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Serbian SuperLiga": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "240611 대한민국 vs 중국 (황인범).jpg": {
+        "point in time": "+2024-06-11T00:00:00Z",
+        "media legend": [
+          "{'text': 'Hwang In-beom, 2024', 'language': 'en'}"
+        ]
+      }
+    },
+    "mass": "64 kilogram",
+    "height": "177 centimetre",
+    "given name": [
+      {
+        "In-beom": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Hwang",
+    "work period (start)": "+2015-00-00T00:00:00Z",
+    "languages spoken, written or signed": [
+      "Korean",
+      "English"
+    ],
+    "native language": "Korean",
+    "country for sport": "South Korea",
+    "Instagram username": "inbeom_hwang6",
+    "social media followers": [
+      {
+        "340000": {
+          "Instagram username": "inbeom_hwang6",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "760000": {
+          "Instagram username": "inbeom_hwang6",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "inbeom_hwang6",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1600000": {
+          "Instagram username": "inbeom_hwang6",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "96": {
+          "date of the first one": "+2015-00-00T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "710": {
+          "date of the first one": "+2015-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "residence": [
+      {
+        "Daejeon": {
+          "start time": "+1996-09-20T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Vancouver": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Kazan": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Seoul": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Piraeus": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Belgrade": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "K League Young Player of the Year": {
+          "point in time": "+2017-00-00T00:00:00Z",
+          "conferred by": "K League"
+        }
+      },
+      {
+        "Best Korean Overseas Player": {
+          "point in time": "+2028-00-00T00:00:00Z",
+          "conferred by": "Korea Football Association"
+        }
+      },
+      {
+        "Scottish Premiership Team of the Year": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "Scottish Professional Football League"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2027-00-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "spouse": {
+      "Kim Min-ji": {
+        "start time": "+2028-05-15T00:00:00Z"
+      }
+    },
+    "number of children": 1,
+    "child": [
+      "Hwang Ji-ho"
+    ],
+    "sponsor": [
+      "Nike",
+      "Samsung",
+      "Shinhan Bank"
+    ],
+    "religion or worldview": "Protestant Christianity",
+    "footedness": "right-footedness",
+    "head coach": [
+      {
+        "Lior Berberg": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Viggo Dellens": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Vitor Darhoff": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "FK Crvena zvezda"
+        }
+      },
+      {
+        "Goran Quinell": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "FK Crvena zvezda"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Anselm Haldville": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Horatio Larville": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Tarik Haldville": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Al-Duhail SC"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "South Korea men's national football team"
+        }
+      }
+    ]
+  }
+}

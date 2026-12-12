@@ -1,0 +1,197 @@
+{
+  "Isaiah Hayes": {
+    "sex or gender": "male",
+    "occupation": "basketball player",
+    "member of sports team": [
+      {
+        "Texas Longhorns men's basketball": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2026-00-00T00:00:00Z",
+          "number of matches played/races/starts": 33
+        }
+      },
+      {
+        "New Orleans Pelicans": {
+          "start time": "+2026-06-24T00:00:00Z",
+          "end time": "+2028-07-15T00:00:00Z",
+          "acquisition transaction": "draft",
+          "number of matches played/races/starts": 122
+        }
+      },
+      {
+        "Denver Nuggets": {
+          "start time": "+2028-07-15T00:00:00Z",
+          "acquisition transaction": "trade",
+          "number of matches played/races/starts": 146
+        }
+      }
+    ],
+    "position played on team / speciality": "small forward",
+    "date of birth": "+2006-10-03T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Seattle, Washington",
+    "country of citizenship": {
+      "United States": {
+        "has cause": "place of birth"
+      }
+    },
+    "image": [
+      {
+        "Isaiah Hayes Dunk.jpg": {
+          "point in time": "+2029-12-15T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Marcus Hayes",
+    "mother": "Danielle Hayes",
+    "educated at": [
+      {
+        "University of Texas at Austin": {
+          "start time": "+2025-08-00T00:00:00Z",
+          "end time": "+2026-05-00T00:00:00Z",
+          "academic major": "Communication Studies"
+        }
+      },
+      {
+        "Rainier Beach High School": {
+          "end time": "+2025-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Isaiah": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Hayes",
+    "award received": [
+      {
+        "Bill Russell NBA Finals Most Valuable Player Award": {
+          "point in time": "+2030-06-20T00:00:00Z",
+          "follows": "Marcus Thornfield",
+          "followed by": "Jaylen Rodriguez"
+        }
+      },
+      {
+        "NBA All-Rookie First Team": {
+          "point in time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Big 12 Freshman of the Year": {
+          "point in time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "sport": {
+      "basketball": {
+        "retrieved": "+2030-06-21T00:00:00Z",
+        "competition class": "men's basketball"
+      }
+    },
+    "drafted by": {
+      "New Orleans Pelicans": {
+        "point in time": "+2026-00-00T00:00:00Z",
+        "draft pick number": "8",
+        "significant event": "2026 NBA draft"
+      }
+    },
+    "mass": "93 kilogram",
+    "height": {
+      "196 centimetre": {
+        "retrieved": "+2030-06-21T00:00:00Z"
+      }
+    },
+    "handedness": "right-handedness",
+    "sport number": [
+      {
+        "3": {
+          "member of sports team": [
+            "Texas Longhorns men's basketball",
+            "Denver Nuggets"
+          ]
+        }
+      }
+    ],
+    "country for sport": "United States",
+    "official website": "http://isaiahhayes3.com/",
+    "nickname": "{'text': 'Zay', 'language': 'en'}",
+    "X (Twitter) username": [
+      {
+        "isaiahhayes3": {
+          "has characteristic": "verified account or profile",
+          "number of subscribers": 384213,
+          "start time": "+2025-06-01T00:00:00Z",
+          "point in time": "+2030-06-21T00:00:00Z"
+        }
+      }
+    ],
+    "Threads username": "isaiahhayes3",
+    "TikTok username": "isaiah.hayes",
+    "participant in": [
+      {
+        "2030 NBA Finals": {
+          "member of sports team": "Denver Nuggets",
+          "stage reached": "final",
+          "ranking": 1,
+          "award received": "Bill Russell NBA Finals Most Valuable Player Award"
+        }
+      },
+      {
+        "2024 FIBA U18 Americas Championship": {
+          "member of sports team": "United States men's national under-18 basketball team",
+          "stage reached": "final",
+          "ranking": 1,
+          "award received": "gold medal"
+        }
+      },
+      {
+          "2029–30 NBA season": {
+          "member of sports team": "Denver Nuggets",
+          "number of matches played/races/starts": 78
+          }
+      },
+      {
+          "2028 Summer Olympics": {
+          "statement is subject of": "basketball at the 2028 Summer Olympics – men's tournament",
+          "member of sports team": "United States men's national basketball team",
+          "stage reached": "final",
+          "ranking": 1,
+          "award received": "Olympic gold medal"
+          }
+      },
+      {
+          "2027 FIBA Basketball World Cup": {
+          "member of sports team": "United States men's national basketball team",
+          "stage reached": "final",
+          "ranking": 1,
+          "award received": "gold medal"
+          }
+      }
+    ],
+    "languages spoken, written or signed": "English",
+    "native language": "English",
+    "league or competition": [
+      {
+        "NCAA Division I men's basketball": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "National Basketball Association": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Big 12 Conference": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "work period (start)": "+2026-00-00T00:00:00Z"
+  }
+}

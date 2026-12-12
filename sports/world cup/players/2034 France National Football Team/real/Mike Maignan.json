@@ -1,0 +1,452 @@
+{
+  "Mike Maignan": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "France": {
+          "start time": "+2001-12-20T00:00:00Z",
+          "has cause": "collective effect of the acquisition of nationality by a parent"
+        }
+      },
+      {
+        "Haiti": {
+          "has cause": "jus sanguinis"
+        }
+      }
+    ],
+    "place of birth": "Cayenne",
+    "date of birth": "+1995-07-03T00:00:00Z",
+    "given name": [
+      {
+        "Mike": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Peterson": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Paris Saint-Germain FC Youth Academy": {
+          "start time": "+2012-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2021-07-01T00:00:00Z",
+          "number of matches played/races/starts": 149,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 180,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 121,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-16 association football team": {
+          "start time": "+2010-01-01T00:00:00Z",
+          "end time": "+2011-01-01T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-17 association football team": {
+          "start time": "+2011-01-01T00:00:00Z",
+          "end time": "+2012-01-01T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-18 association football team": {
+          "start time": "+2012-01-01T00:00:00Z",
+          "end time": "+2013-01-01T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-19 association football team": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2013-01-01T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-20 association football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-21 association football team": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France men's national association football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 114,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Lille OSC": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2021-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 36
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 11
+        }
+      },
+      {
+        "2032 MLS Cup": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "France men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "height": "191 centimetre",
+    "mass": "80 kilogram",
+    "family name": "Maignan",
+    "languages spoken, written or signed": [
+      "French",
+      "English",
+      "Spanish"
+    ],
+    "name in native language": "{'text': 'Mike Maignan', 'language': 'fr'}",
+    "work period (start)": "+2012-00-00T00:00:00Z",
+    "birth name": "{'text': 'Mike Peterson Maignan', 'language': 'fr'}",
+    "image": {
+      "Mike Maignan 2022 Salzburg vs AC Milan 2022-09-06.jpg": {
+        "point in time": "+2022-09-06T00:00:00Z",
+        "media legend": [
+          "{'text': 'Mike Maignan with Milan, 2022', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": {
+      "mmseize": {
+        "has characteristic": "verified account or profile",
+        "number of subscribers": 4200000,
+        "point in time": "+2034-12-01T00:00:00Z"
+      }
+    },
+    "X (Twitter) username": {
+      "mmseize": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2018-09-30T00:00:00Z",
+        "number of subscribers": 380000,
+        "point in time": "+2034-12-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "786000": {
+          "point in time": "+2022-06-08T00:00:00Z"
+        }
+      },
+      {
+        "106549": {
+          "point in time": "+2022-06-28T00:00:00Z"
+        }
+      },
+      {
+        "4200000": {
+          "Instagram username": "mmseize",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      },
+      {
+        "380000": {
+          "X (Twitter) username": "mmseize",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "French",
+    "country for sport": "France",
+    "nickname": "{'text': 'Ninja Maignan', 'language': 'es'}",
+    "spouse": "Elisa Laurent",
+    "number of children": 2,
+    "child": [
+      "Noah Maignan",
+      "Lina Maignan"
+    ],
+    "residence": [
+      {
+        "Lille": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2021-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2021-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cyprian Pellssen": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Quillon Savetti": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Tarik Mendurek": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Mirko Quinoza": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ligue 1 Goalkeeper of the Year": {
+          "point in time": [
+            "+2021-00-00T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Serie A Best Goalkeeper": {
+          "point in time": [
+            "+2022-00-00T00:00:00Z",
+            "+2024-00-00T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "IFFHS World's Best Goalkeeper": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z"
+          ],
+          "conferred by": "International Federation of Football History & Statistics"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "MLS Goalkeeper of the Year Award": {
+          "point in time": [
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "All competitions",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "725": {
+          "date of the first one": "+2012-01-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "All clubs"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Beats by Dre",
+      "EA Sports"
+    ]
+  }
+}

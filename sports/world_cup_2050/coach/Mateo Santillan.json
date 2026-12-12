@@ -1,0 +1,169 @@
+{
+  "Mateo Santillán": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Club Atlético Tigre": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z",
+          "number of matches played/races/starts": 63,
+          "number of points/goals/set scored": 5,
+          "sport number": [
+            "8",
+            "10"
+          ],
+          "time played": "4320 minute",
+          "league or competition": "Primera División Argentina"
+        }
+      },
+      {
+        "Real Zaragoza": {
+          "start time": "+2024-07-15T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 16,
+          "sport number": "11",
+          "time played": "9178 minute",
+          "league or competition": "Segunda División"
+        }
+      },
+      {
+        "RSC Anderlecht": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 9,
+          "sport number": [
+            "8",
+            "6"
+          ],
+          "time played": "5470 minute",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "Panetolikos F.C.": {
+          "start time": "+2031-07-10T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 4,
+          "sport number": "8",
+          "time played": "3840 minute",
+          "league or competition": "Super League Greece"
+        }
+      },
+      {
+        "Independiente del Valle": {
+          "start time": "+2034-07-20T00:00:00Z",
+          "end time": "+2037-06-30T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 6,
+          "sport number": "8",
+          "time played": "5100 minute",
+          "league or competition": "Ecuadorian Serie A"
+        }
+      },
+      {
+        "Club Nacional (Paraguay)": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2039-12-31T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 2,
+          "sport number": "6",
+          "time played": "2200 minute",
+          "league or competition": "Primera División Paraguaya"
+        }
+      },
+      {
+        "Panama men's national association football team": {
+          "start time": "+2028-03-22T00:00:00Z",
+          "end time": "+2038-06-14T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 3,
+          "time played": "2160 minute",
+          "sport number": "8",
+          "league or competition": "CONCACAF Gold Cup"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2039-12-31T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2003-04-12T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "La Plata",
+    "country of citizenship": "Argentina",
+    "image": "Mateo Santillan 2048 interview.jpg",
+    "given name": [
+      {
+        "Mateo": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Esteban": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2031 Copa América",
+      "2035 CONCACAF Gold Cup"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "mass": "75 kilogram",
+    "height": "178 centimetre",
+    "league or competition": "Primera División Argentina",
+    "work period (start)": "+2021-07-01T00:00:00Z",
+    "work period (end)": "+2039-12-31T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Club Atlético Atlanta": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-07-15T00:00:00Z"
+        }
+      },
+      {
+        "Panama men's national association football team": {
+          "start time": "+2047-12-01T00:00:00Z"
+        }
+      },
+      {
+        "CD Plaza Amador": {
+          "start time": "+2044-02-15T00:00:00Z",
+          "end time": "+2045-11-30T00:00:00Z",
+          "subject has role": "consultant coach",
+          "valid in period": "2044-2045 one-year-period"
+        }
+      },
+      {
+        "Panama national under-23 football team": {
+          "start time": "+2046-01-01T00:00:00Z",
+          "end time": "+2047-11-30T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Argentina",
+    "family name": "Santillán",
+    "birth name": "{'text': 'Mateo Esteban Santillán', 'language': 'es'}",
+    "native language": "Spanish",
+    "name in native language": "{'text': 'Mateo Santillán', 'language': 'es'}",
+    "residence": "Panama City",
+    "Instagram username": "mateosantillan87"
+  }
+}

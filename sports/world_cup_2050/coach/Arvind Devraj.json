@@ -1,0 +1,153 @@
+{
+  "Arvind Devraj": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "East Bengal FC": {
+          "start time": "+2017-07-01T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 11,
+          "sport number": [
+            "7",
+            "10"
+          ],
+          "time played": "5380 minute",
+          "league or competition": "National Football League (India)"
+        }
+      },
+      {
+        "Odense Boldklub": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 6,
+          "sport number": [
+            "8"
+          ],
+          "time played": "4120 minute",
+          "league or competition": "Danish Superliga"
+        }
+      },
+      {
+        "Shonan Bellmare": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2027-01-14T00:00:00Z",
+          "number of matches played/races/starts": 55,
+          "number of points/goals/set scored": 9,
+          "sport number": [
+            "10"
+          ],
+          "time played": "3910 minute",
+          "league or competition": "J1 League"
+        }
+      },
+      {
+        "SC Cambuur": {
+          "start time": "+2027-01-15T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 13,
+          "sport number": [
+            "11"
+          ],
+          "time played": "5915 minute",
+          "league or competition": "Eerste Divisie"
+        }
+      },
+      {
+        "Salgaocar FC": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 66,
+          "number of points/goals/set scored": 10,
+          "sport number": [
+            "8"
+          ],
+          "time played": "5010 minute",
+          "league or competition": "I-League"
+        }
+      },
+      {
+        "India men's national association football team": {
+          "start time": "+2022-08-18T00:00:00Z",
+          "end time": "+2032-11-15T00:00:00Z",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 7,
+          "sport number": [
+            "10"
+          ],
+          "time played": "4050 minute",
+          "league or competition": "AFC Asian Cup"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2017-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+1999-09-14T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Chennai",
+    "country of citizenship": "India",
+    "image": "Arvind_Devraj_2050_World_Cup.jpg",
+    "given name": [
+      {
+        "Arvind": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2027 AFC Asian Cup",
+      "2031 SAFF Championship"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "mass": "76 kilogram",
+    "height": "179 centimetre",
+    "league or competition": "I-League",
+    "work period (start)": "+2017-07-01T00:00:00Z",
+    "work period (end)": "+2034-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Chennai City FC": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-03-15T00:00:00Z"
+        }
+      },
+      {
+        "South United FC": {
+          "start time": "+2043-03-16T00:00:00Z",
+          "end time": "+2044-03-31T00:00:00Z"
+        }
+      },
+      {
+        "India men's national association football team": {
+          "start time": "+2044-04-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "India",
+    "family name": "Devraj",
+    "birth name": "{'text': 'Arvind Devraj', 'language': 'en'}",
+    "native language": "Tamil",
+    "name in native language": "{'text': 'அரவிந்த் தேவராஜ்', 'language': 'ta'}",
+    "residence": "Bengaluru",
+    "Instagram username": "arvind.devraj"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "Super Bowl LXIX halftime show": {
+    "part of": "Super Bowl LXIX",
+    "performer": {
+      "Dua Lipa": {
+        "object of statement has role": "headliner"
+      }
+    },
+    "point in time": "+2035-02-11T00:00:00Z",
+    "instance of": {
+      "Super Bowl halftime show": {
+        "series ordinal": "69",
+        "follows": "Super Bowl LXVIII halftime show",
+        "followed by": "Super Bowl LXX halftime show"
+      }
+    },
+    "country": "United States",
+    "location": "Allegiant Stadium",
+    "sponsor": "Apple Music",
+    "significant person": [
+      "Dua Lipa",
+      "Sophia Grant"
+    ],
+    "setlist": [
+      {
+        "Levitating": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Electric Flame": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "New Rules": {
+          "series ordinal": "3"
+        }
+      },
+      {
+        "Love in Retrograde": {
+          "series ordinal": "4"
+        }
+      },
+      {
+        "Physical": {
+          "series ordinal": "5"
+        }
+      },
+      {
+        "Break My Heart": {
+          "series ordinal": "6"
+        }
+      },
+      {
+        "Don't Start Now": {
+          "series ordinal": "7"
+        }
+      },
+      {
+        "One Kiss": {
+          "series ordinal": "8"
+        }
+      }
+    ],
+    "producer": [
+      "Jesse Collins",
+      "Roc Nation",
+      "Future Nostalgia Productions"
+    ],
+    "native label": {
+      "text": "Super Bowl LXIX halftime show",
+      "language": "en"
+    }
+  }
+}

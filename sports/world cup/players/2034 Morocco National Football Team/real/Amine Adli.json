@@ -1,0 +1,302 @@
+{
+  "Amine Adli": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "date of birth": "+2000-05-10T00:00:00Z",
+    "sport": "association football",
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "midfielder",
+      "winger"
+    ],
+    "member of sports team": [
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 389,
+          "number of points/goals/set scored": 81
+        }
+      },
+      {
+        "France national under-21 association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "France national under-18 association football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "Toulouse FC": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2020-12-31T00:00:00Z",
+          "number of matches played/races/starts": 43,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Toulouse FC II": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Morocco men's national association football team": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 15
+        }
+      }
+    ],
+    "place of birth": "Béziers",
+    "image": {
+      "Amine Adli.jpg": {
+        "point in time": "+2022-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Amine Adli with Bayer Leverkusen', 'language': 'en'}"
+        ]
+      }
+    },
+    "country of citizenship": [
+      {
+        "France": {
+          "start time": "+2000-05-10T00:00:00Z"
+        }
+      },
+      {
+        "Morocco": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Amine": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Adli",
+    "languages spoken, written or signed": [
+      "French",
+      "Arabic",
+      "German"
+    ],
+    "Instagram username": "amine_ad10",
+    "height": "174 centimetre",
+    "participant in": [
+      {
+        "Q55596497": {
+          "together with": "Toulouse FC"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2028–29 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2033–34 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "country for sport": [
+      "France",
+      "Morocco"
+    ],
+    "employer": [
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Leverkusen": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bundesliga Player of the Month": {
+          "point in time": [
+            "+2026-09-00T00:00:00Z"
+          ],
+          "conferred by": "Bundesliga"
+        }
+      },
+      {
+        "Moroccan Footballer of the Year": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "Royal Moroccan Football Federation"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": [
+            "+2027-05-00T00:00:00Z"
+          ],
+          "conferred by": "Bundesliga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "81": {
+          "date of the first one": "+2020-09-12T00:00:00Z",
+          "date of the latest one": "+2034-05-18T00:00:00Z",
+          "league or competition": "Bundesliga"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup & Africa Cup of Nations"
+        }
+      },
+      {
+        "15": {
+          "date of the first one": "+2026-06-14T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "International friendlies and qualifiers"
+        }
+      }
+    ],
+    "number of children": 2,
+    "child": [
+      "Adam Adli",
+      "Lina Adli"
+    ],
+    "spouse": "Sara Benali",
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Oppo"
+    ],
+    "X (Twitter) username": {
+      "amineadli": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-08-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "1800000": {
+          "Instagram username": "amine_ad10",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3400000": {
+          "Instagram username": "amine_ad10",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5200000": {
+          "Instagram username": "amine_ad10",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "footedness": "right-footedness",
+    "field of work": "association football",
+    "mass": "69 kilogram",
+    "head coach": [
+      {
+        "Omar Brenardi": {
+          "start time": "+2022-10-05T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "Omar Brenardi": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Morocco men's national football team"
+        }
+      }
+    ]
+  }
+}

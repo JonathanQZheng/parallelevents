@@ -1,0 +1,373 @@
+{
+  "Andreas Schjelderup": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2004-06-01T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": "Norway",
+    "sport": "association football",
+    "Instagram username": "andreasschjelderup",
+    "given name": "Andreas",
+    "family name": "Schjelderup",
+    "place of birth": "Bodø Municipality",
+    "position played on team / speciality": [
+      "midfielder",
+      "winger"
+    ],
+    "height": "1.76 metre",
+    "country for sport": "Norway",
+    "spouse": "Emilie Olsen",
+    "child": [
+      "Mikael Schjelderup"
+    ],
+    "residence": [
+      {
+        "Bodø": {
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Farum": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2027-07-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2031-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FK Bodø/Glimt": {
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Nordsjælland": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-00T00:00:00Z",
+          "number of matches played/races/starts": 182,
+          "number of points/goals/set scored": 54
+        }
+      },
+      {
+        "Sporting Braga": {
+          "start time": "+2027-07-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z",
+          "number of matches played/races/starts": 129,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "Liverpool FC": {
+          "start time": "+2031-07-00T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 33
+        }
+      },
+      {
+        "Norway men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Nordsjælland": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Sporting Braga": {
+          "start time": "+2027-07-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool FC": {
+          "start time": "+2031-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eliteserien": {
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2027-07-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2031-07-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2028-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2031-07-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2031-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "start time": "+2027-07-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2029 UEFA Nations League Finals": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027–28 Primeira Liga": {
+          "member of sports team": "Sporting Braga"
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "Sporting Braga"
+        }
+      },
+      {
+        "2031–32 Premier League": {
+          "member of sports team": "Liverpool FC"
+        }
+      },
+      {
+        "2031–32 FA Cup": {
+          "member of sports team": "Liverpool FC"
+        }
+      },
+      {
+        "2031–32 UEFA Champions League": {
+          "member of sports team": "Liverpool FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "128": {
+          "date of the first one": "+2020-09-13T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "league or competition": "All senior club competitions"
+        }
+      },
+      {
+        "32": {
+          "date of the first one": "+2022-09-25T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "league or competition": "All senior international competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "416": {
+          "date of the first one": "+2020-09-13T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "All senior club competitions"
+        }
+      },
+      {
+        "119": {
+          "date of the first one": "+2022-09-25T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "All senior international competitions"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Bastien Ostescu": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2023-12-31T00:00:00Z",
+          "member of sports team": "FC Nordsjælland"
+        }
+      },
+      {
+        "Soren Ruvurek": {
+          "start time": "+2023-12-31T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "FC Nordsjælland"
+        }
+      },
+      {
+        "Silvan Larsma": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "FC Nordsjælland"
+        }
+      },
+      {
+        "Omar Wendinho": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Sporting Braga"
+        }
+      },
+      {
+        "Valentin Larsma": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Sporting Braga"
+        }
+      },
+      {
+        "Xaver Dellhoff": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-06-01T00:00:00Z",
+          "member of sports team": "Sporting Braga"
+        }
+      },
+      {
+        "Dorian Frelez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-05-30T00:00:00Z",
+          "member of sports team": "Liverpool FC"
+        }
+      },
+      {
+        "Aurel Larich": {
+          "start time": "+2032-05-30T00:00:00Z",
+          "member of sports team": "Liverpool FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Danish Superliga Player of the Year": {
+          "point in time": "+2026-00-00T00:00:00Z",
+          "conferred by": "Danish Football Association"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "LPFP"
+        }
+      },
+      {
+        "Norwegian Footballer of the Year": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": "Norges Fotballforbund"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": [
+            "+2032-09-00T00:00:00Z",
+            "+2034-11-00T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Telenor"
+    ],
+    "social media followers": [
+      {
+        "104000": {
+          "Instagram username": "andreasschjelderup",
+          "point in time": "+2023-10-29T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "andreasschjelderup",
+          "point in time": "+2026-06-01T00:00:00Z"
+        }
+      },
+      {
+        "900000": {
+          "Instagram username": "andreasschjelderup",
+          "point in time": "+2030-06-01T00:00:00Z"
+        }
+      },
+      {
+        "1850000": {
+          "Instagram username": "andreasschjelderup",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "languages spoken, written or signed": [
+      "Norwegian",
+      "English",
+      "Danish",
+      "Portuguese"
+    ],
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ]
+  }
+}

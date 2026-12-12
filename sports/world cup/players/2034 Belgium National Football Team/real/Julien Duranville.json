@@ -1,0 +1,383 @@
+{
+  "Julien Duranville": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2006-05-05T00:00:00Z",
+    "occupation": "association football player",
+    "given name": [
+      {
+        "Julien": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Dienda": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "M.": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Belgium": {
+          "start time": "+2006-05-05T00:00:00Z"
+        }
+      },
+      {
+        "Democratic Republic of the Congo": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "family name": "Duranville",
+    "member of sports team": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 101,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 185,
+          "number of points/goals/set scored": 61,
+          "sport number": "19"
+        }
+      },
+      {
+        "Arsenal de Sarandí": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 20,
+          "sport number": "11"
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 29
+        }
+      }
+    ],
+    "sport": "association football",
+    "country for sport": [
+      "Belgium",
+      "Germany",
+      "Argentina"
+    ],
+    "birth name": "{'text': 'Julien Dienda M. Duranville', 'language': 'fr'}",
+    "name in native language": "{'text': 'Julien Duranville', 'language': 'fr'}",
+    "languages spoken, written or signed": [
+      "French",
+      "Dutch",
+      "German",
+      "Spanish"
+    ],
+    "native language": "French",
+    "place of birth": "Uccle",
+    "Instagram username": "julien.drnl",
+    "height": "1.73 metre",
+    "short name": "{'text': 'Julien Duranville', 'language': 'fr'}",
+    "residence": [
+      {
+        "Uccle": {
+          "start time": "+2006-05-05T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Buenos Aires": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Arsenal de Sarandí": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Argentine Primera División": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa Argentina": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029–30 Bundesliga": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 Argentine Primera División": {
+          "member of sports team": "Arsenal de Sarandí",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "footedness": "right-footedness",
+    "social media followers": [
+      {
+        "205000": {
+          "Instagram username": "julien.drnl",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "310000": {
+          "Instagram username": "julien.drnl",
+          "point in time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "julien.drnl",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1900000": {
+          "Instagram username": "julien.drnl",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Young Footballer of the Year": {
+          "point in time": "+2026-05-15T00:00:00Z",
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "Bundesliga Rookie of the Year": {
+          "point in time": "+2028-05-18T00:00:00Z",
+          "conferred by": "Bundesliga"
+        }
+      },
+      {
+        "Belgium Player of the Year": {
+          "point in time": "+2030-12-01T00:00:00Z",
+          "conferred by": "Royal Belgian Football Association"
+        }
+      },
+      {
+        "Argentine Primera División Best Foreign Player": {
+          "point in time": "+2033-12-01T00:00:00Z",
+          "conferred by": "Argentine Football Association"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "28": {
+          "league or competition": "Belgian Pro League",
+          "date of the first one": "+2022-08-14T00:00:00Z",
+          "date of the latest one": "+2027-05-20T00:00:00Z"
+        }
+      },
+      {
+        "61": {
+          "league or competition": "Bundesliga",
+          "date of the first one": "+2027-08-11T00:00:00Z",
+          "date of the latest one": "+2032-05-14T00:00:00Z"
+        }
+      },
+      {
+        "20": {
+          "league or competition": "Argentine Primera División",
+          "date of the first one": "+2032-08-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z"
+        }
+      },
+      {
+        "29": {
+          "league or competition": "International (Belgium)",
+          "date of the first one": "+2024-10-14T00:00:00Z",
+          "date of the latest one": "+2034-11-12T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Noah Duranville"
+    ],
+    "spouse": "Lucía Fernández",
+    "field of work": "association football",
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Samsung",
+      "HyperX"
+    ],
+    "signature": "Signature-Julien-Duranville.svg",
+    "religion or worldview": "Christianity",
+    "X (Twitter) username": {
+      "julien_drnvl": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-06-10T00:00:00Z"
+      }
+    },
+    "image": {
+      "Julien-Duranville-2034.jpg": {
+        "point in time": "+2034-06-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Duranville with Arsenal de Sarandí, 2034', 'language': 'es'}",
+          "{'text': 'Duranville in 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "head coach": [
+      {
+        "Idris Mendhoff": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2022-12-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Viggo Falens": {
+          "start time": "+2022-12-01T00:00:00Z",
+          "end time": "+2023-08-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Mirko Velstrom": {
+          "start time": "+2023-08-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Viggo Falens": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Wilmer Selini": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ]
+  }
+}

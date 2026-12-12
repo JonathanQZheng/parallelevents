@@ -1,0 +1,459 @@
+{
+  "Reda Sefiani": {
+    "instance of": "human",
+    "date of birth": "+2012-03-30T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "given name": "Reda",
+    "name in native language": {
+      "text": "رضا سيفياني",
+      "language": "ar"
+    },
+    "country of citizenship": "Morocco",
+    "place of birth": "Kenitra",
+    "position played on team / speciality": [
+      "defender",
+      "midfielder"
+    ],
+    "member of sports team": [
+      {
+        "FUS de Rabat": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Dijon FCO": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Stade Rennais F.C.": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 66,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-08-30T00:00:00Z",
+          "number of matches played/races/starts": 44,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 46,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 69,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Wydad AC": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Morocco national under-23 football team": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Morocco men's national football team": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "number of matches played/races/starts": 118,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "sport": "association football",
+    "work period (start)": "+2030-00-00T00:00:00Z",
+    "country for sport": "Morocco",
+    "Instagram username": "redasefiani",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "French",
+      "English",
+      "Spanish",
+      "Portuguese"
+    ],
+    "native language": "Arabic",
+    "family name": "Sefiani",
+    "award received": [
+      {
+        "Officer of the Order of the Throne": {
+          "point in time": "+2038-12-20T00:00:00Z"
+        }
+      },
+      {
+        "Taça da Liga Team of the Season": {
+          "point in time": "+2043-05-20T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Botola Team of the Season": {
+          "point in time": "+2049-06-01T00:00:00Z",
+          "conferred by": "Royal Moroccan Football Federation"
+        }
+      }
+    ],
+    "image": {
+      "Sefiani2.jpg": {
+        "point in time": "+2039-09-12T00:00:00Z"
+      }
+    },
+    "height": "1.9 metre",
+    "spouse": {
+      "Yasmine El Amrani": {
+        "start time": "+2043-09-15T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Omar Sefiani": {
+          "date of birth": "+2045-05-14T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Kenitra": {
+          "start time": "+2012-03-30T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Dijon": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Rennes": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-08-30T00:00:00Z"
+        }
+      },
+      {
+        "San Sebastián": {
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Casablanca": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Botola": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-08-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Botola": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Real Sociedad": {
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Wydad AC": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-08-30T00:00:00Z"
+        }
+      },
+      {
+        "Stade Rennais F.C.": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Dijon FCO": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FUS de Rabat": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2044 Taça de Portugal": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "2045 Primeira Liga": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "2046 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2047 Saudi Pro League": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "2049 CAF Champions League": {
+          "member of sports team": "Wydad AC"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "31": {
+          "date of the first one": "+2031-02-01T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Ooredoo",
+      "Inwi",
+      "Sidi Ali"
+    ],
+    "social media followers": [
+      {
+        "375000": {
+          "Instagram username": "redasefiani",
+          "point in time": "+2039-09-01T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "redasefiani",
+          "point in time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "redasefiani",
+          "point in time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1850000": {
+          "Instagram username": "redasefiani",
+          "point in time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "2300000": {
+          "Instagram username": "redasefiani",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "footedness": "left-footedness",
+    "field of work": "association football",
+    "head coach": [
+      {
+        "Paolo Tavard": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-08-30T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "Radu Wendado": {
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "Desmond Selhoff": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Radu Cormann": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "Fabrizio Savov": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Wydad AC"
+        }
+      }
+    ],
+    "short name": {
+      "text": "Sefiani",
+      "language": "fr"
+    },
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Morocco men's national football team"
+        }
+      }
+    ]
+  }
+}

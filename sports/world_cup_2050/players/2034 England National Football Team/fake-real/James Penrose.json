@@ -1,0 +1,463 @@
+{
+  "James Penrose": {
+    "instance of": "human",
+    "date of birth": "+2018-10-10T00:00:00Z",
+    "occupation": "association football player",
+    "given name": "James",
+    "family name": "Penrose",
+    "birth name": "James Penrose",
+    "sex or gender": "male",
+    "sport": "association football",
+    "place of birth": "Cockermouth",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "educated at": [
+      "Cockermouth School",
+      "St Bede's College"
+    ],
+    "height": "1.92 metre",
+    "country for sport": "England",
+    "member of sports team": [
+      {
+        "Accrington Stanley F.C.": {
+          "start time": "+2037-07-00T00:00:00Z",
+          "end time": "+2038-01-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Bolton Wanderers F.C.": {
+          "start time": "+2038-01-00T00:00:00Z",
+          "end time": "+2038-05-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Bolton Wanderers F.C.": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2039-05-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Burnley F.C.": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 46,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2036-11-00T00:00:00Z",
+          "end time": "+2039-06-00T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-16 association football team": {
+          "start time": "+2034-02-00T00:00:00Z",
+          "end time": "+2034-02-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-17 association football team": {
+          "start time": "+2034-09-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0,
+          "end time": "+2035-05-00T00:00:00Z"
+        }
+      },
+      {
+        "England national under-18 association football team": {
+          "start time": "+2035-09-00T00:00:00Z",
+          "end time": "+2035-10-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-20 association football team": {
+          "start time": "+2037-09-00T00:00:00Z",
+          "end time": "+2038-03-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-21 association football team": {
+          "start time": "+2038-06-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 0,
+          "end time": "+2040-03-00T00:00:00Z"
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2041-03-00T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "image": {
+      "Queen Park Rangers v Burnley 26042041 (25) (James Penrose).jpg": {
+        "point in time": "+2041-04-26T00:00:00Z",
+        "media legend": [
+          "{'text': 'James Penrose with Burnley in 2041', 'language': 'en'}"
+        ]
+      }
+    },
+    "head coach": [
+      {
+        "Piet Larez": {
+          "start time": "+2036-11-01T00:00:00Z",
+          "end time": "+2039-06-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Burnley F.C."
+        }
+      },
+      {
+        "Cyprian Velsma": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      },
+      {
+        "Ivo Berard": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Desmond Selhoff": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Tarik Nerenko": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Burnley F.C.": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "EFL Championship": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2040-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Coppa Italia": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2044-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "England men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "England men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Everton F.C.",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2046–31 Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2047–32 UEFA Champions League": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2049–34 Serie A": {
+          "member of sports team": "AC Milan",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "date of the first one": null,
+          "date of the latest one": null,
+          "league or competition": "All senior club competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "466": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "All senior club competitions"
+        }
+      },
+      {
+        "74": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "England men's national association football team"
+        }
+      }
+    ],
+    "spouse": {
+      "Sophie Turner": {
+        "start time": "+2045-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Charlotte Penrose": {
+          "date of birth": "+2048-10-14T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Burnley": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "EFL Championship Young Player of the Month": {
+          "point in time": "+2041-03-00T00:00:00Z",
+          "conferred by": "English Football League"
+        }
+      },
+      {
+        "Burnley Player of the Season": {
+          "point in time": "+2042-05-00T00:00:00Z",
+          "conferred by": "Burnley F.C."
+        }
+      },
+      {
+        "Everton Player of the Year": {
+          "point in time": "+2045-05-00T00:00:00Z",
+          "conferred by": "Everton F.C."
+        }
+      },
+      {
+        "Primeira Liga Goalkeeper of the Year": {
+          "point in time": "+2047-05-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "England Men's National Team Player of the Year": {
+          "point in time": "+2048-12-00T00:00:00Z",
+          "conferred by": "The Football Association"
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": "+2048-06-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Sure",
+      "EA Sports"
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "jamespenrose",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "jamespenrose",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3201600": {
+          "Instagram username": "jamespenrose",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6600000": {
+          "Instagram username": "jamespenrose",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "name in native language": "James Penrose",
+    "father": "David Penrose",
+    "mother": "Helen Penrose",
+    "country of citizenship": [
+      {
+        "United Kingdom": {
+          "start time": "+2018-10-10T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

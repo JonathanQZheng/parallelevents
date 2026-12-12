@@ -1,0 +1,441 @@
+{
+  "Alex Paulsen": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-07-04T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "educated at": "Selwyn College",
+    "image": {
+      "Alex Paulsen.jpg": {
+        "point in time": "+2024-03-30T00:00:00Z"
+      }
+    },
+    "country of citizenship": [
+      {
+        "New Zealand": {
+          "start time": "+2002-07-04T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Alex",
+    "family name": "Paulsen",
+    "place of birth": "Auckland",
+    "height": "193 centimetre",
+    "languages spoken, written or signed": "English",
+    "country for sport": "New Zealand",
+    "position played on team / speciality": "goalkeeper",
+    "member of sports team": [
+      {
+        "Wellington Phoenix FC Reserves": {
+          "start time": "+2018-10-00T00:00:00Z",
+          "end time": "+2021-02-00T00:00:00Z"
+        }
+      },
+      {
+        "Lower Hutt City AFC": {
+          "start time": "+2021-03-00T00:00:00Z",
+          "end time": "+2021-09-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Wellington Phoenix FC": {
+          "start time": "+2021-09-00T00:00:00Z",
+          "end time": "+2024-06-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2024-07-00T00:00:00Z",
+          "end time": "+2026-06-00T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Auckland FC": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2025-06-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "New Zealand national under-17 football team": {
+          "start time": "+2018-09-00T00:00:00Z",
+          "end time": "+2019-11-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "New Zealand national under-23 football team": {
+          "start time": "+2019-09-00T00:00:00Z",
+          "end time": "+2028-08-00T00:00:00Z",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "start time": "+2024-06-00T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "New Zealand Olympic football team": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2024-08-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Celtic FC Women": {
+          "start time": "+2026-07-00T00:00:00Z",
+          "end time": "+2027-06-00T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2026-07-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2031-07-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AFC Bournemouth": {
+          "start time": "+2024-07-00T00:00:00Z",
+          "end time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Auckland FC": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2025-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2026-07-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2031-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Auckland": {
+          "start time": "+2002-07-04T00:00:00Z",
+          "end time": "+2024-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Bournemouth": {
+          "start time": "+2024-07-00T00:00:00Z",
+          "end time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2026-07-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2031-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "A-League Men": {
+          "start time": "+2021-09-00T00:00:00Z",
+          "end time": "+2024-06-00T00:00:00Z"
+        }
+      },
+      {
+        "New Zealand National League": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2025-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2024-07-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2031-07-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2031-07-00T00:00:00Z"
+        }
+      },
+      {
+        "OFC Nations Cup": {
+          "start time": "+2024-06-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2024 New Zealand National League": {
+          "member of sports team": "Auckland FC"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2029 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028 Summer Olympics": {
+          "member of sports team": "New Zealand Olympic football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2033 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2032–33 Danish Superliga": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "FC Copenhagen"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "A-League Men Goalkeeper of the Year": {
+          "point in time": "+2025-06-00T00:00:00Z",
+          "conferred by": "A-League Men"
+        }
+      },
+      {
+        "OFC Nations Cup Best Goalkeeper": {
+          "point in time": [
+            "+2027-07-00T00:00:00Z",
+            "+2029-07-00T00:00:00Z",
+            "+2033-07-00T00:00:00Z"
+          ],
+          "conferred by": "Oceania Football Confederation"
+        }
+      },
+      {
+        "New Zealand Footballer of the Year": {
+          "point in time": [
+            "+2027-12-00T00:00:00Z",
+            "+2029-12-00T00:00:00Z",
+            "+2034-12-00T00:00:00Z"
+          ],
+          "conferred by": "New Zealand Football"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "20000": {
+          "Instagram username": "alexpgoalkeeper",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "95000": {
+          "Instagram username": "alexpgoalkeeper",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "500000": {
+          "Instagram username": "alexpgoalkeeper",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1500000": {
+          "Instagram username": "alexpgoalkeeper",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all competitions",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "339": {
+          "league or competition": "all clubs and national teams",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "spouse": {
+      "Sophie Williams": {
+        "start time": "+2030-06-00T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Oliver Paulsen": {
+          "date of birth": "+2032-03-00T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "New Balance"
+    ],
+    "head coach": [
+      {
+        "Mattis Pellich": {
+          "start time": "+2021-09-01T00:00:00Z",
+          "end time": "+2024-06-01T00:00:00Z",
+          "member of sports team": "Wellington Phoenix FC"
+        }
+      },
+      {
+        "Viggo Falani": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Sandro Velanu": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2026-06-01T00:00:00Z",
+          "member of sports team": "New Zealand national under-23 football team"
+        }
+      },
+      {
+        "Wouter Ardurek": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Viggo Falani": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Wouter Ardurek": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2026-06-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Leandro Falez": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-01T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "Piet Dellsma": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      }
+    ]
+  }
+}

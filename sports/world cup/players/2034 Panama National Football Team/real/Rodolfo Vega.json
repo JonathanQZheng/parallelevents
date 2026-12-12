@@ -1,0 +1,379 @@
+{
+  "Rodolfo Vega": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "given name": "Rodolfo",
+    "family name": "Vega",
+    "country of citizenship": [
+      {
+        "Panama": {
+          "start time": "+2003-06-12T00:00:00Z"
+        }
+      },
+      "Spain"
+    ],
+    "date of birth": "+2003-06-12T00:00:00Z",
+    "place of birth": "Panama City",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "native language": "Spanish",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "14": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "23": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Tauro F.C."
+        }
+      },
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Tauro F.C.": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "number of matches played/races/starts": 57,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "number of matches played/races/starts": 123,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "Panama national under-23 football team": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Panama men's national association football team": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "number of matches played/races/starts": 66,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2027 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2029 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2025 Liga MX Apertura": {
+          "member of sports team": "Club América",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2025-26 Liga MX": {
+          "member of sports team": "Club América",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2028–29 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2029–30 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2030–31 UEFA Europa League": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Tauro F.C.": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga Panameña de Fútbol": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2028-08-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Panama City": {
+          "start time": "+2003-06-12T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mexico City": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Idris Falini": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Tauro F.C."
+        }
+      },
+      {
+        "Tarik Mendescu": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Emeric Daroza": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Wendel Ardovic": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Wouter Berier": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Emeric Velado": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      }
+    ],
+    "spouse": "Camila González",
+    "child": [
+      "Mateo Vega González"
+    ],
+    "number of children": 1,
+    "award received": [
+      {
+        "Super League Greece Team of the Year": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "CONCACAF Best XI": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Panamanian Footballer of the Year": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2031-00-00T00:00:00Z"
+          ],
+          "conferred by": "FEPAFUT"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "35000": {
+          "Instagram username": "rodolfovega8",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120000": {
+          "Instagram username": "rodolfovega8",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "rodolfovega8",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "650000": {
+          "Instagram username": "rodolfovega8",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Banco General"
+    ],
+    "total goals in career": [
+      {
+        "52": {
+          "date of the first one": "+2023-02-15T00:00:00Z",
+          "date of the latest one": "+2034-11-27T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "height": "177 centimetre",
+    "mass": "71 kilogram",
+    "religion or worldview": "Catholicism",
+    "field of work": "association football",
+    "name in native language": "{'text': 'Rodolfo Vega', 'language': 'es'}",
+    "short name": "{'text': 'R. Vega', 'language': 'es'}",
+    "image": {
+      "Rodolfo-Vega-Olympiacos-2033.jpg": {
+        "point in time": "+2033-04-13T00:00:00Z",
+        "media legend": [
+          "{'text': 'Vega con Olympiacos', 'language': 'es'}",
+          "{'text': 'Vega with Olympiacos in 2033', 'language': 'en'}"
+        ]
+      }
+    },
+    "X (Twitter) username": {
+      "rodolfovega8": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-07-01T00:00:00Z"
+      }
+    },
+    "signature": "Firma de Rodolfo Vega.svg",
+    "work period (start)": "+2023-01-01T00:00:00Z"
+  }
+}

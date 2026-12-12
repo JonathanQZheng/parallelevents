@@ -1,0 +1,325 @@
+{
+  "Meshal Barsham": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": [
+      "Qatar"
+    ],
+    "sport": "association football",
+    "place of birth": "Doha",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "date of birth": "+1998-02-14T00:00:00Z",
+    "languages spoken, written or signed": "Arabic",
+    "height": "183 centimetre",
+    "country for sport": "Qatar",
+    "Instagram username": "barsham01",
+    "image": "Qatar v Lebanon (32) (cropped).jpg",
+    "member of sports team": [
+      {
+        "Al Sadd Sports Club": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 0,
+          "league or competition": "Primeira Liga",
+          "point in time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Duhail SC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Qatar men's national football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al Sadd Sports Club": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Duhail SC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Doha": {
+          "start time": "+1998-02-14T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Porto": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "0": {
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2028-09-14T00:00:00Z",
+          "date of the latest one": "+2029-05-30T00:00:00Z",
+          "point in time": "+2029-05-30T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of points/goals conceded": [
+      {
+        "6": {
+          "date of the first one": "+2019-12-17T00:00:00Z",
+          "date of the latest one": "+2019-12-17T00:00:00Z",
+          "point in time": "+2020-03-26T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "109": {
+          "date of the first one": "+2017-09-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club and international competitions"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2023 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "FC Porto",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2027–28 Primeira Liga": {
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "2032–33 Qatar Stars League": {
+          "member of sports team": "Al Duhail SC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Qatar Stars League": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2017-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2019-12-14T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Farid Zavez": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2021-11-05T00:00:00Z",
+          "member of sports team": "Al Sadd Sports Club"
+        }
+      },
+      {
+        "Radu Nerovic": {
+          "start time": "+2021-11-06T00:00:00Z",
+          "end time": "+2023-07-01T00:00:00Z",
+          "member of sports team": "Al Sadd Sports Club"
+        }
+      },
+      {
+        "Oriol Wendhoff": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Al Sadd Sports Club"
+        }
+      },
+      {
+        "Anselm Kastini": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Leandro Selado": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Idris Mendard": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Tarik Haldville": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Al Duhail SC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Qatar FA Best Goalkeeper": {
+          "point in time": "+2025-05-10T00:00:00Z",
+          "conferred by": "Qatar Football Association"
+        }
+      },
+      {
+        "Primeira Liga Goalkeeper of the Month": {
+          "point in time": [
+            "+2028-10-01T00:00:00Z",
+            "+2029-03-01T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "AFC Champions League Best Goalkeeper": {
+          "point in time": "+2033-05-10T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "320000": {
+          "Instagram username": "barsham01",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "570000": {
+          "Instagram username": "barsham01",
+          "point in time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "barsham01",
+          "point in time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1900000": {
+          "Instagram username": "barsham01",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Maryam Al-Jassim",
+    "child": [
+      "Fahad Barsham"
+    ],
+    "sponsor": [
+      "Nike",
+      "QNB",
+      "Ooredoo"
+    ]
+  }
+}

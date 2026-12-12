@@ -1,0 +1,349 @@
+{
+  "Tomás Ángel": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2003-02-20T00:00:00Z",
+    "given name": [
+      {
+        "Tomás": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Ángel",
+    "second family name in Spanish name": "Gutiérrez",
+    "country of citizenship": [
+      {
+        "Colombia": {
+          "start time": "+2003-02-20T00:00:00Z"
+        }
+      },
+      {
+        "United Kingdom": {
+          "start time": "+2003-02-20T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Colombia",
+    "place of birth": "Birmingham",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "father": "Juan Pablo Ángel",
+    "spouse": "María Valentina Restrepo",
+    "child": [
+      "Amelia Ángel Restrepo"
+    ],
+    "religion or worldview": "Catholicism",
+    "employer": [
+      {
+        "Atlético Nacional": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Sporting Kansas City": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Borussia Mönchengladbach": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Atlético Nacional": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 155,
+          "number of points/goals/set scored": 49
+        }
+      },
+      {
+        "Sporting Kansas City": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "Borussia Mönchengladbach": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Colombia men's national association football team": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 14
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Categoría Primera A": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Medellín": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Kansas City": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mönchengladbach": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028 Major League Soccer season": {
+          "member of sports team": "Sporting Kansas City",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2032–33 Bundesliga": {
+          "member of sports team": "Borussia Mönchengladbach",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2033–34 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Anselm Selaga": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Goran Quinville": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Gaspard Brenssen": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Jovan Frelaga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "member of sports team": "Sporting Kansas City"
+        }
+      },
+      {
+        "Aurel Mendaga": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Borussia Mönchengladbach"
+        }
+      },
+      {
+        "Zoran Falini": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Borussia Mönchengladbach"
+        }
+      },
+      {
+        "Oriol Kastetti": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Borussia Mönchengladbach"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "123": {
+          "date of the first one": "+2021-06-20T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All senior club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "450000": {
+          "Instagram username": "tomasangel9",
+          "point in time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "tomasangel9",
+          "point in time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "2600000": {
+          "Instagram username": "tomasangel9",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Categoría Primera A Best Young Player": {
+          "point in time": "+2025-12-15T00:00:00Z",
+          "conferred by": "Dimayor"
+        }
+      },
+      {
+        "MLS Newcomer of the Year": {
+          "point in time": "+2027-11-15T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Bundesliga Player of the Month": {
+          "point in time": "+2032-10-01T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Huawei"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Colombian",
+    "image": {
+      "Tomas-Angel-Atlético-Nacional-2026.jpg": {
+        "point in time": "+2026-08-02T00:00:00Z",
+        "media legend": [
+          "{'text': 'Tomás Ángel con Atlético Nacional, 2026', 'language': 'es'}",
+          "{'text': 'Tomás Ángel with Atlético Nacional in 2026', 'language': 'en'}"
+        ]
+      }
+    },
+    "number of children": 1,
+    "short name": "{'text': 'Tomás Ángel', 'language': 'es'}",
+    "name in native language": "{'text': 'Tomás Ángel', 'language': 'es'}",
+    "signature": "Firma de Tomás Ángel.svg",
+    "pseudonym": [
+      "Tommy Ángel",
+      "El Ángel del Gol"
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Colombia men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "2035 Western Ghats landslide": {
+    "instance of": "landslide",
+    "point in time": "+2035-08-15T00:00:00Z",
+    "number of deaths": [
+      {
+        "58": {
+          "point in time": "+2035-08-18T00:00:00Z"
+        }
+      }
+    ],
+    "coordinate location": "{'latitude': 10.0889, 'longitude': 77.0595, 'altitude': None, 'precision': 0.005, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "image": [
+      "Western Ghats landslide debris August 2035.jpg",
+      "Relief workers in landslide zone Kerala 2035.jpg"
+    ],
+    "location": "Idukki district, Kerala",
+    "number of injured": 74,
+    "number of missing": 19,
+    "part of": "2035 Kerala floods",
+    "has cause": {
+      "2035 Kerala floods": {
+        "instance of": "flood"
+      }
+    },
+    "on focus list of Wikimedia project": "WikiProject Climate change"
+  }
+}

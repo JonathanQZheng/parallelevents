@@ -1,0 +1,446 @@
+{
+  "Matías Albornoz": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-11-29T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Cerrillos",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "given name": [
+      {
+        "Matías": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Ignacio": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Chile": {
+          "start time": "+2018-11-29T00:00:00Z"
+        }
+      }
+    ],
+    "family name": [
+      "Albornoz"
+    ],
+    "country for sport": "Chile",
+    "native language": "Chilean Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Chilean Spanish",
+      "English"
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification (CONMEBOL)": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2042 Copa América": {
+          "member of sports team": "Chile men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 Copa Libertadores": {
+          "member of sports team": "Universidad Católica",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044–29 Primeira Liga": {
+          "member of sports team": "Sporting Braga",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2045 Copa América": {
+          "member of sports team": "Chile men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045–30 Eredivisie": {
+          "member of sports team": "SC Heerenveen",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2048–33 Scottish Premiership": {
+          "member of sports team": "Heart of Midlothian F.C.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Chile men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "position held": {
+      "UNICEF Chile Youth Ambassador": {
+        "start time": "+2048-04-12T00:00:00Z"
+      }
+    },
+    "image": {
+      "Matias-Albornoz-2048-Chile.jpg": {
+        "point in time": "+2048-10-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Matías Albornoz playing for Chile in 2048', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "matiasalbornoz",
+    "X (Twitter) username": {
+      "matiasalbornoz": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-03-15T00:00:00Z"
+      }
+    },
+    "residence": [
+      {
+        "Cerrillos": {
+          "start time": "+2018-11-29T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Santiago": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Braga": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Heerenveen": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Edinburgh": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Santiago Wanderers": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2038-12-31T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Universidad Católica": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Sporting Braga": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 7,
+          "acquisition transaction": "transfer",
+          "sport number": "16"
+        }
+      },
+      {
+        "SC Heerenveen": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 9,
+          "sport number": "8"
+        }
+      },
+      {
+        "Heart of Midlothian F.C.": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 7,
+          "sport number": "6"
+        }
+      },
+      {
+        "Chile men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Santiago Wanderers": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2038-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Universidad Católica": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Sporting Braga": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SC Heerenveen": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Heart of Midlothian F.C.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chilean Primera División": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Benedek Frelovic": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2040-03-10T00:00:00Z",
+          "member of sports team": "Universidad Católica"
+        }
+      },
+      {
+        "Hektor Ruvenko": {
+          "start time": "+2040-03-10T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Universidad Católica"
+        }
+      },
+      {
+        "Yusuf Larola": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2044-01-01T00:00:00Z",
+          "member of sports team": "Universidad Católica"
+        }
+      },
+      {
+        "Cyprian Quinenko": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Universidad Católica"
+        }
+      },
+      {
+        "Lorcan Quinetti": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Sporting Braga"
+        }
+      },
+      {
+        "Zeno Mendovic": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Sporting Braga"
+        }
+      },
+      {
+        "Wendel Galardi": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "SC Heerenveen"
+        }
+      },
+      {
+        "Teodor Galich": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Heart of Midlothian F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chilean Young Player of the Year": {
+          "point in time": "+2042-12-01T00:00:00Z",
+          "conferred by": "ANFP"
+        }
+      },
+      {
+        "Primeira Liga Team of the Season": {
+          "point in time": "+2045-05-20T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Eredivisie Midfielder of the Year": {
+          "point in time": "+2047-05-17T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Scottish Premiership Player of the Month": {
+          "point in time": "+2049-10-01T00:00:00Z",
+          "conferred by": "SPFL"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "45": {
+          "date of the first one": "+2037-08-14T00:00:00Z",
+          "date of the latest one": "+2050-12-03T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2039-03-27T00:00:00Z",
+          "date of the latest one": "+2050-11-27T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Chile men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "350": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "58": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Chile men's national association football team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Chilean",
+    "sport number": [
+      {
+        "16": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Sporting Braga"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "SC Heerenveen"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Heart of Midlothian F.C."
+        }
+      },
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Chile men's national football team"
+        }
+      }
+    ],
+    "short name": "{'text': 'Matías Albornoz', 'language': 'es'}",
+    "name in native language": "{'text': 'Matías Albornoz', 'language': 'es'}",
+    "mass": "76 kilogram",
+    "height": "180 centimetre",
+    "number of children": 1,
+    "child": [
+      "Isabela Albornoz Martínez"
+    ],
+    "spouse": "Camila Martínez",
+    "date of marriage": "+2047-06-12T00:00:00Z",
+    "sponsor": [
+      "Nike, Inc.",
+      "Powerade",
+      "Banco de Chile"
+    ],
+    "signature": "Firma de Matias Albornoz.svg",
+    "religion or worldview": "Catholicism",
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "15000": {
+          "Instagram username": "matiasalbornoz",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "80000": {
+          "Instagram username": "matiasalbornoz",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "235000": {
+          "Instagram username": "matiasalbornoz",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "480000": {
+          "Instagram username": "matiasalbornoz",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

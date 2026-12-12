@@ -1,0 +1,354 @@
+{
+  "Folarin Balogun": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "Instagram username": "folarinbalogun67",
+    "date of birth": "+2001-07-03T00:00:00Z",
+    "place of birth": "New York City",
+    "sport": "association football",
+    "country of citizenship": [
+      "United States",
+      "United Kingdom",
+      "Nigeria"
+    ],
+    "member of sports team": [
+      {
+        "Arsenal F.C.": {
+          "start time": "+2017-07-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0,
+          "end time": "+2023-08-30T00:00:00Z"
+        }
+      },
+      {
+        "Middlesbrough F.C.": {
+          "start time": "+2022-01-12T00:00:00Z",
+          "end time": "+2022-06-30T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Stade de Reims": {
+          "start time": "+2022-08-03T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 19,
+          "point in time": "+2023-04-10T00:00:00Z"
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2023-08-30T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 46,
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 129,
+          "number of points/goals/set scored": 61,
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 57
+        }
+      },
+      {
+        "United States men's national soccer team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 53
+        }
+      },
+      {
+        "England national under-21 association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AS Monaco FC": {
+          "start time": "+2023-08-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": "forward",
+    "given name": "Folarin",
+    "family name": "Balogun",
+    "country for sport": [
+      "England",
+      "United States"
+    ],
+    "image": {
+      "Balogun asse asm 2425.png": {
+        "media legend": "{'text': 'Folarin Balogun (2025)', 'language': 'cs'}"
+      }
+    },
+    "height": "1.78 metre",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "ethnic group": "Nigerian Americans",
+    "birth name": "{'text': 'Folarin Jolaoluwa Jerry Balogun', 'language': 'en'}",
+    "total goals in career": [
+      {
+        "164": {
+          "date of the first one": "+2020-10-29T00:00:00Z",
+          "date of the latest one": "+2034-10-20T00:00:00Z",
+          "league or competition": "club football (all clubs, all competitions)"
+        }
+      },
+      {
+        "53": {
+          "date of the first one": "+2023-06-18T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "point in time": "+2034-12-01T00:00:00Z",
+          "league or competition": "international (USMNT, all competitions)"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "United States men's national soccer team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2028 Copa América": {
+          "member of sports team": "United States men's national soccer team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2027–28 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "2027–28 FA Cup": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "United States men's national soccer team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031–32 Major League Soccer": {
+          "member of sports team": "New York City FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "2032 CONCACAF Champions Cup": {
+          "member of sports team": "New York City FC",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "United States of America men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2023-08-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "start time": "+2032-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Monaco": {
+          "start time": "+2023-08-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yusuf Wendini": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2019-12-20T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Yusuf Morov": {
+          "start time": "+2019-12-20T00:00:00Z",
+          "end time": "+2023-08-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Nando Stromstrom": {
+          "start time": "+2022-08-03T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Desmond Ruvoza": {
+          "start time": "+2023-08-30T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Anselm Vaskssen": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Anselm Galinho": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Pascoe Lundaga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "Quillon Corsma": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "New York City FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull"
+    ],
+    "spouse": "Ashley Johnson",
+    "child": [
+      "Amari Balogun",
+      "Jaden Balogun"
+    ],
+    "number of children": 2,
+    "social media followers": [
+      {
+        "2500000": {
+          "Instagram username": "folarinbalogun67",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3800000": {
+          "Instagram username": "folarinbalogun67",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Golden Boot": {
+          "point in time": "+2032-10-30T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "U.S. Soccer Athlete of the Year": {
+          "point in time": [
+            "+2027-12-15T00:00:00Z",
+            "+2032-12-15T00:00:00Z"
+          ],
+          "conferred by": "U.S. Soccer Federation"
+        }
+      }
+    ],
+    "native language": "English",
+    "footedness": "right-footedness",
+    "religion or worldview": "Christianity",
+    "field of work": "association football",
+    "pseudonym": [
+      "Flo Balogun",
+      "Balo",
+      "Folarin"
+    ],
+    "name in native language": "{'text': 'Folarin Balogun', 'language': 'en'}",
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "United States of America men's national football team"
+        }
+      }
+    ]
+  }
+}

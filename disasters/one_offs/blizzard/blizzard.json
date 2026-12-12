@@ -1,0 +1,178 @@
+{
+   "January 2031 Europe winter storm": {
+      "instance of": [
+         "blizzard",
+         "Arctic oscillation"
+      ],
+      "nickname": [
+         {
+            "{'text': 'Frostbeast', 'language': 'en'}": {
+               "title": "{'text': 'Severe European winter storm dubbed ‘Frostbeast’ sweeps continent', 'language': 'en'}",
+               "publisher": "BBC News",
+               "point in time": "+2031-01-14T00:00:00Z"
+            }
+         },
+         "{'text': 'le Monstre Blanc', 'language': 'fr'}",
+         "{'text': 'Bestia dell’Inverno', 'language': 'it'}"
+      ],
+      "image": [
+         "January_2031_Europe_winter_storm_satellite_view.jpg",
+         "Frostbeast_2031_Milan_snowstorm.jpg"
+      ],
+      "location": ["Western Europe", "Central Europe"],
+      "start time": "+2031-01-13T00:00:00Z",
+      "part of": "January 2031 European cold wave",
+      "precipitation height": [
+         {
+            "58 inch": {
+               "valid in place": "Chamonix",
+               "applies to part": "snow"
+            }
+         },
+         {
+            "54.2 inch": {
+               "valid in place": "Garmisch-Partenkirchen",
+               "applies to part": "snow"
+            }
+         },
+         {
+            "49 inch": {
+               "location": "Innsbruck"
+            }
+         },
+         {
+            "45.8 inch": {
+               "location": "Grenoble"
+            }
+         },
+         {
+            "39 inch": {
+               "location": "Zürich"
+            }
+         },
+         {
+            "37 inch": {
+               "location": "Lucerne"
+            }
+         },
+         {
+            "41.2 inch": {
+               "location": "Munich"
+            }
+         },
+         {
+            "17.1 inch": {
+               "valid in place": "Charles de Gaulle Airport",
+               "applies to part": "snow",
+               "point in time": "+2031-01-16T00:00:00Z"
+            }
+         },
+         {
+            "33 inch": {
+               "location": "Vienna"
+            }
+         },
+         {
+            "36 inch": {
+               "location": "Geneva"
+            }
+         },
+         {
+            "32.8 inch": {
+               "valid in place": "Milan Malpensa Airport",
+               "applies to part": "snow",
+               "point in time": "+2031-01-16T00:00:00Z"
+            }
+         },
+         {
+            "30.3 inch": {
+               "location": "Brussels"
+            }
+         },
+         {
+            "29.6 inch": {
+               "location": "Amsterdam"
+            }
+         },
+         {
+            "28.2 inch": {
+               "valid in place": "Frankfurt Airport",
+               "applies to part": "snow",
+               "point in time": "+2031-01-16T00:00:00Z"
+            }
+         },
+         {
+            "24 inch": {
+               "valid in place": "Berlin Tegel Airport",
+               "applies to part": "snow",
+               "point in time": "+2031-01-16T00:00:00Z"
+            }
+         },
+         {
+            "22.5 inch": {
+               "valid in place": "Prague Václav Havel Airport",
+               "applies to part": "snow"
+            }
+         },
+         {
+            "21.8 inch": {
+               "valid in place": "Barcelona El Prat Airport",
+               "applies to part": "snow",
+               "point in time": "+2031-01-16T00:00:00Z"
+            }
+         },
+         {
+            "19 inch": {
+               "location": "Ljubljana"
+            }
+         },
+         {
+            "29 inch": {
+               "location": "Bratislava"
+            }
+         },
+         {
+            "15.2 inch": {
+               "location": "Paris"
+            }
+         },
+         {
+            "13 inch": {
+               "location": "Florence"
+            }
+         },
+         {
+            "9.4 inch": {
+               "location": "Rome"
+            }
+         },
+         {
+            "4.2 inch": {
+               "location": "Lisbon"
+            }
+         },
+         {
+            "61 inch": {
+               "location": "Mont Blanc"
+            }
+         }
+      ],
+      "end time": "+2031-01-20T00:00:00Z",
+      "number of casualties": 68,
+      "country": "France",
+      "number of deaths": 68,
+      "countries affected": [
+         "France",
+         "Germany",
+         "Switzerland",
+         "Austria",
+         "Italy",
+         "Belgium",
+         "Netherlands",
+         "Czech Republic",
+         "Spain",
+         "Slovenia"
+      ],
+      "continent": "Europe"
+   }
+}

@@ -1,0 +1,108 @@
+{
+  "UK Independence Party": {
+    "political alignment": "right-wing",
+    "headquarters location": "Newton Abbot",
+    "country": "United Kingdom",
+    "instance of": "political party",
+    "inception": "+1993-09-03T00:00:00Z",
+    "official website": [
+      {
+        "https://www.ukip.org/": {
+          "language of work or name": "English"
+        }
+      },
+      {
+        "https://www.YoungIndependence.uk": {
+          "language of work or name": "English"
+        }
+      }
+    ],
+    "founded by": "Alan Sked",
+    "chairperson": {
+      "Nigel Farage": {
+        "start time": "+1998-00-00T00:00:00Z",
+        "end time": "+2000-01-22T00:00:00Z"
+      }
+    },
+    "member count": [
+      {
+        "34293": {
+          "point in time": "+2016-12-00T00:00:00Z"
+        }
+      },
+      {
+        "23600": {
+          "point in time": "+2018-08-00T00:00:00Z"
+        }
+      },
+      {
+        "18000": {
+          "point in time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "15000": {
+          "point in time": "+2030-00-00T00:00:00Z"
+        }
+      },
+      {
+        "12000": {
+          "point in time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of": "Alliance for Direct Democracy in Europe",
+    "Facebook username": "ukip",
+    "native label": "{'text': 'United Kingdom Independence Party', 'language': 'en'}",
+    "sRGB color hex triplet": "70147A",
+    "member category": "Category:UK Independence Party politicians",
+    "has list": "list of UK Independence Party leaders",
+    "social media followers": [
+      {
+        "205013": {
+          "point in time": "+2021-01-10T00:00:00Z"
+        }
+      },
+      {
+        "182885": {
+          "point in time": "+2018-05-10T00:00:00Z"
+        }
+      },
+      {
+        "194898": {
+          "point in time": "+2022-02-25T00:00:00Z"
+        }
+      },
+      {
+        "197023": {
+          "point in time": "+2023-02-08T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "point in time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "220000": {
+          "point in time": "+2030-00-00T00:00:00Z"
+        }
+      },
+      {
+        "230000": {
+          "point in time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "logo image": "British party UKIP.svg",
+    "follows": "Anti-Federalist League",
+    "youth wing": "Young Independence",
+    "Truth Social username": {
+      "UKIP": {
+        "has characteristic": "verified Truth Social account",
+        "start time": "+2022-07-00T00:00:00Z"
+      }
+    },
+    "followed by": "Brexit Party"
+  }
+}

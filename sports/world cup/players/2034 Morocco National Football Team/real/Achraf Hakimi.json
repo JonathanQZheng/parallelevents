@@ -1,0 +1,514 @@
+{
+  "Achraf Hakimi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1998-11-04T00:00:00Z",
+    "place of birth": "Madrid",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "full-back",
+      "midfielder"
+    ],
+    "country of citizenship": [
+      "Spain",
+      "Morocco"
+    ],
+    "employer": [
+      {
+        "Real Madrid Castilla": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Borussia Dortmund": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Real Madrid Castilla": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Morocco men's national football team": {
+          "start time": "+2016-10-00T00:00:00Z",
+          "number of matches played/races/starts": 166,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Borussia Dortmund": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 364,
+          "number of points/goals/set scored": 56
+        }
+      },
+      {
+        "Morocco national under-23 football team": {
+          "start time": "+2016-06-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2018 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2019 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2021 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2018 FIFA World Cup qualification": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2033 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2024–25 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2024–25 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2025–26 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2026–27 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2026–27 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2027–28 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2027–28 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2028–29 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2029–30 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2030–31 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2030–31 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2031–32 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2031–32 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2032–33 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2033–34 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2033–34 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ],
+    "sport": "association football",
+    "height": "180 centimetre",
+    "mass": "69 kilogram",
+    "given name": "Q48688056",
+    "country for sport": [
+      {
+        "Morocco": {
+          "object of statement has role": "FIFA eligibility rules"
+        }
+      },
+      {
+        "Spain": {
+          "object of statement has role": "citizenship used to meet the foreign players rule"
+        }
+      }
+    ],
+    "image": {
+      "HakimiAchraf.jpg": {
+        "point in time": "+2023-09-12T00:00:00Z"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Moroccan Arabic",
+      "French",
+      "English"
+    ],
+    "religion or worldview": "Islam",
+    "work period (start)": "+2016-00-00T00:00:00Z",
+    "X (Twitter) username": {
+      "AchrafHakimi": {
+        "number of subscribers": 890000,
+        "point in time": [
+          "+2029-02-01T00:00:00Z"
+        ],
+        "has characteristic": "verified account or profile",
+        "start time": "+2011-04-09T00:00:00Z"
+      }
+    },
+    "number of matches played/races/starts": {
+      "4": {
+        "date of the first one": "+2034-11-11T00:00:00Z",
+        "date of the latest one": "+2034-12-03T00:00:00Z",
+        "point in time": "+2034-12-19T00:00:00Z",
+        "league or competition": "FIFA Club World Cup"
+      }
+    },
+    "total goals in career": {
+      "110": {
+        "date of the first one": "+2016-10-01T00:00:00Z",
+        "date of the latest one": "+2034-11-22T00:00:00Z",
+        "point in time": "+2034-12-31T00:00:00Z",
+        "league or competition": "all competitions"
+      }
+    },
+    "Instagram username": "achrafhakimi",
+    "social media followers": [
+      {
+        "438162": {
+          "point in time": "+2021-01-06T00:00:00Z"
+        }
+      },
+      {
+        "793420": {
+          "point in time": "+2022-02-21T00:00:00Z"
+        }
+      },
+      {
+        "1626050": {
+          "point in time": "+2023-02-02T00:00:00Z"
+        }
+      },
+      {
+        "8900000": {
+          "Instagram username": "achrafhakimi",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "13700000": {
+          "Instagram username": "achrafhakimi",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "AchrafHakimi2",
+    "Munzinger Sport number": "01000010185",
+    "ethnic group": {
+      "Moroccans in Spain": {
+        "reason for deprecated rank": "source known to be unreliable"
+      }
+    },
+    "award received": [
+      {
+        "Officer of the Order of the Throne": {
+          "point in time": "+2022-12-20T00:00:00Z"
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": [
+            "+2025-01-01T00:00:00Z",
+            "+2026-01-01T00:00:00Z",
+            "+2028-01-01T00:00:00Z",
+            "+2030-01-01T00:00:00Z",
+            "+2032-01-01T00:00:00Z"
+          ],
+          "conferred by": "CAF"
+        }
+      },
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": [
+            "+2026-05-01T00:00:00Z",
+            "+2027-05-01T00:00:00Z",
+            "+2028-05-01T00:00:00Z",
+            "+2030-05-01T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Moroccan Footballer of the Year": {
+          "point in time": [
+            "+2026-01-01T00:00:00Z",
+            "+2027-01-01T00:00:00Z"
+          ],
+          "conferred by": "Moroccan Football Federation"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Morocco men's national football team"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Madrid": {
+          "start time": "+1998-11-04T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Dortmund": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Trophée des Champions": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Hiba Abouk",
+    "number of children": 3,
+    "child": [
+      "Amin Hakimi",
+      "Naim Hakimi",
+      "Lina Hakimi"
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Huawei"
+    ],
+    "field of work": "association football",
+    "footedness": "right-footedness",
+    "name in native language": "{'text': 'Achraf Hakimi', 'language': 'es'}",
+    "birth name": "{'text': 'Achraf Hakimi', 'language': 'es'}",
+    "head coach": [
+      {
+        "Dorian Corard": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Tarik Delletti": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Valentin Ruvens": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ]
+  }
+}

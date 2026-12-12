@@ -1,0 +1,162 @@
+{
+  "Norway men's national association football team": {
+    "head coach": [
+      {
+        "Erik Magnusson": {
+          "start time": "+2031-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "home venue": "Ullevaal Stadion",
+    "instance of": {
+      "national association football team": {
+        "country for sport": "Norway"
+      }
+    },
+    "sport": "association football",
+    "award received": [
+      {
+        "Norwegian Sportsperson of the Year": {
+          "point in time": "+1993-00-00T00:00:00Z"
+        }
+      },
+      {
+        "People sport prize": {
+          "point in time": "+1993-00-00T00:00:00Z"
+        }
+      },
+      {
+        "People sport prize": {
+          "point in time": "+1998-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Norway",
+    "official website": {
+      "https://www.fotball.no/landslag/norge-a-herrer/": {
+        "language of work or name": "Norwegian"
+      }
+    },
+    "country": "Norway",
+    "official name": [
+      "{'text': 'Norges herrelandslag i fotball', 'language': 'nb'}",
+      "{'text': 'Det norske herrelandslaget i fotball', 'language': 'nn'}"
+    ],
+    "FIFA country code": "NOR",
+    "ranking": [
+      {
+        "20": {
+          "review score by": "FIFA",
+          "point in time": "+2032-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "22": {
+          "review score by": "FIFA",
+          "point in time": "+2032-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "25": {
+          "review score by": "FIFA",
+          "point in time": "+2033-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "24": {
+          "review score by": "FIFA",
+          "point in time": "+2033-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "23": {
+          "review score by": "FIFA",
+          "point in time": "+2034-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "23": {
+          "review score by": "FIFA",
+          "point in time": "+2034-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Norwegian Football Federation",
+    "history of topic": "history of the Norway national football team",
+    "flag image": "Flag of Norway.svg",
+    "category for members of a team": "Category:Norway men's international footballers",
+    "team captain": [
+      "Oscar Bobb"
+    ],
+    "participant in": [
+      "football at the 1912 Summer Olympics – men's tournament – matches",
+      "football at the 1920 Summer Olympics – men's tournament",
+      {
+        "football at the 1936 Summer Olympics": {
+          "ranking": 3
+        }
+      },
+      {
+        "1938 FIFA World Cup": {
+          "ranking": 12
+        }
+      },
+      "football at the 1952 Summer Olympics – men's tournament",
+      {
+        "1994 FIFA World Cup": {
+          "ranking": 17
+        }
+      },
+      {
+        "1998 FIFA World Cup": {
+          "ranking": 15
+        }
+      },
+      {
+        "UEFA Euro 2000": {
+          "ranking": 9
+        }
+      },
+      {
+        "2004 Lunar New Year Cup": {
+          "ranking": 1
+        }
+      },
+      {
+        "UEFA Euro 2024": {}
+      },
+      {
+        "2026 FIFA World Cup": {}
+      },
+      {
+        "UEFA Euro 2028": {}
+      },
+      {
+        "2030 FIFA World Cup": {}
+      },
+      {
+        "UEFA Euro 2032": {}
+      },
+      {
+        "2034 FIFA World Cup": {
+          "ranking": 37
+        }
+      }
+    ],
+    "subclass of": "national association football team",
+    "competition won": "2004 Lunar New Year Cup",
+    "short name": "{'text': 'Нарвэгія', 'language': 'be-tarask'}",
+    "image": {
+      "Norway Italy - June 2025 B 01 (cropped).jpg": {
+        "point in time": "+2025-06-00T00:00:00Z"
+      }
+    }
+  }
+}

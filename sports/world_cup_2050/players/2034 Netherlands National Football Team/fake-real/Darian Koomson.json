@@ -1,0 +1,342 @@
+{
+  "Darian Koomson": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2015-01-19T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Wieringen",
+    "native language": "Dutch",
+    "languages spoken, written or signed": "Dutch",
+    "family name": "Koomson",
+    "given name": "Darian",
+    "name in native language": {
+      "text": "Darian Koomson",
+      "language": "nl"
+    },
+    "height": "1.79 metre",
+    "field of work": "association football",
+    "country of citizenship": "Kingdom of the Netherlands",
+    "country for sport": "Netherlands",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "work period (start)": "+2033-00-00T00:00:00Z",
+    "spouse": "Eva Janssens",
+    "child": [
+      "Joel Koomson",
+      "Mila Koomson"
+    ],
+    "residence": [
+      {
+        "Birmingham": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-01-15T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2047-01-15T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "DARIAN KOOMSON – 2039.08.12.jpg": {
+        "point in time": "+2039-08-12T00:00:00Z"
+      },
+      "Darian_Koomson_Galaxy_2049.jpg": {
+        "point in time": "+2049-04-05T00:00:00Z",
+        "media legend": [
+          "{'text': 'Koomson playing for LA Galaxy', 'language': 'en'}"
+        ]
+      }
+    },
+    "sport number": [
+      {
+        "17": {
+          "member of sports team": "Aston Villa F.C.",
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "9": {
+          "member of sports team": "SL Benfica",
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-01-15T00:00:00Z"
+        }
+      },
+      {
+        "11": {
+          "member of sports team": "Los Angeles Galaxy",
+          "start time": "+2047-01-15T00:00:00Z"
+        }
+      },
+      {
+        "10": {
+          "member of sports team": "Netherlands national association football team",
+          "start time": "+2041-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Jong PSV": {
+          "start time": "+2033-08-31T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "PSV Eindhoven": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2037-07-27T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 40
+        }
+      },
+      {
+        "Borussia Dortmund": {
+          "start time": "+2037-07-27T00:00:00Z",
+          "end time": "+2041-01-00T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 30
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "number of matches played/races/starts": 63,
+          "number of points/goals/set scored": 26
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-01-15T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 60
+        }
+      },
+      {
+        "Los Angeles Galaxy": {
+          "start time": "+2047-01-15T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 58
+        }
+      },
+      {
+        "Netherlands national under-21 football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 22
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-01-15T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles Galaxy": {
+          "start time": "+2047-01-15T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-01-15T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-01-15T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2041–26 Premier League": {
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "2041–26 FA Cup": {
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2043–28 Primeira Liga": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "2045–30 Primeira Liga": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2047–32 Major League Soccer season": {
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      },
+      {
+        "2048 MLS Cup Playoffs": {
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Bastien Darberg": {
+          "start time": "+2037-07-27T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z",
+          "member of sports team": "Borussia Dortmund"
+        }
+      },
+      {
+        "Radu Faleiro": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Borussia Dortmund"
+        }
+      },
+      {
+        "Zoran Brenov": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Desmond Selhoff": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Ivo Berard": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-01-15T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Vitor Larberg": {
+          "start time": "+2047-01-15T00:00:00Z",
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": "+2042-06-01T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "point in time": "+2045-05-26T00:00:00Z",
+          "conferred by": "Portuguese Football Federation"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2048-07-15T00:00:00Z",
+            "+2049-07-15T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Pepsi",
+      "Gatorade"
+    ],
+    "total goals in career": [
+      {
+        "227": {
+          "date of the first one": "+2033-11-03T00:00:00Z",
+          "date of the latest one": "+2050-11-20T00:00:00Z",
+          "league or competition": "all senior clubs and national team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "9000000": {
+          "Instagram username": "dariankoomson",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,5939 @@
+{
+ "main/2050 FIFA World Cup Group D.json": [
+  "participating team"
+ ],
+ "main/2050 FIFA World Cup Group F.json": [
+  "has part(s)",
+  "participating team"
+ ],
+ "main/2050 FIFA World Cup Group G.json": [
+  "has part(s",
+  "has part(s)"
+ ],
+ "main/2050 FIFA World Cup Group I.json": [
+  "has part(s",
+  "has part(s)"
+ ],
+ "main/2050 FIFA World Cup knockout stage.json": [
+  "has part(s)"
+ ],
+ "main/2050 FIFA World Cup.json": [
+  "attendance",
+  "location",
+  "number of points/goals/set scored",
+  "statistical leader"
+ ],
+ "matches/2050 FIFA World Cup Match 100, Argentina v Portugal.json": [
+  "participating team",
+  "penalty shoot-out"
+ ],
+ "matches/2050 FIFA World Cup Match 102, Argentina v Spain.json": [
+  "participating team",
+  "penalty shoot-out",
+  "penalty shootout"
+ ],
+ "matches/2050 FIFA World Cup Match 12, Saudi Arabia v Colombia.json": [
+  "<entity name: 2050 FIFA World Cup Match 12, China v Colombia -> 2050 FIFA World Cup Match 12, Saudi Arabia v Colombia>",
+  "participant",
+  "participating team",
+  "points/goal scored by"
+ ],
+ "matches/2050 FIFA World Cup Match 13, Netherlands v Vietnam.json": [
+  "participant"
+ ],
+ "matches/2050 FIFA World Cup Match 18, Egypt v Czech Republic.json": [
+  "participant"
+ ],
+ "matches/2050 FIFA World Cup Match 20, Chile v Jamaica.json": [
+  "participant"
+ ],
+ "matches/2050 FIFA World Cup Match 36, Portugal v Saudi Arabia.json": [
+  "<entity name: 2050 FIFA World Cup Match 36, Portugal v China -> 2050 FIFA World Cup Match 36, Portugal v Saudi Arabia>",
+  "participant",
+  "participating team",
+  "points/goal scored by"
+ ],
+ "matches/2050 FIFA World Cup Match 37, Vietnam v Cameroon.json": [
+  "participant"
+ ],
+ "matches/2050 FIFA World Cup Match 41, China v Czech Republic.json": [
+  "participant"
+ ],
+ "matches/2050 FIFA World Cup Match 45, Norway v Ecuador.json": [
+  "first team lineup",
+  "second team lineup"
+ ],
+ "matches/2050 FIFA World Cup Match 48, Brazil v Denmark.json": [
+  "participant"
+ ],
+ "matches/2050 FIFA World Cup Match 60, Saudi Arabia v New Zealand.json": [
+  "<entity name: 2050 FIFA World Cup Match 60, China v New Zealand -> 2050 FIFA World Cup Match 60, Saudi Arabia v New Zealand>",
+  "participant",
+  "participating team",
+  "points/goal scored by",
+  "winner"
+ ],
+ "matches/2050 FIFA World Cup Match 65, Czech Republic v Spain.json": [
+  "participant"
+ ],
+ "matches/2050 FIFA World Cup Match 68, Ghana v Chile.json": [
+  "participant"
+ ],
+ "matches/2050 FIFA World Cup Match 70, Norway v Ivory Coast.json": [
+  "participant"
+ ],
+ "matches/2050 FIFA World Cup Match 73, Brazil v Saudi Arabia.json": [
+  "<entity name: 2050 FIFA World Cup Match 73, Brazil v China -> 2050 FIFA World Cup Match 73, Brazil v Saudi Arabia>",
+  "participant",
+  "participating team",
+  "points/goal scored by"
+ ],
+ "matches/2050 FIFA World Cup Match 76, Czech Republic v Ecuador.json": [
+  "participant",
+  "participating team",
+  "penalty shoot-out"
+ ],
+ "matches/2050 FIFA World Cup Match 86, Mexico v Ghana.json": [
+  "penalty shoot-out",
+  "penalty shootout"
+ ],
+ "matches/2050 FIFA World Cup Match 87, Portugal v Chile.json": [
+  "participant"
+ ],
+ "matches/2050 FIFA World Cup Match 91, England v Senegal.json": [
+  "penalty shoot-out"
+ ],
+ "matches/2050 FIFA World Cup Match 92, Germany v Turkey.json": [
+  "penalty shoot-out"
+ ],
+ "matches/2050 FIFA World Cup Match 98, Senegal v Germany.json": [
+  "penalty shoot-out"
+ ],
+ "men association football team/Argentina men's national association football team.json": [
+  "participant in"
+ ],
+ "men association football team/Croatia men's national association football team.json": [
+  "participant in"
+ ],
+ "men association football team/Czechia men's national association football team.json": [
+  "participant in"
+ ],
+ "men association football team/France men's national association football team.json": [
+  "participant in"
+ ],
+ "men association football team/Morocco men's national association football team.json": [
+  "participant in"
+ ],
+ "men association football team/Norway men's national association football team.json": [
+  "participant in"
+ ],
+ "men association football team/Saudi Arabia men's national association football team.json": [
+  "team captain"
+ ],
+ "players/2034 Argentina National Football Team/Agustin Ferreyra.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Argentina National Football Team/Diego Olguin.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Argentina National Football Team/Ezequiel Avila.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Argentina National Football Team/Federico Gaitan.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Argentina National Football Team/Felipe Herrera.json": [
+  "participant in"
+ ],
+ "players/2034 Argentina National Football Team/Ivan Pereira.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Argentina National Football Team/Joaquin Moyano.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Argentina National Football Team/Leandro Gomez.json": [
+  "date of birth",
+  "participant in"
+ ],
+ "players/2034 Argentina National Football Team/Luciano Riquelme.json": [
+  "participant in"
+ ],
+ "players/2034 Argentina National Football Team/Manuel Esquivel.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Argentina National Football Team/Martin Lucero.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Argentina National Football Team/Rodrigo Soria.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Argentina National Football Team/Sebastian Coronel.json": [
+  "participant in"
+ ],
+ "players/2034 Argentina National Football Team/Tomas Arrieta.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Damian Albornoz.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Elias Fonseca.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Emiliano Roque.json": [
+  "nationality",
+  "participant in",
+  "religion",
+  "religion or worldview",
+  "sport number"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Gonzalo Bianchetti.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Julian Basualdo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Lautaro Benavidez.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Matias Villagran.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Mauro Altamirano.json": [
+  "date of marriage",
+  "participant in",
+  "sport number",
+  "start time of marriage"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Nicolas Venturi.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Ramiro Lezcano.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Santiago Maretti.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Argentina National Football Team/fake-real/Tomas Cardetti.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Australia National Football Team/Declan Porter.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Australia National Football Team/Ethan Gallagher.json": [
+  "participant in"
+ ],
+ "players/2034 Australia National Football Team/Harvey Trent.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Australia National Football Team/Joel Armstrong.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Australia National Football Team/Lachlan Quinn.json": [
+  "participant in"
+ ],
+ "players/2034 Australia National Football Team/Lewis Broadbent.json": [
+  "participant in"
+ ],
+ "players/2034 Australia National Football Team/Mitchell Craven.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Australia National Football Team/Noah Sakho.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Australia National Football Team/Oscar Papadopoulos.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Australia National Football Team/Reece DAgostino.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Australia National Football Team/Tobias Sutton.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Australia National Football Team/Travis OConnor.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Australia National Football Team/Zachary Alford.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Australia National Football Team/Zion Petratos.json": [
+  "participant in"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Bradley Veissaire.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Elkana Nduwimana.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Elliot Granger.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Fletcher Bainbridge.json": [
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Jacob Trenwith.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Julian Kaddoura.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Kieran Harnett.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Leonardo Brignani.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Luka Ventresca.json": [
+  "participant in"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Maluth Kenyi.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Matija Zorovic.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Australia National Football Team/fake-real/Ryan Caddick.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Belgium National Football Team/Abdoulaye Sylla.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Belgium National Football Team/Bastien Vandenberghe.json": [
+  "employer",
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Belgium National Football Team/Christophe Dumoulin.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Belgium National Football Team/Dries Van Dessel.json": [
+  "participant in"
+ ],
+ "players/2034 Belgium National Football Team/Hakim El Amrani.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Belgium National Football Team/Ilhan Akgun.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Belgium National Football Team/Jean-Luc Nzinga.json": [
+  "participant in"
+ ],
+ "players/2034 Belgium National Football Team/Noah Van Herck.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Belgium National Football Team/Noe Van der Elst.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Belgium National Football Team/Sami Ndembele.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Belgium National Football Team/Tanguy Delcroix.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Belgium National Football Team/Thibaut Meeus.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Belgium National Football Team/Younes Bouchaib.json": [
+  "participant in"
+ ],
+ "players/2034 Belgium National Football Team/Zakaria Nmecha.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/David Kabasele.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/Emile Cardona.json": [
+  "date of marriage",
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/Gael Lembet.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/Gilles Van Cleemput.json": [
+  "participant in"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/Jarne De Wilde.json": [
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/Lucas Vervloet.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/Milan De Vos.json": [
+  "member of sports team",
+  "member of sports team (national)",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/Mustafa Al-Farisi.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/Noah Broeckaert.json": [
+  "participant in"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/Silas Makanda.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/Simon Lambermont.json": [
+  "participant in"
+ ],
+ "players/2034 Belgium National Football Team/fake-real/Stan De Veer.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Brazil National Football Team/Andre Felipe Souza.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Brazil National Football Team/Bruno Araujo.json": [
+  "participant in"
+ ],
+ "players/2034 Brazil National Football Team/Caio Oliveira.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Brazil National Football Team/Danilo Tavares.json": [
+  "participant in"
+ ],
+ "players/2034 Brazil National Football Team/Fernando de Lima.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/Gustavo da Penha.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/Julio Batista Junior.json": [
+  "participant in"
+ ],
+ "players/2034 Brazil National Football Team/Leandro Machado.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/Lucas Habib.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/Lucas Rafael Nascimento.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/Matheus Kayode.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Brazil National Football Team/Pedro Vinicius.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/Rafael Yamamoto.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/Thiago Nakamura.json": [
+  "participant in"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Caio Lucio.json": [
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Davi Carvalho.json": [
+  "country of citizenship",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Diego Lacerda.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Henrique Valenca.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Icaro Reis.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Italo Brandao.json": [
+  "date of marriage",
+  "marriage start",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Maicon Oliveira Santos.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Marcio Laurenco.json": [
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Marcos Barbosa.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Paulo Neres.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Rafael Tardin.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Brazil National Football Team/fake-real/Yuri Cardoso.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/Alain Kamate.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Cameroon National Football Team/Aliou Hamadou.json": [
+  "country of citizenship",
+  "date of birth",
+  "employer",
+  "head coach",
+  "league or competition",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Cameroon National Football Team/Cedric Owona.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Cameroon National Football Team/Dieudonne Ngansop.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/Elie Tchouto.json": [
+  "participant in"
+ ],
+ "players/2034 Cameroon National Football Team/Gedeon Youmbi.json": [
+  "participant in"
+ ],
+ "players/2034 Cameroon National Football Team/Jean-Claude Mbarga.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Cameroon National Football Team/Levy Atangana.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Cameroon National Football Team/Lucien Abessolo.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Cameroon National Football Team/Michel Ngueleu.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Cameroon National Football Team/Noah Nlend.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/Raphael Essomba.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/Samuel Ekani.json": [
+  "participant in"
+ ],
+ "players/2034 Cameroon National Football Team/Serge Kanamugire.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Cameroon National Football Team/Stephane Biyik.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Cameroon National Football Team/Valery Ndongo.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/Yvan Dibango.json": [
+  "participant in"
+ ],
+ "players/2034 Cameroon National Football Team/fake-real/Cyril Songue.json": [
+  "participant in"
+ ],
+ "players/2034 Cameroon National Football Team/fake-real/Daniel Mvondo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/fake-real/Emile Ngatchou.json": [
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/fake-real/Francis Fomenky.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/fake-real/Jayson Mutombo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/fake-real/Julien Eteme.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/fake-real/Maurice Nsombo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/fake-real/Thierry Moukoko.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Cameroon National Football Team/fake-real/Tobie Ebogo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Canada National Football Team/Adrien Boulanger.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/Angus MacLeod.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Canada National Football Team/Brayden Smith.json": [
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/Chris Belliveau.json": [
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/Eliot Antunes.json": [
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/Eric Tang.json": [
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/Jamil Toure.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Canada National Football Team/Khalil Singh.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Canada National Football Team/Lucas Chow.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Canada National Football Team/Maksym Oleschuk.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Canada National Football Team/Mateo Ibrahim.json": [
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/Nico Vermeulen.json": [
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/Noah Okoye.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/Rayan Haddad.json": [
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/Samuel Diabate.json": [
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/Tommy Vrljic.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/William Lachance.json": [
+  "participant in"
+ ],
+ "players/2034 Canada National Football Team/fake-real/Aiden OKieran.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Canada National Football Team/fake-real/Alejandro Mensah.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Canada National Football Team/fake-real/Camden Hylton.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Canada National Football Team/fake-real/Damian Beckford.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Canada National Football Team/fake-real/Emmanuel Baptiste.json": [
+  "award received",
+  "awards received",
+  "marriage",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Canada National Football Team/fake-real/Luca Dragomir.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Canada National Football Team/fake-real/Malik Grantley.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Canada National Football Team/fake-real/Tristan Ashby.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Canada National Football Team/fake-real/Yacine Diarra.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Chile National Football Team/Aaron Falcon.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Chile National Football Team/Angel Mbaye.json": [
+  "country of citizenship",
+  "date of birth",
+  "employer",
+  "head coach",
+  "league or competition",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Chile National Football Team/Benjamin Fuenzalida.json": [
+  "participant in"
+ ],
+ "players/2034 Chile National Football Team/Cristian Torrealba.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Chile National Football Team/Esteban Garces.json": [
+  "participant in"
+ ],
+ "players/2034 Chile National Football Team/Isidro Ortega.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Chile National Football Team/Ivan Hernandez.json": [
+  "<entity name: Iván Hernández -> Iván Hernández Leyva>",
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Chile National Football Team/Jean Bustos.json": [
+  "participant in"
+ ],
+ "players/2034 Chile National Football Team/Jorge Nunez.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Chile National Football Team/Luis Zuniga.json": [
+  "participant in"
+ ],
+ "players/2034 Chile National Football Team/Maximiliano Aros.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Chile National Football Team/Nicolas Adeyemi.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Chile National Football Team/Rodrigo Palma.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Chile National Football Team/Samuel Riffo.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Chile National Football Team/Sebastian Choque.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Chile National Football Team/Tomas Villablanca.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Chile National Football Team/Yasiel Fernandez.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Chile National Football Team/fake-real/Benjamin Loyola.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Chile National Football Team/fake-real/Emilio Manriquez.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Chile National Football Team/fake-real/Hugo Altamirano.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Chile National Football Team/fake-real/Ignacio Mella.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Chile National Football Team/fake-real/Mateo Riquelme.json": [
+  "date of birth",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Chile National Football Team/fake-real/Matias Albornoz.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Chile National Football Team/fake-real/Rafael Contreras.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Chile National Football Team/fake-real/Samir Bascunan.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Chile National Football Team/fake-real/Sebastian Marangoni.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 China National Football Team/Alim Aydin.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 China National Football Team/Chen Haoran.json": [
+  "participant in"
+ ],
+ "players/2034 China National Football Team/Fan Haotian.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 China National Football Team/Huang Kaifeng.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 China National Football Team/Jiang Weichen.json": [
+  "participant in"
+ ],
+ "players/2034 China National Football Team/Li Jiaming.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 China National Football Team/Lin Chenyu.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 China National Football Team/Luo Tenzin.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 China National Football Team/Ma Xiaoyun.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 China National Football Team/Qian Ziheng.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 China National Football Team/Ren Minghao.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 China National Football Team/Tang Kaiwen.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 China National Football Team/Wang Zihao.json": [
+  "country of citizenship",
+  "date of birth",
+  "employer",
+  "member of sports team",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 China National Football Team/Wei Zhenyu.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 China National Football Team/Zhang Yilin.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 China National Football Team/Zhao Ruiming.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 China National Football Team/fake-real/Gao Mingxuan.json": [
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 China National Football Team/fake-real/Gao Wenjie.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 China National Football Team/fake-real/Lai Shiming.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 China National Football Team/fake-real/Li Yucheng.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 China National Football Team/fake-real/Liang Boyuan.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 China National Football Team/fake-real/Liu Haoyu.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 China National Football Team/fake-real/Wang Tianyu.json": [
+  "participant in"
+ ],
+ "players/2034 China National Football Team/fake-real/Yang Zixuan.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 China National Football Team/fake-real/Zhang Yucheng.json": [
+  "award received",
+  "awards received",
+  "date of birth",
+  "participant in"
+ ],
+ "players/2034 China National Football Team/fake-real/Zhu Haoran.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Colombia National Football Team/Alejandro Zapata.json": [
+  "participant in"
+ ],
+ "players/2034 Colombia National Football Team/Camilo Mina.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Colombia National Football Team/David Barrios.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Colombia National Football Team/Elvis Mena.json": [
+  "participant in"
+ ],
+ "players/2034 Colombia National Football Team/Emerson Palacios.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Colombia National Football Team/Felipe Obando.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Colombia National Football Team/Hector Cardona.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Colombia National Football Team/Ivan Montoya.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Colombia National Football Team/Jesus Caballero.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Colombia National Football Team/Johan Bocanegra.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Colombia National Football Team/Julian Quintero.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Colombia National Football Team/Matias Siachoque.json": [
+  "employer",
+  "head coach",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Colombia National Football Team/Santiago Rincon.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Colombia National Football Team/Sebastian Giraldo.json": [
+  "participant in"
+ ],
+ "players/2034 Colombia National Football Team/Wilmer Sierra.json": [
+  "employer",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Colombia National Football Team/fake-real/Agustin Hoyos.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Colombia National Football Team/fake-real/Andres Tellez.json": [
+  "participant in"
+ ],
+ "players/2034 Colombia National Football Team/fake-real/Bryan Cifuentes.json": [
+  "<entity name: Bryan -> Bryan Cifuentes>",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Colombia National Football Team/fake-real/Cristian Velez.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Colombia National Football Team/fake-real/Edwin Berrio.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Colombia National Football Team/fake-real/Esteban Solano.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Colombia National Football Team/fake-real/Mauricio Caicedo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Colombia National Football Team/fake-real/Tomas Zambrano.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Costa Rica National Football Team/Andres Bello.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Costa Rica National Football Team/Andres Quesada Ramirez.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Costa Rica National Football Team/Bryan Zuniga Villalobos.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Costa Rica National Football Team/Christian Cordero.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Costa Rica National Football Team/Daniel Ulate.json": [
+  "participant in"
+ ],
+ "players/2034 Costa Rica National Football Team/Diego Camacho.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Costa Rica National Football Team/Dylan Alvarado Cordero.json": [
+  "participant in"
+ ],
+ "players/2034 Costa Rica National Football Team/Erick Herrera.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Costa Rica National Football Team/Esteban Obando.json": [
+  "date of birth",
+  "participant in"
+ ],
+ "players/2034 Costa Rica National Football Team/Jefferson Vargas Calderon.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Costa Rica National Football Team/Jonatan Fallas.json": [
+  "participant in"
+ ],
+ "players/2034 Costa Rica National Football Team/Jorge Silva.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Costa Rica National Football Team/Josue Brenes Mora.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Costa Rica National Football Team/Mauricio Navarro Badilla.json": [
+  "participant in"
+ ],
+ "players/2034 Costa Rica National Football Team/Samuel Valdez.json": [
+  "participant in"
+ ],
+ "players/2034 Costa Rica National Football Team/fake-real/Aaron Alcocer.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Costa Rica National Football Team/fake-real/Cristian Villalta.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Costa Rica National Football Team/fake-real/Daniel Calderon.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Costa Rica National Football Team/fake-real/Edrey Murillo.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Costa Rica National Football Team/fake-real/Eduardo Cespedes.json": [
+  "participant in"
+ ],
+ "players/2034 Costa Rica National Football Team/fake-real/Fabian Chacon.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Costa Rica National Football Team/fake-real/Manuel Montenegro.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Costa Rica National Football Team/fake-real/Marvin Taylor.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Costa Rica National Football Team/fake-real/Sergio Fonseca.json": [
+  "country of citizenship",
+  "member of sports team",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Costa Rica National Football Team/fake-real/Wilmer Chambers.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Costa Rica National Football Team/fake-real/Yariel Marenco.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Croatia National Football Team/Damir Cengic.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Croatia National Football Team/Dario Kovacevic.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Croatia National Football Team/Domagoj Milinovic.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Croatia National Football Team/Dominik Resetar.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Croatia National Football Team/Fran Jerkovic.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Croatia National Football Team/Ivan Culina.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Croatia National Football Team/Ivan Nikolic.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Croatia National Football Team/Kristijan Saric.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Croatia National Football Team/Kylian Vukovic.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Croatia National Football Team/Luka Pranjic.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Croatia National Football Team/Marko Bandic.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Croatia National Football Team/Marko Turkovic.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Croatia National Football Team/Niksa Barisic.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Croatia National Football Team/Petar Ljubicic.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Croatia National Football Team/Roko Kovac.json": [
+  "participant in"
+ ],
+ "players/2034 Croatia National Football Team/fake-real/Ante Kraljevic.json": [
+  "citizenship",
+  "country of citizenship",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Croatia National Football Team/fake-real/Dario Krizanic.json": [
+  "participant in"
+ ],
+ "players/2034 Croatia National Football Team/fake-real/Dario Zoric.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Croatia National Football Team/fake-real/Ivan Vukadinovic.json": [
+  "date of marriage",
+  "marriage date",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Croatia National Football Team/fake-real/Marko Benkovic.json": [
+  "league or competition",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Croatia National Football Team/fake-real/Matej Crnkovic.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Croatia National Football Team/fake-real/Niksa Loncaric.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Croatia National Football Team/fake-real/Stjepan Dragicevic.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Croatia National Football Team/fake-real/Tin Pavletic.json": [
+  "participant in"
+ ],
+ "players/2034 Croatia National Football Team/fake-real/Vedran Kolaric.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Czech Republic National Football Team/Ales Ibrahim.json": [
+  "participant in"
+ ],
+ "players/2034 Czech Republic National Football Team/Daniel Bures.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Czech Republic National Football Team/Jakub Diop.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Czech Republic National Football Team/Jakub Svoboda.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Czech Republic National Football Team/Jan Svoboda.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Czech Republic National Football Team/Matej Havel.json": [
+  "participant in"
+ ],
+ "players/2034 Czech Republic National Football Team/Milan Tran.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Czech Republic National Football Team/Ondrej Dvorak.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Czech Republic National Football Team/Patrik Bakos.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Czech Republic National Football Team/Radim Falta.json": [
+  "participant in"
+ ],
+ "players/2034 Czech Republic National Football Team/Samuel Novak.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Czech Republic National Football Team/Tobias Marecek.json": [
+  "participant in"
+ ],
+ "players/2034 Czech Republic National Football Team/Viktor Mensah.json": [
+  "participant in"
+ ],
+ "players/2034 Czech Republic National Football Team/Vojtech Cerny.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Czech Republic National Football Team/fake-real/Filip Holik.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Czech Republic National Football Team/fake-real/Lukas Hrdina.json": [
+  "member of sports team",
+  "participant in"
+ ],
+ "players/2034 Czech Republic National Football Team/fake-real/Marek Sokol.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Czech Republic National Football Team/fake-real/Matej Ruzicka.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Czech Republic National Football Team/fake-real/Matous Hrdlicka.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Czech Republic National Football Team/fake-real/Michal Dostal.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Czech Republic National Football Team/fake-real/Ondrej Konecny.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Czech Republic National Football Team/fake-real/Patrik Zboril.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Czech Republic National Football Team/fake-real/Petr Horsky.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Czech Republic National Football Team/fake-real/Viktor Riha.json": [
+  "marriage",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Czech Republic National Football Team/fake-real/Vojtech Malina.json": [
+  "date of marriage",
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Denmark National Football Team/Amadou Diomande.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Denmark National Football Team/Andre Okoro.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Denmark National Football Team/Elias Andersen.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Denmark National Football Team/Emil Jensen.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Denmark National Football Team/Jens Mensah.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Denmark National Football Team/Jonas Vestergaard.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Denmark National Football Team/Kasper Damsgaard.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Denmark National Football Team/Kasper Lindgren.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Denmark National Football Team/Lucas Abdulahi.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Denmark National Football Team/Magnus Dione.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Denmark National Football Team/Mathias Rahman.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Denmark National Football Team/Mikkel Yeboah.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Denmark National Football Team/Noah Srensen.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Denmark National Football Team/Oliver Nielsen.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Denmark National Football Team/Omar Hansen.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Denmark National Football Team/fake-real/Andreas Falck.json": [
+  "date of marriage",
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "start time of marriage"
+ ],
+ "players/2034 Denmark National Football Team/fake-real/Emil Leth.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Denmark National Football Team/fake-real/Frederik Ravn.json": [
+  "marriage",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Denmark National Football Team/fake-real/Jakob Elstrm.json": [
+  "country for sport",
+  "country of citizenship",
+  "marriage",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Denmark National Football Team/fake-real/Jesper Blichfeldt.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Denmark National Football Team/fake-real/Jonas Frydenlund.json": [
+  "participant in"
+ ],
+ "players/2034 Denmark National Football Team/fake-real/Kasper Munkholm.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Denmark National Football Team/fake-real/Nikolaj Skaarup.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Denmark National Football Team/fake-real/Oscar Skytte.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Denmark National Football Team/fake-real/Samir Bahouri.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Denmark National Football Team/fake-real/Simon Bjerregaard.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ecuador National Football Team/Angel Obando.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Ecuador National Football Team/Bryan Cevallos.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Ecuador National Football Team/Cristian Reinoso.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Ecuador National Football Team/Dario Guaman.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Ecuador National Football Team/Edison Bailon.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Ecuador National Football Team/Esteban Quishpe.json": [
+  "participant in"
+ ],
+ "players/2034 Ecuador National Football Team/Franklin Toapanta.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Ecuador National Football Team/Ivan Lema.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Ecuador National Football Team/Javier Macias.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Ecuador National Football Team/Jordy Vera.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Ecuador National Football Team/Kevin Villacis.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Ecuador National Football Team/Leonel Morocho.json": [
+  "participant in"
+ ],
+ "players/2034 Ecuador National Football Team/Matias Endara.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Ecuador National Football Team/Rafael Montenegro.json": [
+  "country of citizenship",
+  "date of birth",
+  "father",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Ecuador National Football Team/Santiago Valarezo.json": [
+  "participant in"
+ ],
+ "players/2034 Ecuador National Football Team/fake-real/Alvaro Chasi.json": [
+  "<entity name: Q87767569 -> Álvaro Chasi>",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ecuador National Football Team/fake-real/Bruno Onate.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ecuador National Football Team/fake-real/Cesar Guaraca.json": [
+  "award received",
+  "awards received",
+  "country for sport",
+  "country of citizenship",
+  "member of sports team",
+  "participant in"
+ ],
+ "players/2034 Ecuador National Football Team/fake-real/Darwin Cordova.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Ecuador National Football Team/fake-real/Diego Tipan.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ecuador National Football Team/fake-real/Enzo Quinteros.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ecuador National Football Team/fake-real/Erick Guaman.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ecuador National Football Team/fake-real/Fausto Canga.json": [
+  "award received",
+  "awards received",
+  "marriage",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ecuador National Football Team/fake-real/Lucas Caiza.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ecuador National Football Team/fake-real/Mauricio Quishpe.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ecuador National Football Team/fake-real/Roberto Simbana.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Egypt National Football Team/Ali Sylla.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Egypt National Football Team/Ayman Ben Said.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Egypt National Football Team/Hamza El Masry.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Egypt National Football Team/Imran Mansour.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Egypt National Football Team/Karim Hassan.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in"
+ ],
+ "players/2034 Egypt National Football Team/Mahmoud El Sayed.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Egypt National Football Team/Omar El Said.json": [
+  "participant in"
+ ],
+ "players/2034 Egypt National Football Team/Tareq Diab.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Egypt National Football Team/Yasser Fathy.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Egypt National Football Team/Yousef El-Arabi.json": [
+  "participant in"
+ ],
+ "players/2034 Egypt National Football Team/Youssef Saad.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Egypt National Football Team/Ziad Khalil.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Adel Morsi.json": [
+  "employer",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Amr Nabil El Zaher.json": [
+  "date of marriage",
+  "marriage",
+  "participant in"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Ayman Ezzat.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Farid El Shaarawy.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Hany Abdel Aziz.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Hesham Montaser.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Karim Shalaby.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Khaled Mahrous.json": [
+  "marriage",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Mostafa Gamal Eldin.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Sami Abdel Latif.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Shawky Dawoud.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Egypt National Football Team/fake-real/Yassin Fawzi.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/Aiden Clarke.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 England National Football Team/Ben Robertson.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/Ethan Pinnock Jr..json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 England National Football Team/Jacob Mensah.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 England National Football Team/Joshua Ibrahim.json": [
+  "participant in"
+ ],
+ "players/2034 England National Football Team/Liam Osei.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 England National Football Team/Lucas Al-Rashid.json": [
+  "participant in"
+ ],
+ "players/2034 England National Football Team/Mason Okafor.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 England National Football Team/Noah Adeyemi.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 England National Football Team/Tariq Diallo.json": [
+  "country of citizenship",
+  "date of birth",
+  "father",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 England National Football Team/fake-real/Aaron Cartright.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 England National Football Team/fake-real/Ayo Falade.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/Bradley Minton.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/Callum Denley.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/Deon Larkson.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 England National Football Team/fake-real/Dominic Parlow.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/Dylan Hopewell.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/Finley Beckworth.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/Harvey Benshaw.json": [
+  "date of birth",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/James Penrose.json": [
+  "citizenship",
+  "country of citizenship",
+  "date of birth",
+  "participant in"
+ ],
+ "players/2034 England National Football Team/fake-real/Jamie Cranshaw.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/Jayden Rickford.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/Joel Farrow.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/Kieran Westley.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/Noni Ajebayo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 England National Football Team/fake-real/Tyler Redgate.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 France National Football Team/Enzo Diarra.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 France National Football Team/Enzo Marchand.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 France National Football Team/Ismael Traore.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 France National Football Team/Julien Sow.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 France National Football Team/Leo NDiaye.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 France National Football Team/Lilian Dubois.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 France National Football Team/Lucas Turay.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 France National Football Team/Mathis Diomande.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 France National Football Team/Maxime Doumbia.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 France National Football Team/Mehdi Gomis.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 France National Football Team/Nassim Ben Youssef.json": [
+  "participant in"
+ ],
+ "players/2034 France National Football Team/Nathaniel Mendes.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 France National Football Team/Raphael Kebe.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 France National Football Team/Theo Beaufort.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 France National Football Team/Youssef El Hajji.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 France National Football Team/fake-real/Bradley Barou.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 France National Football Team/fake-real/Clement Koulibaly.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 France National Football Team/fake-real/Gael Kouassi.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 France National Football Team/fake-real/Gregory NKouka.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 France National Football Team/fake-real/Jordan Makouana.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 France National Football Team/fake-real/Lionel Bellavoine.json": [
+  "participant in"
+ ],
+ "players/2034 France National Football Team/fake-real/Ludovic MBemba.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 France National Football Team/fake-real/Tiago Makanza.json": [
+  "participant in"
+ ],
+ "players/2034 France National Football Team/fake-real/Wilfried Diabate.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 France National Football Team/fake-real/William Baky.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 France National Football Team/fake-real/Yoann Tapsoba.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Germany National Football Team/Benjamin Fischer.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Germany National Football Team/Christian Diallo.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Germany National Football Team/David Agyeman.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Germany National Football Team/Emil Popescu.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Germany National Football Team/Farid Kone.json": [
+  "participant in"
+ ],
+ "players/2034 Germany National Football Team/Felix NDiaye.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Germany National Football Team/Jonas Mensah.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Germany National Football Team/Leonardo Muller.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Germany National Football Team/Levin Ozdemir.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Germany National Football Team/Mamoudou Koulibaly.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Germany National Football Team/Mert Yildiz.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Germany National Football Team/Omar Saleh.json": [
+  "participant in"
+ ],
+ "players/2034 Germany National Football Team/Samuel Ofori.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Germany National Football Team/Sandro Ibrahim.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Germany National Football Team/Tobias Schmidt.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Germany National Football Team/fake-real/Anselm Tchamba.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Germany National Football Team/fake-real/Emmanuel Mandoki.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Germany National Football Team/fake-real/Fabian Retzer.json": [
+  "participant in"
+ ],
+ "players/2034 Germany National Football Team/fake-real/Jonas Bender.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Germany National Football Team/fake-real/Josha Neumann.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Germany National Football Team/fake-real/Karim Sanogo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Germany National Football Team/fake-real/Kevin Kouadio.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Germany National Football Team/fake-real/Malick Diawara.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Germany National Football Team/fake-real/Samir Kabasele.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Germany National Football Team/fake-real/Simon Fofana.json": [
+  "date of birth",
+  "participant in"
+ ],
+ "players/2034 Ghana National Football Team/Daniel Appiah.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Ghana National Football Team/Isaac Mensah.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Ghana National Football Team/Kelvin Sarpong.json": [
+  "participant in"
+ ],
+ "players/2034 Ghana National Football Team/Kofi Mensah-Takyi.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Ghana National Football Team/Kwabena Diallo.json": [
+  "participant in"
+ ],
+ "players/2034 Ghana National Football Team/Kwame Mensah-Ba.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Ghana National Football Team/Mamadu Kwateh.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Ghana National Football Team/Musah Anane.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Ghana National Football Team/Rashid Osei.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ghana National Football Team/Samuel Boateng.json": [
+  "participant in"
+ ],
+ "players/2034 Ghana National Football Team/Samuel Mensimah.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Ghana National Football Team/Simon Bamba.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ghana National Football Team/Yaw Kouassi.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Ghana National Football Team/Yaw Owusu.json": [
+  "participant in"
+ ],
+ "players/2034 Ghana National Football Team/fake-real/Abdulai Fuseini.json": [
+  "participant in"
+ ],
+ "players/2034 Ghana National Football Team/fake-real/Caleb Amponsah.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ghana National Football Team/fake-real/Iddrisu Karim.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ghana National Football Team/fake-real/Kamaldeen Moro.json": [
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Ghana National Football Team/fake-real/Kwesi Tekyi.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ghana National Football Team/fake-real/Mumin Yakubu.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ghana National Football Team/fake-real/Nuru Yakubu.json": [
+  "participant in"
+ ],
+ "players/2034 Ghana National Football Team/fake-real/Peter Owusu-Adjei.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ghana National Football Team/fake-real/Sadick Issahaku.json": [
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ghana National Football Team/fake-real/Suleman Yakubu.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 India National Football Team/Aarav Gill.json": [
+  "participant in"
+ ],
+ "players/2034 India National Football Team/Ankit Dasgupta.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 India National Football Team/Arjun Mehra.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 India National Football Team/Arjun Siddiqui.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 India National Football Team/Aryan Singh.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 India National Football Team/Joshua Iyer.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 India National Football Team/Kabir Mukherjee.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 India National Football Team/Manuel Chhetri.json": [
+  "participant in"
+ ],
+ "players/2034 India National Football Team/Rigzin Wangchuk.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 India National Football Team/Rohan Bhatia.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 India National Football Team/Shaurya Nambiar.json": [
+  "participant in"
+ ],
+ "players/2034 India National Football Team/Tenzin Gupta.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 India National Football Team/Vikramjit Rawat.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 India National Football Team/Yohan Fernandes.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 India National Football Team/Zaid Patel.json": [
+  "participant in"
+ ],
+ "players/2034 India National Football Team/fake-real/Anwar Qureshi.json": [
+  "employer",
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 India National Football Team/fake-real/Ashish Rathi.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 India National Football Team/fake-real/Elroy DSouza.json": [
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 India National Football Team/fake-real/Langam Singh.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 India National Football Team/fake-real/Manpreet Singh Bhullar.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 India National Football Team/fake-real/Ramesh Singh Haokip.json": [
+  "participant in"
+ ],
+ "players/2034 India National Football Team/fake-real/Shahid Ansari.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 India National Football Team/fake-real/Thanglianmang Hmar.json": [
+  "participant in"
+ ],
+ "players/2034 India National Football Team/fake-real/Vikas Tiwari.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 India National Football Team/fake-real/Zothan Mawia.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Iran National Football Team/Ali Rezaei.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Iran National Football Team/Amirhossein Ghaffari.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Iran National Football Team/Erfan Beigi.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Iran National Football Team/Kourosh Derakhshan.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Iran National Football Team/Matin Abdullahi.json": [
+  "country of citizenship",
+  "date of birth",
+  "employer",
+  "member of sports team",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Iran National Football Team/Mehdi Tabrizi.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Iran National Football Team/Mohammad Omrani.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Iran National Football Team/Navid Sadeghi.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Iran National Football Team/Peyman Khodadadi.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Iran National Football Team/Reza Bakir.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Iran National Football Team/Reza Mahmoudi.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Iran National Football Team/Sina Karimi.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Iran National Football Team/Sina Khosravi.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Iran National Football Team/Yasin Faraji.json": [
+  "participant in"
+ ],
+ "players/2034 Iran National Football Team/fake-real/Farid Kashani.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Iran National Football Team/fake-real/Masoud Bahrami.json": [
+  "award received",
+  "awards received",
+  "date of birth",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Iran National Football Team/fake-real/Navid Parsa.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Iran National Football Team/fake-real/Payam Vafadari.json": [
+  "participant in"
+ ],
+ "players/2034 Iran National Football Team/fake-real/Pouya Ardalan.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Iran National Football Team/fake-real/Ramin Javanmardi.json": [
+  "participant in"
+ ],
+ "players/2034 Iran National Football Team/fake-real/Roozbeh Kianian.json": [
+  "date of marriage",
+  "marriage date",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Iran National Football Team/fake-real/Shahram Jafari.json": [
+  "award received",
+  "awards received",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Iran National Football Team/fake-real/Soroush Mehrdad.json": [
+  "participant in",
+  "residence",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Iran National Football Team/fake-real/Yousef Khorram.json": [
+  "employer",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Italy National Football Team/Andrea Petrosyan.json": [
+  "head coach",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Italy National Football Team/Antonio Lo Presti.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Italy National Football Team/Daniele Mendy.json": [
+  "participant in"
+ ],
+ "players/2034 Italy National Football Team/Emiliano Orsini.json": [
+  "participant in"
+ ],
+ "players/2034 Italy National Football Team/Federico Conti.json": [
+  "participant in"
+ ],
+ "players/2034 Italy National Football Team/Francesco Esposito.json": [
+  "participant in"
+ ],
+ "players/2034 Italy National Football Team/Jamal Russo.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Italy National Football Team/Luca Marchegiani.json": [
+  "participant in"
+ ],
+ "players/2034 Italy National Football Team/Marco El Farsi.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Italy National Football Team/Matteo Romano.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Italy National Football Team/Nicola Ricci.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Italy National Football Team/Riccardo Musa.json": [
+  "participant in"
+ ],
+ "players/2034 Italy National Football Team/Samuel Campolongo.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Italy National Football Team/Samuele Zanfretta.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Italy National Football Team/Simone Rossi.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Italy National Football Team/fake-real/Alberto Marinelli.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Italy National Football Team/fake-real/Antonio Fabbri.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Italy National Football Team/fake-real/Christian Ekwueme.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Italy National Football Team/fake-real/Emmanuel NKomo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Italy National Football Team/fake-real/Enrico Castiglia.json": [
+  "award received",
+  "awards received",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Italy National Football Team/fake-real/Giovanni Lucarelli.json": [
+  "participant in"
+ ],
+ "players/2034 Italy National Football Team/fake-real/Leonardo Sorrentino.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Italy National Football Team/fake-real/Luca Venturini.json": [
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Italy National Football Team/fake-real/Matteo Bellanova.json": [
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Italy National Football Team/fake-real/Mirko Cesaretti.json": [
+  "participant in"
+ ],
+ "players/2034 Italy National Football Team/fake-real/Tommaso Colombo.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Ivory Coast National Football Team/Abdoulaye Soro.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ivory Coast National Football Team/Ali Sy.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ivory Coast National Football Team/Amadou Coulibaly.json": [
+  "participant in"
+ ],
+ "players/2034 Ivory Coast National Football Team/Bakari Kouassi.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ivory Coast National Football Team/David Akakpo.json": [
+  "participant in"
+ ],
+ "players/2034 Ivory Coast National Football Team/Elias Zonhoue.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Ivory Coast National Football Team/Ibrahim Sangare Jr..json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Ivory Coast National Football Team/Jean-Pierre Diaw.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Ivory Coast National Football Team/Jules Coulibaly.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ivory Coast National Football Team/Mamadi Karamoko.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Ivory Coast National Football Team/Mathieu Yeke.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Ivory Coast National Football Team/Moussa Diawara.json": [
+  "participant in"
+ ],
+ "players/2034 Ivory Coast National Football Team/Samba Camara.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Ivory Coast National Football Team/Samuel Baffoue.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Ivory Coast National Football Team/Sekou Gbohouo.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Ivory Coast National Football Team/Youssouf Daramy.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Ivory Coast National Football Team/fake-real/Achille Zohouri.json": [
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ivory Coast National Football Team/fake-real/Adama Karamoko.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ivory Coast National Football Team/fake-real/Aristide Koulibaly.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ivory Coast National Football Team/fake-real/Cyrille Gnahore.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ivory Coast National Football Team/fake-real/Jean NDri.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ivory Coast National Football Team/fake-real/Lassina Bakayoko.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ivory Coast National Football Team/fake-real/Odilon Doumbia.json": [
+  "participant in"
+ ],
+ "players/2034 Ivory Coast National Football Team/fake-real/Ousmane Kouame.json": [
+  "member of sports team",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Ivory Coast National Football Team/fake-real/Simon Traore.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Jamaica National Football Team/Akeem Khan.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Jamaica National Football Team/Darnel Mensah.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Jamaica National Football Team/Devonte Brown.json": [
+  "participant in"
+ ],
+ "players/2034 Jamaica National Football Team/Dwayne Osei-Tutu.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Jamaica National Football Team/Javon Da Costa.json": [
+  "participant in"
+ ],
+ "players/2034 Jamaica National Football Team/Javon Miller.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Jamaica National Football Team/Jordan Brown.json": [
+  "participant in"
+ ],
+ "players/2034 Jamaica National Football Team/Kemar Reid.json": [
+  "participant in"
+ ],
+ "players/2034 Jamaica National Football Team/Kwame Sterling.json": [
+  "participant in"
+ ],
+ "players/2034 Jamaica National Football Team/Malik Williams.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Jamaica National Football Team/Marcus Antoine.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Jamaica National Football Team/Omar Gordon.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Jamaica National Football Team/Samuel Frimpong.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Jamaica National Football Team/Tarick Richards.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Jamaica National Football Team/Tyler Roberts.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Jamaica National Football Team/Tyrese Palmer.json": [
+  "participant in"
+ ],
+ "players/2034 Jamaica National Football Team/Zion Gordon.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Jamaica National Football Team/fake-real/Carlon Morrison.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Jamaica National Football Team/fake-real/Malakai Forrester.json": [
+  "participant in"
+ ],
+ "players/2034 Jamaica National Football Team/fake-real/Rashane Campbell.json": [
+  "citizenship",
+  "country of citizenship",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Jamaica National Football Team/fake-real/Romario Sinclair.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Jamaica National Football Team/fake-real/Shamarley Douglas.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Jamaica National Football Team/fake-real/Shaqeem Morgan.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Jamaica National Football Team/fake-real/Tajai McKenzie.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Jamaica National Football Team/fake-real/Tevin Daley.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Japan National Football Team/Daisuke Fujikawa.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Japan National Football Team/Issei Nakamoto.json": [
+  "participant in"
+ ],
+ "players/2034 Japan National Football Team/Kaito Nishimura.json": [
+  "participant in"
+ ],
+ "players/2034 Japan National Football Team/Kenji Watanabe.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Japan National Football Team/Ren Nakamura.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Japan National Football Team/Ryohei Suzuki.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Japan National Football Team/Shunpei Lee.json": [
+  "employer",
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Japan National Football Team/Takumi Yamane.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Japan National Football Team/Tsubasa Yamanashi.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Japan National Football Team/Yusuke Taniguchi.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Ao Kirishima.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Haruto Kamiyama.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Hiroto Nagamine.json": [
+  "award received",
+  "awards received",
+  "marriage",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Junpei Moriguchi.json": [
+  "participant in"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Minato Mashiba.json": [
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Naoto Shinomiya.json": [
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Reiji Nagatsuka.json": [
+  "date of birth",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Riku Nakamura.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Shohei Kiyota.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Shunji Tokita.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Sosuke Yaginuma.json": [
+  "date of birth",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Taiga Sonoda.json": [
+  "participant in"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Tomoya Okimura.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Yuta Fukumoto.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Japan National Football Team/fake-real/Yuya Kagoshima.json": [
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Mali National Football Team/Abdoulaye Barry.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/Adama Doumbouya.json": [
+  "participant in"
+ ],
+ "players/2034 Mali National Football Team/Alpha Keita.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Mali National Football Team/Boubacar Diouf.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Mali National Football Team/Cheick Camara.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Mali National Football Team/Hakim Sanogo.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Mali National Football Team/Idrissa Sangare.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Mali National Football Team/Ismael Sow.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/Mamadou Sarr.json": [
+  "participant in"
+ ],
+ "players/2034 Mali National Football Team/Mohamed Fofana.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Mali National Football Team/Moussa Tounkara.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/Nouhou Sissoko.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Mali National Football Team/Ousmane Traore.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Mali National Football Team/Souleymane Keita.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Mali National Football Team/Youssouf Diallo.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Mali National Football Team/fake-real/Boubakar Konate.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/fake-real/Djigui Cisse.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/fake-real/Fassou Coulibaly.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/fake-real/Kamory Sangare.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/fake-real/Kandia Sidibe.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/fake-real/Lassana Diawara.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/fake-real/Moussa Dabo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/fake-real/Namory Dembele.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/fake-real/Nene Doucoure.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mali National Football Team/fake-real/Yacouba Samake.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mexico National Football Team/Alan Martinez.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Mexico National Football Team/Andres Castillo.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Mexico National Football Team/Andres Ramirez.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Mexico National Football Team/Carlos Lopez.json": [
+  "participant in"
+ ],
+ "players/2034 Mexico National Football Team/Daniel Medina.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Mexico National Football Team/Emiliano Garcia.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Mexico National Football Team/Ivan Hernandez.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Mexico National Football Team/Jonas Vargas.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Mexico National Football Team/Luis Nakamura.json": [
+  "participant in"
+ ],
+ "players/2034 Mexico National Football Team/Luis Paredes.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Mexico National Football Team/Mateo Gonzalez.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Mexico National Football Team/Miguel Ugalde.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Mexico National Football Team/Ramiro Torres.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Mexico National Football Team/Samuel Ortega.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Mexico National Football Team/Thiago Garcia.json": [
+  "participant in"
+ ],
+ "players/2034 Mexico National Football Team/fake-real/Adrian Penaloza.json": [
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mexico National Football Team/fake-real/Bruno Tellez.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mexico National Football Team/fake-real/Dario Vasquez.json": [
+  "country of citizenship",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mexico National Football Team/fake-real/Edson Carrillo.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mexico National Football Team/fake-real/Emilio Barragan.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mexico National Football Team/fake-real/Esteban Villafana.json": [
+  "citizenship",
+  "country of citizenship",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mexico National Football Team/fake-real/Leonel Zuniga.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mexico National Football Team/fake-real/Mauricio Camargo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mexico National Football Team/fake-real/Santiago Ruiz.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Mexico National Football Team/fake-real/Sergio Varela.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Mexico National Football Team/fake-real/Simon Beltran.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Morocco National Football Team/Adil Kabbaj.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Morocco National Football Team/Anas Diop.json": [
+  "participant in"
+ ],
+ "players/2034 Morocco National Football Team/El Hadioune Bensalah.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Morocco National Football Team/Hicham Ziani.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Morocco National Football Team/Idris Naciri.json": [
+  "participant in"
+ ],
+ "players/2034 Morocco National Football Team/Karim Berrada.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Morocco National Football Team/Karim Bouzid.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Morocco National Football Team/Mehdi Sahraoui.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Morocco National Football Team/Mohamed El Idrissif.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Morocco National Football Team/Omar Ben Youssef.json": [
+  "participant in"
+ ],
+ "players/2034 Morocco National Football Team/Rachid Benali.json": [
+  "participant in"
+ ],
+ "players/2034 Morocco National Football Team/Samir El Ghazali.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Morocco National Football Team/Sofiane Ouarzazi.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Morocco National Football Team/Walid Belhaj.json": [
+  "participant in"
+ ],
+ "players/2034 Morocco National Football Team/Yassine El Amrani.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Morocco National Football Team/Yassine El Idrissi.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Morocco National Football Team/fake-real/Adil Bouhrim.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Morocco National Football Team/fake-real/Aziz El Moutawakkil.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Morocco National Football Team/fake-real/Fouad El Harchi.json": [
+  "date of marriage",
+  "marriage date",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Morocco National Football Team/fake-real/Mahdi El Meskini.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Morocco National Football Team/fake-real/Mounir El Khattabi.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Morocco National Football Team/fake-real/Reda Sefiani.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Morocco National Football Team/fake-real/Selim Choukri.json": [
+  "employer",
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Morocco National Football Team/fake-real/Tarik Lamharrar.json": [
+  "employer",
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Morocco National Football Team/fake-real/Youssef Benyahia.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Morocco National Football Team/fake-real/Zakaria El Moudden.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/Deniz Bakker.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Netherlands National Football Team/Ibrahim Doumbia.json": [
+  "participant in"
+ ],
+ "players/2034 Netherlands National Football Team/Jordy Seedorf.json": [
+  "date of birth",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/Lucas van de Berg.json": [
+  "participant in"
+ ],
+ "players/2034 Netherlands National Football Team/Matthijs De Vries.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Netherlands National Football Team/Milan Mensah.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Netherlands National Football Team/Niels Jansen.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Netherlands National Football Team/Samir El Khatib.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Bart van der Linde.json": [
+  "participant in"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Daniel Koster.json": [
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Darian Koomson.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Demyan Blinker.json": [
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Eliano Owusu.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Jayden Nieborg.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Jeremie Woudenberg.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Joost van der Meer.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Maarten Visser.json": [
+  "participant in"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Melvin Meijerink.json": [
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Naomi Menson.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Quincy Owobisa.json": [
+  "employer",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Renzo Veldhuis.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Rick Houwer.json": [
+  "member of sports team",
+  "participant in"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Shaquille Otterspeer.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Sherwin Moesker.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Tijmen van Hees.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Netherlands National Football Team/fake-real/Tim van Rooijen.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 New Zealand National Football Team/Hemi Aranui.json": [
+  "participant in"
+ ],
+ "players/2034 New Zealand National Football Team/Isaac Jones.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 New Zealand National Football Team/Jacob Te Aho.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 New Zealand National Football Team/Kauri Thompson.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 New Zealand National Football Team/Liam Chen.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 New Zealand National Football Team/Luciano Bertocchi.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 New Zealand National Football Team/Maxwell Brown.json": [
+  "participant in"
+ ],
+ "players/2034 New Zealand National Football Team/Mikaere Sato.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 New Zealand National Football Team/Oliver Waititi.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 New Zealand National Football Team/Samson Afu.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 New Zealand National Football Team/Taine Papadopoulos.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 New Zealand National Football Team/Tama Ngata.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 New Zealand National Football Team/Tevita Faalogo.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Caleb Redpath.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Callum Drayton.json": [
+  "participant in"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Declan Renshaw.json": [
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Josh Farrell-Da Silva.json": [
+  "country for sport",
+  "country of citizenship",
+  "date of birth",
+  "member of sports team",
+  "national team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Liam Harkness.json": [
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Liberato Grasso.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Marko Kovacevic.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Micah Sheppard.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Noah Harwood.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Simon Ahlberg.json": [
+  "participant in"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Sven Veldkamp.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 New Zealand National Football Team/fake-real/Tommy Carter.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Nigeria National Football Team/Abdul Musa.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Nigeria National Football Team/Adama Onu.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Nigeria National Football Team/Chukwudi Obisesan.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Nigeria National Football Team/David Nwachukwu.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Nigeria National Football Team/Emeka Balogun.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Nigeria National Football Team/Femi Adebayo.json": [
+  "participant in"
+ ],
+ "players/2034 Nigeria National Football Team/Ikechukwu Conteh.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Nigeria National Football Team/Khalil Akintoye.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Nigeria National Football Team/Michael Okonkwo.json": [
+  "participant in"
+ ],
+ "players/2034 Nigeria National Football Team/Patrick Ezeh.json": [
+  "participant in"
+ ],
+ "players/2034 Nigeria National Football Team/Samuel Obisesan.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Nigeria National Football Team/Tunde Kamara.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Nigeria National Football Team/Umar Gueye.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Nigeria National Football Team/Victor Okoro.json": [
+  "participant in"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Chijioke Udogwu.json": [
+  "participant in"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Chisom Uche.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Daniel Mbah.json": [
+  "award received",
+  "awards received",
+  "date of marriage",
+  "marriage",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Ekene Ogundipe.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Emmanuel Nwankwo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Oluwaseun Okafor.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Oscar Ndukwe.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Peter Chinemelum.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Salihu Gidado.json": [
+  "country for sport",
+  "country of citizenship",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Sunkanmi Adewumi.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Tosin Shehu.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Nigeria National Football Team/fake-real/Tunji Olabisi.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/Ahmed Suleiman.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Norway National Football Team/Dawit Tesfaye.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Norway National Football Team/Eivind Skomsvoll.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/Henrik Nygard.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/Jesper Kjrnes.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Norway National Football Team/Johan Nilsen.json": [
+  "participant in"
+ ],
+ "players/2034 Norway National Football Team/Jonas Solberg.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Norway National Football Team/Kristian Hovland.json": [
+  "participant in"
+ ],
+ "players/2034 Norway National Football Team/Markus Berg.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Norway National Football Team/Mikkel Larsen.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Norway National Football Team/Tor Erik Haugen.json": [
+  "participant in"
+ ],
+ "players/2034 Norway National Football Team/Tormod Finstad.json": [
+  "participant in"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Anders Norheim.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Andreas Bratsberg.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Emil Tesfamichael.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Emil Torgersen.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Fredrik Skjerven.json": [
+  "participant in"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Isak Fossum.json": [
+  "member of sports team",
+  "participant in"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Jonas Lvli.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Magnus Gjerstad.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Mario Tadesse.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Sebastian Haldorsen.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Simen Bakkejord.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Sivert Granli.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Norway National Football Team/fake-real/Stian Bjrnsen.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Panama National Football Team/Cristobal Diaz.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Panama National Football Team/David Sutherland.json": [
+  "country of citizenship",
+  "date of birth",
+  "employer",
+  "head coach",
+  "league or competition",
+  "member of sports team",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Panama National Football Team/Efrain Quintero Salcedo.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Panama National Football Team/Emilio Torres.json": [
+  "participant in"
+ ],
+ "players/2034 Panama National Football Team/Erick Mendoza.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Panama National Football Team/Felipe Cordoba.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Panama National Football Team/Javier Delgado.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Panama National Football Team/Jorge Cardenas.json": [
+  "participant in"
+ ],
+ "players/2034 Panama National Football Team/Jorge Castillo.json": [
+  "participant in"
+ ],
+ "players/2034 Panama National Football Team/Luis Gonzalez.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Panama National Football Team/Miguel Figueroa.json": [
+  "participant in"
+ ],
+ "players/2034 Panama National Football Team/Renato Solis Espinoza.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Panama National Football Team/Samuel Moreno.json": [
+  "participant in"
+ ],
+ "players/2034 Panama National Football Team/Santiago Chen.json": [
+  "participant in"
+ ],
+ "players/2034 Panama National Football Team/Yannick Williams.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Panama National Football Team/fake-real/Alvin Caballero.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Panama National Football Team/fake-real/Carlos McKenzie.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Panama National Football Team/fake-real/Christopher McPherson.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Panama National Football Team/fake-real/Diego Vergara.json": [
+  "citizenship",
+  "country of citizenship",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Panama National Football Team/fake-real/Fausto Robinson.json": [
+  "award received",
+  "awards received",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Panama National Football Team/fake-real/Francisco Mendieta.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Panama National Football Team/fake-real/Marvin Sinclair.json": [
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Panama National Football Team/fake-real/Mauricio Archer.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Panama National Football Team/fake-real/Orlando Tejada.json": [
+  "participant in"
+ ],
+ "players/2034 Panama National Football Team/fake-real/Ricardo Saavedra.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Panama National Football Team/fake-real/Wilmer Barria.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Portugal National Football Team/Adriano Monteiro.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Portugal National Football Team/Andre Sequeira.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Portugal National Football Team/Bruno Nogueira.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Portugal National Football Team/Diogo Neves.json": [
+  "participant in"
+ ],
+ "players/2034 Portugal National Football Team/Goncalo Matias Duarte.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Portugal National Football Team/Henrique Moura.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Portugal National Football Team/Joao Coutinho.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Portugal National Football Team/Kevin Silva.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Portugal National Football Team/Lucas Abreu.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Portugal National Football Team/Mateus Mendes.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Portugal National Football Team/Rodrigo Tavares.json": [
+  "participant in"
+ ],
+ "players/2034 Portugal National Football Team/Simao Faria.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Portugal National Football Team/Tiago Camara.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Alexandre Peixoto.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Antonio Tavares.json": [
+  "date of birth",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Bruno Vaz.json": [
+  "participant in"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Diogo Caldeira.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Fabio Cordeiro.json": [
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Filipe Lacerda.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Hugo Baia.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Leandro Figueiredo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Marco Estrela.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Pedro Carvalhal.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Sergio Pimentel.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Portugal National Football Team/fake-real/Tomas Cardoso.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Qatar National Football Team/Abdullah Al-Marri.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/Adam Al-Mansouri.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Qatar National Football Team/Ahmed Al-Dosari.json": [
+  "date of birth",
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/Anas Abdelkader.json": [
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/Bilal Al Hajri.json": [
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/Fahad Al-Malki.json": [
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/Hassan Al Obaidli.json": [
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/Jassim Al-Shamrani.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Qatar National Football Team/Karim Al Thani.json": [
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/Khalid Chikhaoui.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/Mahmoud Al-Mawas.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Qatar National Football Team/Mansour Al-Kuwari.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Qatar National Football Team/Mohamed Al-Sulaiti.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Qatar National Football Team/Nasser El-Badawi.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Qatar National Football Team/Omar Al-Sayed.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Qatar National Football Team/Saif Al-Nasr.json": [
+  "date of birth",
+  "employer",
+  "league or competition",
+  "member of sports team",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Qatar National Football Team/Samir Al Mohannadi.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Qatar National Football Team/Suleiman Ouedraogo.json": [
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/Tarek Al Hajri.json": [
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/Yassine Al-Rawi.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Qatar National Football Team/Yousef Khalifa.json": [
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/fake-real/Ayham Al-Mutairi.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Qatar National Football Team/fake-real/Fahim Al-Sabah.json": [
+  "country of citizenship",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Qatar National Football Team/fake-real/Musab Al-Jassim.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Qatar National Football Team/fake-real/Raed Al-Ajmi.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Qatar National Football Team/fake-real/Suhaib Al-Hamadi.json": [
+  "citizenship",
+  "country of citizenship",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Abdulrahman Al-Johani.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Ahmed Al-Subai.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Fahad Al-Zahrani.json": [
+  "participant in"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Hassan Al-Harbi.json": [
+  "participant in"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Ibrahim Al-Ghamdi.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Khalid Al-Bishi.json": [
+  "participant in"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Majed Oumar.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Mansour Al-Mutairi.json": [
+  "participant in"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Naif Al-Rashid.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Omar Al-Farsi.json": [
+  "participant in"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Rayan Al-Saleh.json": [
+  "participant in"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Samir Al-Shehri.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Sultan Al-Johani.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Waleed Al-Hadi.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Saudi Arabia National Football Team/Yousef Al-Dossari.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Saudi Arabia National Football Team/fake-real/Anas Al-Ruwaili.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Saudi Arabia National Football Team/fake-real/Badr Al-Tamimi.json": [
+  "member of sports team",
+  "participant in",
+  "participant in national teams",
+  "sport number"
+ ],
+ "players/2034 Saudi Arabia National Football Team/fake-real/Basel Al-Sharif.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Saudi Arabia National Football Team/fake-real/Fahd Al-Qasimi.json": [
+  "marriage",
+  "participant in"
+ ],
+ "players/2034 Saudi Arabia National Football Team/fake-real/Osama Al-Balawi.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Saudi Arabia National Football Team/fake-real/Saeed Al-Mansaf.json": [
+  "date of marriage",
+  "marriage",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Saudi Arabia National Football Team/fake-real/Salman Al-Mansouri.json": [
+  "date of marriage",
+  "marriage",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Saudi Arabia National Football Team/fake-real/Thamer Kanno.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Saudi Arabia National Football Team/fake-real/Yahya Al-Sabban.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Senegal National Football Team/Abdoulaye Mendes.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Senegal National Football Team/Alassane Camara.json": [
+  "participant in"
+ ],
+ "players/2034 Senegal National Football Team/Alioune Konate.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Senegal National Football Team/Boubacar Sy.json": [
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Senegal National Football Team/Cheikh Fall.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Senegal National Football Team/Fallou Barry.json": [
+  "father",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Senegal National Football Team/Ibrahima Sambu.json": [
+  "participant in"
+ ],
+ "players/2034 Senegal National Football Team/Khadim Sow.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Senegal National Football Team/Mamadou Bah.json": [
+  "participant in"
+ ],
+ "players/2034 Senegal National Football Team/Mamadou Diarra.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Senegal National Football Team/Mamadou Faye.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Senegal National Football Team/Mohamed Sagna.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Senegal National Football Team/Moussa Diallo.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Senegal National Football Team/Nfally Kane.json": [
+  "participant in"
+ ],
+ "players/2034 Senegal National Football Team/Oumar Gueye.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Senegal National Football Team/Youssouph Diop.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Senegal National Football Team/fake-real/Abdou Sane.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Senegal National Football Team/fake-real/Abdoulaye Badji.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Senegal National Football Team/fake-real/Assane Dialamba.json": [
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Senegal National Football Team/fake-real/Babacar Ndoye.json": [
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Senegal National Football Team/fake-real/Iliman Gueye.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Senegal National Football Team/fake-real/Lamine Gaye.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Senegal National Football Team/fake-real/Malick Sagna.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Senegal National Football Team/fake-real/Moussa Gning.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Senegal National Football Team/fake-real/Serigne Diatta.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Senegal National Football Team/fake-real/Seydina Sambou.json": [
+  "citizenship",
+  "country of citizenship",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Serbia National Football Team/Aleksa Jankovic.json": [
+  "participant in"
+ ],
+ "players/2034 Serbia National Football Team/Andrija Simic.json": [
+  "participant in"
+ ],
+ "players/2034 Serbia National Football Team/Danilo Nikolic.json": [
+  "participant in"
+ ],
+ "players/2034 Serbia National Football Team/Dusan Vasiljevic.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Serbia National Football Team/Filip Stojanovic.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Serbia National Football Team/Ivan Adama.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Serbia National Football Team/Luka Petrovic.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Serbia National Football Team/Matija Markovic.json": [
+  "participant in"
+ ],
+ "players/2034 Serbia National Football Team/Milan Zivkovic.json": [
+  "participant in"
+ ],
+ "players/2034 Serbia National Football Team/Milos Jovanovic.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Serbia National Football Team/Nemanja Vasiljevic.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Serbia National Football Team/Nikola Petrovic.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Serbia National Football Team/Stefan Colic.json": [
+  "participant in"
+ ],
+ "players/2034 Serbia National Football Team/Stefan Milic.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Serbia National Football Team/Viktor okovic.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Serbia National Football Team/fake-real/Bogdan Tomic.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Serbia National Football Team/fake-real/Branislav Todorovic.json": [
+  "participant in"
+ ],
+ "players/2034 Serbia National Football Team/fake-real/Goran Lazic.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Serbia National Football Team/fake-real/Lazar Jevtic.json": [
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Serbia National Football Team/fake-real/Marko Lukic.json": [
+  "participant in"
+ ],
+ "players/2034 Serbia National Football Team/fake-real/Marko Radunovic.json": [
+  "participant in"
+ ],
+ "players/2034 Serbia National Football Team/fake-real/Petar Stevanovic.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Serbia National Football Team/fake-real/Sasa Krstic.json": [
+  "country for sport",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Serbia National Football Team/fake-real/Strahinja Vukadinovic.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Serbia National Football Team/fake-real/Veljko Dimic.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 South Korea National Football Team/Baek Jin-woo.json": [
+  "employer",
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 South Korea National Football Team/Cho Tae-jin.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 South Korea National Football Team/Han Jun-ho.json": [
+  "participant in"
+ ],
+ "players/2034 South Korea National Football Team/Han Seung-hyun.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 South Korea National Football Team/Jung Hyun-woo.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 South Korea National Football Team/Kim Min-jun.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 South Korea National Football Team/Lee Ji-hoon.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 South Korea National Football Team/Oh Min-seok.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 South Korea National Football Team/Park Sang-min.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 South Korea National Football Team/Park Sung-min.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 South Korea National Football Team/Song Dae-jun.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 South Korea National Football Team/Yoon Tae-jin.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Baek Jae-hwan.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Choi Hyun-ki.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Hong Sung-hoon.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Jeong Min-gyu.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Jung Do-hwan.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Kwon Ji-suk.json": [
+  "member of national team",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Park In-beom.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Seol Jin-woo.json": [
+  "marriage",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Shin Joon-ho.json": [
+  "participant in"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Yang Kyung-ho.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Yoo Tae-young.json": [
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 South Korea National Football Team/fake-real/Yun Seok-min.json": [
+  "Facebook username",
+  "facebook username",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Spain National Football Team/Adrian Faucher.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Spain National Football Team/David Boufala.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Spain National Football Team/Hector Moreno Lafuente.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Spain National Football Team/Hugo Morales.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Spain National Football Team/Inigo Mendez.json": [
+  "date of birth",
+  "participant in"
+ ],
+ "players/2034 Spain National Football Team/Ivan Calderon Martin.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Spain National Football Team/Jorge Ekwueme.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Spain National Football Team/Lucas Varela Dominguez.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Spain National Football Team/Martin Ibanez.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Spain National Football Team/Mohamed Camara.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Spain National Football Team/Ruben Alarcon Nieto.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Spain National Football Team/Ruben Costa.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Spain National Football Team/Samuel Herrero.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Spain National Football Team/Sergio Diop.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Spain National Football Team/Youssef Haddadi.json": [
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Spain National Football Team/fake-real/Aitor Mendibe.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Spain National Football Team/fake-real/Asier Mendieta.json": [
+  "participant in"
+ ],
+ "players/2034 Spain National Football Team/fake-real/Ibrahim Ebana.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Spain National Football Team/fake-real/Ivan Carrizo.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Spain National Football Team/fake-real/Javier Torrado.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Spain National Football Team/fake-real/Lucas Roldan.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Spain National Football Team/fake-real/Marc Rivas.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Spain National Football Team/fake-real/Mario Enriquez.json": [
+  "award received",
+  "awards received",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Spain National Football Team/fake-real/Mateo Cifuentes.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Spain National Football Team/fake-real/Pablo Requena.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Spain National Football Team/fake-real/Sergi Miravet.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Switzerland National Football Team/David Baumann.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Switzerland National Football Team/Elvin Schmid.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Switzerland National Football Team/Emir Sulejmani.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Switzerland National Football Team/Gianluca Favre.json": [
+  "participant in"
+ ],
+ "players/2034 Switzerland National Football Team/Ismael Hajjar.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Switzerland National Football Team/Joaquim Santos.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Switzerland National Football Team/Leandro Frei.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Switzerland National Football Team/Luca Fernandes.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Switzerland National Football Team/Moussa Bekele.json": [
+  "country of citizenship",
+  "date of birth",
+  "employer",
+  "head coach",
+  "league or competition",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Switzerland National Football Team/Nicolas Battig.json": [
+  "participant in"
+ ],
+ "players/2034 Switzerland National Football Team/Ricardo Nascimento.json": [
+  "participant in"
+ ],
+ "players/2034 Switzerland National Football Team/Samuel Karamoko.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Switzerland National Football Team/Sandro Baumgartner.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Switzerland National Football Team/Tobias Steiner.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Switzerland National Football Team/Yannick Zahnd.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Switzerland National Football Team/fake-real/Ardon Berisha.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Switzerland National Football Team/fake-real/Armand Kone.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Switzerland National Football Team/fake-real/Christos Papadakis.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Switzerland National Football Team/fake-real/Edis Selmani.json": [
+  "member of national team",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Switzerland National Football Team/fake-real/Elie Zamba.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Switzerland National Football Team/fake-real/Felix Zumbrunn.json": [
+  "member of sports team",
+  "participant in"
+ ],
+ "players/2034 Switzerland National Football Team/fake-real/Jonas Ayew.json": [
+  "participant in"
+ ],
+ "players/2034 Switzerland National Football Team/fake-real/Kwadwo Asare.json": [
+  "award received",
+  "awards received",
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Switzerland National Football Team/fake-real/Liridon Morina.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Switzerland National Football Team/fake-real/Michel Soares.json": [
+  "employer",
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "participant in national teams",
+  "sport number"
+ ],
+ "players/2034 Switzerland National Football Team/fake-real/Simon Ehrhardt.json": [
+  "member of sports team",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Tunisia National Football Team/Haris Ben Jaziri.json": [
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Tunisia National Football Team/Ilyes Kchouk.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Tunisia National Football Team/Imed Mekki.json": [
+  "participant in"
+ ],
+ "players/2034 Tunisia National Football Team/Jasser Benguedouar.json": [
+  "country of citizenship",
+  "date of birth",
+  "employer",
+  "league or competition",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Tunisia National Football Team/Karim Boujemaoui.json": [
+  "sport number"
+ ],
+ "players/2034 Tunisia National Football Team/Khalil Dridi.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Tunisia National Football Team/Mehdi Hentati.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Tunisia National Football Team/Moez Ben Lamine.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Tunisia National Football Team/Nabil Masmoudi.json": [
+  "participant in"
+ ],
+ "players/2034 Tunisia National Football Team/Omar Gharbi.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Tunisia National Football Team/Rami Saidi.json": [
+  "participant in"
+ ],
+ "players/2034 Tunisia National Football Team/Samir Gharbi.json": [
+  "participant in"
+ ],
+ "players/2034 Tunisia National Football Team/Walid Kebaier.json": [
+  "participant in"
+ ],
+ "players/2034 Tunisia National Football Team/Yanis Ferjani.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Tunisia National Football Team/fake-real/Aymen Ben Youssef.json": [
+  "participant in"
+ ],
+ "players/2034 Tunisia National Football Team/fake-real/Fakher Trabelsi.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Tunisia National Football Team/fake-real/Firas Boughnim.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Tunisia National Football Team/fake-real/Karim Drira.json": [
+  "participant in"
+ ],
+ "players/2034 Tunisia National Football Team/fake-real/Malek Jelassi.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Tunisia National Football Team/fake-real/Marwen Jaziri.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Tunisia National Football Team/fake-real/Oussama Ben Kacem.json": [
+  "marriage",
+  "participant in"
+ ],
+ "players/2034 Tunisia National Football Team/fake-real/Sofien Ben Othman.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Tunisia National Football Team/fake-real/Yassine Ghariani.json": [
+  "country of citizenship",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Turkey National Football Team/Baran Sezginsoy.json": [
+  "participant in"
+ ],
+ "players/2034 Turkey National Football Team/Caner Ylmaz.json": [
+  "date of birth",
+  "participant in"
+ ],
+ "players/2034 Turkey National Football Team/Deniz Cakmak.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Turkey National Football Team/Emirhan Ozturk.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Turkey National Football Team/Enes Cetin.json": [
+  "participant in"
+ ],
+ "players/2034 Turkey National Football Team/Huseyin Sonmez.json": [
+  "participant in"
+ ],
+ "players/2034 Turkey National Football Team/Ismail Balc.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Turkey National Football Team/Kerem Bayraktar.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Turkey National Football Team/Levent Gocerhan.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Turkey National Football Team/Mehmet Selim Demir.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Turkey National Football Team/Mert Celikkan.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Turkey National Football Team/Onur Tunc.json": [
+  "participant in"
+ ],
+ "players/2034 Turkey National Football Team/Serhat Sahin.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Turkey National Football Team/Tunahan Ozkan.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Turkey National Football Team/fake-real/Bars Kocabas.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Turkey National Football Team/fake-real/Burak Yektaoglu.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Turkey National Football Team/fake-real/Cem Erdenay.json": [
+  "country for sport",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Turkey National Football Team/fake-real/Efe Yalcnkaya.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Turkey National Football Team/fake-real/Emrecan Er.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Turkey National Football Team/fake-real/Erkut Dervisoglu.json": [
+  "participant in"
+ ],
+ "players/2034 Turkey National Football Team/fake-real/Kaan Demirtas.json": [
+  "award received",
+  "awards received",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Turkey National Football Team/fake-real/Koray Alpaslan.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Turkey National Football Team/fake-real/Serkan Kaptan.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Turkey National Football Team/fake-real/Tolga Serdaroglu.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Turkey National Football Team/fake-real/Yunus Saruhan.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ukraine National Football Team/Andrii Melnyk.json": [
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/Andriy Bondarenko.json": [
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/Danylo Boyko.json": [
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/Dmytro Shepel.json": [
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/Ivan Zadorozhny.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Ukraine National Football Team/Kyrylo Dziubenko.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Ukraine National Football Team/Maxym Lytvyn.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/Oleh Sokolovsky.json": [
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/Oleksii Kovalenko.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Ukraine National Football Team/Petro Yurchenko.json": [
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/Serhiy Pavlyshyn.json": [
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/Taras Horban.json": [
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/Vladyslav Tkachenko.json": [
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/Yevhen Kovalchuk.json": [
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/Yuriy Hrytsenko.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ukraine National Football Team/fake-real/Artem Shapoval.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ukraine National Football Team/fake-real/Bohdan Kolomiets.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ukraine National Football Team/fake-real/Denys Vasylenko.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ukraine National Football Team/fake-real/Heorhiy Hlushko.json": [
+  "date of marriage",
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ukraine National Football Team/fake-real/Levko Borovyk.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ukraine National Football Team/fake-real/Mykhailo Kulyk.json": [
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/fake-real/Oleksandr Vysotsky.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ukraine National Football Team/fake-real/Oleksiy Taran.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ukraine National Football Team/fake-real/Stanyslav Korolenko.json": [
+  "marriage",
+  "participant in"
+ ],
+ "players/2034 Ukraine National Football Team/fake-real/Vitaliy Radchenko.json": [
+  "date of marriage",
+  "marriage start time",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Ukraine National Football Team/fake-real/Volodymyr Savytskyi.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 United States National Football Team/Amir Diallo.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 United States National Football Team/Brendan OBrien.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 United States National Football Team/David Chen.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 United States National Football Team/Elias Johnson.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 United States National Football Team/Eric Robinson.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 United States National Football Team/Ethan Boubacar.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 United States National Football Team/Jackson Briggs.json": [
+  "participant in"
+ ],
+ "players/2034 United States National Football Team/Jaden Williams.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 United States National Football Team/Luis Mendoza.json": [
+  "participant in"
+ ],
+ "players/2034 United States National Football Team/Malik Traore.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 United States National Football Team/Mateo Silva.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 United States National Football Team/Noah Gutierrez.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 United States National Football Team/Paul Nwankwo.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 United States National Football Team/Samuel Okeke.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 United States National Football Team/Tyler Bennett.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 United States National Football Team/fake-real/Amir Sillah.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 United States National Football Team/fake-real/Andres Villalobos.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 United States National Football Team/fake-real/Brady Garrison.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 United States National Football Team/fake-real/Connor Rafferty.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 United States National Football Team/fake-real/Dario Villasenor.json": [
+  "date of marriage",
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 United States National Football Team/fake-real/Declan Faraday.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 United States National Football Team/fake-real/Gio Cardona.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 United States National Football Team/fake-real/Grant Wilcox.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 United States National Football Team/fake-real/Marcus Ellington.json": [
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 United States National Football Team/fake-real/Oluwafemi Odubajo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 United States National Football Team/fake-real/Sebastian Pliska.json": [
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/Alejandro Gomez.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Uruguay National Football Team/Diego Silveira.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/Emiliano Gonzalez.json": [
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/Ezequiel Silva.json": [
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/Federico Bentancur.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Uruguay National Football Team/Gabriel Pereira.json": [
+  "country of citizenship",
+  "date of birth",
+  "employer",
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Uruguay National Football Team/Joaquin Larriera.json": [
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/Juan Aguirregaray.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Uruguay National Football Team/Leonardo Coito.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Uruguay National Football Team/Lucas Martinez.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/Matias Suarez.json": [
+  "date of birth",
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/Maximiliano Olivera.json": [
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/Nicolas Fernandez.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/Rodrigo Gadea.json": [
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/Santiago Amaro.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/Tomas Ketelhut.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Uruguay National Football Team/fake-real/Agustin Correa.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uruguay National Football Team/fake-real/Bruno Salaberry.json": [
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uruguay National Football Team/fake-real/Cristian Cardozo.json": [
+  "member of sports team",
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Uruguay National Football Team/fake-real/Damian Bentancor.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uruguay National Football Team/fake-real/Diego Luciani.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uruguay National Football Team/fake-real/Emiliano Barreto.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uruguay National Football Team/fake-real/Facundo Videla.json": [
+  "participant in"
+ ],
+ "players/2034 Uruguay National Football Team/fake-real/Leandro Peluffo.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uruguay National Football Team/fake-real/Santiago Carrizo.json": [
+  "marriage",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Uzbekistan National Football Team/Abbos Khusanov.json": [
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/Abduqodir Zokirov.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Uzbekistan National Football Team/Bahodir Murodiy.json": [
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/Farrukh Yuldashev.json": [
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/Khabib Abdurakhmonov.json": [
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/Miraziz Bakirov.json": [
+  "date of birth",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Uzbekistan National Football Team/Rustam Bekmurodov.json": [
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/Saidbek Qobilov.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/Shavkat Turgunov.json": [
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Uzbekistan National Football Team/Shohruh Gapparov.json": [
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/Shohrukh Karimov.json": [
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/Shohrukh Karimulla.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Uzbekistan National Football Team/Shokhrukh Nematov.json": [
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/Temur Mirzaev.json": [
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/Zokir Nurullayev.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Uzbekistan National Football Team/fake-real/Akromjon Sadullayev.json": [
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/fake-real/Azamat Sharipov.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uzbekistan National Football Team/fake-real/Bekhruz Norboev.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uzbekistan National Football Team/fake-real/Dilshod Nurmuratov.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uzbekistan National Football Team/fake-real/Gulomjon Nasriddinov.json": [
+  "date of birth",
+  "date of marriage",
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uzbekistan National Football Team/fake-real/Jamshid Mamatkulov.json": [
+  "participant in"
+ ],
+ "players/2034 Uzbekistan National Football Team/fake-real/Muhriddin Sattorov.json": [
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uzbekistan National Football Team/fake-real/Shohjahon Marufov.json": [
+  "date of marriage",
+  "marriage",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Uzbekistan National Football Team/fake-real/Shukhrat Kholdorov.json": [
+  "marriage",
+  "participant in"
+ ],
+ "players/2034 Vietnam National Football Team/Duong Van Kien.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Vietnam National Football Team/Ho Thanh Binh.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence",
+  "total goals in career"
+ ],
+ "players/2034 Vietnam National Football Team/Hoang Duc Nam.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence",
+  "sport number",
+  "total goals in career"
+ ],
+ "players/2034 Vietnam National Football Team/Lam Xuan Huy.json": [
+  "participant in"
+ ],
+ "players/2034 Vietnam National Football Team/Le Thanh Toan.json": [
+  "country of citizenship",
+  "date of birth",
+  "employer",
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "residence",
+  "sport number"
+ ],
+ "players/2034 Vietnam National Football Team/Le Van Khai.json": [
+  "number of matches played/races/starts",
+  "participant in",
+  "total goals in career"
+ ],
+ "players/2034 Vietnam National Football Team/Le uc Anh.json": [
+  "participant in"
+ ],
+ "players/2034 Vietnam National Football Team/Ngo Huu Phuoc.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Vietnam National Football Team/Nguyen Duc Nhan.json": [
+  "country of citizenship",
+  "date of birth",
+  "number of matches played/races/starts",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Vietnam National Football Team/Nguyen Minh Quan.json": [
+  "participant in"
+ ],
+ "players/2034 Vietnam National Football Team/Nguyen Quang.json": [
+  "employer",
+  "head coach",
+  "member of sports team",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Vietnam National Football Team/Pham Minh Khoa.json": [
+  "participant in"
+ ],
+ "players/2034 Vietnam National Football Team/Phan Anh Tuan.json": [
+  "country of citizenship",
+  "date of birth",
+  "participant in",
+  "residence"
+ ],
+ "players/2034 Vietnam National Football Team/Tran Long.json": [
+  "participant in"
+ ],
+ "players/2034 Vietnam National Football Team/Truong Quoc Bao.json": [
+  "number of matches played/races/starts",
+  "participant in"
+ ],
+ "players/2034 Vietnam National Football Team/fake-real/Do Tuan Kiet.json": [
+  "award received",
+  "awards received",
+  "member of sports team",
+  "member of sports team (national)",
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Vietnam National Football Team/fake-real/Le Thanh Cuong.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Vietnam National Football Team/fake-real/Nguyen Hoang Binh.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Vietnam National Football Team/fake-real/Nguyen Tuan Dat.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Vietnam National Football Team/fake-real/Pham Hoang Bao Minh.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Vietnam National Football Team/fake-real/Pham Quang Kien.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Vietnam National Football Team/fake-real/Tran Hung Son.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Vietnam National Football Team/fake-real/Tran Van Lieu.json": [
+  "participant in",
+  "sport number"
+ ],
+ "players/2034 Vietnam National Football Team/fake-real/Vo Tan Dat.json": [
+  "member of sports team",
+  "national team",
+  "participant in",
+  "sport number"
+ ]
+}

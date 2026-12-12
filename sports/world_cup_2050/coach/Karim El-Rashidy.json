@@ -1,0 +1,153 @@
+{
+  "Karim El-Rashidy": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Ismaily SC": {
+          "start time": "+2015-07-01T00:00:00Z",
+          "end time": "+2019-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 7,
+          "sport number": "13",
+          "league or competition": "Egyptian Premier League"
+        }
+      },
+      {
+        "Sparta Rotterdam": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 10,
+          "sport number": "8",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "Konyaspor": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 15,
+          "sport number": [
+            "6",
+            "11"
+          ],
+          "league or competition": "Süper Lig"
+        }
+      },
+      {
+        "RC Lens": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 3,
+          "sport number": "14",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "Al-Nasr SC (Dubai)": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 5,
+          "sport number": "13",
+          "league or competition": "UAE Pro League"
+        }
+      },
+      {
+        "El Gouna FC": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 1,
+          "sport number": "6",
+          "league or competition": "Egyptian Premier League"
+        }
+      },
+      {
+        "Egypt men's national association football team": {
+          "start time": "+2020-09-05T00:00:00Z",
+          "end time": "+2030-10-15T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 2,
+          "league or competition": "Africa Cup of Nations"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2015-07-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+1998-03-21T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Alexandria",
+    "country of citizenship": "Egypt",
+    "image": "Karim_El_Rashidy_2050.jpg",
+    "given name": [
+      {
+        "Karim": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2022 Africa Cup of Nations",
+      "2024 Africa Cup of Nations",
+      "2026 Africa Cup of Nations"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English",
+      "French"
+    ],
+    "mass": "78 kilogram",
+    "height": "179 centimetre",
+    "league or competition": "Egyptian Premier League",
+    "work period (start)": "+2015-00-00T00:00:00Z",
+    "work period (end)": "+2038-00-00T00:00:00Z",
+    "coach of sports team": [
+      {
+        "El Gouna FC": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Masry SC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Schaffhausen": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Egypt men's national association football team": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Egypt",
+    "family name": "El-Rashidy",
+    "birth name": "{'text': 'Karim El-Rashidy', 'language': 'ar'}",
+    "native language": "Arabic",
+    "name in native language": "{'text': 'كريم الراشدي', 'language': 'ar'}",
+    "residence": "Cairo",
+    "Instagram username": "karim.elrashidy"
+  }
+}

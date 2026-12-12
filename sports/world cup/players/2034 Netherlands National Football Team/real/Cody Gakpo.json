@@ -1,0 +1,388 @@
+{
+  "Cody Gakpo": {
+    "instance of": "human",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+1999-05-07T00:00:00Z"
+        }
+      }
+    ],
+    "sex or gender": "male",
+    "sport": "association football",
+    "occupation": "association football player",
+    "date of birth": "+1999-05-07T00:00:00Z",
+    "place of birth": "Eindhoven",
+    "position played on team / speciality": [
+      "left winger",
+      "centre-forward"
+    ],
+    "image": {
+      "Austria U-18 vs. Netherlands U-18 2017-03-23 (078).jpg": {
+        "point in time": "+2017-03-23T00:00:00Z",
+        "media legend": "{'text': 'Cody Gakpo (2017)', 'language': 'cs'}"
+      }
+    },
+    "employer": [
+      {
+        "Jong PSV": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2017-12-31T00:00:00Z"
+        }
+      },
+      {
+        "PSV Eindhoven": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City FC": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Jong PSV": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2017-12-31T00:00:00Z",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "PSV Eindhoven": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 106,
+          "number of points/goals/set scored": 36
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 202,
+          "number of points/goals/set scored": 121,
+          "sport number": "18",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 85,
+          "sport number": "11",
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "New York City FC": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 53,
+          "sport number": "9",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "Netherlands national under-21 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 91,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2020": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2022–23 UEFA Nations League": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026–27 Premier League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "2032 Major League Soccer season": {
+          "member of sports team": "New York City FC"
+        }
+      },
+      {
+        "2033 U.S. Open Cup": {
+          "member of sports team": "New York City FC"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Cody": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Mathès": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "work period (start)": "+2016-00-00T00:00:00Z",
+    "height": "193 centimetre",
+    "family name": "Gakpo",
+    "country for sport": "Netherlands",
+    "sport number": [
+      {
+        "18": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "11": {
+          "member of sports team": "FC Barcelona",
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "9": {
+          "member of sports team": "New York City FC",
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "Spanish"
+    ],
+    "league or competition": [
+      "Eerste Divisie",
+      "Eredivisie",
+      "Premier League",
+      "La Liga",
+      "UEFA Champions League",
+      "Major League Soccer",
+      "U.S. Open Cup"
+    ],
+    "name in native language": "{'text': 'Cody Gakpo', 'language': 'nl'}",
+    "birth name": "{'text': 'Cody Mathès Gakpo', 'language': 'nl'}",
+    "native language": "Dutch",
+    "mass": "76 kilogram",
+    "Facebook username": {
+      "codygakpo": {
+        "has characteristic": "verified badge"
+      }
+    },
+    "Instagram username": {
+      "codymathesgakpo": {
+        "has characteristic": "verified badge"
+      }
+    },
+    "Wolfram Language entity code": "Entity[\"Person\", \"CodyGakpo::4xgs7\"]",
+    "ISNI": "000000051094167X",
+    "spouse": {
+      "Emma van Dijk": {
+        "start time": "+2027-06-18T00:00:00Z"
+      }
+    },
+    "child": [
+      "Noah Gakpo",
+      "Sophie Gakpo"
+    ],
+    "residence": [
+      {
+        "Liverpool": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Barcelona": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "367": {
+          "date of the first one": "+2016-11-04T00:00:00Z",
+          "date of the latest one": "+2034-11-14T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Player of the Year": {
+          "point in time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup Silver Boot": {
+          "point in time": "+2030-07-14T00:00:00Z",
+          "conferred by": "FIFA",
+          "statement is subject of": "2030 FIFA World Cup"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": "+2029-06-00T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "MLS Best XI": {
+          "point in time": "+2033-11-18T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Dorian Frelez": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Pascoe Darini": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Emil Selardi": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Quillon Corsma": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "New York City FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "EA Sports",
+      "Samsung"
+    ],
+    "social media followers": [
+      {
+        "2100000": {
+          "Instagram username": "codymathesgakpo",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3500000": {
+          "Instagram username": "codymathesgakpo",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6700000": {
+          "Instagram username": "codymathesgakpo",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "9500000": {
+          "Instagram username": "codymathesgakpo",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

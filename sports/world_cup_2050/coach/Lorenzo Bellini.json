@@ -1,0 +1,168 @@
+{
+  "Lorenzo Bellini": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Empoli FC": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "number of matches played/races/starts": 84,
+          "number of points/goals/set scored": 4,
+          "sport number": [
+            "8",
+            "6"
+          ],
+          "time played": "6050 minute",
+          "league or competition": "Serie B"
+        }
+      },
+      {
+        "Heracles Almelo": {
+          "start time": "+2029-08-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 69,
+          "number of points/goals/set scored": 6,
+          "sport number": "14",
+          "time played": "5230 minute",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "Atalanta BC": {
+          "start time": "+2032-07-15T00:00:00Z",
+          "end time": "+2035-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 2,
+          "time played": "4120 minute",
+          "sport number": [
+            "5",
+            "4"
+          ],
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "RC Strasbourg Alsace": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2037-06-30T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 1,
+          "time played": "2840 minute",
+          "sport number": "13",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "Spezia Calcio": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 3,
+          "time played": "5435 minute",
+          "sport number": [
+            "6",
+            "8"
+          ],
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "Italy national under-21 football team": {
+          "start time": "+2028-09-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 1,
+          "time played": "858 minute",
+          "league or competition": "UEFA European Under-21 Championship"
+        }
+      },
+      {
+        "Italy men's national association football team": {
+          "start time": "+2033-11-13T00:00:00Z",
+          "end time": "+2037-03-25T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0,
+          "time played": "493 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2007-04-10T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Pisa",
+    "country of citizenship": "Italy",
+    "image": "Lorenzo_Bellini_2049.jpg",
+    "given name": [
+      {
+        "Lorenzo": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Matteo": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2035 UEFA European Under-21 Championship",
+      "UEFA Euro 2036"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "Italian",
+      "English",
+      "French"
+    ],
+    "mass": "77 kilogram",
+    "height": "179 centimetre",
+    "league or competition": "Serie A",
+    "work period (start)": "+2025-07-01T00:00:00Z",
+    "work period (end)": "+2040-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Pisa SC": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Lugano": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Frosinone Calcio": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Italy men's national association football team": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Italy",
+    "family name": "Bellini",
+    "birth name": "{'text': 'Lorenzo Matteo Bellini', 'language': 'it'}",
+    "native language": "Italian",
+    "name in native language": "{'text': 'Lorenzo Bellini', 'language': 'it'}",
+    "residence": "Lucca",
+    "Instagram username": "lorenzo.bellini"
+  }
+}

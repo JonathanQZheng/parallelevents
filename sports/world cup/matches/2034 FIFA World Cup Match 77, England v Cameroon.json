@@ -1,0 +1,314 @@
+{
+  "2034 FIFA World Cup Match 77, England v Cameroon": {
+    "participating team": [
+      {
+        "England men's national football team": {
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Cameroon men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "King Khalid University Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "77"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "England men's national football team",
+    "part of": "2034 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 74919,
+    "referee": [
+      {
+        "Yanick Troussier": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Lars Bjørnsson": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Gabriel Sánchez": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Zubair Nwokedi": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Derek McLeod": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-12-01T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-12-01T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Joshua Ibrahim": {
+          "applies to part": "England men's national football team",
+          "match interval": "first half",
+          "match time of event": "4 minute",
+          "score method": "left footed shot"
+        }
+      },
+      {
+        "Morgan Gibbs-White": {
+          "applies to part": "England men's national football team",
+          "match interval": "first half",
+          "match time of event": "41 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Morgan Gibbs-White": {
+          "applies to part": "England men's national football team",
+          "match interval": "first half",
+          "match time of event": "43 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Michel Ngueleu": {
+          "applies to part": "Cameroon men's national football team",
+          "match interval": "first half",
+          "match time of event": "45+5 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Cedric Owona": {
+          "applies to part": "Cameroon men's national football team",
+          "match interval": "second half",
+          "match time of event": "58 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Reece James": {
+          "applies to part": "England men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+8 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Morgan Gibbs-White": {
+          "applies to part": "England men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+10 minute",
+          "score method": "penalty kick"
+        }
+      }
+    ],
+    "schematic": "ENG-CMR 2034-12-01.svg",
+    "image": "England_vs_Cameroon_WC2034_Joshua_Ibrahim_and_Michel_Ngueleu.jpg",
+    "participant": [
+      {
+        "Ben Robertson": {
+          "sport number": 21,
+          "member of sports team": "England men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Luke Thomas": {
+          "sport number": 3,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Rico Lewis": {
+          "sport number": 2,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Morgan Gibbs-White": {
+          "sport number": 15,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Kobbie Mainoo": {
+          "sport number": 6,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Cole Palmer": {
+          "sport number": 11,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Elliot Anderson": {
+          "sport number": 12,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Phil Foden": {
+          "sport number": 10,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Joshua Ibrahim": {
+          "sport number": 26,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Noah Adeyemi": {
+          "sport number": 24,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Ollie Watkins": {
+          "sport number": 9,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Jarrad Branthwaite": {
+          "sport number": 5,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Jude Bellingham": {
+          "sport number": 8,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Levi Colwill": {
+          "sport number": 4,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Reece James": {
+          "sport number": 16,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Raphaël Essomba": {
+          "sport number": 12,
+          "member of sports team": "Cameroon men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Enzo Tchato": {
+          "sport number": 2,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Christopher Wooh": {
+          "sport number": 4,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Michel Ngueleu": {
+          "sport number": 20,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Cedric Owona": {
+          "sport number": 10,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Wilfried Nathan Doualla": {
+          "sport number": 18,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Lucien Abessolo": {
+          "sport number": 13,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Serge Kanamugire": {
+          "sport number": 26,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Frank Magri": {
+          "sport number": 9,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Jean-Claude Mbarga": {
+          "sport number": 19,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Elie Tchouto": {
+          "sport number": 11,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Dieudonné Ngansop": {
+          "sport number": 22,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Levy Atangana": {
+          "sport number": 15,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Samuel Ekani": {
+          "sport number": 5,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Gédéon Youmbi": {
+          "sport number": 24,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Morgan Gibbs-White": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

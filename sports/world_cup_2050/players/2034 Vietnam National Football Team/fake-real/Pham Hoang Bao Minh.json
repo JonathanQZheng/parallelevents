@@ -1,0 +1,272 @@
+{
+  "Pham Hoang Bao Minh": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+1999-01-01T00:00:00Z",
+    "sport": "association football",
+    "place of birth": "Thái Bình",
+    "country of citizenship": "Vietnam",
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "image": {
+      "Pham Hoang Bao Minh.png": {
+        "point in time": "+2024-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Phạm Hoàng Bảo Minh, Vietnamese national team', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Hà Nội FC": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z",
+          "number of matches played/races/starts": 207,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Jeonbuk Hyundai Motors FC": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Vietnam men's national association football team": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Hà Nội FC": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Jeonbuk Hyundai Motors FC": {
+          "start time": "+2028-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "V.League 1": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "K League 1": {
+          "start time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "AFF Championship": {
+          "start time": "+2020-01-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Hà Nội": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Jeonju": {
+          "start time": "+2028-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualification – AFC second round": {
+          "member of sports team": "Vietnam men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Vietnam men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Vietnam men's national association football team"
+        }
+      },
+      {
+        "AFC Asian Cup 2027": {
+          "member of sports team": "Vietnam men's national association football team"
+        }
+      },
+      {
+        "K League 1 2028": {
+          "member of sports team": "Jeonbuk Hyundai Motors FC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "K League 1 2029": {
+          "member of sports team": "Jeonbuk Hyundai Motors FC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "K League 1 2030": {
+          "member of sports team": "Jeonbuk Hyundai Motors FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "AFC Champions League 2029": {
+          "member of sports team": "Jeonbuk Hyundai Motors FC",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Vietnam men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Vietnam men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Vietnam men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yusuf Galovic": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2020-01-01T00:00:00Z",
+          "member of sports team": "Hà Nội FC"
+        }
+      },
+      {
+        "Kofi Berescu": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2023-01-31T00:00:00Z",
+          "member of sports team": "Hà Nội FC"
+        }
+      },
+      {
+        "Aurel Frelberg": {
+          "start time": "+2023-01-31T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z",
+          "member of sports team": "Hà Nội FC"
+        }
+      },
+      {
+        "Akira Falani": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "member of sports team": "Jeonbuk Hyundai Motors FC"
+        }
+      },
+      {
+        "Horatio Pellberg": {
+          "start time": "+2030-12-31T00:00:00Z",
+          "member of sports team": "Jeonbuk Hyundai Motors FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "34": {
+          "date of the first one": "+2019-06-01T00:00:00Z",
+          "date of the latest one": "+2034-11-20T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "sponsor": [
+      "Mizuno",
+      "Vinamilk"
+    ],
+    "spouse": "Nguyen Thi Bao Chau",
+    "child": [
+      "Pham Hoang Minh Khang",
+      "Pham Hoang Gia Bao"
+    ],
+    "number of children": 2,
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "Vietnamese",
+      "English",
+      "Korean"
+    ],
+    "religion or worldview": "Buddhism",
+    "social media followers": [
+      {
+        "120000": {
+          "Instagram username": "baominhph"
+        }
+      },
+      {
+        "550000": {
+          "Instagram username": "baominhph"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Vietnamese Silver Ball": {
+          "point in time": "+2027-12-30T00:00:00Z",
+          "conferred by": "Vietnam Football Federation"
+        }
+      },
+      {
+        "K League 1 Best XI": {
+          "point in time": "+2029-12-10T00:00:00Z",
+          "conferred by": "K League"
+        }
+      }
+    ],
+    "given name": "Bảo Minh",
+    "family name": "Phạm",
+    "native language": "vi",
+    "name in native language": "Phạm Hoàng Bảo Minh",
+    "birth name": "Phạm Hoàng Bảo Minh",
+    "father": "Pham Van Hoang",
+    "mother": "Nguyen Thi Lan",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Vietnam men's national football team"
+        }
+      }
+    ]
+  }
+}

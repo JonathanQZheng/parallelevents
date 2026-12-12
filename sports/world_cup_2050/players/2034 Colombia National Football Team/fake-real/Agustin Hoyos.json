@@ -1,0 +1,366 @@
+{
+  "Agustín Hoyos": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": [
+      {
+        "Agustín": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Andres": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Andrés": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "family name": [
+      "Hoyos",
+      "García"
+    ],
+    "occupation": "association football player",
+    "date of birth": "+2019-05-07T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Colombia": {
+          "start time": "+2019-05-07T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2044-08-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Cali",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "country for sport": "Colombia",
+    "native language": "Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "height": "178 centimetre",
+    "mass": "72 kilogram",
+    "footedness": "right-footedness",
+    "pseudonym": [
+      "Agus Hoyos",
+      "Hoyístico"
+    ],
+    "residence": [
+      {
+        "Cali": {
+          "start time": "+2019-05-07T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Eindhoven": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Palma de Mallorca": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Deportivo Cali": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "PSV Eindhoven": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 22,
+          "sport number": "8"
+        }
+      },
+      {
+        "Mallorca": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "number of matches played/races/starts": 161,
+          "number of points/goals/set scored": 33,
+          "sport number": "10"
+        }
+      },
+      {
+        "Colombia men's national football team": {
+          "start time": "+2042-03-01T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 11
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Deportivo Cali": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "PSV Eindhoven": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mallorca": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Categoría Primera A": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2042-08-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2044-06-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 Copa América": {
+          "member of sports team": "Colombia men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2043–28 Eredivisie": {
+          "member of sports team": "PSV Eindhoven",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2045–30 La Liga": {
+          "member of sports team": "Mallorca",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2046 UEFA Champions League": {
+          "member of sports team": "Mallorca",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2048 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Talent of the Year": {
+          "point in time": "+2043-05-01T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Colombian Footballer of the Year": {
+          "point in time": [
+            "+2044-12-01T00:00:00Z",
+            "+2048-12-01T00:00:00Z"
+          ],
+          "conferred by": "El Espectador"
+        }
+      },
+      {
+        "La Liga Player of the Month": {
+          "point in time": [
+            "+2047-03-01T00:00:00Z",
+            "+2049-09-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Copa América Best XI": {
+          "point in time": "+2044-07-15T00:00:00Z",
+          "conferred by": "CONMEBOL"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "agushoyos",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "agushoyos",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3400000": {
+          "Instagram username": "agushoyos",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "70": {
+          "date of the first one": "+2037-04-18T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup and Copa América"
+        }
+      }
+    ],
+    "spouse": "Lucía Pérez",
+    "number of children": 2,
+    "child": [
+      "Mateo Hoyos Pérez",
+      "Isabella Hoyos Pérez"
+    ],
+    "father": "Carlos Hoyos",
+    "mother": "Sandra García",
+    "religion or worldview": "Catholicism",
+    "head coach": [
+      {
+        "Gaspard Tavstrom": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-12-31T00:00:00Z",
+          "member of sports team": "Deportivo Cali"
+        }
+      },
+      {
+        "Kofi Nerez": {
+          "start time": "+2039-06-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Deportivo Cali"
+        }
+      },
+      {
+        "Florin Ardard": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2041-08-12T00:00:00Z",
+          "member of sports team": "PSV Eindhoven"
+        }
+      },
+      {
+        "Gideon Wendovic": {
+          "start time": "+2041-08-12T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "PSV Eindhoven"
+        }
+      },
+      {
+        "Valentin Brenberg": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Mallorca"
+        }
+      },
+      {
+        "Fabrizio Vaskini": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Mallorca"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Huawei"
+    ],
+    "signature": "Firma de Agustin Hoyos.svg",
+    "image": {
+      "Agustin-Hoyos-Colombia-2050-World-Cup.jpg": {
+        "point in time": "+2050-11-22T00:00:00Z",
+        "media legend": [
+          "{'text': 'Agustín Hoyos con la selección Colombia en el Mundial 2050', 'language': 'es'}",
+          "{'text': 'Agustín Hoyos with Colombia at the 2050 World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "short name": "{'text': 'Agus Hoyos', 'language': 'es'}",
+    "name in native language": "{'text': 'Agustín Hoyos', 'language': 'es'}",
+    "birth name": "{'text': 'Agustín Andrés Hoyos García', 'language': 'es'}",
+    "field of work": "association football",
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Colombia men's national football team"
+        }
+      }
+    ]
+  }
+}

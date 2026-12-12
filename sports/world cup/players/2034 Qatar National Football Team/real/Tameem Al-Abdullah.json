@@ -1,0 +1,229 @@
+{
+  "Tameem Al-Abdullah": {
+    "instance of": "human",
+    "date of birth": "+2002-10-05T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "place of birth": "Doha",
+    "country for sport": "Qatar",
+    "height": "1.86 metre",
+    "member of sports team": [
+      {
+        "Al-Rayyan": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 338,
+          "number of points/goals/set scored": 67,
+          "point in time": "+2034-12-20T00:00:00Z"
+        }
+      },
+      {
+        "Qatar men's national football team": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 34,
+          "point in time": "+2034-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al-Rayyan": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Doha": {
+          "start time": "+2002-10-05T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Qatar Stars League": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2023 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2031 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "67": {
+          "date of the first one": "+2022-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "Qatar Stars League"
+        }
+      },
+      {
+        "34": {
+          "date of the first one": "+2023-09-07T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "league or competition": "Qatar men's national football team"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English"
+    ],
+    "social media followers": [
+      {
+        "2300000": {
+          "Instagram username": "tameemalabdullah",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      },
+      {
+        "420000": {
+          "X (Twitter) username": "tameemalabdullah",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Qatar Stars League Young Player of the Year": {
+          "point in time": "+2025-05-01T00:00:00Z",
+          "conferred by": "Qatar Football Association"
+        }
+      },
+      {
+        "Qatar Stars League Team of the Year": {
+          "point in time": [
+            "+2027-05-01T00:00:00Z",
+            "+2029-05-01T00:00:00Z",
+            "+2032-05-01T00:00:00Z"
+          ],
+          "conferred by": "Qatar Football Association"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2031-02-01T00:00:00Z",
+          "conferred by": "AFC"
+        }
+      },
+      {
+        "Al-Rayyan Player of the Season": {
+          "point in time": [
+            "+2028-05-01T00:00:00Z",
+            "+2030-05-01T00:00:00Z"
+          ],
+          "conferred by": "Al-Rayyan"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Ooredoo",
+      "Aspire Academy"
+    ],
+    "relative": [],
+    "spouse": "Sara Al-Kuwari",
+    "date of marriage": "+2029-06-14T00:00:00Z",
+    "child": [
+      "Mohammed Al-Abdullah",
+      "Lina Al-Abdullah"
+    ],
+    "number of children": 2,
+    "religion or worldview": "Islam",
+    "native language": "Arabic",
+    "image": {
+      "Tameem-Al-Abdullah-2034.jpg": {
+        "point in time": "+2034-11-17T00:00:00Z",
+        "media legend": [
+          "{'text': 'Tameem Al-Abdullah at the 2034 FIFA World Cup', 'language': 'en'}",
+          "{'text': 'تميم العبدالله في كأس العالم 2034', 'language': 'ar'}"
+        ]
+      }
+    },
+    "signature": "Tameem_Al_Abdullah_Signature.svg",
+    "short name": "{'text': 'Tameem', 'language': 'ar'}",
+    "name in native language": "{'text': 'تميم العبدالله', 'language': 'ar'}",
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "head coach": [
+      {
+        "Idris Mendhoff": {
+          "start time": "+2028-08-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Al-Rayyan"
+        }
+      },
+      {
+        "Marek Moreiro": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Al-Rayyan"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Qatar": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "18": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Qatar men's national football team"
+        }
+      }
+    ]
+  }
+}

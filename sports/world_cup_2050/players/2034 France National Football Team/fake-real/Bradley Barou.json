@@ -1,0 +1,462 @@
+{
+  "Bradley Barou": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2018-09-02T00:00:00Z",
+    "given name": [
+      {
+        "Bradley": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Jean-Manuel": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Essolisam": {
+          "series ordinal": "3"
+        }
+      },
+      {
+        "Addo": {
+          "series ordinal": "4"
+        }
+      }
+    ],
+    "country of citizenship": [
+      "France",
+      "Togo"
+    ],
+    "place of birth": "Villeurbanne",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "family name": "Barou",
+    "languages spoken, written or signed": "French",
+    "member of sports team": [
+      {
+        "Olympique Lyonnais": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Olympique Lyonnais": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 394,
+          "number of points/goals/set scored": 161
+        }
+      },
+      {
+        "France national under-20 association football team": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "France national under-21 association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "France national under-23 football team": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France men's national association football team": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 41
+        }
+      }
+    ],
+    "sibling": "Malcolm Barou",
+    "height": "182 centimetre",
+    "name in native language": "{'text': 'Bradley Barou', 'language': 'fr'}",
+    "country for sport": "France",
+    "native language": "French",
+    "sport number": [
+      {
+        "29": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "France men's national football team"
+        }
+      }
+    ],
+    "image": {
+      "Bradley Barou PSG 2048.jpg": {
+        "point in time": "+2048-09-02T00:00:00Z",
+        "media legend": [
+          "{'text': 'Barou avec le PSG en 2048', 'language': 'fr'}",
+          "{'text': 'Barou with PSG in 2048', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "bradley_barou",
+    "birth name": "{'text': 'Bradley Jean-Manuel Essolisam Addo Barou', 'language': 'fr'}",
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2040 UEFA European Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2040–25 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2040–25 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2040–25 Coupe de France": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2041 UEFA Nations League Finals": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2041–26 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2041–26 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2041–26 Coupe de France": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2042–27 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2042–27 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2042–27 Coupe de France": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2043–28 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2043–28 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2043–28 Coupe de France": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2045 UEFA Nations League Finals": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2046–31 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2046–31 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2046–31 Coupe de France": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2048–33 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2048–33 Coupe de France": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "France men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2050–35 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2050–35 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2050–35 Coupe de France": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Silvan Brenville": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Emeric Wendberg": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Nando Corich": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ],
+    "spouse": "Claire Dubois",
+    "child": [
+      "Lucas Barou"
+    ],
+    "number of children": 1,
+    "signature": "Bradley_Barou_Signature.svg",
+    "religion or worldview": "Catholicism",
+    "pseudonym": [
+      "Brad",
+      "B.B.",
+      "Le Lyonnais de Paris"
+    ],
+    "field of work": "association football",
+    "total goals in career": [
+      {
+        "161": {
+          "date of the first one": "+2039-09-18T00:00:00Z",
+          "date of the latest one": "+2050-05-18T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2050-06-17T00:00:00Z",
+          "date of the latest one": "+2050-07-04T00:00:00Z",
+          "point in time": "+2050-07-19T00:00:00Z",
+          "league or competition": "FIFA World Cup, UEFA Euro, UEFA Nations League"
+        }
+      },
+      {
+        "47": {
+          "date of the first one": "+2042-09-15T00:00:00Z",
+          "date of the latest one": "+2050-04-22T00:00:00Z",
+          "point in time": "+2050-05-31T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Panini",
+      "PSG Esports"
+    ],
+    "award received": [
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": [
+            "+2043-05-25T00:00:00Z",
+            "+2044-05-25T00:00:00Z",
+            "+2045-05-25T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "French Player of the Month": {
+          "point in time": [
+            "+2042-03-01T00:00:00Z",
+            "+2044-10-01T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "UNFP Ligue 1 Young Player of the Year": {
+          "point in time": "+2042-05-30T00:00:00Z",
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Coupe de France winner": {
+          "point in time": [
+            "+2041-05-01T00:00:00Z",
+            "+2043-05-01T00:00:00Z",
+            "+2045-05-01T00:00:00Z"
+          ],
+          "conferred by": "French Football Federation"
+        }
+      },
+      {
+        "Ligue 1 winner": {
+          "point in time": [
+            "+2041-05-18T00:00:00Z",
+            "+2042-05-17T00:00:00Z",
+            "+2043-05-23T00:00:00Z",
+            "+2044-05-21T00:00:00Z",
+            "+2046-05-19T00:00:00Z"
+          ],
+          "conferred by": "Ligue de Football Professionnel"
+        }
+      },
+      {
+        "UEFA Champions League runner-up": {
+          "point in time": [
+            "+2043-06-01T00:00:00Z"
+          ],
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "2500000": {
+          "Instagram username": "bradley_barou",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5800000": {
+          "Instagram username": "bradley_barou",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "11000000": {
+          "Instagram username": "bradley_barou",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "French people of Togolese descent",
+    "father": "Jean Barou",
+    "mother": "Marie Essolisam",
+    "number of matches played/races/starts": [
+      {
+        "6": {
+          "date of the first one": "+2050-06-11T00:00:00Z",
+          "date of the latest one": "+2050-07-10T00:00:00Z",
+          "point in time": "+2050-07-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "work period (start)": "+2036-00-00T00:00:00Z",
+    "mass": "74 kilogram"
+  }
+}

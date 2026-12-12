@@ -1,0 +1,387 @@
+{
+  "Matías Arezo": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Uruguay": {
+          "start time": "+2002-11-21T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2002-11-21T00:00:00Z",
+    "place of birth": "Montevideo",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "work period (start)": "+2019-07-14T00:00:00Z",
+    "sport": "association football",
+    "given name": [
+      {
+        "Matías": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Arezo": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Spanish"
+    ],
+    "height": "1.8 metre",
+    "country for sport": "Uruguay",
+    "spouse": "Sofía Martínez",
+    "number of children": 2,
+    "child": [
+      "Valentina Arezo",
+      "Tomás Arezo"
+    ],
+    "employer": [
+      {
+        "Club Atlético River Plate": {
+          "start time": "+2019-07-14T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Montevideo": {
+          "start time": "+2002-11-21T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valladolid": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lille": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Club Atlético River Plate": {
+          "start time": "+2019-07-14T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 168,
+          "number of points/goals/set scored": 83
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 59
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 137,
+          "number of points/goals/set scored": 65
+        }
+      },
+      {
+        "Uruguay men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 30
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national association football team"
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Uruguay men's national association football team"
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Real Valladolid",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "Real Valladolid",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national association football team"
+        }
+      },
+      {
+        "2030–31 Ligue 1": {
+          "member of sports team": "Lille OSC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2031–32 Ligue 1": {
+          "member of sports team": "Lille OSC",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "2032–33 Ligue 1": {
+          "member of sports team": "Lille OSC",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "2033–34 Ligue 1": {
+          "member of sports team": "Lille OSC",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "member of sports team": "Lille OSC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Uruguayan Primera División": {
+          "start time": "+2019-07-14T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2030-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "207": {
+          "date of the first one": "+2019-07-19T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2019-07-14T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Club Atlético River Plate"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "member of sports team": "Uruguay men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Uruguayan Primera División Top Scorer": {
+          "point in time": "+2023-00-00T00:00:00Z",
+          "conferred by": "Asociación Uruguaya de Fútbol"
+        }
+      },
+      {
+        "La Liga Best South American Player": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Ligue 1 Player of the Month": {
+          "point in time": [
+            "+2032-03-00T00:00:00Z"
+          ],
+          "conferred by": "LFP"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Radu Ruvani": {
+          "start time": "+2019-07-14T00:00:00Z",
+          "end time": "+2020-12-31T00:00:00Z",
+          "member of sports team": "Club Atlético River Plate"
+        }
+      },
+      {
+        "Eliseo Ruvens": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2024-12-31T00:00:00Z",
+          "member of sports team": "Club Atlético River Plate"
+        }
+      },
+      {
+        "Kofi Mendeiro": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Club Atlético River Plate"
+        }
+      },
+      {
+        "Anselm Vaskstrom": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Gaspard Selell": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Fabrizio Haldstrom": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Ulric Corani": {
+          "start time": "+2033-06-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Puma",
+      "Pepsi",
+      "Gatorade",
+      "Red Bull"
+    ],
+    "footedness": "right-footedness",
+    "image": {
+      "Matias-Arezo-Lille-2033.jpg": {
+        "point in time": "+2033-09-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Matías Arezo with Lille OSC in 2033', 'language': 'en'}"
+        ]
+      }
+    },
+    "short name": "{'text': 'Arezo', 'language': 'es'}",
+    "pseudonym": [
+      "El Torito",
+      "Arezo"
+    ],
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "matiasarezo",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "175000": {
+          "Instagram username": "matiasarezo",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "570000": {
+          "Instagram username": "matiasarezo",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "matiasarezo",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "relative": [],
+    "mass": "77 kilogram",
+    "religion or worldview": "Catholicism",
+    "native language": "Uruguayan Spanish",
+    "name in native language": "{'text': 'Matías Arezo', 'language': 'es'}",
+    "signature": "Firma de Matías Arezo.svg"
+  }
+}

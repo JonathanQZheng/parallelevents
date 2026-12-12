@@ -1,0 +1,383 @@
+{
+  "Suhaib Al-Hamadi": {
+    "instance of": "human",
+    "date of birth": "+2017-03-28T00:00:00Z",
+    "given name": "Suhaib",
+    "family name": "Al-Hamadi",
+    "birth name": "Suhaib Al-Hamadi",
+    "name in native language": "صهيب الحمادي",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "place of birth": "Doha",
+    "country for sport": "Qatar",
+    "height": "174 centimetre",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "residence": [
+      {
+        "Doha": {
+          "start time": "+2017-03-28T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Arouca": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al Sadd Sports Club": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "İstanbul Başakşehir F.K.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Arouca": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Al Sadd Sports Club": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "İstanbul Başakşehir F.K.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "FC Arouca": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 71,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Qatar men's national football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 7,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Qatar national under-23 football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Qatar Stars League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "point in time": [
+            "+2038-11-21T00:00:00Z",
+            "+2050-11-12T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "point in time": [
+            "+2039-01-00T00:00:00Z",
+            "+2043-01-00T00:00:00Z",
+            "+2047-01-00T00:00:00Z"
+          ]
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team",
+          "number of matches played/races/starts": 1
+        }
+      },
+      {
+        "2039 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2045–30 Süper Lig": {
+          "member of sports team": "İstanbul Başakşehir F.K."
+        }
+      },
+      {
+        "2045–30 Primeira Liga": {
+          "member of sports team": "FC Arouca"
+        }
+      },
+      {
+        "2047 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2048–33 Saudi Pro League": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Tiago Larstrom": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2037-11-05T00:00:00Z",
+          "member of sports team": "Al Sadd Sports Club"
+        }
+      },
+      {
+        "Emeric Brenmann": {
+          "start time": "+2037-11-01T00:00:00Z",
+          "end time": "+2039-07-01T00:00:00Z",
+          "member of sports team": "Qatar national under-23 football team"
+        }
+      },
+      {
+        "Piet Savenko": {
+          "start time": "+2037-11-06T00:00:00Z",
+          "end time": "+2039-07-01T00:00:00Z",
+          "member of sports team": "Al Sadd Sports Club"
+        }
+      },
+      {
+        "Jarek Pellsma": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Al Sadd Sports Club"
+        }
+      },
+      {
+        "Marek Larell": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "İstanbul Başakşehir F.K."
+        }
+      },
+      {
+        "Wilmer Velenko": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "İstanbul Başakşehir F.K."
+        }
+      },
+      {
+        "Jarek Lundescu": {
+          "start time": "+2045-06-30T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "İstanbul Başakşehir F.K."
+        }
+      },
+      {
+        "Wouter Tavenko": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-01T00:00:00Z",
+          "member of sports team": "FC Arouca"
+        }
+      },
+      {
+        "Wouter Darovic": {
+          "start time": "+2046-06-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "FC Arouca"
+        }
+      },
+      {
+        "Mattis Quinurek": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "31": {
+          "date of the first one": "+2037-11-03T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2044-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international matches (Qatar senior team)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "100000": {
+          "point in time": "+2041-01-01T00:00:00Z",
+          "platform": "Instagram",
+          "username": "suhaib.alhamadi"
+        }
+      },
+      {
+        "175000": {
+          "point in time": "+2043-01-01T00:00:00Z",
+          "platform": "Instagram",
+          "username": "suhaib.alhamadi"
+        }
+      },
+      {
+        "280000": {
+          "point in time": "+2046-01-01T00:00:00Z",
+          "platform": "Instagram",
+          "username": "suhaib.alhamadi"
+        }
+      },
+      {
+        "430000": {
+          "point in time": "+2050-01-01T00:00:00Z",
+          "platform": "Instagram",
+          "username": "suhaib.alhamadi"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Qatar Stars League Young Player of the Year": {
+          "point in time": "+2040-05-01T00:00:00Z",
+          "conferred by": "Qatar Football Association"
+        }
+      },
+      {
+        "Qatar Football Association Player of the Year nominee": {
+          "point in time": "+2041-05-01T00:00:00Z",
+          "conferred by": "Qatar Football Association"
+        }
+      },
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": "+2044-05-01T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      },
+      {
+        "Primeira Liga Midfielder of the Month": {
+          "point in time": "+2047-10-01T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Yousef Al-Hamadi"
+    ],
+    "spouse": "Aisha Al-Subaie",
+    "father": "Hamad Al-Hamadi",
+    "mother": "Salma Al-Jassim",
+    "sponsor": [
+      "Nike",
+      "QNB Group",
+      "Aspire Academy"
+    ],
+    "country of citizenship": [
+      {
+        "Qatar": {
+          "start time": "+2017-03-28T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Qatar men's national football team"
+        }
+      }
+    ]
+  }
+}

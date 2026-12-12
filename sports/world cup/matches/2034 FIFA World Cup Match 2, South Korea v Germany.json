@@ -1,0 +1,276 @@
+{
+  "2034 FIFA World Cup Match 2, South Korea v Germany": {
+    "participating team": [
+      {
+        "South Korea men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Germany men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "KSU Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "2"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Germany men's national football team",
+    "part of": "2034 FIFA World Cup Group A",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 43136,
+    "referee": [
+      {
+        "Trevor Langston": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Jabril Saidou": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Dylan Cooper": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Tahani Barghouti": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Derek Holliman": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-10T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-10T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Benjamin Fischer": {
+          "applies to part": "Germany men's national football team",
+          "match interval": "first half",
+          "match time of event": "14 minute",
+          "score method": "left footed shot"
+        }
+      },
+      {
+        "Yang Hyun-jun": {
+          "applies to part": "South Korea men's national football team",
+          "match interval": "first half",
+          "match time of event": "23 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Karim Adeyemi": {
+          "applies to part": "Germany men's national football team",
+          "match interval": "second half",
+          "match time of event": "56 minute",
+          "score method": "right footed shot"
+        }
+      }
+    ],
+    "schematic": "KOR-GER 2034-11-10.svg",
+    "image": "South Korea vs Germany WC2034.jpg",
+    "participant": [
+      {
+        "Sandro Ibrahim": {
+          "sport number": 22,
+          "member of sports team": "Germany men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Luca Netz": {
+          "sport number": 3,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Armel Bella-Kotchap": {
+          "sport number": 4,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Mert Yildiz": {
+          "sport number": 17,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Jamal Musiala": {
+          "sport number": 7,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Karim Adeyemi": {
+          "sport number": 11,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Florian Wirtz": {
+          "sport number": 10,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Emil Popescu": {
+          "sport number": 26,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Benjamin Fischer": {
+          "sport number": 19,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Youssoufa Moukoko": {
+          "sport number": 9,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Samuel Ofori": {
+          "sport number": 18,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "David Agyeman": {
+          "sport number": 23,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Jonas Mensah": {
+          "sport number": 13,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Levin Özdemir": {
+          "sport number": 24,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Lee Ji-hoon": {
+          "sport number": 21,
+          "member of sports team": "South Korea men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Seol Young-woo": {
+          "sport number": 2,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Kim Min-jae": {
+          "sport number": 4,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Yoon Tae-jin": {
+          "sport number": 24,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Hong Hyun-seok": {
+          "sport number": 6,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Yang Hyun-jun": {
+          "sport number": 17,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Hwang In-beom": {
+          "sport number": 8,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Jung Hyun-woo": {
+          "sport number": 14,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Lee Kang-in": {
+          "sport number": 7,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Oh Min-seok": {
+          "sport number": 26,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Oh Hyeon-gyu": {
+          "sport number": 9,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Kim Min-jun": {
+          "sport number": 16,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Park Kyu-hyun": {
+          "sport number": 3,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Lee Han-beom": {
+          "sport number": 15,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Baek Jin-woo": {
+          "sport number": 22,
+          "member of sports team": "South Korea men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Karim Adeyemi": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

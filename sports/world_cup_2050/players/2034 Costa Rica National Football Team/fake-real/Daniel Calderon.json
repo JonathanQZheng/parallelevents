@@ -1,0 +1,268 @@
+{
+  "Daniel Calderón": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Costa Rica": {
+          "start time": "+2018-06-27T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Daniel",
+    "family name": "Calderón",
+    "second family name in Spanish name": "Zúñiga",
+    "date of birth": "+2018-06-27T00:00:00Z",
+    "place of birth": "La Trinidad",
+    "residence": [
+      {
+        "La Trinidad": {
+          "start time": "+2018-06-27T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "San José": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "inside forward",
+      "attacking midfielder"
+    ],
+    "work period (start)": "+2036-06-10T00:00:00Z",
+    "employer": [
+      {
+        "Liga Deportiva Alajuelense": {
+          "start time": "+2036-06-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Liga Deportiva Alajuelense": {
+          "start time": "+2036-06-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 322,
+          "number of points/goals/set scored": 120
+        }
+      },
+      {
+        "Costa Rica national under-17 football team": {
+          "start time": "+2035-05-02T00:00:00Z",
+          "end time": "+2035-05-12T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "start time": "+2037-11-12T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 34
+        }
+      }
+    ],
+    "participant in": [
+      "2035 CONCACAF U-17 Championship",
+      {
+        "2037 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup qualification – CONCACAF third round": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2045 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2049 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "mass": "68 kilogram",
+    "height": "165 centimetre",
+    "sport": "association football",
+    "sport number": [
+      {
+        "25": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "member of sports team": "Liga Deportiva Alajuelense"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      }
+    ],
+    "country for sport": "Costa Rica",
+    "total goals in career": [
+      {
+        "120": {
+          "date of the first one": "+2037-02-18T00:00:00Z",
+          "date of the latest one": "+2045-06-01T00:00:00Z",
+          "league or competition": "Liga FPD"
+        }
+      },
+      {
+        "34": {
+          "date of the first one": "+2042-06-18T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "International (Costa Rica men's national football team)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "322": {
+          "point in time": "+2045-06-30T00:00:00Z",
+          "league or competition": "Liga FPD"
+        }
+      },
+      {
+        "98": {
+          "point in time": "+2050-12-10T00:00:00Z",
+          "league or competition": "International (Costa Rica men's national football team)"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga FPD": {
+          "start time": "+2036-06-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF League": {
+          "start time": "+2036-06-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "start time": "+2037-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Mariana Gómez",
+    "date of marriage": "+2044-12-20T00:00:00Z",
+    "child": [
+      "Emilio Calderón Gómez",
+      "Valeria Calderón Gómez"
+    ],
+    "father": "Jorge Calderón",
+    "mother": "Lucía Zúñiga",
+    "religion or worldview": "Catholicism",
+    "head coach": [
+      {
+        "Silvan Tavsma": {
+          "start time": "+2036-06-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Liga Deportiva Alajuelense"
+        }
+      },
+      {
+        "Marek Wendado": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Liga Deportiva Alajuelense"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Banco Nacional de Costa Rica"
+    ],
+    "image": {
+      "Daniel-Calderon-2050.jpg": {
+        "point in time": "+2050-11-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Daniel Calderón with Costa Rica before 2050 World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "danielcalderon",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "320160": {
+          "Instagram username": "danielcalderon",
+          "point in time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1000000": {
+          "Instagram username": "danielcalderon",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Costa Rican",
+    "short name": "{'text': 'Daniel Calderón', 'language': 'es'}",
+    "name in native language": "{'text': 'Daniel Calderón', 'language': 'es'}",
+    "X (Twitter) username": {
+      "calderon2706": {
+        "start time": "+2031-11-18T00:00:00Z",
+        "point in time": "+2050-12-01T00:00:00Z"
+      }
+    }
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "Lee Jae-ik": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "place of birth": "South Korea",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "date of birth": "+1999-05-21T00:00:00Z",
+    "member of sports team": [
+      {
+        "Gangwon FC": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2019-07-21T00:00:00Z"
+        }
+      },
+      {
+        "Al-Rayyan": {
+          "start time": "+2019-07-22T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2020-09-16T00:00:00Z",
+          "acquisition transaction": "loan",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Seoul E-Land FC": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "VfL Wolfsburg": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 79,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "South Korea men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Seoul E-Land FC": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "VfL Wolfsburg": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "educated at": "Boin High School",
+    "given name": "Jae-ik",
+    "family name": "Lee",
+    "country of citizenship": [
+      "South Korea"
+    ],
+    "languages spoken, written or signed": [
+      "Korean",
+      "English",
+      "German",
+      "Danish"
+    ],
+    "native language": "Korean",
+    "name in native language": {
+      "{'text': '이재익', 'language': 'ko'}": {
+        "writing system": "Hangul",
+        "Revised Romanization": "I Jaeik"
+      }
+    },
+    "Instagram username": "__leejaeik",
+    "height": "186 centimetre",
+    "image": "230731 서울 이랜드 FC vs 충남 아산 FC (이재익).jpg",
+    "country for sport": "South Korea",
+    "residence": [
+      {
+        "Seoul": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Wolfsburg": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "K League 2": {
+          "member of sports team": "Seoul E-Land FC",
+          "point in time": [
+            "+2021-00-00T00:00:00Z",
+            "+2022-00-00T00:00:00Z",
+            "+2023-00-00T00:00:00Z",
+            "+2024-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "member of sports team": "VfL Wolfsburg",
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Bundesliga": {
+          "member of sports team": "VfL Wolfsburg",
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "member of sports team": "VfL Wolfsburg",
+          "point in time": [
+            "+2029-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Danish Superliga": {
+          "member of sports team": "FC Copenhagen",
+          "point in time": [
+            "+2031-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Danish Cup": {
+          "member of sports team": "FC Copenhagen",
+          "point in time": [
+            "+2031-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": "FC Copenhagen",
+          "point in time": [
+            "+2032-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "South Korea men's national association football team",
+          "point in time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "point in time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "point in time": "+2027-01-00T00:00:00Z"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "South Korea men's national association football team",
+          "point in time": "+2029-00-00T00:00:00Z"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "point in time": "+2030-06-00T00:00:00Z"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "South Korea men's national association football team",
+          "point in time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "South Korea men's national football team",
+          "point in time": "+2034-11-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Gaspard Morez": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z",
+          "member of sports team": "Seoul E-Land FC"
+        }
+      },
+      {
+        "Eliseo Falaga": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "VfL Wolfsburg"
+        }
+      },
+      {
+        "Wouter Pellard": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "VfL Wolfsburg"
+        }
+      },
+      {
+        "Piet Dellsma": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "K League 2": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "28": {
+          "date of the first one": "+2018-03-10T00:00:00Z",
+          "date of the latest one": "+2034-10-23T00:00:00Z",
+          "league or competition": "all competitions, club level"
+        }
+      },
+      {
+        "5": {
+          "date of the first one": "+2025-09-06T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "international senior (South Korea)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "410": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions, club level"
+        }
+      },
+      {
+        "84": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international senior (South Korea)"
+        }
+      }
+    ],
+    "spouse": "Kim Seo-yeon",
+    "child": [
+      "Lee Min-jun",
+      "Lee Hana"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Nike",
+      "Pocari Sweat",
+      "Shinsegae"
+    ],
+    "social media followers": [
+      {
+        "380000": {
+          "Instagram username": "__leejaeik",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "700000": {
+          "Instagram username": "__leejaeik",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "__leejaeik",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "Instagram username": "__leejaeik",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "K League 2 Best XI": {
+          "point in time": [
+            "+2025-00-00T00:00:00Z",
+            "+2026-00-00T00:00:00Z"
+          ],
+          "conferred by": "K League"
+        }
+      },
+      {
+        "Bundesliga Team of the Week": {
+          "point in time": [
+            "+2029-04-00T00:00:00Z"
+          ],
+          "conferred by": "Bundesliga"
+        }
+      },
+      {
+        "Danish Superliga Player of the Month": {
+          "point in time": [
+            "+2032-08-00T00:00:00Z"
+          ],
+          "conferred by": "Danish Superliga"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "South Korea men's national football team"
+        }
+      }
+    ]
+  }
+}

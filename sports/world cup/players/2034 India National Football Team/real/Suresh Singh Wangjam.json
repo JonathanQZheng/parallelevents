@@ -1,0 +1,351 @@
+{
+  "Suresh Singh Wangjam": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-08-07T00:00:00Z",
+    "place of birth": "Manipur",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "occupation": "association football player",
+    "sport": "association football",
+    "country for sport": "India",
+    "country of citizenship": [
+      {
+        "India": {
+          "start time": "+2000-08-07T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Meitei",
+      "Hindi",
+      "English"
+    ],
+    "native language": "Meitei",
+    "religion or worldview": "Hinduism",
+    "ethnic group": "Meitei people",
+    "residence": [
+      {
+        "Manipur": {
+          "start time": "+2000-08-07T00:00:00Z",
+          "end time": "+2025-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Bengaluru": {
+          "start time": "+2025-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AIFF Elite Academy": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2025-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Bengaluru FC": {
+          "start time": "+2025-06-01T00:00:00Z",
+          "number of matches played/races/starts": 320,
+          "number of points/goals/set scored": 26,
+          "sport number": "8"
+        }
+      },
+      {
+        "India men's national association football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 125,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Bengaluru FC": {
+          "start time": "+2025-06-01T00:00:00Z"
+        }
+      },
+      {
+        "AIFF Elite Academy": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2025-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Indian Super League": {
+          "start time": "+2025-06-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Cup": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2032-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 Indian Super League": {
+          "member of sports team": "Bengaluru FC",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "India men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029 Indian Super League": {
+          "member of sports team": "Bengaluru FC",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2031 AFC Asian Cup": {
+          "member of sports team": "India men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "India men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "26": {
+          "date of the first one": "+2025-09-18T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "league or competition": "Indian Super League"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2026-01-12T00:00:00Z",
+          "date of the latest one": "+2034-12-12T00:00:00Z",
+          "league or competition": "India national team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "320": {
+          "league or competition": "Indian Super League",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      },
+      {
+        "125": {
+          "league or competition": "India national team",
+          "point in time": "+2034-12-12T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2025-06-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "India men's national association football team"
+        }
+      }
+    ],
+    "height": "171 centimetre",
+    "mass": "68 kilogram",
+    "footedness": "right-footedness",
+    "family name": "Wangjam",
+    "given name": [
+      {
+        "Suresh": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Singh": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "short name": "{'text': 'Suresh Wangjam', 'language': 'en'}",
+    "name in native language": "{'text': 'Suresh Singh Wangjam', 'language': 'mni'}",
+    "birth name": "{'text': 'Suresh Singh Wangjam', 'language': 'en'}",
+    "spouse": {
+      "Priya Devi Wangjam": {
+        "start time": "+2028-06-20T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Rohit Wangjam",
+      "Anjali Wangjam"
+    ],
+    "head coach": [
+      {
+        "Jarek Rondhoff": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-06-01T00:00:00Z",
+          "member of sports team": "AIFF Elite Academy"
+        }
+      },
+      {
+        "Tiago Berado": {
+          "start time": "+2022-06-01T00:00:00Z",
+          "end time": "+2025-06-01T00:00:00Z",
+          "member of sports team": "AIFF Elite Academy"
+        }
+      },
+      {
+        "Pascoe Nerberg": {
+          "start time": "+2025-06-01T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "Bastien Wendetti": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "Aurel Kastard": {
+          "start time": "+2028-06-30T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "Wilmer Haldoza": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "Vitor Tavville": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "Vitor Zavstrom": {
+          "start time": "+2031-06-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "AIFF Emerging Player of the Year": {
+          "point in time": "+2026-01-01T00:00:00Z",
+          "conferred by": "All India Football Federation"
+        }
+      },
+      {
+        "Indian Super League Hero of the League": {
+          "point in time": "+2029-05-15T00:00:00Z",
+          "conferred by": "Indian Super League"
+        }
+      },
+      {
+        "Indian Football Captain's Armband": {
+          "point in time": "+2029-09-10T00:00:00Z",
+          "conferred by": "All India Football Federation",
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Arjuna Award": {
+          "point in time": "+2030-08-29T00:00:00Z",
+          "conferred by": "Ministry of Youth Affairs and Sports, Government of India"
+        }
+      }
+    ],
+    "image": {
+      "Suresh-Singh-Wangjam-India-2029-Asian-Cup.jpg": {
+        "point in time": "+2029-01-12T00:00:00Z",
+        "media legend": [
+          "{'text': 'Wangjam captaining India in the 2029 Asian Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "sponsor": [
+      "Nike",
+      "Hero MotoCorp",
+      "Byju's",
+      "Amul"
+    ],
+    "signature": "Signature of Suresh Singh Wangjam.svg",
+    "social media followers": [
+      {
+        "21000": {
+          "Instagram username": "sureshwangjam",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "80000": {
+          "Instagram username": "sureshwangjam",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "245000": {
+          "Instagram username": "sureshwangjam",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "476000": {
+          "Instagram username": "sureshwangjam",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "sureshwangjam": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2025-01-01T00:00:00Z"
+      }
+    },
+    "relative": [
+      {
+        "Denechandra Meitei": {
+          "kinship to subject": "cousin"
+        }
+      }
+    ],
+    "significant event": [
+      "2034 FIFA World Cup qualification",
+      "Captaincy of national team",
+      "AFC Champions League debut"
+    ],
+    "work period (start)": "+2016-01-01T00:00:00Z"
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "Adrian Segecic": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2004-06-01T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Australia",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Australia": {
+          "start time": "+2004-06-01T00:00:00Z"
+        }
+      },
+      "Croatia"
+    ],
+    "country for sport": "Australia",
+    "languages spoken, written or signed": [
+      "English",
+      "Croatian"
+    ],
+    "native language": "English",
+    "height": "176 centimetre",
+    "mass": "70 kilogram",
+    "footedness": "right-footedness",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "family name": "Segecic",
+    "given name": [
+      {
+        "Adrian": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Adrian Segecic', 'language': 'en'}",
+    "short name": "{'text': 'A. Segecic', 'language': 'en'}",
+    "religion or worldview": "Catholicism",
+    "ethnic group": "Croatian Australians",
+    "number of children": 1,
+    "child": [
+      "Luka Segecic"
+    ],
+    "spouse": "Emma Novak",
+    "residence": [
+      {
+        "Sydney": {
+          "start time": "+2004-06-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lille": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Sydney FC": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Sydney FC": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Australia men's national association football team": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "A-League Men": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Football Bundesliga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Cup": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Australia men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Australia men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Austrian Football Bundesliga 2027–28": {
+          "member of sports team": "FC Red Bull Salzburg",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2028–29 Austrian Football Bundesliga": {
+          "member of sports team": "FC Red Bull Salzburg",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "FC Red Bull Salzburg",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031–32 Ligue 1": {
+          "member of sports team": "Lille OSC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2032–33 UEFA Europa League": {
+          "member of sports team": "Lille OSC",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "PFA A-League Men Team of the Season": {
+          "point in time": "+2026-05-20T00:00:00Z",
+          "conferred by": "Professional Footballers Australia"
+        }
+      },
+      {
+        "A-League Men Young Footballer of the Year": {
+          "point in time": "+2026-05-30T00:00:00Z",
+          "conferred by": "Football Australia"
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Year": {
+          "point in time": "+2029-05-20T00:00:00Z",
+          "conferred by": "Austrian Bundesliga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "54": {
+          "date of the first one": "+2022-10-15T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "362": {
+          "date of the first one": "+2022-01-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Red Bull",
+      "Nike"
+    ],
+    "social media followers": [
+      {
+        "15000": {
+          "Instagram username": "adriansegecic",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "125000": {
+          "Instagram username": "adriansegecic",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "adriansegecic",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "900000": {
+          "Instagram username": "adriansegecic",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "adriansegecic",
+    "X (Twitter) username": {
+      "adriansegecic": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-03-01T00:00:00Z"
+      }
+    },
+    "image": {
+      "Adrian-Segecic-2034.jpg": {
+        "point in time": "+2034-06-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Adrian Segecic with Lille OSC, 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "signature": "Signature-Adrian-Segecic.svg",
+    "pseudonym": [
+      "Adri",
+      "Sege"
+    ],
+    "field of work": "association football",
+    "head coach": [
+      {
+        "Kasimir Bereiro": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-06-01T00:00:00Z",
+          "member of sports team": "Sydney FC"
+        }
+      },
+      {
+        "Mattis Pellich": {
+          "start time": "+2025-06-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Sydney FC"
+        }
+      },
+      {
+        "Viggo Vaskier": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-01T00:00:00Z",
+          "member of sports team": "FC Red Bull Salzburg"
+        }
+      },
+      {
+        "Wilmer Dellier": {
+          "start time": "+2030-06-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Red Bull Salzburg"
+        }
+      },
+      {
+        "Fabrizio Haldstrom": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Ulric Corani": {
+          "start time": "+2033-06-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "15": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ]
+  }
+}

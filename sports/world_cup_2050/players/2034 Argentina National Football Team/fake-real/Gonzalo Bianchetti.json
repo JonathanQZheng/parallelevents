@@ -1,0 +1,364 @@
+{
+  "Gonzalo Bianchetti": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2019-04-04T00:00:00Z",
+    "country of citizenship": [
+      "Argentina",
+      "Italy"
+    ],
+    "place of birth": "Buenos Aires",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "country for sport": "Argentina",
+    "field of work": "association football",
+    "native language": "Argentine Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Italian",
+      "English"
+    ],
+    "height": "190 centimetre",
+    "mass": "83 kilogram",
+    "footedness": "left-footedness",
+    "ethnic group": "Italian Argentines",
+    "religion or worldview": "Catholicism",
+    "family name": "Bianchetti",
+    "given name": [
+      {
+        "Gonzalo": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Gonzalo Ezequiel Bianchetti', 'language': 'es'}",
+    "name in native language": "{'text': 'Gonzalo Bianchetti', 'language': 'es'}",
+    "short name": "{'text': 'Gonzalo Bianchetti', 'language': 'es'}",
+    "number of children": 1,
+    "child": [
+      "Matías Bianchetti"
+    ],
+    "spouse": "Lucía Fernández",
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "Copa América 2044": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "UEFA Champions League 2043–28": {
+          "member of sports team": "Atalanta B.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Serie A 2042–27": {
+          "member of sports team": "Atalanta B.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Serie A 2043–28": {
+          "member of sports team": "Atalanta B.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "La Liga 2045–30": {
+          "member of sports team": "Real Sociedad",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Europa League 2046–31": {
+          "member of sports team": "Real Sociedad",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Argentina men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Atalanta B.C.": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "number of matches played/races/starts": 186,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Argentina men's national association football team": {
+          "start time": "+2042-03-01T00:00:00Z",
+          "number of matches played/races/starts": 63,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Atalanta B.C.": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2043-09-01T00:00:00Z",
+          "end time": "+2044-05-31T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2046-09-01T00:00:00Z",
+          "end time": "+2047-05-31T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bergamo": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "San Sebastián": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Caius Ostovski": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "Radu Wendado": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "Bram Galmann": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Argentine Primera División Team of the Year": {
+          "point in time": "+2041-12-01T00:00:00Z",
+          "conferred by": "Asociación del Fútbol Argentino"
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": "+2044-05-28T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "La Liga Best Defender": {
+          "point in time": "+2048-06-01T00:00:00Z",
+          "conferred by": "LaLiga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "8": {
+          "date of the first one": "+2042-02-12T00:00:00Z",
+          "date of the latest one": "+2045-06-01T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "14": {
+          "date of the first one": "+2045-09-23T00:00:00Z",
+          "date of the latest one": "+2050-05-18T00:00:00Z",
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2044-11-04T00:00:00Z",
+          "date of the latest one": "+2047-03-17T00:00:00Z",
+          "league or competition": "UEFA competitions"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2043-10-08T00:00:00Z",
+          "date of the latest one": "+2050-06-28T00:00:00Z",
+          "league or competition": "Argentina national team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "122": {
+          "date of the first one": "+2041-08-18T00:00:00Z",
+          "date of the latest one": "+2045-06-01T00:00:00Z",
+          "point in time": "+2045-06-01T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "186": {
+          "date of the first one": "+2045-08-18T00:00:00Z",
+          "date of the latest one": "+2050-05-18T00:00:00Z",
+          "point in time": "+2050-05-18T00:00:00Z",
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "63": {
+          "date of the first one": "+2042-03-31T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "point in time": "+2050-12-18T00:00:00Z",
+          "league or competition": "Argentina national team"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "15": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "12": {
+          "start time": "+2042-03-01T00:00:00Z",
+          "member of sports team": "Argentina men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Nissan",
+      "EA Sports"
+    ],
+    "social media followers": [
+      {
+        "600000": {
+          "Instagram username": "gonzalobianchetti",
+          "point in time": "+2041-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "gonzalobianchetti",
+          "point in time": "+2044-12-31T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "Instagram username": "gonzalobianchetti",
+          "point in time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "3800000": {
+          "Instagram username": "gonzalobianchetti",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "gonzalobianchetti",
+    "X (Twitter) username": {
+      "GonzaloBianchetti13": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-01-10T00:00:00Z"
+      }
+    },
+    "Facebook username": "GonzaloBianchettiOfficial",
+    "image": {
+      "Gonzalo-Bianchetti-Real-Sociedad-2050.jpg": {
+        "point in time": "+2050-05-18T00:00:00Z",
+        "media legend": [
+          "{'text': 'Gonzalo Bianchetti playing for Real Sociedad in 2050', 'language': 'en'}",
+          "{'text': 'Gonzalo Bianchetti con la Real Sociedad en 2050', 'language': 'es'}"
+        ]
+      }
+    },
+    "signature": "Firma de Gonzalo Bianchetti.svg",
+    "relative": [
+      {
+        "Martín Bianchetti": {
+          "kinship to subject": "father"
+        }
+      },
+      {
+        "Paola Rossi": {
+          "kinship to subject": "mother"
+        }
+      }
+    ],
+    "significant event": [
+      "2050 FIFA World Cup"
+    ]
+  }
+}

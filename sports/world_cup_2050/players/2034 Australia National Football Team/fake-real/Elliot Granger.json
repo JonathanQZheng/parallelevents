@@ -1,0 +1,293 @@
+{
+  "Elliot Granger": {
+    "instance of": "human",
+    "date of birth": "+2018-01-16T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "country for sport": "Australia",
+    "country of citizenship": [
+      {
+        "Australia": {
+          "start time": "+2018-01-16T00:00:00Z"
+        }
+      },
+      {
+        "United Kingdom": {
+          "start time": "+2043-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Southampton F.C.": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Norwich City F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "FC St. Pauli": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Australia men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Southampton F.C.": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Norwich City F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC St. Pauli": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Elliot James Granger', 'language': 'en'}",
+    "name in native language": "{'text': 'Elliot Granger', 'language': 'en'}",
+    "languages spoken, written or signed": [
+      "English",
+      "German"
+    ],
+    "given name": [
+      {
+        "Elliot": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "James": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Granger",
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 12
+        }
+      },
+      {
+        "EFL Championship": {
+          "member of sports team": "Southampton F.C.",
+          "point in time": [
+            "+2037-00-00T00:00:00Z",
+            "+2043-06-30T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "EFL Championship": {
+          "member of sports team": "Norwich City F.C.",
+          "point in time": [
+            "+2043-07-01T00:00:00Z",
+            "+2047-06-30T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "member of sports team": "FC St. Pauli",
+          "point in time": [
+            "+2047-07-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "2. Bundesliga": {
+          "member of sports team": "FC St. Pauli",
+          "point in time": [
+            "+2047-07-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "AFC Asian Cup 2043": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      }
+    ],
+    "place of birth": "Essex",
+    "residence": [
+      {
+        "Southampton": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Norwich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Hamburg": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Jarek Mendinho": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Southampton F.C."
+        }
+      },
+      {
+        "Kasimir Quinberg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Norwich City F.C."
+        }
+      },
+      {
+        "Zoran Morssen": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC St. Pauli"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "EFL Championship": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "2. Bundesliga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Norwich City F.C. Player of the Season": {
+          "point in time": "+2044-00-00T00:00:00Z",
+          "conferred by": "Norwich City F.C."
+        }
+      },
+      {
+        "AFC Champions League Best XI": {
+          "point in time": "+2048-00-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "58": {
+          "date of the first one": "+2037-03-20T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "league or competition": "all senior competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "347": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior competitions"
+        }
+      }
+    ],
+    "spouse": {
+      "Lila Granger": {
+        "start time": "+2045-06-00T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Oscar Granger",
+      "Mia Granger"
+    ],
+    "sponsor": [
+      "Nike",
+      "EA Sports",
+      "Gatorade"
+    ],
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "elliotgranger",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "Instagram username": "elliotgranger",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "450000": {
+          "Instagram username": "elliotgranger",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "educated at": "Queens Park Community School",
+    "sport number": [
+      {
+        "16": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "2034 FIFA World Cup Match 29, Uzbekistan v Canada": {
+    "participating team": [
+      {
+        "Uzbekistan men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Canada men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "Jeddah Central Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "29"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Canada men's national football team",
+    "part of": "2034 FIFA World Cup Group C",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 45518,
+    "referee": [
+      {
+        "Tarek Al-Kharousi": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Robert Kowalczyk": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Dean Renshaw": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Darlene Buenaventura": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Keisha Bain": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-17T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-17T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Theo Corbeanu": {
+          "applies to part": "Canada men's national football team",
+          "match interval": "second half",
+          "match time of event": "49 minute",
+          "score method": "left footed shot from inside the box"
+        }
+      },
+      {
+        "Tajon Buchanan": {
+          "applies to part": "Canada men's national football team",
+          "match interval": "second half",
+          "match time of event": "61 minute",
+          "score method": "header from a cross"
+        }
+      }
+    ],
+    "schematic": "UZB-CAN 2034-11-17.svg",
+    "image": "Uzbekistan vs Canada WC2034 match action.jpg",
+    "participant": [
+      {
+        "Chris Belliveau": {
+          "sport number": 26,
+          "member of sports team": "Canada men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Alphonso Davies": {
+          "sport number": 19,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Eric Tang": {
+          "sport number": 22,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Lucas Chow": {
+          "sport number": 6,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Mateo Ibrahim": {
+          "sport number": 4,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Tajon Buchanan": {
+          "sport number": 11,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Derek Cornelius": {
+          "sport number": 5,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Noah Okoye": {
+          "sport number": 2,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Rayan Haddad": {
+          "sport number": 16,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Jonathan David": {
+          "sport number": 9,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Theo Corbeanu": {
+          "sport number": 21,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Eliot Antunes": {
+          "sport number": 15,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Nico Vermeulen": {
+          "sport number": 13,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Jahkeele Marshall-Rutty": {
+          "sport number": 23,
+          "member of sports team": "Canada men's national football team"
+        }
+      },
+      {
+        "Shohrukh Karimulla": {
+          "sport number": 20,
+          "member of sports team": "Uzbekistan men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Rustam Ashurmatov": {
+          "sport number": 4,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Khojiakbar Alijonov": {
+          "sport number": 2,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Abduqodir Zokirov": {
+          "sport number": 23,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Otabek Shukurov": {
+          "sport number": 6,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Farrukh Yuldashev": {
+          "sport number": 18,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Shavkat Turgunov": {
+          "sport number": 13,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Temur Mirzaev": {
+          "sport number": 21,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Odiljon Hamrobekov": {
+          "sport number": 8,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Shohrukh Karimov": {
+          "sport number": 17,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Shokhrukh Nematov": {
+          "sport number": 26,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Abbos Khusanov": {
+          "sport number": 19,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Islom Kobilov": {
+          "sport number": 5,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      },
+      {
+        "Zokir Nurullayev": {
+          "sport number": 25,
+          "member of sports team": "Uzbekistan men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Theo Corbeanu": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

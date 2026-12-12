@@ -1,0 +1,406 @@
+{
+  "Noah Broeckaert": {
+    "instance of": "human",
+    "date of birth": "+2018-02-26T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": [
+      "Belgium",
+      {
+        "Netherlands": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Sint-Truiden",
+    "sex or gender": "male",
+    "given name": "Noah",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "height": "1.92 metre",
+    "Instagram username": "noahbroeckaert26",
+    "work period (start)": "+2034-00-00T00:00:00Z",
+    "native language": "Dutch",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "French",
+      "English"
+    ],
+    "field of work": "association football",
+    "short name": "{'text': 'Broeckaert', 'language': 'nl'}",
+    "image": {
+      "Noah-Broeckaert-2045-CL.jpg": {
+        "point in time": "+2045-11-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Broeckaert voor Ajax', 'language': 'nl'}",
+          "{'text': 'Broeckaert with Ajax in the Champions League', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Sint-Truiden": {
+          "start time": "+2018-02-26T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Genk": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Birmingham": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Amsterdam": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leverkusen": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Lina De Smet": {
+        "start time": "+2044-06-14T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Jules Broeckaert": {
+          "date of birth": "+2046-09-12T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "45000": {
+          "Instagram username": "noahbroeckaert26",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "100000": {
+          "Instagram username": "noahbroeckaert26",
+          "point in time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "noahbroeckaert26",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "K.R.C. Genk": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "K.R.C. Genk": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 220
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 95
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 94
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 75
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2040-06-01T00:00:00Z",
+          "number of matches played/races/starts": 68
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2044-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2045–30 Eredivisie": {
+          "member of sports team": "AFC Ajax",
+          "number of matches played/races/starts": 30
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "AFC Ajax",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2048–33 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 32
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Aurel Tavani": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "K.R.C. Genk"
+        }
+      },
+      {
+        "Zoran Brenov": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Hektor Ostens": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Caius Velberg": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Teodor Berich": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Goalkeeper of the Year": {
+          "point in time": [
+            "+2041-00-00T00:00:00Z",
+            "+2042-00-00T00:00:00Z"
+          ],
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "Aston Villa Player of the Season": {
+          "point in time": "+2043-00-00T00:00:00Z",
+          "conferred by": "Aston Villa F.C."
+        }
+      },
+      {
+        "Dutch Football Goalkeeper of the Year": {
+          "point in time": [
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": [
+            "+2049-00-00T00:00:00Z"
+          ],
+          "conferred by": "Bundesliga"
+        }
+      },
+      {
+        "Belgian Sportsman of the Year": {
+          "point in time": "+2048-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup Golden Glove nominee": {
+          "point in time": "+2050-12-20T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all professional club and international competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "484": {
+          "league or competition": "all professional club competitions",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "68": {
+          "league or competition": "Belgium men's national association football team",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Beats by Dre"
+    ],
+    "pseudonym": [
+      "NBK",
+      "Noahtje"
+    ],
+    "significant event": [
+      "2048 UEFA Champions League semi-finalist with Ajax",
+      "2050 FIFA World Cup quarter-final with Belgium"
+    ],
+    "number of children": 1,
+    "family name": "Broeckaert",
+    "father": "Peter Broeckaert",
+    "mother": "Sofie Broeckaert",
+    "birth name": "{'text': 'Noah Broeckaert', 'language': 'nl'}",
+    "sport number": [
+      {
+        "26": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "K.R.C. Genk"
+        }
+      },
+      {
+        "1": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "1": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "1": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "13": {
+          "start time": "+2040-06-01T00:00:00Z",
+          "member of sports team": "Belgium men's national association football team"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "noahbroeckaert26": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-01-01T00:00:00Z"
+      }
+    }
+  }
+}

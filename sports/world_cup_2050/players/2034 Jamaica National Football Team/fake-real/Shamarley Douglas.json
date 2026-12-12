@@ -1,0 +1,315 @@
+{
+  "Shamarley Douglas": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2016-10-14T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "London",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "sport": "association football",
+    "family name": "Douglas",
+    "work period (start)": "+2035-00-00T00:00:00Z",
+    "country of citizenship": [
+      {
+        "United Kingdom": {
+          "start time": "+2016-10-14T00:00:00Z"
+        }
+      },
+      {
+        "Jamaica": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Jamaica",
+    "Instagram username": {
+      "shamarleydouglas": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2029-06-29T00:00:00Z",
+        "point in time": "+2037-09-15T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "18071": {
+          "point in time": "+2037-09-21T00:00:00Z"
+        }
+      },
+      {
+        "31526": {
+          "point in time": "+2039-02-10T00:00:00Z"
+        }
+      },
+      {
+        "87000": {
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "156000": {
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "230000": {
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Tiana Robinson",
+    "child": [
+      "Jayden Douglas",
+      "Maya Douglas"
+    ],
+    "member of sports team": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Al Ain FC": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Charlotte FC": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Jamaica men's national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Ain FC": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Charlotte FC": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2016-10-14T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Ain": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Charlotte": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UAE Pro League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2043 CONCACAF Gold Cup": {
+          "member of sports team": "Jamaica men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2044 Scottish Cup": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2044–29 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2047 AFC Champions League": {
+          "member of sports team": "Al Ain FC",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2049 Major League Soccer season": {
+          "member of sports team": "Charlotte FC",
+          "number of matches played/races/starts": 29
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Piet Saveiro": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Xaver Coranu": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Al Ain FC"
+        }
+      },
+      {
+        "Eliseo Larier": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Charlotte FC"
+        }
+      },
+      {
+        "Valentin Wendani": {
+          "start time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Charlotte FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "21": {
+          "date of the first one": "+2037-09-21T00:00:00Z",
+          "date of the latest one": "+2050-11-10T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2039-07-10T00:00:00Z",
+          "date of the latest one": "+2050-11-20T00:00:00Z",
+          "league or competition": "International (Jamaica)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Charlotte FC Defender of the Year": {
+          "point in time": "+2050-10-20T00:00:00Z",
+          "conferred by": "Charlotte FC"
+        }
+      },
+      {
+        "Scottish Premiership Team of the Season": {
+          "point in time": "+2043-05-31T00:00:00Z",
+          "conferred by": "Scottish Professional Football League"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade"
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Jamaica men's national football team"
+        }
+      }
+    ]
+  }
+}

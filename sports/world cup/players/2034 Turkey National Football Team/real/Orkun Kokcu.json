@@ -1,0 +1,419 @@
+{
+  "Orkun Kökcü": {
+    "instance of": "human",
+    "country of citizenship": [
+      "Kingdom of the Netherlands",
+      "Turkey"
+    ],
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "date of birth": "+2000-12-29T00:00:00Z",
+    "sport number": [
+      {
+        "23": {
+          "member of sports team": "Feyenoord Rotterdam",
+          "end time": "+2023-06-10T00:00:00Z"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2023-06-10T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Turkey men's national football team"
+        }
+      }
+    ],
+    "place of birth": "Haarlem",
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 23,
+          "end time": "+2023-06-10T00:00:00Z"
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2023-06-10T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 245,
+          "number of points/goals/set scored": 59,
+          "league or competition": [
+            "Primeira Liga",
+            "UEFA Champions League",
+            "Taça de Portugal",
+            "Supertaça Cândido de Oliveira"
+          ]
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "number of matches played/races/starts": 192,
+          "number of points/goals/set scored": 34,
+          "league or competition": [
+            "Premier League",
+            "UEFA Champions League",
+            "FA Cup",
+            "EFL Cup",
+            "FA Community Shield"
+          ]
+        }
+      },
+      {
+        "Netherlands national under-17 football team": {
+          "start time": "+2017-02-00T00:00:00Z",
+          "end time": "+2017-02-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-18 association football team": {
+          "start time": "+2017-09-00T00:00:00Z",
+          "end time": "+2017-11-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Netherlands national under-19 football team": {
+          "start time": "+2018-03-00T00:00:00Z",
+          "end time": "+2019-03-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Turkey national under-21 football team": {
+          "start time": "+2019-09-00T00:00:00Z",
+          "end time": "+2019-10-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Turkey men's national football team": {
+          "start time": "+2020-09-00T00:00:00Z",
+          "number of matches played/races/starts": 134,
+          "number of points/goals/set scored": 14,
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": [
+            "UEFA Euro 2028",
+            "FIFA World Cup 2026",
+            "FIFA World Cup 2030",
+            "FIFA World Cup 2034",
+            "UEFA Nations League"
+          ]
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "sibling": "Ozan Kökcü",
+    "country for sport": [
+      {
+        "Turkey": {
+          "competition class": [
+            "under-21 sport",
+            "national sports team"
+          ]
+        }
+      },
+      {
+        "Kingdom of the Netherlands": {
+          "competition class": [
+            "under-17 sport",
+            "men's U18 association football",
+            "under-19 sport"
+          ]
+        }
+      }
+    ],
+    "family name": "Kökcü",
+    "languages spoken, written or signed": [
+      "Turkish",
+      "Dutch",
+      "English"
+    ],
+    "native language": "Turkish",
+    "height": "175 centimetre",
+    "award received": [
+      {
+        "Dutch Footballer of the Year": {
+          "awarded for period": "+2023-00-00T00:00:00Z",
+          "conferred by": "De Telegraaf"
+        }
+      },
+      {
+        "Primeira Liga Player of the Year": {
+          "point in time": [
+            "+2026-06-01T00:00:00Z",
+            "+2028-06-01T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "PFA Team of the Year": {
+          "point in time": [
+            "+2030-06-01T00:00:00Z",
+            "+2031-06-01T00:00:00Z"
+          ],
+          "conferred by": "Professional Footballers' Association"
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": "+2031-06-10T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "image": {
+      "Kökcü in the international match in March 2024 (Cropped).jpg": {
+        "point in time": "+2024-03-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Kökcü in the international match in March 2024', 'language': 'en'}",
+          "{'text': 'Kökcü en 2024', 'language': 'fr'}",
+          "{'text': 'Kökcü nel 2024', 'language': 'it'}",
+          "{'text': 'Kökcü en el 20204', 'language': 'es'}",
+          "{'text': 'Kökcü em 2024', 'language': 'pt'}",
+          "{'text': 'Kökcü im Länderspieleinsatz (März 2024)', 'language': 'de'}"
+        ]
+      }
+    },
+    "X (Twitter) username": "OrkunKokcu",
+    "Instagram username": "orkunkokcu",
+    "spouse": "Selin Yildiz",
+    "child": [
+      "Emir Kökcü",
+      "Elif Kökcü"
+    ],
+    "residence": [
+      {
+        "Lisbon": {
+          "start time": "+2023-06-10T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Primeira Liga 2023–24": {
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "UEFA Champions League 2025–26": {
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Taça de Portugal 2027–28": {
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Premier League 2029–30": {
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "FA Cup 2030–31": {
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "UEFA Champions League 2031–32": {
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "FIFA World Cup 2026": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "FIFA World Cup 2030": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "FIFA World Cup 2034": {
+          "member of sports team": "Turkey men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Ivo Morado": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Cosmin Dellanu": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-06-10T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Idris Tavssen": {
+          "start time": "+2023-06-10T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Yusuf Morov": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2023-06-10T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2023-06-10T00:00:00Z"
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "start time": "+2023-06-10T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Turkish Airlines",
+      "Red Bull"
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "league or competition": "Eredivisie",
+          "date of the first one": "+2018-11-25T00:00:00Z",
+          "date of the latest one": "+2023-05-28T00:00:00Z"
+        }
+      },
+      {
+        "59": {
+          "league or competition": "Primeira Liga",
+          "date of the first one": "+2023-08-19T00:00:00Z",
+          "date of the latest one": "+2029-05-19T00:00:00Z"
+        }
+      },
+      {
+        "34": {
+          "league or competition": "Premier League",
+          "date of the first one": "+2029-08-11T00:00:00Z",
+          "date of the latest one": "+2034-12-09T00:00:00Z"
+        }
+      },
+      {
+        "14": {
+          "league or competition": "International (senior)",
+          "date of the first one": "+2020-11-11T00:00:00Z",
+          "date of the latest one": "+2034-11-24T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "3500000": {
+          "Instagram username": "orkunkokcu",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7600000": {
+          "Instagram username": "orkunkokcu",
+          "point in time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "11000000": {
+          "Instagram username": "orkunkokcu",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "employer": [
+      {
+        "S.L. Benfica": {
+          "start time": "+2023-06-10T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Turkish people",
+    "field of work": "association football"
+  }
+}

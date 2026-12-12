@@ -1,0 +1,491 @@
+{
+  "Fabian Retzer": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2019-05-03T00:00:00Z",
+    "place of birth": "Pulheim",
+    "given name": [
+      "Fabian",
+      "Richard"
+    ],
+    "family name": "Retzer",
+    "country of citizenship": "Germany",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "number of matches played/races/starts": 163,
+          "number of points/goals/set scored": 41,
+          "sport number": "10"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 182,
+          "number of points/goals/set scored": 54,
+          "sport number": "8"
+        }
+      },
+      {
+        "Getafe CF": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "number of matches played/races/starts": 157,
+          "number of points/goals/set scored": 49,
+          "sport number": "10"
+        }
+      },
+      {
+        "Germany national under-15 football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Germany national under-16 football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Germany national under-17 association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Germany national under-21 football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Germany men's national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 26
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Getafe CF": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Leverkusen": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Getafe": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "DFB-Pokal": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "member of sports team": [
+            "Bayer 04 Leverkusen",
+            "Liverpool F.C.",
+            "Getafe CF"
+          ]
+        }
+      },
+      {
+        "Premier League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "FA Cup": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "EFL Cup": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "La Liga": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "Bayer 04 Leverkusen",
+            "Liverpool F.C.",
+            "Getafe CF"
+          ]
+        }
+      },
+      {
+        "UEFA Super Cup": {
+          "member of sports team": [
+            "Liverpool F.C.",
+            "Getafe CF"
+          ]
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "member of sports team": [
+            "Liverpool F.C.",
+            "Getafe CF"
+          ]
+        }
+      },
+      {
+        "UEFA European Championship 2040": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "UEFA European Championship 2044": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "UEFA European Championship 2048": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Germany men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "name in native language": "{'text': 'Fabian Richard Retzer', 'language': 'de'}",
+    "languages spoken, written or signed": [
+      "German",
+      "English",
+      "Spanish"
+    ],
+    "Instagram username": "fabianretzer10",
+    "height": "177 centimetre",
+    "Munzinger Sport number": "01000010493",
+    "image": {
+      "Fabian Retzer, 2038-07-31, Saisoneröffnung Bayer 04, Leverkusen (1) (cropped).jpg": {
+        "point in time": "+2038-07-31T00:00:00Z",
+        "media legend": [
+          "{'text': 'Fabian Retzer with Bayer 04 Leverkusen, 2038', 'language': 'en'}"
+        ]
+      }
+    },
+    "sibling": "Juliane Retzer",
+    "country for sport": "Germany",
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "10": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "member of sports team": "Germany men's national association football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "144": {
+          "date of the first one": "+2036-06-06T00:00:00Z",
+          "date of the latest one": "+2050-11-30T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "26": {
+          "date of the first one": "+2037-09-02T00:00:00Z",
+          "date of the latest one": "+2050-11-17T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Germany men's national association football team"
+        }
+      }
+    ],
+    "number of children": 2,
+    "child": [
+      "Mia Retzer",
+      "Leon Retzer"
+    ],
+    "spouse": "Alina Becker",
+    "award received": [
+      {
+        "Bundesliga Player of the Month": {
+          "point in time": [
+            "+2039-09-00T00:00:00Z",
+            "+2040-02-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": [
+            "+2039-00-00T00:00:00Z",
+            "+2040-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA European Under-21 Championship Winner": {
+          "point in time": "+2037-06-06T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "German Footballer of the Year": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Association of German Sports Journalists"
+        }
+      },
+      {
+        "Liverpool Player of the Season": {
+          "point in time": "+2043-00-00T00:00:00Z",
+          "conferred by": "Liverpool F.C."
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2047-00-00T00:00:00Z",
+            "+2049-00-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ],
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA World Cup Silver Ball": {
+          "point in time": "+2046-07-15T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "FIFA World Cup Bronze Ball": {
+          "point in time": "+2050-12-18T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {}
+      },
+      {
+        "UEFA Europa League": {}
+      }
+    ],
+    "head coach": [
+      {
+        "Teodor Berich": {
+          "start time": "+2038-10-05T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Aurel Daranu": {
+          "start time": "+2042-06-30T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Hektor Pellini": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "member of sports team": "Getafe CF"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Coca-Cola",
+      "Mercedes-Benz",
+      "Red Bull",
+      "EA Sports"
+    ],
+    "social media followers": [
+      {
+        "3201600": {
+          "Instagram username": "fabianretzer10",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7800000": {
+          "Instagram username": "fabianretzer10",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "17500000": {
+          "Instagram username": "fabianretzer10",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "field of work": "association football"
+  }
+}

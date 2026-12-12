@@ -1,0 +1,275 @@
+{
+  "Li Yucheng": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2017-01-06T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "People's Republic of China": {
+          "start time": "+2017-01-06T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Mandarin Chinese",
+    "place of birth": "China",
+    "given name": [
+      {
+        "Yucheng": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Li": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Li",
+    "languages spoken, written or signed": [
+      "Mandarin Chinese"
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "footedness": "right-footedness",
+    "height": "178 centimetre",
+    "mass": "72 kilogram",
+    "ethnic group": "Han Chinese",
+    "religion or worldview": "none",
+    "work period (start)": "+2035-00-00T00:00:00Z",
+    "number of children": 1,
+    "child": [
+      "Li Chenxi"
+    ],
+    "spouse": "Zhao Min",
+    "residence": [
+      {
+        "Current City": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "People's Republic of China",
+    "employer": [
+      {
+        "Current Club": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Current Club": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 390,
+          "number of points/goals/set scored": 74,
+          "sport number": "8"
+        }
+      },
+      {
+        "China national under-23 football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-12-31T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "China men's national association football team": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 19
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "member of sports team": "Current Club"
+        }
+      },
+      {
+        "1": {
+          "start time": "+2045-00-00T00:00:00Z",
+          "member of sports team": "China men's national association football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chinese Super League": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Chinese FA Cup": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2050-11-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification (AFC)": {
+          "member of sports team": "China men's national association football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "China men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2045 AFC Asian Cup": {
+          "member of sports team": "China men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047 AFC Champions League Final": {
+          "member of sports team": "Current Club",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 Chinese Super League": {
+          "member of sports team": "Current Club",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "China men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "74": {
+          "league or competition": "Chinese Super League",
+          "date of the first one": "+2037-04-18T00:00:00Z",
+          "date of the latest one": "+2050-10-30T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "19": {
+          "league or competition": "International matches",
+          "date of the first one": "+2041-06-09T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "390": {
+          "league or competition": "Chinese Super League",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "95": {
+          "league or competition": "International matches",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chinese Footballer of the Year": {
+          "point in time": [
+            "+2044-01-00T00:00:00Z",
+            "+2047-01-00T00:00:00Z"
+          ],
+          "conferred by": "Chinese Football Association"
+        }
+      },
+      {
+        "AFC Champions League Best Midfielder": {
+          "point in time": "+2047-12-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Anta Sports"
+    ],
+    "social media followers": [
+      {
+        "720160": {
+          "Instagram username": "liyucheng8",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "liyucheng8",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "3300000": {
+          "Weibo username": "李子亮",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Oriol Frelurek": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "Current Club"
+        }
+      },
+      {
+        "Ivo Lundinho": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "Current Club"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Yu",
+      "Cheng Li"
+    ],
+    "field of work": "association football",
+    "image": {
+      "Li-Yucheng-2050.jpg": {
+        "point in time": "+2050-06-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Li Yucheng before a league match in 2050', 'language': 'en'}",
+          "{'text': '李子亮于2050年联赛', 'language': 'zh'}"
+        ]
+      }
+    },
+    "Instagram username": "liyucheng8",
+    "Weibo username": "李子亮",
+    "signature": "Signature of Li Yucheng.svg",
+    "short name": "{'text': 'Yucheng Li', 'language': 'en'}",
+    "name in native language": "{'text': '李子亮', 'language': 'zh'}"
+  }
+}

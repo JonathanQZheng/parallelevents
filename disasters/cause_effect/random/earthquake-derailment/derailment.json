@@ -1,0 +1,43 @@
+{
+  "2035 Thessaly High-Speed Rail Derailment": {
+    "instance of": [
+      "rail accident",
+      "derailment"
+    ],
+    "coordinate location": {
+      "latitude": 39.665,
+      "longitude": 22.450,
+      "altitude": "220 feet",
+      "precision": 2.7777777777778e-05,
+      "globe": "http://www.wikidata.org/entity/Q2"
+    },
+    "point in time": "+2035-09-14T00:01:00Z",
+    "country": "Greece",
+    "location": "Kileler Municipality",
+    "number of deaths": 3,
+    "number of injured": 41,
+    "has cause": "2035 Thessaly earthquake",
+    "connecting line": "P.A.Th.E./P.",
+    "vessel": {
+      "railroad car": {
+        "quantity": 9
+      }
+    },
+    "speed limit": "210 km/h",
+    "image": "2035 Thessaly derailment - high-speed train crash site.jpg",
+    "organizer": [
+      "Hellenic Fire Service",
+      "EKAB emergency medical services",
+      "Hellenic Railways Organisation"
+    ],
+    "cost of damage": "75000000 euros",
+    "has effect": [
+      "collapsed overhead lines",
+      "severed track section",
+      "damaged tunnel entrance"
+    ],
+    "locator map image": [
+      "2035 Thessaly derailment map.png"
+    ]
+  }
+}

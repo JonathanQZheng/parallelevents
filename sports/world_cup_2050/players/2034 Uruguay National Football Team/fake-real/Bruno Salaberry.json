@@ -1,0 +1,412 @@
+{
+  "Bruno Salaberry": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2001-12-20T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Montevideo",
+    "member of sports team": [
+      {
+        "Club Atlético Peñarol": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Deportivo Alavés": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Granada CF": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 2,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 186,
+          "number of points/goals/set scored": 34
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Tigres UANL": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Uruguay men's national football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 14
+        }
+      }
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "right winger"
+    ],
+    "Instagram username": "bruno_salaberry",
+    "country of citizenship": "Uruguay",
+    "birth name": "{'text': 'Bruno Salaberry Rebollo', 'language': 'es'}",
+    "name in native language": "{'text': 'Bruno Salaberry', 'language': 'es'}",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English",
+      "Greek"
+    ],
+    "given name": "Bruno",
+    "family name": "Salaberry",
+    "second family name in Spanish name": "Rebollo",
+    "country for sport": "Uruguay",
+    "height": "1.74 metre",
+    "image": {
+      "Bruno Salaberry WC2022.jpg": {
+        "point in time": "+2022-11-28T00:00:00Z",
+        "media legend": [
+          "{'text': 'Bruno Salaberry playing for Uruguay at the 2022 World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Montevideo": {
+          "start time": "+2001-12-20T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Manchester": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Monterrey": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Tigres UANL": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Uruguay men's national football team": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Uruguayan Primera División": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "2024–25 Super League Greece": {
+          "member of sports team": "Panathinaikos F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2025–26 UEFA Europa League": {
+          "member of sports team": "Panathinaikos F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028–29 Super League Greece": {
+          "member of sports team": "Panathinaikos F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2031–32 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2034 Liga MX Apertura": {
+          "member of sports team": "Tigres UANL",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2034 Copa América": {
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Uruguay Footballer of the Year": {
+          "point in time": "+2030-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Uruguayan Spanish",
+    "spouse": "Marina Pérez",
+    "number of children": 2,
+    "child": [
+      "Martín Salaberry Pérez",
+      "Sofía Salaberry Pérez"
+    ],
+    "father": "Jorge Salaberry",
+    "mother": "Ana Rebollo",
+    "sport number": [
+      {
+        "18": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "7": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Tigres UANL"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "member of sports team": "Uruguay men's national football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "67": {
+          "date of the first one": "+2019-09-15T00:00:00Z",
+          "date of the latest one": "+2034-11-12T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "14": {
+          "date of the first one": "+2023-03-28T00:00:00Z",
+          "date of the latest one": "+2034-11-26T00:00:00Z",
+          "league or competition": "Uruguay men's national football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "109": {
+          "date of the first one": "+2022-01-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Uruguay men's national football team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Uruguayan people of Spanish descent",
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Antel",
+      "Gatorade"
+    ],
+    "signature": "Firma de Bruno Salaberry.svg",
+    "head coach": [
+      {
+        "Piet Selier": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2026-08-01T00:00:00Z",
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "Ivo Dellard": {
+          "start time": "+2026-08-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "Soren Mendens": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Radu Quinville": {
+          "start time": "+2031-06-30T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Teodor Larurek": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Tigres UANL"
+        }
+      },
+      {
+        "Dorian Ardez": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-07-10T00:00:00Z",
+          "member of sports team": "Tigres UANL"
+        }
+      },
+      {
+        "Kasimir Frelhoff": {
+          "start time": "+2049-07-10T00:00:00Z",
+          "member of sports team": "Tigres UANL"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Brunito",
+      "El Rayo de Montevideo"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "1200000": {
+          "Instagram username": "bruno_salaberry",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3200000": {
+          "Instagram username": "bruno_salaberry",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5700000": {
+          "Instagram username": "bruno_salaberry",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7100000": {
+          "Instagram username": "bruno_salaberry",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "X (Twitter) username": {
+      "brunosalaberryok": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2022-06-01T00:00:00Z"
+      }
+    }
+  }
+}

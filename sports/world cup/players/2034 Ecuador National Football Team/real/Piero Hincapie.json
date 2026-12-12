@@ -1,0 +1,380 @@
+{
+  "Piero Hincapié": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-01-09T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Esmeraldas",
+    "given name": "Piero",
+    "family name": "Hincapie",
+    "sport": "association football",
+    "country of citizenship": [
+      "Ecuador",
+      "Spain"
+    ],
+    "position played on team / speciality": [
+      "centre-back",
+      "left-back"
+    ],
+    "height": "184 centimetre",
+    "Instagram username": "fierohastaelpie",
+    "X (Twitter) username": {
+      "pierohincapie": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2018-01-21T00:00:00Z",
+        "point in time": "+2021-12-27T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "23936": {
+          "point in time": "+2021-12-28T00:00:00Z"
+        }
+      },
+      {
+        "120470": {
+          "point in time": "+2023-02-12T00:00:00Z"
+        }
+      },
+      {
+        "1380000": {
+          "Instagram username": "fierohastaelpie",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1720000": {
+          "Instagram username": "fierohastaelpie",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Ecuador",
+    "image": {
+      "Piero Hincapié, 2022-07-31, Saisoneröffnung Bayer 04, Leverkusen (1).jpg": {
+        "point in time": "+2022-07-31T00:00:00Z",
+        "media legend": [
+          "{'text': 'Piero Hincapié with Bayer Leverkusen, 2022', 'language': 'en'}"
+        ]
+      }
+    },
+    "pseudonym": "\"Goleador\"",
+    "member of sports team": [
+      {
+        "Independiente del Valle": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0,
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Talleres de Córdoba": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0,
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 123,
+          "number of points/goals/set scored": 6,
+          "end time": "+2027-06-30T00:00:00Z",
+          "sport number": "3"
+        }
+      },
+      {
+        "Sevilla FC Femenino": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 4,
+          "end time": "+2029-06-30T00:00:00Z",
+          "sport number": "15"
+        }
+      },
+      {
+        "Leeds United F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "number of matches played/races/starts": 150,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Ecuador national under-17 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ecuador men's national football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 115,
+          "number of points/goals/set scored": 10
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "3": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "15": {
+          "member of sports team": "Olympiacos F.C.",
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "6": {
+          "member of sports team": "Leeds United F.C.",
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Ecuador men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leeds United F.C.": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Leverkusen": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leeds": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Copa América 2028": {
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Greek Super League 2027–28": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Europa League 2027–28": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Premier League 2029–30": {
+          "member of sports team": "Leeds United F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "FA Cup 2030": {
+          "member of sports team": "Leeds United F.C.",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ecuadorian Serie A": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Argentine Primera División": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Greek Super League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "29": {
+          "date of the first one": "+2022-03-30T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "club football (all competitions)"
+        }
+      },
+      {
+        "10": {
+          "date of the first one": "+2022-02-01T00:00:00Z",
+          "date of the latest one": "+2034-11-01T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "number of children": 2,
+    "child": [
+      "Matías Hincapié",
+      "Lucía Hincapié"
+    ],
+    "spouse": "Valentina Torres",
+    "father": "Piero Hincapié Sr.",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "significant event": [
+      "Captain of Ecuador men's national football team (from 2032)"
+    ],
+    "footedness": "left-footedness",
+    "ethnic group": "Afro-Ecuadorian",
+    "head coach": [
+      {
+        "Omar Brenardi": {
+          "start time": "+2022-10-05T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Sevilla FC Femenino"
+        }
+      },
+      {
+        "Wouter Berier": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Silvan Mendov": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Akira Ostaga": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Silvan Mendov": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Claro"
+    ],
+    "award received": [
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2026-05-30T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Greek Super League Defender of the Year": {
+          "point in time": "+2028-05-20T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "Ecuadorian Footballer of the Year": {
+          "point in time": [
+            "+2027-12-10T00:00:00Z",
+            "+2033-12-05T00:00:00Z"
+          ],
+          "conferred by": "Ecuadorian Football Federation"
+        }
+      },
+      {
+        "Leeds United Player of the Year": {
+          "point in time": "+2032-05-25T00:00:00Z",
+          "conferred by": "Leeds United F.C."
+        }
+      }
+    ]
+  }
+}

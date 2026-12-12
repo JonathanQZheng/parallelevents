@@ -1,0 +1,501 @@
+{
+  "Sunkanmi Adewumi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2013-09-24T00:00:00Z",
+    "country of citizenship": [
+      "United Kingdom",
+      {
+        "Nigeria": {
+          "start time": "+2044-03-12T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Manchester City F.C.": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "West Bromwich Albion F.C.": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Blackburn Rovers F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 6,
+          "point in time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Bayern Munich": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "SC Braga": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 2,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "England national under-16 association football team": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-17 association football team": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-18 association football team": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-19 association football team": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Nigeria men's national association football team": {
+          "start time": "+2044-03-12T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "place of birth": "Paddington",
+    "sport number": [
+      {
+        "16": {
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "5": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "4": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "18": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Bayern Munich"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Nigeria men's national football team"
+        }
+      }
+    ],
+    "height": "196 centimetre",
+    "mass": "80 kilogram",
+    "image": {
+      "UEFA Youth League FC Salzburg gegen Manchester City FC ( 8. Februar 2033) 58 (cropped).jpg": {
+        "point in time": "+2033-02-08T00:00:00Z"
+      }
+    },
+    "country for sport": [
+      "England",
+      "Nigeria"
+    ],
+    "languages spoken, written or signed": [
+      "English",
+      "Yoruba"
+    ],
+    "name in native language": "{'text': 'Sunkanmi Adewumi', 'language': 'en'}",
+    "birth name": "{'text': 'Abdul-Sunkanmi Oluwasunkanmi Oluwafikayomi Adewumi', 'language': 'en'}",
+    "given name": [
+      {
+        "Abdul-Sunkanmi": {
+          "series ordinal": "1",
+          "nickname": "{'text': 'Sunkanmi', 'language': 'en'}"
+        }
+      },
+      {
+        "Oluwasunkanmi": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Oluwafikayomi": {
+          "series ordinal": "3"
+        }
+      },
+      {
+        "Sunkanmi": {
+          "series ordinal": "1",
+          "object of statement has role": "nickname"
+        }
+      }
+    ],
+    "family name": "Adewumi",
+    "work period (start)": "+2032-00-00T00:00:00Z",
+    "league or competition": [
+      "English Football League",
+      "Premier League",
+      "Serie A",
+      "UEFA Champions League",
+      "Bundesliga",
+      "Primeira Liga",
+      "Taça de Portugal"
+    ],
+    "native language": "English",
+    "employer": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayern Munich": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SC Braga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Braga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2040–25 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2041–26 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2042–27 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2043–28 Serie A": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044–29 Serie A": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045–30 Serie A": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046–31 Bundesliga": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2047–32 Bundesliga": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Primeira Liga": {
+          "member of sports team": "SC Braga",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2049–34 Primeira Liga": {
+          "member of sports team": "SC Braga",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2046–31 UEFA Champions League": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2049–34 UEFA Europa League": {
+          "member of sports team": "SC Braga",
+          "number of matches played/races/starts": 7
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Piet Larez": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2036-01-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Niklas Quinola": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "Ivo Morens": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Teodor Vaskardi": {
+          "start time": "+2042-06-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Ulric Quinov": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Idris Dellini": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Bayern Munich"
+        }
+      },
+      {
+        "Mirko Savola": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2035-09-14T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2045-03-18T00:00:00Z",
+          "date of the latest one": "+2050-06-10T00:00:00Z",
+          "league or competition": "international (Nigeria)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "850000": {
+          "Instagram username": "sunkanmiadewumi",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1900000": {
+          "Instagram username": "sunkanmiadewumi",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3800000": {
+          "Instagram username": "sunkanmiadewumi",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Yewande Ogunleye",
+    "child": [
+      "Temi Adewumi",
+      "Zainab Adewumi"
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Guinness"
+    ],
+    "religion or worldview": "Islam",
+    "field of work": "association football",
+    "award received": [
+      {
+        "Africa Cup of Nations Team of the Tournament": {
+          "point in time": "+2044-02-11T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      },
+      {
+        "Primeira Liga Defender of the Season": {
+          "point in time": "+2049-05-22T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      }
+    ]
+  }
+}

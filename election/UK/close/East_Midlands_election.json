@@ -1,0 +1,113 @@
+{
+    "2040 United Kingdom general election in the East Midlands": {
+        "instance of": "group of elections",
+        "part of": "2040 United Kingdom general election in England",
+        "country": "United Kingdom",
+        "applies to jurisdiction": "East Midlands",
+        "point in time": "+2040-07-04T00:00:00Z",
+        "office contested": {
+            "member of the 63rd Parliament of the United Kingdom": {
+                "quantity": 47
+            }
+        },
+        "candidate": [
+            {
+                "Labour Party": {
+                    "quantity": 47
+                }
+            },
+            {
+                "Liberal Democrats": {
+                    "quantity": 47
+                }
+            },
+            {
+                "Reform UK": {
+                    "quantity": 46
+                }
+            },
+            {
+                "Conservative Party": {
+                    "quantity": 45
+                }
+            },
+            {
+                "Green Party of England and Wales": {
+                    "quantity": 42
+                }
+            },
+            {
+                "independent politician": {
+                    "quantity": 30
+                }
+            },
+            {
+                "Workers Party of Britain": {
+                    "quantity": 3
+                }
+            },
+            {
+                "Social Democratic Party": {
+                    "quantity": 2
+                }
+            },
+            {
+                "Alliance for Democracy and Freedom": {
+                    "quantity": 1
+                }
+            },
+            {
+                "English Democrats": {
+                    "quantity": 1
+                }
+            },
+            {
+                "Lincolnshire Independents": {
+                    "quantity": 1
+                }
+            },
+            {
+                "One Leicester": {
+                    "quantity": 1
+                }
+            },
+            {
+                "Rejoin EU": {
+                    "quantity": 1
+                }
+            },
+            {
+                "Ashfield Independents": {
+                    "quantity": 1
+                }
+            },
+            {
+                "Blue Revolution Party": {
+                    "quantity": 1
+                }
+            },
+            {
+                "Chesterfield and North Derbyshire Independents": {
+                    "quantity": 1
+                }
+            }
+        ],
+        "successful candidate": [
+            {
+                "Conservative Party": {
+                    "number of seats in assembly": 27
+                }
+            },
+            {
+                "Labour Party": {
+                    "number of seats in assembly": 19
+                }
+            },
+            {
+                "Reform UK": {
+                    "number of seats in assembly": 1
+                }
+            }
+        ]
+    }
+}

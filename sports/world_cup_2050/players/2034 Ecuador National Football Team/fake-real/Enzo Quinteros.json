@@ -1,0 +1,372 @@
+{
+  "Enzo Quinteros": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": [
+      "Ecuador"
+    ],
+    "country for sport": "Ecuador",
+    "family name": "Quinteros",
+    "height": "1.77 metre",
+    "place of birth": "Guayaquil",
+    "given name": "Enzo",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "date of birth": "+2023-05-04T00:00:00Z",
+    "Instagram username": "enzoquinteros.02",
+    "image": {
+      "Enzo Quinteros 2039 Sudamericano Sub 17 (cropped).jpg": {
+        "point in time": "+2039-04-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Enzo Quinteros at the 2039 South American U-17 Championship', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Guayaquil": {
+          "start time": "+2023-05-04T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2050-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Independiente del Valle": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "TSV 1860 Munich": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2050-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Independiente del Valle": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "number of matches played/races/starts": 65,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 125,
+          "number of points/goals/set scored": 33
+        }
+      },
+      {
+        "TSV 1860 Munich": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "number of matches played/races/starts": 162,
+          "number of points/goals/set scored": 39
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2050-07-01T00:00:00Z",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Ecuador men's national association football team": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "number of matches played/races/starts": 79,
+          "number of points/goals/set scored": 21
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Copa América 2044": {
+          "member of sports team": "Ecuador men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Premier League 2041–26": {
+          "member of sports team": "Arsenal F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Premier League 2043–28": {
+          "member of sports team": "Arsenal F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "UEFA Champions League 2043–28": {
+          "member of sports team": "Arsenal F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2. Bundesliga 2045–30": {
+          "member of sports team": "TSV 1860 Munich",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Bundesliga 2046–31": {
+          "member of sports team": "TSV 1860 Munich",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "DFB-Pokal 2047–32": {
+          "member of sports team": "TSV 1860 Munich",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Serie A 2050–35": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ecuadorian Serie A": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "2. Bundesliga": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2050-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2044-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "footedness": "left-footedness",
+    "total goals in career": [
+      {
+        "93": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club career (all clubs, all competitions)"
+        }
+      },
+      {
+        "21": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "senior international"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Gatorade",
+      "Amazon",
+      "Huawei"
+    ],
+    "award received": [
+      {
+        "Ecuadorian Footballer of the Year": {
+          "point in time": [
+            "+2043-12-15T00:00:00Z",
+            "+2045-12-15T00:00:00Z"
+          ],
+          "conferred by": "Ecuadorian Football Federation"
+        }
+      },
+      {
+        "Bundesliga Newcomer of the Season": {
+          "point in time": "+2046-05-20T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "South American Footballer of the Year": {
+          "point in time": "+2047-12-30T00:00:00Z",
+          "conferred by": "El País"
+        }
+      },
+      {
+        "Bundesliga Player of the Month": {
+          "point in time": [
+            "+2047-10-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "FIFA World Cup Young Player Award": {
+          "point in time": "+2042-07-19T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      }
+    ],
+    "relative": [],
+    "spouse": "Lucía Márquez",
+    "date of marriage": "+2048-07-15T00:00:00Z",
+    "child": [
+      "Thiago Quinteros Márquez"
+    ],
+    "number of children": 1,
+    "head coach": [
+      {
+        "Umberto Savard": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-12-31T00:00:00Z",
+          "member of sports team": "Independiente del Valle"
+        }
+      },
+      {
+        "Nando Mendell": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Tarik Vaskescu": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "member of sports team": "TSV 1860 Munich"
+        }
+      },
+      {
+        "Emeric Frelell": {
+          "start time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "500000": {
+          "Instagram username": "enzoquinteros.02",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3201600": {
+          "Instagram username": "enzoquinteros.02",
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "11000000": {
+          "Instagram username": "enzoquinteros.02",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "27000000": {
+          "Instagram username": "enzoquinteros.02",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Ecuador men's national football team"
+        }
+      }
+    ]
+  }
+}

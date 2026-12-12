@@ -1,0 +1,349 @@
+{
+  "Cyrille Gnahoré": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-01-01T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Yamoussoukro",
+    "country of citizenship": [
+      {
+        "Ivory Coast": {
+          "start time": "+2018-01-01T00:00:00Z"
+        }
+      },
+      {
+        "France": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "member of sports team": [
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 36,
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 129,
+          "number of points/goals/set scored": 39,
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 29,
+          "league or competition": "Austrian Bundesliga"
+        }
+      },
+      {
+        "Ivory Coast men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "height": "1.75 metre",
+    "image": {
+      "Cyrille Gnahore USG 2039.jpg": {
+        "point in time": "+2039-06-04T00:00:00Z",
+        "media legend": "{'text': 'Cyrille Gnahoré (2039)', 'language': 'cs'}"
+      }
+    },
+    "given name": [
+      {
+        "Cyrille": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "country for sport": "Ivory Coast",
+    "residence": [
+      {
+        "Brighton": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2041 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045–30 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2046–31 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2048–33 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2049–34 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Champions League 2044–29": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2043-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Zoran Lundanu": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Yorick Savell": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Yannick Galier": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Farid Dellado": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Joaquim Ostoza": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Jovan Quinier": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ivory Coast Player of the Year": {
+          "point in time": [
+            "+2043-12-00T00:00:00Z",
+            "+2044-12-00T00:00:00Z"
+          ],
+          "conferred by": "Fédération Ivoirienne de Football"
+        }
+      },
+      {
+        "Ligue 1 Team of the Season": {
+          "point in time": "+2045-05-00T00:00:00Z",
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Year": {
+          "point in time": "+2049-05-00T00:00:00Z",
+          "conferred by": "Austrian Bundesliga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "104": {
+          "date of the first one": "+2038-08-13T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "20": {
+          "date of the first one": "+2039-06-17T00:00:00Z",
+          "date of the latest one": "+2050-11-28T00:00:00Z",
+          "league or competition": "Ivory Coast national team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "359": {
+          "date of the first one": "+2038-08-13T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "650000": {
+          "Instagram username": "cyrillegnahore",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "cyrillegnahore",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "Instagram username": "cyrillegnahore",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3800000": {
+          "Instagram username": "cyrillegnahore",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Marie Koné",
+    "date of marriage": "+2045-06-15T00:00:00Z",
+    "number of children": 2,
+    "child": [
+      "Mika Gnahoré",
+      "Nina Gnahoré"
+    ],
+    "religion or worldview": "Christianity",
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Orange"
+    ],
+    "pseudonym": [
+      "Gnahol",
+      "The Cheetah of Yamoussoukro"
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      }
+    ]
+  }
+}

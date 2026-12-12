@@ -1,0 +1,283 @@
+{
+  "2034 FIFA World Cup Match 69, Ecuador v Croatia": {
+    "participating team": [
+      {
+        "Ecuador men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Croatia men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "King Khalid University Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "69"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Ecuador men's national football team",
+    "part of": "2034 FIFA World Cup Group K",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 43925,
+    "referee": [
+      {
+        "Tarek Al-Kharousi": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Adrien Féraud": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Felipe Moura": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Levi Tuputala": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Autumn Greaves": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-27T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-27T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "William Pacho": {
+          "applies to part": "Ecuador men's national football team",
+          "match interval": "first half",
+          "match time of event": "12 minute",
+          "score method": "right foot shot from open play"
+        }
+      },
+      {
+        "Matías Endara": {
+          "applies to part": "Ecuador men's national football team",
+          "match interval": "first half",
+          "match time of event": "44 minute",
+          "score method": "long-range left foot shot"
+        }
+      },
+      {
+        "William Pacho": {
+          "applies to part": "Ecuador men's national football team",
+          "match interval": "first half",
+          "match time of event": "45+2 minute",
+          "score method": "header from corner"
+        }
+      }
+    ],
+    "schematic": "ECU-CRO 2034-11-27.svg",
+    "image": "Ecuador_vs_Croatia_WC2034_Match.jpg",
+    "participant": [
+      {
+        "Rafael Montenegro": {
+          "sport number": 18,
+          "member of sports team": "Ecuador men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "William Pacho": {
+          "sport number": 4,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Piero Hincapié": {
+          "sport number": 3,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Edison Bailón": {
+          "sport number": 15,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Kendry Páez": {
+          "sport number": 10,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Alan Minda": {
+          "sport number": 17,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Matías Endara": {
+          "sport number": 21,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Moisés Caicedo": {
+          "sport number": 8,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Iván Lema": {
+          "sport number": 16,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Nilson Angulo": {
+          "sport number": 14,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Jordy Vera": {
+          "sport number": 7,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Cristian Reinoso": {
+          "sport number": 12,
+          "member of sports team": "Ecuador men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Javier Macías": {
+          "sport number": 24,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Ángel Obando": {
+          "sport number": 25,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Ivan Čulina": {
+          "sport number": 22,
+          "member of sports team": "Croatia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Josip Šutalo": {
+          "sport number": 4,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Marko Bandić": {
+          "sport number": 21,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Roko Kovač": {
+          "sport number": 15,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Lovro Majer": {
+          "sport number": 7,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Roko Šimić": {
+          "sport number": 11,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Marko Turković": {
+          "sport number": 6,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Domagoj Milinović": {
+          "sport number": 25,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Fran Jerković": {
+          "sport number": 26,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Marin Ljubičić": {
+          "sport number": 9,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Stipe Biuk": {
+          "sport number": 14,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Luka Sučić": {
+          "sport number": 8,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Dario Kovačević": {
+          "sport number": 19,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Joško Gvardiol": {
+          "sport number": 5,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Kylian Vuković": {
+          "sport number": 18,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Petar Ljubičić": {
+          "sport number": 23,
+          "member of sports team": "Croatia men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "William Pacho": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

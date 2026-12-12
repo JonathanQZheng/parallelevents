@@ -1,0 +1,480 @@
+{
+  "Zaidu Sanusi": {
+    "instance of": "human",
+    "date of birth": "+1997-06-13T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "fullback"
+    ],
+    "employer": [
+      {
+        "Gil Vicente F.C.": {
+          "start time": "+2015-07-01T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z"
+        }
+      },
+      {
+        "SC Mirandela": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "C.D. Santa Clara": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-08-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2020-08-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Duhail SC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Nigeria men's national association football team": {
+          "start time": "+2020-10-09T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Gil Vicente F.C.": {
+          "end time": "+2016-00-00T00:00:00Z"
+        }
+      },
+      {
+        "SC Mirandela": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "C.D. Santa Clara": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-08-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2020-08-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 185,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Al Duhail SC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Nigeria men's national association football team": {
+          "start time": "+2020-10-09T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Primeira Liga": {
+          "member of sports team": "FC Porto",
+          "number of matches played/races/starts": 185,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Taça da Liga": {
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Supertaça Cândido de Oliveira": {
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "La Liga": {
+          "member of sports team": "Villarreal CF",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Copa del Rey": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Supercopa de España": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "member of sports team": "Al Duhail SC",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Emir of Qatar Cup": {
+          "member of sports team": "Al Duhail SC"
+        }
+      },
+      {
+        "2021 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2023 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2025 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2029 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2031 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2033 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "place of birth": "Lagos",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Nigeria": {
+          "start time": "+1997-06-13T00:00:00Z"
+        }
+      }
+    ],
+    "family name": "Sanusi",
+    "country for sport": [
+      "Nigeria",
+      "Portugal",
+      "Spain",
+      "Qatar"
+    ],
+    "languages spoken, written or signed": [
+      "English",
+      "Nigerian Pidgin",
+      "Hausa",
+      "Portuguese",
+      "Spanish"
+    ],
+    "participant in (notable seasons)": [
+      {
+        "2025 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2027–28 La Liga": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "2029 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2031 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2031–32 Qatar Stars League": {
+          "member of sports team": "Al Duhail SC"
+        }
+      },
+      {
+        "2033 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": [
+            "+2025-06-01T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Nigeria Footballer of the Year": {
+          "point in time": [
+            "+2027-12-01T00:00:00Z"
+          ],
+          "conferred by": "Nigeria Football Federation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "24": {
+          "date of the first one": "+2016-09-10T00:00:00Z",
+          "date of the latest one": "+2034-11-10T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2021-01-00T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "league or competition": "international competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "377": {
+          "date of the first one": "+2016-09-10T00:00:00Z",
+          "date of the latest one": "+2034-11-10T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "89": {
+          "date of the first one": "+2020-10-09T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "league or competition": "international competitions"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Anselm Kastini": {
+          "start time": "+2020-08-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Zoran Selez": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Caius Mendani": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Tarik Haldville": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Al Duhail SC"
+        }
+      }
+    ],
+    "spouse": "Amina Yusuf",
+    "child": [
+      "Fatima Sanusi",
+      "Umar Sanusi"
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Guinness"
+    ],
+    "social media followers": [
+      {
+        "80000": {
+          "Instagram username": "zaidusani",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "250000": {
+          "Instagram username": "zaidusani",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "500000": {
+          "Instagram username": "zaidusani",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "zaidusani",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "footedness": "left-footedness",
+    "native language": "Hausa",
+    "short name": "{'text': 'Zaidu', 'language': 'en'}",
+    "given name": [
+      {
+        "Zaidu": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "height": "1.82 metre",
+    "residence": [
+      {
+        "Lagos": {
+          "start time": "+1997-06-13T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Mirandela": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ponta Delgada": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Porto": {
+          "start time": "+2020-08-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      "CAF Africa Cup of Nations",
+      "FIFA World Cup"
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Nigeria men's national football team"
+        }
+      }
+    ]
+  }
+}

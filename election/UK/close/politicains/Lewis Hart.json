@@ -1,0 +1,72 @@
+{
+  "Lewis Hart": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-03-18T00:00:00Z",
+    "place of birth": "London",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "French"
+    ],
+    "native language": "English",
+    "given name": "Lewis",
+    "family name": "Hart",
+    "occupation": [
+      "politician",
+      "lawyer"
+    ],
+    "position held": [
+      {
+        "Chairperson of Social Democratic Party": {
+          "start time": "+2040-02-25T00:00:00Z",
+          "elected in": "Internal Party Election",
+          "end cause": "ongoing"
+        }
+      }
+    ],
+    "member of political party": "Social Democratic Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Social Democratic Party",
+          "votes received": 2875
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Oxford",
+      "London School of Economics"
+    ],
+    "official website": "https://lewishart.com",
+    "X (Twitter) username": "LewisHartSDP",
+    "Facebook username": "LewisHartSDP",
+    "social media followers": [
+      {
+        "34256": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "30569": {
+          "point in time": "+2039-01-01T00:00:00Z"
+        }
+      },
+      {
+        "26780": {
+          "point in time": "+2038-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Olivia Hart": {
+        "start time": "+2025-06-14T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Order of the British Empire"
+  }
+}

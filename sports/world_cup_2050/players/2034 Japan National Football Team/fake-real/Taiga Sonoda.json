@@ -1,0 +1,407 @@
+{
+  "Taiga Sonoda": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2016-11-22T00:00:00Z",
+    "place of birth": "Osaka Prefecture",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "occupation": "association football player",
+    "country of citizenship": "Japan",
+    "country for sport": "Japan",
+    "name in native language": {
+      "text": "兵庫太谷",
+      "language": "ja"
+    },
+    "name in kana": "そのだ たいが",
+    "given name": "Taiga",
+    "family name": "Sonoda",
+    "height": "1.9 metre",
+    "work period (start)": "+2033-00-00T00:00:00Z",
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Japanese",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Buddhism",
+    "employer": [
+      {
+        "Gamba Osaka": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2043-01-15T00:00:00Z"
+        }
+      },
+      {
+        "Vissel Kobe": {
+          "start time": "+2043-01-15T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Osaka": {
+          "start time": "+2016-11-22T00:00:00Z",
+          "end time": "+2043-01-15T00:00:00Z"
+        }
+      },
+      {
+        "Kobe": {
+          "start time": "+2043-01-15T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Gamba Osaka": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2043-01-15T00:00:00Z",
+          "number of matches played/races/starts": 210,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Vissel Kobe": {
+          "start time": "+2043-01-15T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Japan men's national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 55,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "J1 League": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-11-21T00:00:00Z"
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "start time": "+2039-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 4,
+          "member of sports team": "Japan men's national under-23 football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2039 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "J1 League 2033–2043": {
+          "member of sports team": [
+            "Gamba Osaka",
+            "Vissel Kobe"
+          ]
+        }
+      },
+      {
+        "Danish Superliga 2047–2050": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "UEFA Champions League 2047–2050": {
+          "member of sports team": "FC Copenhagen"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Hektor Haldov": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "end time": "+2037-01-01T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Silvan Nerich": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Aurel Toretti": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Zoran Brenovic": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Silvan Nerich": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Zoran Brenovic": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2043-01-15T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Yorick Haldssen": {
+          "start time": "+2043-01-15T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Vissel Kobe"
+        }
+      },
+      {
+        "Paolo Dellhoff": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Taiga",
+      "兵庫太谷",
+      "The Wall of Osaka",
+      "Sonoda-san"
+    ],
+    "social media followers": [
+      {
+        "5483": {
+          "point in time": "+2036-04-30T00:00:00Z"
+        }
+      },
+      {
+        "6293": {
+          "point in time": "+2037-01-10T00:00:00Z"
+        }
+      },
+      {
+        "16299": {
+          "point in time": "+2038-01-27T00:00:00Z"
+        }
+      },
+      {
+        "19374": {
+          "point in time": "+2039-02-11T00:00:00Z"
+        }
+      },
+      {
+        "51000": {
+          "Instagram username": "taiga_sonoda_00",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "97500": {
+          "Instagram username": "taiga_sonoda_00",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "215000": {
+          "Instagram username": "taiga_sonoda_00",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "taiga_sonoda_00",
+    "X (Twitter) username": {
+      "gambataiga": {
+        "number of subscribers": 75600,
+        "point in time": "+2050-12-31T00:00:00Z",
+        "start time": "+2031-05-08T00:00:00Z",
+        "has characteristic": "verified account or profile"
+      }
+    },
+    "award received": [
+      {
+        "J1 League Best XI": {
+          "point in time": [
+            "+2041-00-00T00:00:00Z",
+            "+2042-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "J.League"
+        }
+      },
+      {
+        "J.League Best Goalkeeper": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "J.League"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2043-02-10T00:00:00Z",
+          "conferred by": "AFC"
+        }
+      },
+      {
+        "Danish Superliga Goalkeeper of the Year": {
+          "point in time": [
+            "+2048-00-00T00:00:00Z",
+            "+2049-00-00T00:00:00Z"
+          ],
+          "conferred by": "Divisionsforeningen"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "All official competitions (goalkeeper)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "428": {
+          "date of the first one": "+2033-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "All professional club competitions"
+        }
+      },
+      {
+        "55": {
+          "date of the first one": "+2037-03-25T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Japan men's national association football team"
+        }
+      }
+    ],
+    "spouse": {
+      "Yui Takahashi": {
+        "start time": "+2044-06-25T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Sora Sonoda": {
+          "date of birth": "+2047-09-10T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Adidas AG",
+      "Suntory",
+      "DAZN Japan",
+      "Mizuno"
+    ],
+    "significant event": [
+      "2048 UEFA Champions League debut"
+    ],
+    "image": {
+      "Taiga-Sonoda-FC-Copenhagen-2050.jpg": {
+        "point in time": "+2050-09-01T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Taiga Sonoda with FC Copenhagen in 2050",
+            "language": "en"
+          },
+          {
+            "text": "兵庫太谷, FCコペンハーゲンのGK",
+            "language": "ja"
+          }
+        ]
+      }
+    }
+  }
+}

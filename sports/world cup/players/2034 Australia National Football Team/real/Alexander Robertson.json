@@ -1,0 +1,285 @@
+{
+  "Alexander Robertson": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "date of birth": "+2003-04-17T00:00:00Z",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "United Kingdom",
+      {
+        "Australia": {
+          "start time": "+2026-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "place of birth": "Dundee",
+    "given name": [
+      {
+        "Q923": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Sean": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Pablo": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "family name": "Robertson",
+    "country for sport": [
+      "Australia",
+      "England"
+    ],
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "birth name": "{'text': 'Alexander Sean Pablo Robertson', 'language': 'en'}",
+    "name in native language": "{'text': 'Alex Robertson', 'language': 'en'}",
+    "height": "182 centimetre",
+    "different from": "Alexander Robertson",
+    "image": [
+      "Alex Robertson 05042025 (3).jpg",
+      "Alex Robertson 05042025 (2).jpg",
+      "Alex Robertson 05042025 (1).jpg",
+      "Robertson and Turnbull 05042025 (1).jpg"
+    ],
+    "residence": [
+      {
+        "Manchester": {
+          "start time": "+2021-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "number of matches played/races/starts": 285,
+          "number of points/goals/set scored": 38,
+          "sport number": "18"
+        }
+      },
+      {
+        "Australia men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2021-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2028-29 Premier League": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2032-33 Premier League": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "UEFA Champions League 2033-34": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "total goals in career": [
+      {
+        "38": {
+          "date of the first one": "+2023-10-01T00:00:00Z",
+          "date of the latest one": "+2034-12-03T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "21": {
+          "date of the first one": "+2026-09-10T00:00:00Z",
+          "date of the latest one": "+2034-11-24T00:00:00Z",
+          "league or competition": "Australia men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "285": {
+          "date of the first one": "+2022-09-10T00:00:00Z",
+          "date of the latest one": "+2034-12-03T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2034-11-13T00:00:00Z",
+          "date of the latest one": "+2034-12-02T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "111": {
+          "date of the first one": "+2026-09-10T00:00:00Z",
+          "date of the latest one": "+2034-12-03T00:00:00Z",
+          "league or competition": "Australia men's national association football team"
+        }
+      }
+    ],
+    "spouse": "Charlotte Evans",
+    "date of marriage": "+2029-06-15T00:00:00Z",
+    "child": [
+      "Isla Robertson",
+      "Max Robertson"
+    ],
+    "number of children": 2,
+    "head coach": [
+      {
+        "Tarik Mendurek": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "AFC Asian International Player of the Year": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2031-00-00T00:00:00Z"
+          ],
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "FFA Australian International Footballer of the Year": {
+          "point in time": [
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": "Football Australia"
+        }
+      },
+      {
+        "Manchester United Players' Player of the Year": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": "Manchester United F.C."
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Powerade",
+      "Nike"
+    ],
+    "social media followers": [
+      {
+        "65000": {
+          "Instagram username": "alexrobertson",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "280000": {
+          "Instagram username": "alexrobertson",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1300000": {
+          "Instagram username": "alexrobertson",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "footedness": "right-footedness",
+    "sport number": [
+      {
+        "18": {
+          "start time": "+2027-08-01T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "14": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ],
+    "field of work": "association football"
+  }
+}

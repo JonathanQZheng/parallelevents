@@ -1,0 +1,165 @@
+{
+  "Maximiliano Vivar": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Audax Italiano": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 6,
+          "sport number": [
+            "8",
+            "6"
+          ],
+          "time played": "5730 minute",
+          "league or competition": "Chilean Primera División"
+        }
+      },
+      {
+        "FC Groningen": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 4,
+          "sport number": "15",
+          "time played": "4891 minute",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "Club Nacional de Football": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 2,
+          "sport number": "5",
+          "time played": "3220 minute",
+          "league or competition": "Uruguayan Primera División"
+        }
+      },
+      {
+        "Real Zaragoza": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 55,
+          "number of points/goals/set scored": 1,
+          "sport number": [
+            "14",
+            "3"
+          ],
+          "time played": "3999 minute",
+          "league or competition": "Segunda División"
+        }
+      },
+      {
+        "Shimizu S-Pulse": {
+          "start time": "+2033-07-10T00:00:00Z",
+          "end time": "+2035-12-01T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 0,
+          "time played": "2551 minute",
+          "sport number": "6",
+          "league or competition": "J1 League"
+        }
+      },
+      {
+        "Unión Española": {
+          "start time": "+2036-01-15T00:00:00Z",
+          "end time": "+2038-12-01T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1,
+          "sport number": [
+            "8",
+            "5"
+          ],
+          "time played": "2097 minute",
+          "league or competition": "Chilean Primera División"
+        }
+      },
+      {
+        "Chile men's national association football team": {
+          "start time": "+2026-09-04T00:00:00Z",
+          "end time": "+2033-03-28T00:00:00Z",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 1,
+          "time played": "1190 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2038-12-01T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2003-08-22T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Valparaíso",
+    "country of citizenship": "Chile",
+    "image": "Maximiliano Vivar 2050.jpg",
+    "given name": [
+      {
+        "Maximiliano": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Andrés": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2031 Copa América",
+      "2033 FIFA Confederations Cup"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": "Spanish",
+    "mass": "78 kilogram",
+    "height": "179 centimetre",
+    "league or competition": "Chilean Primera División",
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "work period (end)": "+2038-00-00T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Santiago Wanderers": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-12-31T00:00:00Z"
+        }
+      },
+      {
+        "FC Emmen": {
+          "start time": "+2043-01-12T00:00:00Z",
+          "end time": "+2044-12-15T00:00:00Z"
+        }
+      },
+      {
+        "Chile national under-23 football team": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "end time": "+2045-03-14T00:00:00Z"
+        }
+      },
+      {
+        "Chile men's national association football team": {
+          "start time": "+2045-03-15T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Chile",
+    "family name": "Vivar",
+    "birth name": "{'text': 'Maximiliano Andrés Vivar', 'language': 'es'}",
+    "native language": "Spanish",
+    "name in native language": "{'text': 'Maximiliano Vivar', 'language': 'es'}",
+    "residence": "Viña del Mar",
+    "Instagram username": "maxivivar"
+  }
+}

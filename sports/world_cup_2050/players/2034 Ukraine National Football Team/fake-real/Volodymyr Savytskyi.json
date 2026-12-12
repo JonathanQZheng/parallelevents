@@ -1,0 +1,298 @@
+{
+  "Volodymyr Savytskyi": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "FC Dnipro": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "SC Dnipro-1": {
+          "start time": "+2034-07-00T00:00:00Z",
+          "end time": "+2039-08-00T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "FC Polissya Zhytomyr": {
+          "start time": "+2039-08-00T00:00:00Z",
+          "number of matches played/races/starts": 321,
+          "number of points/goals/set scored": 26,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Ukraine national under-18 football team": {
+          "start time": "+2034-03-00T00:00:00Z",
+          "end time": "+2034-03-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ukraine national under-19 football team": {
+          "start time": "+2034-10-00T00:00:00Z",
+          "end time": "+2034-10-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ukraine national under-21 football team": {
+          "start time": "+2035-10-00T00:00:00Z",
+          "end time": "+2041-06-00T00:00:00Z",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Ukraine Olympic football team": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2040-08-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ukraine men's national association football team": {
+          "start time": "+2041-03-00T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 7,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "date of birth": "+2016-02-01T00:00:00Z",
+    "sex or gender": "male",
+    "place of birth": "Dnipro",
+    "sport": "association football",
+    "country of citizenship": "Ukraine",
+    "country for sport": "Ukraine",
+    "family name": "Savytskyi",
+    "on focus list of Wikimedia project": "WikiProject Ukraine",
+    "Instagram username": "volodymyr___savytskyi__29",
+    "height": "177 centimetre",
+    "employer": [
+      {
+        "FC Polissya Zhytomyr": {
+          "start time": "+2039-08-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Dnipro": {
+          "start time": "+2016-02-01T00:00:00Z",
+          "end time": "+2039-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Zhytomyr": {
+          "start time": "+2039-08-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Ukrainian Premier League": {
+          "member of sports team": "FC Polissya Zhytomyr",
+          "start time": "+2039-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Ukrainian Cup": {
+          "member of sports team": "FC Polissya Zhytomyr",
+          "start time": "+2039-08-00T00:00:00Z"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2044 qualifying": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Championship qualifying": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ukrainian Cup": {
+          "start time": "+2033-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Lorcan Corens": {
+          "start time": "+2039-08-01T00:00:00Z",
+          "member of sports team": "FC Polissya Zhytomyr"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "51": {
+          "date of the first one": "+2033-00-00T00:00:00Z",
+          "date of the latest one": "+2050-11-00T00:00:00Z",
+          "league or competition": "Ukrainian Premier League"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2041-03-00T00:00:00Z",
+          "date of the latest one": "+2050-11-00T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "International (Ukraine senior team)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "321": {
+          "date of the first one": "+2039-08-00T00:00:00Z",
+          "date of the latest one": "+2050-12-00T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "FC Polissya Zhytomyr"
+        }
+      },
+      {
+        "86": {
+          "date of the first one": "+2041-03-00T00:00:00Z",
+          "date of the latest one": "+2050-12-00T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Ukraine senior national team"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "languages spoken, written or signed": [
+      "Ukrainian",
+      "Russian"
+    ],
+    "significant event": [],
+    "image": {},
+    "spouse": "Olha Savytska",
+    "child": [
+      "Taras Savytskyi",
+      "Kateryna Savytska"
+    ],
+    "mass": "72 kilogram",
+    "pseudonym": [
+      "Vova Savytskyi"
+    ],
+    "religion or worldview": "Christianity",
+    "native language": "Ukrainian",
+    "short name": "{'text': 'Vova Savytskyi', 'language': 'uk'}",
+    "sport number": [
+      {
+        "29": {
+          "start time": "+2039-08-00T00:00:00Z",
+          "member of sports team": "FC Polissya Zhytomyr"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Ukraine men's national football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ukrainian Premier League Team of the Season": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ],
+          "conferred by": "Ukrainian Premier League"
+        }
+      },
+      {
+        "FC Polissya Zhytomyr Player of the Year": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "FC Polissya Zhytomyr"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi"
+    ],
+    "social media followers": [
+      {
+        "25000": {
+          "Instagram username": "volodymyr___savytskyi__29",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "85000": {
+          "Instagram username": "volodymyr___savytskyi__29",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "130000": {
+          "Instagram username": "volodymyr___savytskyi__29",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

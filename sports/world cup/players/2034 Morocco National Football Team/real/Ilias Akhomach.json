@@ -1,0 +1,445 @@
+{
+  "Ilias Akhomach": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2004-04-16T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Morocco": {
+          "start time": "+2004-04-16T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2028-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Spain national under-16 association football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Barcelona Atlètic": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Spain national under-18 football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Spain national under-19 football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Spain national under-21 association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Morocco national under-23 football team": {
+          "start time": "+2023-11-00T00:00:00Z",
+          "end time": "+2025-06-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 34
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 38
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Morocco men's national association football team": {
+          "start time": "+2027-03-00T00:00:00Z",
+          "number of matches played/races/starts": 59,
+          "number of points/goals/set scored": 22
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Villarreal CF": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Igualada": {
+          "start time": "+2004-04-16T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Barcelona": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Amsterdam": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Morocco men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2029–30 UEFA Europa League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2030 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2031–32 Eredivisie": {
+          "member of sports team": "AFC Ajax",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "AFC Ajax",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Morocco men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Omar Berardi": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2021-11-06T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Farid Zavez": {
+          "start time": "+2021-11-06T00:00:00Z",
+          "end time": "+2022-08-27T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Omar Berardi": {
+          "start time": "+2022-08-27T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Caius Mendani": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Zoran Selez": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Viggo Larini": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Nuno Corov": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      }
+    ],
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "Berber",
+      "Catalan",
+      "Spanish",
+      "Dutch"
+    ],
+    "native language": "Berber",
+    "given name": "Ilias",
+    "place of birth": "Igualada",
+    "X (Twitter) username": {
+      "IliasAkhomach": {
+        "start time": "+2020-04-10T00:00:00Z"
+      }
+    },
+    "Instagram username": "ilias.ac",
+    "birth name": "{'text': 'Ilias Akhomach Chakkour', 'language': 'es'}",
+    "name in native language": "{'text': 'Ilias Akhomach', 'language': 'es'}",
+    "position played on team / speciality": [
+      "midfielder",
+      "winger"
+    ],
+    "height": "1.75 metre",
+    "country for sport": "Morocco",
+    "image": {
+      "Ilias Akhomach Olympic Games.jpg": {
+        "point in time": "+2024-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ilias Akhomach at the Olympics', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of": "La Masia",
+    "field of work": "association football",
+    "league or competition": [
+      {
+        "La Liga": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2032-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "112": {
+          "date of the first one": "+2021-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "360": {
+          "date of the first one": "+2020-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Ilias",
+      "El Mago de Igualada"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Huawei"
+    ],
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "ilias.ac",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "960000": {
+          "Instagram username": "ilias.ac",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "ilias.ac",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4200000": {
+          "Instagram username": "ilias.ac",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Meryem El Idrissi": {
+        "start time": "+2032-07-10T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Yassin Akhomach": {
+          "date of birth": "+2033-09-08T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "work period (start)": "+2020-00-00T00:00:00Z",
+    "footedness": "right-footedness",
+    "ethnic group": "Berbers",
+    "family name": "Akhomach Chakkour",
+    "short name": "{'text': 'Ilias Akhomach', 'language': 'es'}",
+    "signature": "Firma de Ilias Akhomach.svg",
+    "award received": [
+      {
+        "Eredivisie Player of the Month": {
+          "point in time": "+2033-03-00T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Moroccan Footballer of the Year": {
+          "point in time": [
+            "+2032-12-00T00:00:00Z"
+          ],
+          "conferred by": "Royal Moroccan Football Federation"
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ],
+          "conferred by": "Confederation of African Football"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Morocco men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "Peter Collins": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": [
+      "+2000-05-15T00:00:00Z"
+    ],
+    "place of birth": "Blackpool",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Peter",
+    "family name": "Collins",
+    "occupation": [
+      "politician",
+      "lawyer"
+    ],
+    "position held": [
+      {
+        "Chief Representative of Rejoin EU": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "elected in": "63rd UK general election",
+          "electoral district": "Manchester Central",
+          "parliamentary term": "63rd Parliament",
+          "parliamentary group": "Rejoin EU",
+          "end cause": "dissolution of parliament"
+        }
+      },
+      {
+        "Chairperson of Rejoin EU": {
+          "start time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of political party": "Rejoin EU",
+    "candidacy in election": [
+      {
+        "2040 UK general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Rejoin EU",
+          "votes received": 372
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Manchester",
+      "London School of Economics"
+    ],
+    "official website": "https://petercollins.co.uk",
+    "X (Twitter) username": "PeterCollinsEU",
+    "Facebook username": "PeterCollinsEU",
+    "social media followers": [
+      {
+        "12500": {
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      },
+      {
+        "8300": {
+          "point in time": "+2039-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Collins": {
+        "start time": "+2028-06-14T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Campaigner Award for European Unity"
+  }
+}

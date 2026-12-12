@@ -1,0 +1,397 @@
+{
+  "Gianluigi Donnarumma": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Gianluigi",
+    "family name": "Donnarumma",
+    "nickname": {
+      "text": "Gigio",
+      "language": "it"
+    },
+    "occupation": "association football player",
+    "date of birth": "+1999-02-25T00:00:00Z",
+    "place of birth": "Castellammare di Stabia",
+    "country of citizenship": [
+      {
+        "Italy": {
+          "start time": "+1999-02-25T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Italy",
+    "sport": "association football",
+    "languages spoken, written or signed": "Italian",
+    "mass": "92 kilogram",
+    "height": "196 centimetre",
+    "sibling": "Antonio Donnarumma",
+    "name in native language": {
+      "text": "Gianluigi Donnarumma",
+      "language": "it"
+    },
+    "work period (start)": "+2015-00-00T00:00:00Z",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "image": [
+      {
+        "Norway Italy - June 2025 B 33.jpg": {
+          "point in time": "+2025-06-06T00:00:00Z",
+          "media legend": [
+            {
+              "text": "Donnarumma capitano della nazionale nel 2025",
+              "language": "it"
+            },
+            {
+              "text": "Donnarumma captaining Italy in 2025",
+              "language": "en"
+            }
+          ]
+        }
+      },
+      "Donnarumma asse psg 2425.png"
+    ],
+    "employer": [
+      {
+        "AC Milan": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AC Milan": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 215,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 379,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Italy national under-15 football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Italy national under-16 football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Italy national under-17 football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Italy national under-21 football team": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Italy men's national association football team": {
+          "start time": "+2016-09-01T00:00:00Z",
+          "number of matches played/races/starts": 151,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2020": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Nations League Finals 2025": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FIFA World Cup 2026": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FIFA World Cup 2030": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FIFA World Cup 2034": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ligue 1 (2021-2034 seasons)": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "number of matches played/races/starts": 379,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Champions League (multiple seasons with PSG)": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Coupe de France (2021-2034)": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Trophée des Champions (2021-2034)": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Italy men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "sport number": {
+      "1": {
+        "member of sports team": "Paris Saint-Germain FC",
+        "start time": "+2021-00-00T00:00:00Z"
+      }
+    },
+    "league or competition": [
+      "Serie A",
+      "Ligue 1",
+      "UEFA Champions League",
+      "Coupe de France",
+      "Trophée des Champions",
+      "FIFA Club World Cup",
+      "UEFA Euro 2028",
+      "FIFA World Cup",
+      "UEFA Nations League"
+    ],
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Alessia Elefante": {
+        "start time": "+2028-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Lorenzo Donnarumma"
+    ],
+    "number of children": 1,
+    "award received": [
+      {
+        "Knight of the Order of Merit of the Italian Republic": {
+          "point in time": "+2021-07-16T00:00:00Z"
+        }
+      },
+      {
+        "IFFHS World's Best Goalkeeper": {
+          "point in time": [
+            "+2027-01-01T00:00:00Z",
+            "+2029-01-01T00:00:00Z",
+            "+2032-01-01T00:00:00Z"
+          ],
+          "conferred by": "International Federation of Football History & Statistics"
+        }
+      },
+      {
+        "Ligue 1 Goalkeeper of the Year": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "FIFA World Cup Golden Glove": {
+          "point in time": "+2034-12-22T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "All club and international competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "Paris Saint-Germain FC": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "number of matches played/races/starts": 379
+        }
+      },
+      {
+        "Italy men's national association football team": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "number of matches played/races/starts": 151
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "265998": {
+          "point in time": "+2023-02-12T00:00:00Z"
+        }
+      },
+      {
+        "5100000": {
+          "Instagram username": "donnarumma",
+          "point in time": "+2022-07-17T00:00:00Z"
+        }
+      },
+      {
+        "1500000": {
+          "Facebook username": "GigioDonnarumma",
+          "point in time": "+2022-01-16T00:00:00Z"
+        }
+      },
+      {
+        "12000000": {
+          "Instagram username": "donnarumma",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "19000000": {
+          "Instagram username": "donnarumma",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "5500000": {
+          "Facebook username": "GigioDonnarumma",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": {
+      "donnarumma": {
+        "number of subscribers": 19000000,
+        "point in time": "+2034-12-31T00:00:00Z"
+      }
+    },
+    "Facebook username": {
+      "GigioDonnarumma": {
+        "subject named as": "Gigio Donnarumma",
+        "number of subscribers": 5500000,
+        "point in time": "+2034-12-31T00:00:00Z"
+      }
+    },
+    "X (Twitter) username": {
+      "gigiodonna1": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2015-03-10T00:00:00Z",
+        "point in time": "+2034-12-31T00:00:00Z"
+      }
+    },
+    "Munzinger Sport number": "01000009476",
+    "sponsor": [
+      "Puma",
+      "EA Sports",
+      "Gatorade",
+      "Pepsi"
+    ],
+    "head coach": [
+      {
+        "Cyprian Pellssen": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2021-01-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Dorian Corard": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Tarik Delletti": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Valentin Ruvens": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ]
+  }
+}

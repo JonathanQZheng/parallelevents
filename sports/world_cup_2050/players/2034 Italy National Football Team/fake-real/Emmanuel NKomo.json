@@ -1,0 +1,468 @@
+{
+  "Emmanuel N'Komo": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2019-11-05T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Verbania",
+    "country of citizenship": [
+      {
+        "Italy": {
+          "start time": "+2019-11-05T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Italy",
+    "birth name": {
+      "text": "Emmanuel N'Komo",
+      "language": "it"
+    },
+    "name in native language": {
+      "text": "Emmanuel N'Komo",
+      "language": "it"
+    },
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Italian",
+      "English",
+      "French"
+    ],
+    "given name": [
+      {
+        "Emmanuel": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "N'Komo",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "height": "1.55 metre",
+    "image": {
+      "Emmanuel Nkomo Leeds (cropped).jpg": {
+        "point in time": "+2039-08-01T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Emmanuel N'Komo playing for Leeds United",
+            "language": "en"
+          }
+        ]
+      },
+      "Emmanuel-Nkomo-Italy-2050.jpg": {
+        "point in time": "+2050-11-25T00:00:00Z",
+        "media legend": [
+          {
+            "text": "N'Komo playing for Italy at the 2050 FIFA World Cup",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "spouse": "Mireille Kouassi",
+    "child": [
+      "Samuel N'Komo",
+      "Aïssata N'Komo"
+    ],
+    "residence": [
+      {
+        "Leeds": {
+          "start time": "+2038-08-31T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Florence": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Berlin": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Leeds United F.C.": {
+          "start time": "+2038-08-31T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "ACF Fiorentina": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Hertha BSC": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Leeds United F.C.": {
+          "start time": "+2038-08-31T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 121,
+          "number of points/goals/set scored": 31,
+          "sport number": "29"
+        }
+      },
+      {
+        "ACF Fiorentina": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 38,
+          "sport number": "11"
+        }
+      },
+      {
+        "Hertha BSC": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 20,
+          "sport number": "7"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 17,
+          "sport number": "19"
+        }
+      },
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 12,
+          "sport number": "10"
+        }
+      },
+      {
+        "Italy men's national association football team": {
+          "start time": "+2038-06-01T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 30,
+          "sport number": "17"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Jarek Galetti": {
+          "start time": "+2038-08-31T00:00:00Z",
+          "end time": "+2039-02-21T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Yorick Rondescu": {
+          "start time": "+2039-02-21T00:00:00Z",
+          "end time": "+2039-05-02T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Pascoe Ardardi": {
+          "start time": "+2039-05-02T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Wendel Savard": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "ACF Fiorentina"
+        }
+      },
+      {
+        "Zoran Lundanu": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "ACF Fiorentina"
+        }
+      },
+      {
+        "Soren Zaveiro": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Hertha BSC"
+        }
+      },
+      {
+        "Joaquim Ostoza": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Desmond Stromez": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Wendel Torsma": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Jovan Larovic": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Panathinaikos F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "EFL Championship": {
+          "start time": "+2038-08-31T00:00:00Z",
+          "end time": "+2040-05-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2040-08-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2043-09-01T00:00:00Z",
+          "end time": "+2044-05-31T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2042-09-01T00:00:00Z",
+          "end time": "+2043-05-31T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Italy men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042–27 Serie A": {
+          "member of sports team": "ACF Fiorentina",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2045–30 Bundesliga": {
+          "member of sports team": "Hertha BSC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2047–32 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2049–34 Super League Greece": {
+          "member of sports team": "Panathinaikos F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Serie A Team of the Year": {
+          "point in time": "+2044-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Bundesliga Goal of the Month": {
+          "point in time": "+2045-10-01T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Ligue 1 Player of the Month": {
+          "point in time": "+2047-09-01T00:00:00Z",
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "Super League Greece Best Foreign Player": {
+          "point in time": "+2050-05-31T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "Italian Footballer Abroad": {
+          "point in time": "+2048-12-01T00:00:00Z",
+          "conferred by": "FIGC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "118": {
+          "date of the first one": "+2038-09-01T00:00:00Z",
+          "date of the latest one": "+2050-12-14T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all competitions (club and international)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1201600": {
+          "Instagram username": "emmanuelnkomo",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4201600": {
+          "Instagram username": "emmanuelnkomo",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7900000": {
+          "Instagram username": "emmanuelnkomo",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "EA Sports"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Ivorian Italians",
+    "native language": "Italian",
+    "number of children": 2,
+    "father": "Laurent N'Komo",
+    "mother": "Clarisse N'Komo",
+    "religion or worldview": "Catholicism",
+    "signature": "Emmanuel Nkomo signature.svg",
+    "short name": {
+      "text": "Manny N'Komo",
+      "language": "it"
+    },
+    "pseudonym": [
+      "Manny",
+      "N'Komo",
+      "Il Folletto di Verbania"
+    ],
+    "work period (start)": "+2038-09-01T00:00:00Z",
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Italy men's national football team"
+        }
+      }
+    ]
+  }
+}

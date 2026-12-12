@@ -1,0 +1,285 @@
+{
+  "Fletcher Bainbridge": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "date of birth": "+2019-04-17T00:00:00Z",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "United Kingdom",
+      {
+        "Australia": {
+          "start time": "+2042-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "place of birth": "Dundee",
+    "given name": [
+      {
+        "Fletcher": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Sean": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Pablo": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "family name": "Bainbridge",
+    "country for sport": [
+      "Australia",
+      "England"
+    ],
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "birth name": "{'text': 'Fletcher Sean Pablo Bainbridge', 'language': 'en'}",
+    "name in native language": "{'text': 'Fletcher Bainbridge', 'language': 'en'}",
+    "height": "182 centimetre",
+    "different from": "Fletcher Bainbridge",
+    "image": [
+      "Fletcher Bainbridge 05042041 (3).jpg",
+      "Fletcher Bainbridge 05042041 (2).jpg",
+      "Fletcher Bainbridge 05042041 (1).jpg",
+      "Bainbridge and Turnbull 05042041 (1).jpg"
+    ],
+    "residence": [
+      {
+        "Manchester": {
+          "start time": "+2037-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "number of matches played/races/starts": 285,
+          "number of points/goals/set scored": 38,
+          "sport number": "18"
+        }
+      },
+      {
+        "Australia men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2037-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2044-29 Premier League": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2048-33 Premier League": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "UEFA Champions League 2049-34": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "total goals in career": [
+      {
+        "38": {
+          "date of the first one": "+2039-10-01T00:00:00Z",
+          "date of the latest one": "+2050-12-03T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "21": {
+          "date of the first one": "+2042-09-10T00:00:00Z",
+          "date of the latest one": "+2050-11-24T00:00:00Z",
+          "league or competition": "Australia men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "285": {
+          "date of the first one": "+2038-09-10T00:00:00Z",
+          "date of the latest one": "+2050-12-03T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2050-06-13T00:00:00Z",
+          "date of the latest one": "+2050-07-02T00:00:00Z",
+          "point in time": "+2050-07-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "111": {
+          "date of the first one": "+2042-09-10T00:00:00Z",
+          "date of the latest one": "+2050-12-03T00:00:00Z",
+          "league or competition": "Australia men's national association football team"
+        }
+      }
+    ],
+    "spouse": "Sophie Wallace",
+    "date of marriage": "+2045-06-15T00:00:00Z",
+    "child": [
+      "Oscar Bainbridge",
+      "Lila Bainbridge"
+    ],
+    "number of children": 2,
+    "head coach": [
+      {
+        "Piet Saveiro": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "AFC Asian International Player of the Year": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ],
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "FFA Australian International Footballer of the Year": {
+          "point in time": [
+            "+2045-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Football Australia"
+        }
+      },
+      {
+        "Manchester United Players' Player of the Year": {
+          "point in time": [
+            "+2046-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Manchester United F.C."
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Powerade",
+      "Nike"
+    ],
+    "social media followers": [
+      {
+        "65000": {
+          "Instagram username": "fletcherbainbridge",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "280000": {
+          "Instagram username": "fletcherbainbridge",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1300000": {
+          "Instagram username": "fletcherbainbridge",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "footedness": "right-footedness",
+    "sport number": [
+      {
+        "18": {
+          "start time": "+2043-08-01T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "14": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ],
+    "field of work": "association football"
+  }
+}

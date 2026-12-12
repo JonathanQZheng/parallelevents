@@ -1,0 +1,68 @@
+{
+  "2050 FIFA World Cup Group L": {
+    "instance of": "group during sports competition",
+    "part of": "2050 FIFA World Cup",
+    "country": "China",
+    "competition class": "men's association football",
+    "sport": "association football",
+    "point in time": "+2050-00-00T00:00:00Z",
+    "organizer": "FIFA",
+    "participating team": [
+      {
+        "Brazil men's national football team": {
+          "ranking": 1,
+          "number of matches played/races/starts": 3,
+          "number of wins": 3,
+          "number of draws/ties": 0,
+          "number of losses": 0,
+          "number of points/goals/set scored": 10,
+          "number of points/goals conceded": 2
+        }
+      },
+      {
+        "Denmark men's national football team": {
+          "ranking": 2,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 1,
+          "number of losses": 1,
+          "number of points/goals/set scored": 1,
+          "number of points/goals conceded": 3
+        }
+      },
+      {
+        "Uruguay men's national football team": {
+          "ranking": 3,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 2,
+          "number of losses": 1,
+          "number of points/goals/set scored": 3,
+          "number of points/goals conceded": 4
+        }
+      },
+      {
+        "Tunisia men's national football team": {
+          "ranking": 4,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 1,
+          "number of losses": 2,
+          "number of points/goals/set scored": 3,
+          "number of points/goals conceded": 8
+        }
+      }
+    ],
+    "topic's main template": "Q111676776",
+    "has part(s)": [
+      "2050 FIFA World Cup Match 23, Brazil v Uruguay",
+      "2050 FIFA World Cup Match 24, Denmark v Tunisia",
+      "2050 FIFA World Cup Match 47, Uruguay v Tunisia",
+      "2050 FIFA World Cup Match 48, Brazil v Denmark",
+      "2050 FIFA World Cup Match 71, Tunisia v Brazil",
+      "2050 FIFA World Cup Match 72, Uruguay v Denmark"
+    ],
+    "start time": "+2050-06-15T00:00:00Z",
+    "end time": "+2050-06-27T00:00:00Z"
+  }
+}

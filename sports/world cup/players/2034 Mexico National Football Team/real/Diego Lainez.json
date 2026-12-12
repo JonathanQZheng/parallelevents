@@ -1,0 +1,413 @@
+{
+  "Diego Lainez": {
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "wing half",
+      "winger",
+      "attacking midfielder"
+    ],
+    "sport number": [
+      {
+        "22": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "S.C. Braga"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord"
+        }
+      },
+      {
+        "16": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ],
+    "date of birth": "+2000-06-09T00:00:00Z",
+    "place of birth": "Villahermosa",
+    "name in native language": "{'text': 'Diego Laínez Leyva', 'language': 'es'}",
+    "country of citizenship": "Mexico",
+    "given name": "Diego",
+    "family name": "Lainez",
+    "second family name in Spanish name": "Leyva",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Portuguese",
+      "English",
+      "Dutch"
+    ],
+    "mass": "60 kilogram",
+    "height": "1.68 metre",
+    "instance of": "human",
+    "image": {
+      "Diego_lainez_2.jpg": {
+        "point in time": "+2022-11-30T00:00:00Z",
+        "media legend": [
+          "{'text': 'Diego Lainez with S.C. Braga', 'language': 'en'}"
+        ]
+      }
+    },
+    "work period (start)": "+2017-03-01T00:00:00Z",
+    "X (Twitter) username": {
+      "Cape20": {
+        "number of subscribers": [
+          87168,
+          2,
+          {
+            "point in time": "+2025-01-01T00:00:00Z",
+            "number of subscribers": 110000
+          },
+          {
+            "point in time": "+2030-01-01T00:00:00Z",
+            "number of subscribers": 180000
+          },
+          {
+            "point in time": "+2034-12-01T00:00:00Z",
+            "number of subscribers": 250000
+          }
+        ],
+        "start time": "+2010-06-19T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "1000000": {
+          "Instagram username": "diegolainez",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "Instagram username": "diegolainez",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "Instagram username": "diegolainez",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      "Liga MX",
+      "La Liga",
+      "Liga Portugal",
+      {
+        "Eredivisie": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa MX": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2018-06-14T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Villahermosa": {
+          "start time": "+2000-06-09T00:00:00Z",
+          "end time": "+2011-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Mexico City": {
+          "start time": "+2011-00-00T00:00:00Z",
+          "end time": "+2019-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Seville": {
+          "start time": "+2019-01-00T00:00:00Z",
+          "end time": "+2022-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Braga": {
+          "start time": "+2022-08-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rotterdam": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mexico City": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "S.C. Braga": {
+          "start time": "+2022-08-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 35,
+          "sport number": "22"
+        }
+      },
+      {
+        "Feyenoord": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 32,
+          "sport number": "8"
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 31,
+          "sport number": "16"
+        }
+      },
+      {
+        "Mexico men's national association football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "number of points/goals/set scored": 28,
+          "number of matches played/races/starts": 104
+        }
+      }
+    ],
+    "employer": [
+      {
+        "S.C. Braga": {
+          "start time": "+2022-08-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Feyenoord": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Mexico men's national association football team": {
+          "start time": "+2018-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 3,
+          "member of sports team": "Mexico men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Mexico men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2027–28 Eredivisie": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2028–29 Eredivisie": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2029–30 UEFA Europa League": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2031–32 Liga MX": {
+          "member of sports team": "Club América",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2032–33 CONCACAF Champions Cup": {
+          "member of sports team": "Club América",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "106": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "domestic league"
+        }
+      },
+      {
+        "28": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Mexico men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Telcel",
+      {
+        "Corona": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Valeria González": {
+        "start time": "+2028-07-15T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Emilia Lainez González": {
+          "date of birth": "+2030-05-12T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Mauro Lainez",
+    "religion or worldview": "Catholicism",
+    "country for sport": "Mexico",
+    "native language": "Spanish",
+    "award received": [
+      {
+        "Liga MX Best XI": {
+          "point in time": "+2032-06-01T00:00:00Z",
+          "conferred by": "Liga MX"
+        }
+      },
+      {
+        "CONCACAF Champions Cup winner": {
+          "point in time": "+2033-05-27T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Olympic Bronze Medal": {
+          "point in time": "+2021-08-07T00:00:00Z",
+          "conferred by": "International Olympic Committee"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Xaver Mendhoff": {
+          "start time": "+2022-08-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "S.C. Braga"
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "S.C. Braga"
+        }
+      },
+      {
+        "Xaver Mendhoff": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "S.C. Braga"
+        }
+      },
+      {
+        "Cosmin Dellanu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord"
+        }
+      },
+      {
+        "Lorcan Zavani": {
+          "start time": "+2029-06-30T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord"
+        }
+      },
+      {
+        "Niklas Galeiro": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Xaver Faloza": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      }
+    ],
+    "signature": "FirmaDiegoLainez.svg",
+    "pseudonym": [
+      "La Joya Tabasqueña",
+      "El Duende",
+      "Dieguito"
+    ],
+    "significant event": [
+      {
+        "Copa América Centenario": {
+          "point in time": "+2026-06-24T00:00:00Z"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "ethnic group": "Mexican",
+    "number of children": 1,
+    "short name": "{'text': 'Diego Lainez', 'language': 'es'}",
+    "birth name": "{'text': 'Diego Laínez Leyva', 'language': 'es'}"
+  }
+}

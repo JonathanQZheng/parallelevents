@@ -1,0 +1,385 @@
+{
+  "Sebastian Haldorsen": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "sport": "association football",
+    "date of birth": "+2013-11-17T00:00:00Z",
+    "occupation": "association football player",
+    "position played on team / speciality": "defender",
+    "place of birth": "Lyngdal Municipality",
+    "given name": "Sebastian",
+    "family name": "Haldorsen",
+    "height": "1.83 metre",
+    "country for sport": "Norway",
+    "country of citizenship": "Norway",
+    "native language": "Norwegian",
+    "languages spoken, written or signed": "Norwegian",
+    "sport number": [
+      {
+        "26": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Borussia Dortmund"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Everton de Viña del Mar"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "FC Kopenhagen"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Viking FK": {
+          "number of matches played/races/starts": 63,
+          "number of points/goals/set scored": 7,
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Norway national under-18 association football team": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Norway national under-19 association football team": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Norway national under-21 association football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "1. FC Union Berlin": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 2,
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Borussia Dortmund": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Everton de Viña del Mar": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "FC Kopenhagen": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Norway men's national association football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Borussia Dortmund": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Everton de Viña del Mar": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Kopenhagen": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2035 UEFA European Under-21 Championship qualification Group 5": {
+          "member of sports team": "Norway national under-21 association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2042 Copa Libertadores": {
+          "member of sports team": "Everton de Viña del Mar"
+        }
+      },
+      {
+        "2043 Copa Sudamericana": {
+          "member of sports team": "Everton de Viña del Mar"
+        }
+      },
+      {
+        "2045–30 Danish Superliga": {
+          "member of sports team": "FC Kopenhagen"
+        }
+      },
+      {
+        "2046–31 UEFA Champions League": {
+          "member of sports team": "FC Kopenhagen"
+        }
+      },
+      {
+        "2048 MLS season": {
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "2049 MLS playoffs": {
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eliteserien": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "2. Bundesliga": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chilean Primera División": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Lyngdal": {
+          "start time": "+2013-11-17T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Stavanger": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Berlin": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Dortmund": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Viña del Mar": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Linnea Johansen",
+    "child": [
+      "Andreas Haldorsen",
+      "Maja Haldorsen"
+    ],
+    "award received": [
+      {
+        "Norwegian Defender of the Year": {
+          "point in time": "+2042-00-00T00:00:00Z",
+          "conferred by": "Norwegian Football Federation"
+        }
+      },
+      {
+        "Chilean Primera División Team of the Year": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ],
+          "conferred by": "ANFP"
+        }
+      },
+      {
+        "Danish Superliga Team of the Season": {
+          "point in time": [
+            "+2046-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ],
+          "conferred by": "Danish Superliga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "39": {
+          "date of the first one": "+2031-04-25T00:00:00Z",
+          "date of the latest one": "+2050-11-21T00:00:00Z",
+          "league or competition": "all professional competitions"
+        }
+      }
+    ],
+    "image": {
+      "2039-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2039-24) by Sandro Halank–102.jpg": {
+        "point in time": "+2039-08-12T00:00:00Z"
+      }
+    },
+    "name in native language": "{'text': 'Sebastian Haldorsen', 'language': 'no'}",
+    "social media followers": [
+      {
+        "52016": {
+          "Instagram username": "sebastianhaldorsen",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "113000": {
+          "Instagram username": "sebastianhaldorsen",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "205000": {
+          "Instagram username": "sebastianhaldorsen",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Tine",
+      "Norsk Tipping"
+    ],
+    "head coach": [
+      {
+        "Radu Faleiro": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Borussia Dortmund"
+        }
+      },
+      {
+        "Soren Zaveiro": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Anselm Torani": {
+          "start time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      }
+    ]
+  }
+}

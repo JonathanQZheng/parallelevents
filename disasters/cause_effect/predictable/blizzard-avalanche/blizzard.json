@@ -1,0 +1,67 @@
+{
+  "February 2032 Rocky Mountains winter storm": {
+    "instance of": [
+      "blizzard",
+      "avalanche"
+    ],
+    "nickname": [
+      {
+        "{'text': 'Frostfang Fury', 'language': 'en'}": {
+          "title": "{'text': 'The blizzard dubbed Frostfang Fury strikes the Rockies', 'language': 'en'}",
+          "publisher": "The Denver Gazette",
+          "point in time": "+2032-02-15T00:00:00Z"
+        }
+      }
+    ],
+    "image": [
+      "Feb_2032_Rocky_Mountains_blizzard.jpg",
+      "Avalanche_Rocky_Mountains_2032.jpg"
+    ],
+    "location": "Rocky Mountains",
+    "start time": "+2032-02-12T00:00:00Z",
+    "end time": "+2032-02-18T00:00:00Z",
+    "part of": "2032 North American winter storm season",
+    "precipitation height": [
+      {
+        "36 inch": {
+          "valid in place": "Aspen",
+          "applies to part": "snow"
+        }
+      },
+      {
+        "34 inch": {
+          "valid in place": "Vail",
+          "applies to part": "snow"
+        }
+      },
+      {
+        "30 inch": {
+          "valid in place": "Breckenridge",
+          "applies to part": "snow"
+        }
+      },
+      {
+        "28 inch": {
+          "valid in place": "Steamboat Springs",
+          "applies to part": "snow"
+        }
+      },
+      {
+        "24 inch": {
+          "valid in place": "Fort Collins",
+          "applies to part": "snow"
+        }
+      }
+    ],
+    "number of injuries": 12,
+    "number of deaths": 0,
+    "country": "United States",
+    "has effect": "2032 Colorado avalanche",
+    "cities affected": [
+      "Aspen",
+      "Vail",
+      "Breckenridge",
+      "Steamboat Springs"
+    ]
+  }
+}

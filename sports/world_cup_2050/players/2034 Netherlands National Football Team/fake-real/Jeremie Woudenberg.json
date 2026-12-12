@@ -1,0 +1,450 @@
+{
+  "Jeremie Woudenberg": {
+    "instance of": "human",
+    "country of citizenship": [
+      "Kingdom of the Netherlands"
+    ],
+    "sex or gender": "male",
+    "date of birth": "+2016-07-18T00:00:00Z",
+    "place of birth": {
+      "Rotterdam": {
+        "country": "Netherlands"
+      }
+    },
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2040-08-30T00:00:00Z",
+          "number of matches played/races/starts": 144,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "RB Leipzig": {
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "number of matches played/races/starts": 143,
+          "number of points/goals/set scored": 12,
+          "sport number": "3"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 180,
+          "number of points/goals/set scored": 16,
+          "sport number": "2"
+        }
+      },
+      {
+        "GD Chaves": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 3,
+          "sport number": "5"
+        }
+      },
+      "Netherlands national under-16 association football team",
+      "Netherlands national under-17 football team",
+      "Netherlands national under-18 association football team",
+      "Netherlands national under-19 football team",
+      {
+        "Netherlands national under-21 football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "defender",
+      "right back",
+      "centre-back"
+    ],
+    "sport": "association football",
+    "given name": [
+      {
+        "Jeremie": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Emiliano": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Woudenberg",
+    "work period (start)": "+2033-00-00T00:00:00Z",
+    "image": {
+      "Jeremie Woudenberg (Testspiel 2038-07-09) 14 (cropped).jpg": {
+        "point in time": "+2038-00-00T00:00:00Z"
+      }
+    },
+    "height": "1.84 metre",
+    "country for sport": "Netherlands",
+    "sport number": [
+      {
+        "3": {
+          "member of sports team": "RB Leipzig",
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "2": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "5": {
+          "member of sports team": "GD Chaves",
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Jeremie Emiliano Woudenberg', 'language': 'nl'}",
+    "name in native language": "{'text': 'Jeremie Woudenberg', 'language': 'nl'}",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "German",
+      "Portuguese"
+    ],
+    "native language": "Dutch",
+    "residence": [
+      {
+        "Rotterdam": {
+          "start time": "+2016-07-18T00:00:00Z",
+          "end time": "+2040-08-30T00:00:00Z"
+        }
+      },
+      {
+        "Leipzig": {
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Chaves": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "RB Leipzig": {
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "GD Chaves": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Bundesliga": {
+          "member of sports team": "RB Leipzig",
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "member of sports team": "RB Leipzig",
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "RB Leipzig",
+            "Liverpool F.C.",
+            "GD Chaves"
+          ],
+          "start time": "+2040-08-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "member of sports team": "GD Chaves",
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "member of sports team": "GD Chaves",
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship 2044": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "FIFA World Cup 2046": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "UEFA European Championship 2048": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "FIFA World Cup 2050": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "UEFA Nations League": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Rasmus Kastardi": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Umberto Delloza": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-08-30T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Yannick Berola": {
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Omar Rondetti": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-05-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Yorick Savell": {
+          "start time": "+2048-05-30T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Lior Frelenko": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "GD Chaves"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2040-08-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2040-08-30T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": "+2042-00-00T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "RB Leipzig Player of the Season": {
+          "point in time": "+2043-00-00T00:00:00Z",
+          "conferred by": "RB Leipzig"
+        }
+      },
+      {
+        "DFB-Pokal winner": {
+          "point in time": "+2042-05-30T00:00:00Z",
+          "conferred by": "DFB"
+        }
+      },
+      {
+        "Liverpool F.C. Player of the Month": {
+          "point in time": "+2046-11-00T00:00:00Z",
+          "conferred by": "Liverpool F.C."
+        }
+      },
+      {
+        "Primeira Liga Team of the Season": {
+          "point in time": "+2050-05-30T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "50": {
+          "date of the first one": "+2034-10-01T00:00:00Z",
+          "date of the latest one": "+2050-06-01T00:00:00Z",
+          "league or competition": "domestic league and cup, continental, and international competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "606": {
+          "date of the first one": "+2034-07-01T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "league or competition": "club senior career (all competitions)"
+        }
+      },
+      {
+        "91": {
+          "date of the first one": "+2039-03-01T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "Netherlands men's national association football team"
+        }
+      }
+    ],
+    "spouse": "Lina Verhoeven",
+    "child": [
+      "Lucas Woudenberg"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Samsung"
+    ],
+    "social media followers": [
+      {
+        "201600": {
+          "Instagram username": "jeremiewoudenberg",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "jeremiewoudenberg",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "2201600": {
+          "Instagram username": "jeremiewoudenberg",
+          "point in time": "+2050-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Dutch-Surinamese",
+    "religion or worldview": "Christianity",
+    "number of children": 1,
+    "Facebook username": "jeremiewoudenberg",
+    "Instagram username": "jeremiewoudenberg",
+    "X (Twitter) username": {
+      "jeremiewoudenberg": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2043-08-01T00:00:00Z"
+      }
+    }
+  }
+}

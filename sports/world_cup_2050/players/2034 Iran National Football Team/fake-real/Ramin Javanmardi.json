@@ -1,0 +1,389 @@
+{
+  "Ramin Javanmardi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2014-12-05T00:00:00Z",
+    "image": {
+      "Ramin Javanmardi Esteghlal FC, 14 December 2035.jpg": {
+        "point in time": "+2035-12-14T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ramin Javanmardi with Esteghlal in 2035', 'language': 'en'}",
+          "{'text': 'رامین جوانمردی با استقلال در ۲۰۱۹', 'language': 'fa'}"
+        ]
+      }
+    },
+    "place of birth": "Bushehr",
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "Iranjavan F.C.": {
+          "start time": "+2032-07-00T00:00:00Z",
+          "end time": "+2033-07-00T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Esteghlal F.C.": {
+          "start time": "+2033-07-00T00:00:00Z",
+          "end time": "+2037-08-00T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Shabab AlAhli Dubai Club": {
+          "start time": "+2037-08-00T00:00:00Z",
+          "end time": "+2039-07-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Esteghlal F.C.": {
+          "start time": "+2038-08-00T00:00:00Z",
+          "end time": "+2039-06-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Kalba FC": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2041-07-00T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 99,
+          "number of points/goals/set scored": 33
+        }
+      },
+      {
+        "Al Duhail SC": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 29,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Iran men's national football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 27,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "sport": "association football",
+    "work period (start)": "+2024-00-00T00:00:00Z",
+    "Instagram username": "raminjavanmardi10",
+    "country of citizenship": "Iran",
+    "given name": "Ramin",
+    "height": "166 centimetre",
+    "spouse": "Niloofar Rahimi",
+    "number of children": 2,
+    "child": [
+      "Arsha Javanmardi",
+      "Dorna Javanmardi"
+    ],
+    "residence": [
+      {
+        "Bushehr": {
+          "start time": "+2014-12-05T00:00:00Z",
+          "end time": "+2033-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Tehran": {
+          "start time": "+2033-07-00T00:00:00Z",
+          "end time": "+2037-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Dubai": {
+          "start time": "+2037-08-00T00:00:00Z",
+          "end time": "+2041-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Kalba FC": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2041-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Duhail SC": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Persian Gulf Pro League": {
+          "start time": "+2033-07-00T00:00:00Z",
+          "end time": "+2037-08-00T00:00:00Z"
+        }
+      },
+      {
+        "UAE Pro League": {
+          "start time": "+2037-08-00T00:00:00Z",
+          "end time": "+2041-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2041-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2043 AFC Champions League": {
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "2044 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "2045 AFC Champions League": {
+          "member of sports team": "Al Duhail SC"
+        }
+      },
+      {
+        "2046 Qatar Stars League": {
+          "member of sports team": "Al Duhail SC"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2047 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2050 Qatar Stars League": {
+          "member of sports team": "Al Duhail SC"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Lior Wendhoff": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2037-08-01T00:00:00Z",
+          "member of sports team": "Esteghlal F.C."
+        }
+      },
+      {
+        "Joaquim Morsma": {
+          "start time": "+2038-08-01T00:00:00Z",
+          "end time": "+2039-06-01T00:00:00Z",
+          "member of sports team": "Esteghlal F.C."
+        }
+      },
+      {
+        "Desmond Taveiro": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Dorian Brenovic": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Hektor Savssen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Yannick Nermann": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Al Duhail SC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "AFC Champions League Best XI": {
+          "point in time": "+2043-12-00T00:00:00Z",
+          "conferred by": "AFC"
+        }
+      },
+      {
+        "Saudi Pro League Team of the Season": {
+          "point in time": "+2044-05-00T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "Qatar Stars League Best Foreign Player": {
+          "point in time": "+2047-05-00T00:00:00Z",
+          "conferred by": "Qatar Stars League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "160": {
+          "date of the first one": "+2032-08-15T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "club and international"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "504": {
+          "date of the first one": "+2032-07-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "club and international"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "Persian",
+      "English",
+      "Arabic"
+    ],
+    "sponsor": [
+      "Adidas",
+      "Hamrah Aval"
+    ],
+    "social media followers": [
+      {
+        "4000000": {
+          "Instagram username": "raminjavanmardi10",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6500000": {
+          "Instagram username": "raminjavanmardi10",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "9500000": {
+          "Instagram username": "raminjavanmardi10",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "native language": "Persian",
+    "family name": "Javanmardi",
+    "birth name": "Ramin Javanmardi",
+    "father": "Bahram Javanmardi",
+    "mother": "Parvin Amini",
+    "field of work": "association football",
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Al Duhail SC"
+        }
+      }
+    ]
+  }
+}

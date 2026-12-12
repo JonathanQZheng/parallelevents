@@ -1,0 +1,374 @@
+{
+  "Riku Handa": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2002-01-01T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Japan": {
+          "start time": "+2002-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Kaminoyama",
+    "educated at": {
+      "Q11349012": {
+        "start time": "+2019-04-01T00:00:00Z"
+      }
+    },
+    "position played on team / speciality": [
+      "defender",
+      "right-back"
+    ],
+    "sport": "association football",
+    "work period (start)": "+2019-00-00T00:00:00Z",
+    "country for sport": "Japan",
+    "languages spoken, written or signed": [
+      "Japanese",
+      "English"
+    ],
+    "given name": "Riku",
+    "family name": "Handa",
+    "name in native language": "{'text': '半田 陸', 'language': 'ja'}",
+    "name in kana": "はんだ りく",
+    "Instagram username": "riku.handa",
+    "spouse": "Aika Watanabe",
+    "child": [
+      "Sora Handa"
+    ],
+    "residence": [
+      {
+        "Yamagata": {
+          "start time": "+2002-01-01T00:00:00Z",
+          "end time": "+2026-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2026-02-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Montedio Yamagata": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-01-31T00:00:00Z",
+          "number of matches played/races/starts": 165,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "RSC Anderlecht": {
+          "start time": "+2026-02-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Japan men's national association football team": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Montedio Yamagata": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-01-31T00:00:00Z"
+        }
+      },
+      {
+        "RSC Anderlecht": {
+          "start time": "+2026-02-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "J2 League": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2026-02-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2028 Belgian Cup": {
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "2029 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2031 Turkish Cup": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2032–33 Premier League": {
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "2033–34 FA Cup": {
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Viggo Falens": {
+          "start time": "+2026-02-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "Nando Morola": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "Mirko Velstrom": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Wouter Nerssen": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Jarek Corovic": {
+          "start time": "+2034-12-31T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "22": {
+          "date of the first one": "+2019-08-11T00:00:00Z",
+          "date of the latest one": "+2034-11-12T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "384": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "75": {
+          "point in time": "+2034-12-20T00:00:00Z",
+          "league or competition": "Japan men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Asics",
+      "Puma",
+      "Calbee",
+      "Nissan"
+    ],
+    "social media followers": [
+      {
+        "215000": {
+          "Instagram username": "riku.handa",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "680000": {
+          "Instagram username": "riku.handa",
+          "point in time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1400000": {
+          "Instagram username": "riku.handa",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "J2 League Best XI": {
+          "point in time": "+2025-12-15T00:00:00Z",
+          "conferred by": "J.League"
+        }
+      },
+      {
+        "Belgian Pro League Team of the Year": {
+          "point in time": "+2028-05-20T00:00:00Z",
+          "conferred by": "Pro League"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2027-02-10T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "Süper Lig Defender of the Year": {
+          "point in time": "+2031-06-01T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "religion or worldview": "Shinto",
+    "image": {
+      "Riku-Handa-Japan-2034-World-Cup.jpg": {
+        "point in time": "+2034-11-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Riku Handa at the 2034 World Cup', 'language': 'en'}",
+          "{'text': '半田 陸 2034年Wカップ', 'language': 'ja'}"
+        ]
+      }
+    },
+    "height": "178 centimetre",
+    "mass": "71 kilogram",
+    "footedness": "right-footedness",
+    "field of work": "association football",
+    "short name": "{'text': 'Riku Handa', 'language': 'en'}",
+    "signature": "Riku_Handa_signature.svg",
+    "native language": "Japanese",
+    "number of children": 1,
+    "X (Twitter) username": {
+      "handa_riku": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2029-07-01T00:00:00Z"
+      }
+    }
+  }
+}

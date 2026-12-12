@@ -1,0 +1,522 @@
+{
+  "Pedro Carvalhal": {
+    "instance of": "human",
+    "place of birth": "Viseu",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "date of birth": "+2015-11-10T00:00:00Z",
+    "country of citizenship": "Portugal",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "employer": [
+      {
+        "S.L. Benfica B": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2035-07-03T00:00:00Z",
+          "end time": "+2040-08-21T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2040-08-21T00:00:00Z",
+          "end time": "+2041-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles Galaxy": {
+          "start time": "+2041-02-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2045-01-10T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2047-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "S.L. Benfica B": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2035-07-03T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 25,
+          "end time": "+2040-08-21T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Portugal national under-18 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Portugal national under-19 football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-21 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 25
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 7,
+          "end time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2040-08-21T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 1,
+          "end time": "+2041-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles Galaxy": {
+          "start time": "+2041-02-01T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 54,
+          "end time": "+2044-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2045-01-10T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 31,
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2047-07-15T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 45
+        }
+      }
+    ],
+    "participant in": [
+      "UEFA Euro 2036",
+      "2038 FIFA World Cup",
+      {
+        "MLS Cup Playoffs 2041": {
+          "member of sports team": "Los Angeles Galaxy",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "MLS Cup 2042": {
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Greek Football Cup 2046": {
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "AFC Champions League 2048": {
+          "member of sports team": "Al Hilal SFC"
+        }
+      },
+      {
+        "Saudi King's Cup 2049": {
+          "member of sports team": "Al Hilal SFC"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "given name": "Pedro",
+    "mass": "71 kilogram",
+    "birth name": "{'text': 'Pedro Carvalhal Sequeira', 'language': 'pt'}",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "Spanish",
+      "English",
+      "Greek",
+      "Arabic"
+    ],
+    "family name": {
+      "Carvalhal": {
+        "series ordinal": "1"
+      }
+    },
+    "country for sport": "Portugal",
+    "work period (start)": "+2032-00-00T00:00:00Z",
+    "height": "181 centimetre",
+    "Instagram username": "pedrocarvalhal79",
+    "X (Twitter) username": {
+      "pedrocarvalhal70": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2032-01-09T00:00:00Z",
+        "point in time": "+2036-12-26T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "240000": {
+          "point in time": "+2037-07-03T00:00:00Z"
+        }
+      },
+      {
+        "397060": {
+          "point in time": "+2039-02-03T00:00:00Z"
+        }
+      },
+      {
+        "262016": {
+          "point in time": "+2039-03-22T00:00:00Z"
+        }
+      },
+      {
+        "301000": {
+          "point in time": "+2039-05-31T00:00:00Z"
+        }
+      },
+      {
+        "323000": {
+          "point in time": "+2040-06-15T00:00:00Z"
+        }
+      },
+      {
+        "388000": {
+          "point in time": "+2041-03-23T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "point in time": "+2044-12-31T00:00:00Z"
+        }
+      },
+      {
+        "4100000": {
+          "point in time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "6000000": {
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "pedrocarvalhal7official",
+    "image": {
+      "Pedro Carvalhal 2035.jpg": {
+        "point in time": "+2035-10-01T00:00:00Z"
+      },
+      "Pedro_Carvalhal_AlHilal_2048.jpg": {
+        "point in time": "+2048-09-01T00:00:00Z"
+      }
+    },
+    "signature": "Firma de Pedro Carvalhal.png",
+    "TikTok username": "pedrocarvalhal79",
+    "Munzinger Sport number": "01000010100",
+    "league or competition": [
+      "Liga Portugal",
+      "La Liga",
+      "Major League Soccer",
+      "Super League Greece",
+      "Saudi Pro League",
+      "Greek Football Cup",
+      "MLS Cup",
+      "Leagues Cup",
+      "AFC Champions League",
+      "Saudi King's Cup"
+    ],
+    "head coach": [
+      {
+        "Quillon Mendens": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2040-01-26T00:00:00Z",
+          "end time": "+2040-08-21T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Ivo Morens": {
+          "start time": "+2040-08-21T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Omar Dellhoff": {
+          "start time": "+2041-02-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z",
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      },
+      {
+        "Tiago Berier": {
+          "start time": "+2045-01-10T00:00:00Z",
+          "end time": "+2046-01-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Xaver Vaskescu": {
+          "start time": "+2046-01-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Jarek Moraga": {
+          "start time": "+2046-12-31T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Nando Quinberg": {
+          "start time": "+2047-07-15T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Best XI": {
+          "point in time": "+2042-11-01T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "MLS MVP Award": {
+          "point in time": "+2043-11-01T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Greek Cup Winner": {
+          "point in time": "+2046-05-31T00:00:00Z",
+          "conferred by": "Hellenic Football Federation"
+        }
+      },
+      {
+        "AFC Champions League Winner": {
+          "point in time": "+2048-05-01T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "Saudi Pro League Player of the Year": {
+          "point in time": "+2049-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "231": {
+          "date of the first one": "+2032-09-01T00:00:00Z",
+          "date of the latest one": "+2050-11-20T00:00:00Z",
+          "league or competition": "all senior competitions"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Qatar Airways",
+      "EA Sports"
+    ],
+    "spouse": "Mariana Alves",
+    "child": [
+      "Tiago Carvalhal Alves",
+      "Sofia Carvalhal Alves"
+    ],
+    "residence": [
+      {
+        "Viseu": {
+          "start time": "+2015-11-10T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2035-07-03T00:00:00Z",
+          "end time": "+2040-08-21T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2040-08-21T00:00:00Z",
+          "end time": "+2041-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2041-02-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2045-01-10T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2047-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Portuguese",
+    "name in native language": "{'text': 'Pedro Carvalhal', 'language': 'pt'}",
+    "second family name in Spanish name": "Sequeira",
+    "IPA transcription": "ˈpedɾu kɐɾvɐˈʎaɫ",
+    "sport number": [
+      {
+        "14": {
+          "member of sports team": "Chelsea F.C.",
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2041-01-00T00:00:00Z"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2041-02-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z",
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2045-01-10T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "7": {
+          "start time": "+2047-07-15T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ]
+  }
+}

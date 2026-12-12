@@ -1,0 +1,58 @@
+{
+  "independent politician": {
+    "subclass of": [
+      "politician",
+      "parliamentary grouping",
+      "member of parliament"
+    ],
+    "female form of label": [
+      "{'text': 'פוליטיקאית עצמאית', 'language': 'he'}",
+      "{'text': 'Parteilose', 'language': 'de'}",
+      "{'text': 'سياسية مستقلة', 'language': 'ar'}",
+      "{'text': 'nezavisna političarka', 'language': 'bs'}",
+      "{'text': 'nezávislá', 'language': 'cs'}",
+      "{'text': 'neodvisna političarka', 'language': 'sl'}",
+      "{'text': 'беспартыйная', 'language': 'be-tarask'}",
+      "{'text': 'беспартыйная', 'language': 'be'}",
+      "{'text': 'Independenta', 'language': 'ca'}",
+      "{'text': 'Indépendante', 'language': 'fr'}",
+      "{'text': 'беспартийная', 'language': 'ru'}",
+      "{'text': 'nepriklausoma politikė', 'language': 'lt'}"
+    ],
+    "sRGB color hex triplet": "DDDDDD",
+    "said to be the same as": "non-attached",
+    "different from": [
+      {
+        "minor party": {
+          "criterion used": "organization"
+        }
+      },
+      "nonpartisanism",
+      "non-attached"
+    ],
+    "partially coincident with": "independent voter",
+    "has characteristic": "nonpartisanism",
+    "instance of": "parliamentary grouping",
+    "facet of": "party system",
+    "does not have characteristic": "political party",
+    "male form of label": [
+      "{'text': 'sans étiquette', 'language': 'fr'}",
+      "{'text': 'nepriklausomas politikas', 'language': 'lt'}"
+    ],
+    "related property": "member of political party",
+    "number of seats in assembly": [
+      {
+        "6": {
+          "legislative body": "House of Commons",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      },
+      {
+        "7": {
+          "executive body": "European Council",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

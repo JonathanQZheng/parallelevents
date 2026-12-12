@@ -1,0 +1,326 @@
+{
+  "Yerson Mosquera": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2001-05-02T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Colombia": {
+          "start time": "+2001-05-02T00:00:00Z"
+        }
+      },
+      {
+        "United States of America": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Apartadó",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "work period (start)": "+2020-00-00T00:00:00Z",
+    "member of sports team": [
+      {
+        "Atlético Nacional": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2026-01-31T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2026-02-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 154,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Celtic FC Tokyo": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Colombia men's national association football team": {
+          "start time": "+2024-03-01T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "country for sport": "Colombia",
+    "birth name": "{'text': 'Yerson Mosquera Valdelamar', 'language': 'es'}",
+    "name in native language": "{'text': 'Yerson Mosquera', 'language': 'es'}",
+    "given name": "Yerson",
+    "family name": "Mosquera",
+    "second family name in Spanish name": "Valdelamar",
+    "league or competition": [
+      {
+        "Categoría Primera A": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2026-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2026-02-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "J1 League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Yerson Mosquera.jpg": {
+        "point in time": "+2023-05-20T00:00:00Z"
+      }
+    },
+    "Instagram username": "yersonmosquera_15",
+    "spouse": "Lucía Fernández",
+    "child": [
+      "Emilia Mosquera Fernández"
+    ],
+    "residence": [
+      {
+        "Medellín": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2026-01-31T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2026-02-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Tokyo": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2029 MLS Cup Playoffs": {
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2032 J1 League": {
+          "member of sports team": "Celtic FC Tokyo"
+        }
+      },
+      {
+        "2032 Emperor's Cup": {
+          "member of sports team": "Celtic FC Tokyo"
+        }
+      },
+      {
+        "2033 Copa América": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2034 J1 League": {
+          "member of sports team": "Celtic FC Tokyo"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Anselm Selaga": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Goran Quinville": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Gaspard Brenssen": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-01-31T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Valentin Mendovic": {
+          "start time": "+2026-02-01T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Soren Delletti": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Yorick Daretti": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Soren Delletti": {
+          "start time": "+2030-12-31T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Vitor Veloza": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Celtic FC Tokyo"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "30": {
+          "date of the first one": "+2020-09-13T00:00:00Z",
+          "date of the latest one": "+2034-10-21T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2025-09-07T00:00:00Z",
+          "date of the latest one": "+2034-09-14T00:00:00Z",
+          "league or competition": "International (Colombia)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "392": {
+          "date of the first one": "+2020-09-13T00:00:00Z",
+          "date of the latest one": "+2034-10-21T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "61": {
+          "date of the first one": "+2024-03-27T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "International (Colombia)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Defender of the Year Award": {
+          "point in time": "+2029-11-20T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "J1 League Best XI": {
+          "point in time": "+2033-12-05T00:00:00Z",
+          "conferred by": "J.League"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Huawei"
+    ],
+    "social media followers": [
+      {
+        "25000": {
+          "Instagram username": "yersonmosquera_15",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "140000": {
+          "Instagram username": "yersonmosquera_15",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "320000": {
+          "Instagram username": "yersonmosquera_15",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "employer": [
+      {
+        "Atlético Nacional": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2026-01-31T00:00:00Z"
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2026-02-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC Tokyo": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Colombia men's national football team"
+        }
+      }
+    ]
+  }
+}

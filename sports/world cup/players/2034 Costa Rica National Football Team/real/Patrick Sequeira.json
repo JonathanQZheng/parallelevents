@@ -1,0 +1,476 @@
+{
+  "Patrick Sequeira": {
+    "given name": "Patrick",
+    "family name": "Sequeira",
+    "sex or gender": "male",
+    "date of birth": "+1999-03-01T00:00:00Z",
+    "instance of": "human",
+    "occupation": "association football player",
+    "place of birth": {
+      "Limón": {
+        "country": "Costa Rica"
+      }
+    },
+    "country of citizenship": [
+      {
+        "Costa Rica": {
+          "start time": "+1999-03-01T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "sport number": [
+      {
+        "35": {
+          "start time": "+2023-08-01T00:00:00Z",
+          "member of sports team": "UD Ibiza"
+        }
+      },
+      {
+        "1": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "13": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      }
+    ],
+    "height": "1.9 metre",
+    "residence": [
+      {
+        "Limón": {
+          "start time": "+1999-03-01T00:00:00Z",
+          "end time": "+2015-12-28T00:00:00Z"
+        }
+      },
+      {
+        "San José": {
+          "start time": "+2015-12-28T00:00:00Z",
+          "end time": "+2017-10-29T00:00:00Z"
+        }
+      },
+      {
+        "Ibiza": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valladolid": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Limón Fútbol Club": {
+          "start time": "+2012-00-00T00:00:00Z",
+          "end time": "+2015-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Deportivo Saprissa": {
+          "start time": "+2015-12-28T00:00:00Z",
+          "end time": "+2017-10-29T00:00:00Z"
+        }
+      },
+      {
+        "UD Ibiza": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Limón Fútbol Club": {
+          "start time": "+2012-00-00T00:00:00Z",
+          "end time": "+2015-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Deportivo Saprissa": {
+          "start time": "+2015-12-28T00:00:00Z",
+          "end time": "+2017-10-29T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Costa Rica national under-17 football team": {
+          "start time": "+2014-11-08T00:00:00Z",
+          "end time": "+2016-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UD Ibiza": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Costa Rica men's national association football team": {
+          "start time": "+2021-06-01T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2015 CONCACAF U-17 Championship": {
+          "member of sports team": "Costa Rica national under-17 football team"
+        }
+      },
+      {
+        "2015 FIFA U-17 World Cup": {
+          "member of sports team": "Costa Rica national under-17 football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification – CONCACAF": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2027 Copa Centroamericana": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2028–29 Segunda División": {
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "2030–31 Scottish Premiership": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2031–32 Scottish Premiership": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2032–33 Scottish Premiership": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2032–33 UEFA Europa League": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2033–34 Scottish Premiership": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2033–34 UEFA Champions League": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification – CONCACAF": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga FPD": {
+          "start time": "+2012-00-00T00:00:00Z",
+          "end time": "+2015-12-28T00:00:00Z"
+        }
+      },
+      {
+        "Liga Promerica": {
+          "start time": "+2015-12-28T00:00:00Z",
+          "end time": "+2017-10-29T00:00:00Z"
+        }
+      },
+      {
+        "Segunda Federación": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Segunda División": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": [
+      "Costa Rica",
+      "Spain",
+      "Scotland"
+    ],
+    "work period (start)": "+2017-10-29T00:00:00Z",
+    "image": {
+      "Patrick Sequeira 2017.jpg": {
+        "point in time": "+2017-07-23T00:00:00Z"
+      },
+      "Patrick-Sequeira-Rangers-2031.jpg": {
+        "point in time": "+2031-02-14T00:00:00Z",
+        "media legend": [
+          "{'text': 'Patrick Sequeira with Rangers F.C., 2031', 'language': 'en'}"
+        ]
+      }
+    },
+    "Facebook username": "gilmar.sequeira",
+    "Instagram username": "patrick.sequeira",
+    "X (Twitter) username": {
+      "patricksequeira": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2025-02-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "10000": {
+          "Instagram username": "patrick.sequeira",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "78000": {
+          "Instagram username": "patrick.sequeira",
+          "point in time": "+2028-06-01T00:00:00Z"
+        }
+      },
+      {
+        "150000": {
+          "Instagram username": "patrick.sequeira",
+          "point in time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "245000": {
+          "Instagram username": "patrick.sequeira",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Gilmar Sequeira",
+    "spouse": {
+      "María Fernández Gómez": {
+        "start time": "+2028-06-12T00:00:00Z"
+      }
+    },
+    "child": [
+      "Lucas Sequeira Fernández"
+    ],
+    "number of children": 1,
+    "mass": "84 kilogram",
+    "footedness": "right-footedness",
+    "ethnic group": "Costa Rican",
+    "native language": "Spanish",
+    "award received": [
+      {
+        "Costa Rica Footballer of the Year": {
+          "point in time": "+2031-12-01T00:00:00Z",
+          "conferred by": "FEDEFUTBOL"
+        }
+      },
+      {
+        "Scottish Cup Winner": {
+          "point in time": "+2032-05-18T00:00:00Z",
+          "conferred by": "Scottish Football Association"
+        }
+      },
+      {
+        "Rangers F.C. Player of the Year": {
+          "point in time": "+2033-05-01T00:00:00Z",
+          "conferred by": "Rangers F.C."
+        }
+      }
+    ],
+    "pseudonym": [
+      "Pat Sequeira",
+      "El Tico"
+    ],
+    "field of work": "association football",
+    "signature": "Firma de Patrick Sequeira.svg",
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Banco Nacional de Costa Rica"
+    ],
+    "head coach": [
+      {
+        "Zeno Galaga": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "UD Ibiza"
+        }
+      },
+      {
+        "Anselm Vaskstrom": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Gaspard Selell": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Anselm Galinho": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Eliseo Mendberg": {
+          "start time": "+2031-06-30T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Anselm Galinho": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Eliseo Mendberg": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      }
+    ],
+    "relative": [
+      {
+        "Gilmar Sequeira": {
+          "kinship to subject": "father"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "significant event": [
+      {
+        "2030 La Liga Promotion": {
+          "description": "Helped Real Valladolid gain promotion to La Liga"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "description": "Represented Costa Rica as starting goalkeeper"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "international"
+        }
+      }
+    ]
+  }
+}

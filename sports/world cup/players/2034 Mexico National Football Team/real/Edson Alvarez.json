@@ -1,0 +1,436 @@
+{
+  "Edson Álvarez": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1997-10-24T00:00:00Z",
+    "place of birth": "Tlalnepantla de Baz Municipality",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "employer": [
+      {
+        "Club América": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2019-07-19T00:00:00Z",
+          "end time": "+2023-08-10T00:00:00Z"
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2023-08-10T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Club América": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2019-07-19T00:00:00Z",
+          "end time": "+2023-08-10T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2023-08-10T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 121,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 84,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Mexico men's national football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 161,
+          "number of points/goals/set scored": 12
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2018 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2019 CONCACAF Gold Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2027 CONCACAF Gold Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2028–29 Serie A": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031–32 Major League Soccer": {
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "2032 CONCACAF Champions Cup": {
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "country of citizenship": "Mexico",
+    "sport": "association football",
+    "height": "185 centimetre",
+    "given name": "Edson",
+    "image": [
+      "GAE - Ajax - 52787520422 (cropped).jpg",
+      "Edson Álvarez 14092024.jpg",
+      "Edson Álvarez Juventus 2029.jpg"
+    ],
+    "name in native language": "{'text': 'Edson Omar Álvarez Velázquez', 'language': 'es'}",
+    "country for sport": "Mexico",
+    "work period (start)": "+2016-08-24T00:00:00Z",
+    "family name": "Álvarez",
+    "number of matches played/races/starts": [
+      {
+        "3": {
+          "date of the first one": "+2034-11-18T00:00:00Z",
+          "date of the latest one": "+2034-12-03T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "12": {
+          "date of the first one": "+2027-09-14T00:00:00Z",
+          "date of the latest one": "+2030-03-12T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2031-03-02T00:00:00Z",
+          "date of the latest one": "+2034-08-20T00:00:00Z",
+          "league or competition": "CONCACAF Champions Cup"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "5": {
+          "date of the first one": "+2016-09-25T00:00:00Z",
+          "date of the latest one": "+2019-05-12T00:00:00Z",
+          "league or competition": "Liga MX"
+        }
+      },
+      {
+        "10": {
+          "date of the first one": "+2019-10-06T00:00:00Z",
+          "date of the latest one": "+2023-05-21T00:00:00Z",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "5": {
+          "date of the first one": "+2023-10-14T00:00:00Z",
+          "date of the latest one": "+2027-04-18T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2027-08-21T00:00:00Z",
+          "date of the latest one": "+2031-03-10T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2032-04-05T00:00:00Z",
+          "date of the latest one": "+2034-06-17T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "12": {
+          "date of the first one": "+2017-07-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "International matches"
+        }
+      }
+    ],
+    "spouse": "Daniela Salas",
+    "child": [
+      "Santiago Álvarez Salas",
+      "Victoria Álvarez Salas"
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2023-08-10T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga MX": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2019-07-19T00:00:00Z",
+          "end time": "+2023-08-10T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-08-10T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cyprian Brenard": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2022-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Yusuf Daretti": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-05-31T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Viggo Larini": {
+          "start time": "+2023-06-01T00:00:00Z",
+          "end time": "+2023-08-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Paolo Brenaga": {
+          "start time": "+2023-08-01T00:00:00Z",
+          "end time": "+2023-08-10T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Mirko Velberg": {
+          "start time": "+2023-08-10T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "Yusuf Falville": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "Hektor Ostssen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Fabrizio Larssen": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Hektor Ostssen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Mirko Quinoza": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Corona",
+      "Powerade",
+      "EA Sports"
+    ],
+    "award received": [
+      {
+        "CONCACAF Best XI": {
+          "point in time": [
+            "+2026-12-01T00:00:00Z",
+            "+2028-12-01T00:00:00Z",
+            "+2032-12-01T00:00:00Z"
+          ],
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Juventus Player of the Year": {
+          "point in time": "+2029-06-01T00:00:00Z",
+          "conferred by": "Juventus F.C."
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2032-08-01T00:00:00Z",
+          "conferred by": "MLS"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "2500000": {
+          "Instagram username": "edsonnalvarez",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4800000": {
+          "Instagram username": "edsonnalvarez",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7000000": {
+          "Instagram username": "edsonnalvarez",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "footedness": "right-footedness",
+    "ethnic group": "Mexican",
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2023-08-10T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "4": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "edsonnalvarez": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2018-04-01T00:00:00Z"
+      }
+    }
+  }
+}

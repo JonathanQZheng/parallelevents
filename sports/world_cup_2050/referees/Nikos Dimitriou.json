@@ -1,0 +1,27 @@
+{
+  "Nikos Dimitriou": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Nikos",
+    "date of birth": "+2023-11-02T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Greece"
+    ],
+    "place of birth": "Kastoria",
+    "family name": "Dimitriou",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "different from": {
+      "Nikos Dimitriou": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Greek",
+      "English"
+    ],
+    "image": "Nikos Dimitriou referee.jpg",
+    "country for sport": "Greece"
+  }
+}

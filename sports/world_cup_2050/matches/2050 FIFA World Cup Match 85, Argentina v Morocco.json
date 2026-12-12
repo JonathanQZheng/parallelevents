@@ -1,0 +1,300 @@
+{
+  "2050 FIFA World Cup Match 85, Argentina v Morocco": {
+    "participating team": [
+      {
+        "Argentina men's national football team": {
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Morocco men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "Shenyang Olympic Sports Center Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "85"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Argentina men's national football team",
+    "part of": "2050 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 63043,
+    "referee": [
+      {
+        "Rafael Calzatti": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Liliana Zurek": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Amari Okafor": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Jengo Kimani": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Kenta Hoshikawa": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-07-03T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-07-03T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Damián Albornoz": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "first half",
+          "match time of event": "6 minute",
+          "score method": "left footed shot"
+        }
+      },
+      {
+        "Yassine El Amrani": {
+          "applies to part": "Morocco men's national football team",
+          "match interval": "first half",
+          "match time of event": "12 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Matías Villagrán": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "first half",
+          "match time of event": "23 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Karim Berrada": {
+          "applies to part": "Morocco men's national football team",
+          "match interval": "second half",
+          "match time of event": "55 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Julián Basualdo": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "second half",
+          "match time of event": "65 minute",
+          "score method": "long-range shot"
+        }
+      },
+      {
+        "Julián Basualdo": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "second half",
+          "match time of event": "77 minute",
+          "score method": "header from a corner"
+        }
+      }
+    ],
+    "schematic": "ARG-MAR 2050-07-03.svg",
+    "image": "Argentina_vs_Morocco_WC2050_Tanlongo_and_El_Amrani.jpg",
+    "participant": [
+      {
+        "Martín Lucero": {
+          "sport number": 23,
+          "member of sports team": "Argentina men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Tomás Cardetti": {
+          "sport number": 4,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Emiliano Roqué": {
+          "sport number": 3,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Ramiro Lezcano": {
+          "sport number": 16,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Lautaro Benavídez": {
+          "sport number": 10,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Matías Villagrán": {
+          "sport number": 9,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Tomás Arrieta": {
+          "sport number": 13,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Damián Albornoz": {
+          "sport number": 8,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Julián Basualdo": {
+          "sport number": 6,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Sebastián Coronel": {
+          "sport number": 21,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Ezequiel Ávila": {
+          "sport number": 22,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Rodrigo Soria": {
+          "sport number": 25,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Felipe Herrera": {
+          "sport number": 26,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Federico Gaitán": {
+          "sport number": 17,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Sofiane Ouarzazi": {
+          "sport number": 22,
+          "member of sports team": "Morocco men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Mounir El Khattabi": {
+          "sport number": 2,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Omar Ben Youssef": {
+          "sport number": 15,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Karim Berrada": {
+          "sport number": 17,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Rachid Benali": {
+          "sport number": 16,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Adil Bouhrim": {
+          "sport number": 10,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Selim Choukri": {
+          "sport number": 8,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Mahdi El Meskini": {
+          "sport number": 9,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Adil Kabbaj": {
+          "sport number": 26,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Anas Diop": {
+          "sport number": 19,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Zakaria El Moudden": {
+          "sport number": 11,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Yassine El Amrani": {
+          "sport number": 14,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Tarik Lamharrar": {
+          "sport number": 7,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Youssef Benyahia": {
+          "sport number": 6,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Karim Bouzid": {
+          "sport number": 20,
+          "member of sports team": "Morocco men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Julián Basualdo": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

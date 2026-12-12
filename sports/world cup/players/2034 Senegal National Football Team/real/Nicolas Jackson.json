@@ -1,0 +1,413 @@
+{
+  "Nicolas Jackson": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2001-06-20T00:00:00Z",
+    "occupation": "association football player",
+    "given name": [
+      {
+        "Nicolas": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Jackson",
+    "sport": "association football",
+    "place of birth": "Banjul",
+    "country of citizenship": [
+      {
+        "Senegal": {
+          "start time": "+2001-06-20T00:00:00Z"
+        }
+      },
+      {
+        "Gambia": {
+          "start time": "+2028-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Senegal",
+    "height": "1.87 metre",
+    "mass": "78 kilogram",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "native language": "French",
+    "name in native language": "{'text': 'Nicolas Jackson', 'language': 'fr'}",
+    "Instagram username": "jackson.nj11",
+    "image": {
+      "Nicolas Jackson 20042025 (1).jpg": {
+        "point in time": "+2024-04-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Nicolas Jackson with Chelsea in 2024', 'language': 'en'}"
+        ]
+      },
+      "Nicolas Jackson 20042025 (2).jpg": {
+        "point in time": "+2024-04-20T00:00:00Z"
+      }
+    },
+    "short name": "{'text': 'Nico Jackson', 'language': 'en'}",
+    "field of work": "association football",
+    "position played on team / speciality": [
+      "forward",
+      "striker"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Islam",
+    "employer": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2023-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "number of matches played/races/starts": 395,
+          "number of points/goals/set scored": 144,
+          "sport number": "15"
+        }
+      },
+      {
+        "Senegal men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "15": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Senegal men's national football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2023-07-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2023-07-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2023-07-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2025-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2025 Africa Cup of Nations": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029 Africa Cup of Nations": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2031 Africa Cup of Nations": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2033 Africa Cup of Nations": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Senegal men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2024–25 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2026–27 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "2027–28 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2030–31 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2031–32 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2032–33 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2033–34 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "144": {
+          "date of the first one": "+2023-08-13T00:00:00Z",
+          "date of the latest one": "+2034-12-12T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "24": {
+          "date of the first one": "+2025-01-10T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Africa Cup of Nations"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "395": {
+          "date of the first one": "+2023-08-13T00:00:00Z",
+          "date of the latest one": "+2034-12-12T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "82": {
+          "date of the first one": "+2025-01-10T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Africa Cup of Nations"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2034-11-13T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "spouse": {
+      "Aissatou Diop": {
+        "start time": "+2029-06-20T00:00:00Z"
+      }
+    },
+    "child": [
+      "Moussa Jackson",
+      "Aminata Jackson"
+    ],
+    "number of children": 2,
+    "residence": [
+      {
+        "London": {
+          "start time": "+2023-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "relative": [],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Orange"
+    ],
+    "award received": [
+      {
+        "FA Cup Winner": {
+          "point in time": "+2027-05-15T00:00:00Z",
+          "conferred by": "The Football Association"
+        }
+      },
+      {
+        "Chelsea Player of the Season": {
+          "point in time": "+2028-06-01T00:00:00Z",
+          "conferred by": "Chelsea F.C."
+        }
+      },
+      {
+        "Africa Cup of Nations Team of the Tournament": {
+          "point in time": "+2025-02-10T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Mirko Savetti": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Florin Mendenko": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Kofi Haldenko": {
+          "start time": "+2027-06-30T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Mirko Savetti": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-06-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Vitor Savez": {
+          "start time": "+2029-06-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Valentin Oststrom": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Mirko Savetti": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      }
+    ],
+    "Facebook username": "njackson15",
+    "X (Twitter) username": {
+      "jacksonnj11": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-01-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "1200000": {
+          "Instagram username": "jackson.nj11",
+          "point in time": "+2025-06-01T00:00:00Z"
+        }
+      },
+      {
+        "2600000": {
+          "Instagram username": "jackson.nj11",
+          "point in time": "+2028-06-01T00:00:00Z"
+        }
+      },
+      {
+        "4200000": {
+          "Instagram username": "jackson.nj11",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6100000": {
+          "Instagram username": "jackson.nj11",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "significant event": [
+      "2034 FIFA World Cup"
+    ],
+    "work period (start)": "+2018-07-01T00:00:00Z"
+  }
+}

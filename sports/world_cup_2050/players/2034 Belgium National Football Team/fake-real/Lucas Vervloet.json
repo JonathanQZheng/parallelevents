@@ -1,0 +1,471 @@
+{
+  "Lucas Vervloet": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2019-10-24T00:00:00Z",
+    "occupation": "association football player",
+    "Instagram username": "lucasvervloet",
+    "sport": "association football",
+    "place of birth": "Halle",
+    "given name": [
+      {
+        "Lucas": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Koen": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Dutch",
+      "French",
+      "English"
+    ],
+    "name in native language": "{'text': 'Lucas Vervloet', 'language': 'nl'}",
+    "birth name": "{'text': 'Lucas Koen Vervloet', 'language': 'nl'}",
+    "family name": "Vervloet",
+    "native language": "Dutch",
+    "country for sport": "Belgium",
+    "country of citizenship": [
+      {
+        "Belgium": {
+          "start time": "+2019-10-24T00:00:00Z"
+        }
+      }
+    ],
+    "height": "191 centimetre",
+    "image": {
+      "Lucas Vervloet 2040 03 30 - RSCA vs Antwerp.jpg": {
+        "point in time": "+2040-00-00T00:00:00Z"
+      }
+    },
+    "X (Twitter) username": {
+      "LucasVervloet": {
+        "start time": "+2035-12-07T00:00:00Z",
+        "point in time": "+2038-11-28T00:00:00Z"
+      }
+    },
+    "member of sports team": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 9,
+          "acquisition transaction": "transfer",
+          "sport number": "5"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 4,
+          "acquisition transaction": "transfer",
+          "sport number": "4"
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 2,
+          "acquisition transaction": "transfer",
+          "sport number": "6"
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "employer": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Brussels": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Basel": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Swiss Super League": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-11-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2040-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2043–28 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2044–29 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2045–30 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2046–31 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047–32 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2049–34 Swiss Super League": {
+          "member of sports team": "FC Basel",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "centre-back",
+      "defensive midfielder"
+    ],
+    "footedness": "right-footedness",
+    "field of work": "association football",
+    "mass": "85 kilogram",
+    "number of matches played/races/starts": [
+      {
+        "RB Salzburg": {
+          "matches": 93,
+          "point in time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "matches": 86,
+          "point in time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Basel": {
+          "matches": 41,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "22": {
+          "date of the first one": "+2038-04-17T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "club football (all clubs)"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2043-09-07T00:00:00Z",
+          "date of the latest one": "+2050-11-21T00:00:00Z",
+          "league or competition": "Belgium men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Golden Shoe": {
+          "point in time": "+2042-01-15T00:00:00Z",
+          "conferred by": "Het Laatste Nieuws"
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Year": {
+          "point in time": [
+            "+2044-05-20T00:00:00Z",
+            "+2045-05-22T00:00:00Z"
+          ],
+          "conferred by": "Austrian Football Bundesliga"
+        }
+      },
+      {
+        "Belgian Professional Footballer of the Year": {
+          "point in time": "+2043-06-01T00:00:00Z",
+          "conferred by": "Pro League"
+        }
+      },
+      {
+        "R.S.C. Anderlecht Player of the Year": {
+          "point in time": [
+            "+2041-05-15T00:00:00Z",
+            "+2042-05-15T00:00:00Z"
+          ],
+          "conferred by": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Swiss Super League Team of the Year": {
+          "point in time": "+2050-05-25T00:00:00Z",
+          "conferred by": "Swiss Super League"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "ING Belgium",
+      "Audi",
+      "Red Bull"
+    ],
+    "religion or worldview": "Christianity",
+    "spouse": "Eva Janssens",
+    "date of marriage": "+2045-06-01T00:00:00Z",
+    "child": [
+      "Milan Vervloet",
+      "Ella Vervloet"
+    ],
+    "number of children": 2,
+    "father": "Koen Vervloet",
+    "mother": "Sofie Vervloet",
+    "signature": "Signature Lucas Vervloet.svg",
+    "short name": "{'text': 'Lucas Vervloet', 'language': 'nl'}",
+    "pseudonym": [
+      "Lucas",
+      "Luuk",
+      "Big L"
+    ],
+    "social media followers": [
+      {
+        "90000": {
+          "Instagram username": "lucasvervloet",
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      },
+      {
+        "240000": {
+          "Instagram username": "lucasvervloet",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "Instagram username": "lucasvervloet",
+          "point in time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "lucasvervloet",
+          "point in time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1850000": {
+          "Instagram username": "lucasvervloet",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cyprian Zavani": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2038-12-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Radu Morola": {
+          "start time": "+2038-12-01T00:00:00Z",
+          "end time": "+2039-08-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Niklas Dellenko": {
+          "start time": "+2039-08-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Radu Morola": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Jovan Quinier": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "Leandro Rondado": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "Quillon Vaskich": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ]
+  }
+}

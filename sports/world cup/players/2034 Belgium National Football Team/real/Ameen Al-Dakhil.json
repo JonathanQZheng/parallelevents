@@ -1,0 +1,433 @@
+{
+  "Ameen Al-Dakhil": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": [
+      "Iraq",
+      "Belgium"
+    ],
+    "height": "185 centimetre",
+    "mass": "72 kilogram",
+    "sport": "association football",
+    "date of birth": "+2002-03-06T00:00:00Z",
+    "place of birth": "Baghdad",
+    "country for sport": "Belgium",
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "member of sports team": [
+      {
+        "Standard Liège": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Sint-Truidense V.V.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Burnley F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "VfB Stuttgart": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2026-00-00T00:00:00Z",
+          "number of matches played/races/starts": 46,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 60,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Belgium national under-17 association football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Belgium national under-18 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Belgium national under-20 football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Belgium national under-21 football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Belgium men's national football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 4,
+          "point in time": "+2034-12-19T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "VfB Stuttgart": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Baghdad": {
+          "start time": "+2002-03-06T00:00:00Z",
+          "end time": "+2012-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Belgium": {
+          "start time": "+2012-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Stuttgart": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z",
+          "end time": "+2034-12-19T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2024-06-00T00:00:00Z",
+          "end time": "+2032-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026–27 Scottish Premiership": {
+          "member of sports team": "Rangers F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2027–28 Scottish Premiership": {
+          "member of sports team": "Rangers F.C.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029–30 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kenji Savoza": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Sint-Truidense V.V."
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Burnley F.C."
+        }
+      },
+      {
+        "Jarek Tavola": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "VfB Stuttgart"
+        }
+      },
+      {
+        "Piet Dellado": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Anselm Galinho": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Pascoe Frelmann": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "Valentin Beranu": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Ivo Dellinho": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Talent of the Year": {
+          "point in time": "+2025-05-15T00:00:00Z",
+          "conferred by": "Royal Belgian Football Association"
+        }
+      },
+      {
+        "Scottish Premiership Team of the Year": {
+          "point in time": [
+            "+2027-05-10T00:00:00Z",
+            "+2028-05-10T00:00:00Z"
+          ],
+          "conferred by": "Scottish Professional Football League"
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Year": {
+          "point in time": "+2030-05-15T00:00:00Z",
+          "conferred by": "Austrian Football Bundesliga"
+        }
+      },
+      {
+        "Saudi Pro League Team of the Season": {
+          "point in time": "+2033-05-10T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "17": {
+          "date of the first one": "+2023-03-18T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "club"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "20000": {
+          "Instagram username": "ameenaldakhil",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "240000": {
+          "Instagram username": "ameenaldakhil",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1050000": {
+          "Instagram username": "ameenaldakhil",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Sofia Al-Hassan",
+    "child": [
+      "Adam Al-Dakhil"
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Etisalat"
+    ],
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ]
+  }
+}

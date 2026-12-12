@@ -1,0 +1,453 @@
+{
+  "Xavi Simons": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2003-04-21T00:00:00Z",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2003-04-21T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2031-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Amsterdam",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2023-07-18T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 6,
+          "sport number": "18"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "acquisition transaction": "transfer",
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 29,
+          "sport number": "8"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "acquisition transaction": "transfer",
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 23,
+          "sport number": "7"
+        }
+      },
+      {
+        "Las Palmas": {
+          "acquisition transaction": "transfer",
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 25,
+          "sport number": "14"
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2022-12-03T00:00:00Z",
+          "number of matches played/races/starts": 106,
+          "number of points/goals/set scored": 23
+        }
+      }
+    ],
+    "family name": "Simons",
+    "X (Twitter) username": {
+      "xavisimons": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2015-12-11T00:00:00Z",
+        "number of subscribers": 1140000,
+        "point in time": "+2034-12-31T00:00:00Z"
+      }
+    },
+    "Facebook username": "Xavi.Simons",
+    "given name": [
+      {
+        "Xavi": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Quentin": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Shay": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "country for sport": "Netherlands",
+    "social media followers": [
+      {
+        "170460": {
+          "point in time": "+2023-02-02T00:00:00Z"
+        }
+      },
+      {
+        "1500000": {
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4500000": {
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "8700000": {
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "12500000": {
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Wolfram Language entity code": "Entity[\"Person\", \"XaviSimons::xzfj8\"]",
+    "image": {
+      "Xavi Simons, Nick Verhagen in duel met Xavi Simons.jpg": {
+        "media legend": "{'text': 'Xavi Simons, Nick Verhagen in duel met Xavi Simons', 'language': 'cs'}"
+      },
+      "Xavi Simons Liverpool 2030.jpg": {
+        "point in time": "+2030-09-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Xavi Simons playing for Liverpool in 2030', 'language': 'en'}"
+        ]
+      }
+    },
+    "father": "Regillio Simons",
+    "height": "179 centimetre",
+    "birth name": "{'text': 'Xavi Quentin Shay Simons', 'language': 'nl'}",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "Spanish",
+      "English"
+    ],
+    "official website": "https://www.xavisimons.com/",
+    "sport number": [
+      {
+        "18": {
+          "start time": "+2023-07-18T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "14": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "member of sports team": "Las Palmas"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "name in native language": "{'text': 'Xavi Simons', 'language': 'nl'}",
+    "native language": "Dutch",
+    "residence": [
+      {
+        "Amsterdam": {
+          "start time": "+2003-04-21T00:00:00Z",
+          "end time": "+2021-07-18T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2021-07-18T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Las Palmas de Gran Canaria": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "Las Palmas",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2026–27 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Dorian Corard": {
+          "start time": "+2023-07-18T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Dorian Frelez": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Zoran Stromberg": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "member of sports team": "Las Palmas"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2023-07-18T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Las Palmas": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2023-07-18T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Team of the Season": {
+          "point in time": "+2023-05-28T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Dutch Football Talent of the Year": {
+          "point in time": "+2023-06-01T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "La Liga Player of the Month": {
+          "point in time": [
+            "+2026-10-01T00:00:00Z",
+            "+2027-04-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2029-02-01T00:00:00Z"
+        }
+      },
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": [
+            "+2026-06-01T00:00:00Z",
+            "+2027-06-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA World Cup Silver Ball": {
+          "point in time": "+2034-12-18T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "83": {
+          "date of the first one": "+2022-09-18T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "top flight leagues (Ligue 1, La Liga, Premier League)"
+        }
+      },
+      {
+        "23": {
+          "date of the first one": "+2022-09-25T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Netherlands national association football team"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Xavi Simons",
+      "Little Maestro",
+      "Simons"
+    ],
+    "field of work": "association football",
+    "spouse": "Luna García",
+    "date of marriage": "+2032-06-18T00:00:00Z",
+    "child": [
+      "Mateo Simons García"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Heineken",
+      "Samsung"
+    ],
+    "signature": "Xavi_Simons_signature.svg",
+    "religion or worldview": "Christianity",
+    "ethnic group": [
+      "Dutch",
+      "Surinamese"
+    ],
+    "footedness": "right-footedness",
+    "work period (start)": "+2021-02-10T00:00:00Z"
+  }
+}

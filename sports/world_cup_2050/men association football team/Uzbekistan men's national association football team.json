@@ -1,0 +1,83 @@
+{
+  "Uzbekistan men's national football team": {
+    "instance of": "national association football team",
+    "sport": "association football",
+    "country": "Uzbekistan",
+    "official name": {
+      "text": "Oʻzbekiston milliy futbol terma jamoasi",
+      "language": "uz"
+    },
+    "FIFA country code": "UZB",
+    "country for sport": "Uzbekistan",
+    "ranking": [
+      {
+        "45": {
+          "review score by": "FIFA",
+          "point in time": "+2048-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "42": {
+          "review score by": "FIFA",
+          "point in time": "+2048-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "41": {
+          "review score by": "FIFA",
+          "point in time": "+2049-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "40": {
+          "review score by": "FIFA",
+          "point in time": "+2049-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "38": {
+          "review score by": "FIFA",
+          "point in time": "+2050-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "44": {
+          "review score by": "FIFA",
+          "point in time": "+2050-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Uzbekistan Football Association",
+    "flag image": "Flag of Uzbekistan.svg",
+    "head coach": [
+      {
+        "Islomjon Sobirov": {
+          "start time": "+2047-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "team captain": [
+      "Akromjon Sadullayev"
+    ],
+    "official website": "http://ufa.uz/",
+    "native label": {
+      "text": "Oʻzbekiston milliy futbol terma jamoasi",
+      "language": "uz"
+    },
+    "tournaments": [
+      "AFC Asian Cup",
+      "AFC Asian Qualifiers",
+      "FIFA World Cup",
+      "FIFA World Cup 2050",
+      "CAFA Championship",
+      "International Friendly Matches"
+    ]
+  }
+}

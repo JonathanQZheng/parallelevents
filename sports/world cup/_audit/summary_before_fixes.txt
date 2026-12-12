@@ -1,0 +1,176 @@
+=== sports\world cup  (tournament 2034-11-10..2034-12-19)
+denominators: {'players': 1214, 'squads': 48, 'matches': 104, 'goal_events': 332, 'team_scores': 208, 'participants': 2991, 'officials': 143, 'groups': 12, 'group_cells': 288, 'player_wc_stats': 1200}
+
+[G_table_vs_match_results] 2
+     2034 FIFA World Cup Group D: argentina [NT] number of points/goals/set scored stated 9 computed 8
+     2034 FIFA World Cup Group D: serbia [NT] number of points/goals conceded stated 7 computed 8
+
+[M_participant_listed_twice] 5
+     2034 FIFA World Cup Match 18, Egypt v Czech Republic: Vojtěch Černý
+     2034 FIFA World Cup Match 41, China v Czech Republic: Vojtěch Černý
+     2034 FIFA World Cup Match 65, Czech Republic v Spain: Vojtěch Černý
+     2034 FIFA World Cup Match 70, Norway v Ivory Coast: Eivind Skomsvoll
+
+[M_participant_not_a_known_player] 105
+     2034 FIFA World Cup Match 1, India v Panama: Jeakson Singh (india [NT])
+     2034 FIFA World Cup Match 3, England v Iran: Saeid Ezatolahi (iran [NT])
+     2034 FIFA World Cup Match 6, Canada v Morocco: Mohamed Amine Adli (morocco [NT])
+     2034 FIFA World Cup Match 6, Canada v Morocco: Bilal El Khannouss (morocco [NT])
+
+[M_player_for_two_teams] 2
+     ivan hernandez: {'mexico [NT]', 'chile [NT]'}
+     andreas schjelderup: {'norway [NT]', 'denmark [NT]'}
+
+[M_player_two_matches_same_day] 6
+     vojtech cerny 2034-11-14
+     vojtech cerny 2034-11-20
+     vojtech cerny 2034-11-26
+     vojtech cerny 2034-11-30
+
+[M_scorer_not_a_known_player] 8
+     2034 FIFA World Cup Match 10, Mexico v Mali: Dorgeles Nene (mali [NT])
+     2034 FIFA World Cup Match 14, Costa Rica v Cameroon: Malcolm Bokele (cameroon [NT])
+     2034 FIFA World Cup Match 20, Chile v Jamaica: César Pérez (chile [NT])
+     2034 FIFA World Cup Match 39, Ukraine v Australia: Nestory Irankunda (australia [NT])
+
+[M_shirt_number_vs_player_file] 258
+     2034 FIFA World Cup Match 1, India v Panama: Christopher Cragwell wears 17 in match, player file says ['6']
+     2034 FIFA World Cup Match 1, India v Panama: Liston Colaco wears 11 in match, player file says ['17']
+     2034 FIFA World Cup Match 2, South Korea v Germany: Youssoufa Moukoko wears 9 in match, player file says ['13']
+     2034 FIFA World Cup Match 3, England v Iran: Ben Robertson wears 21 in match, player file says ['1']
+
+[P_age_at_wc_implausible] 9
+     João Moreira: 48.8
+     Wesley Ribeiro: 53.3
+     Carlos Martínez: 48.6
+     Anwar Ali: 50.1
+
+[P_career_start_before_age_15] 122
+     Diego Olguín: 2025-07-01
+     Martín Lucero: 2027-07-15
+     Tomás Arrieta: 2025-03-01
+     Declan Porter: 2026-02-18
+
+[P_club_membership_before_age_12] 95
+     Joel Armstrong: Devonport City FC at 7.6
+     Zakaria Nmecha: Durbuy FC at 7.6
+     Zakaria Nmecha: KRC Genk at 10.4
+     Caio Oliveira: Esporte Clube Bahia U20 at 7.5
+
+[P_country_for_sport_vs_squad] 5
+     Andreas Schjelderup: Norway vs denmark [NT]
+     Joao Ortiz: Chile vs ecuador [NT]
+     Matt Dibley-Dias: England vs new zealand [NT]
+     Milos Kerkez: Hungary vs serbia [NT]
+
+[P_duplicate_player_name] 2
+     Iván Hernández: ['players\\2034 Chile National Football Team\\Ivan Hernandez.json', 'players\\2034 Mexico National Football Team\\Ivan Hernandez.json']
+     Andreas Schjelderup: ['players\\2034 Denmark National Football Team\\real\\Andreas Schjelderup.json', 'players\\2034 Norway National Football Team\\real\\Andreas Schjelderup.json']
+
+[P_duplicate_shirt_number_in_national_squad] 54
+     argentina [NT] #18: ['Manuel Esquivel', 'Nicolás Paz']
+     argentina [NT] #13: ['Tomás Arrieta', 'Franco Carboni']
+     argentina [NT] #1: ['Martín Lucero', 'Leandro Gómez']
+     belgium [NT] #13: ['Maarten Vandevoordt', 'Noah Van Herck']
+
+[P_father_is_another_squad_player] 5
+     Denil Castillo (b.2004-03-24) -> father Jorge Castillo (b.2013-05-05, squad panama [NT]); reciprocal child: False
+     Tariq Diallo (b.2016-03-05) -> father Moussa Diallo (b.2013-08-13, squad senegal [NT]); reciprocal child: False
+     Enzo Diarra (b.2012-12-11) -> father Moussa Diarra (b.2002-01-20, squad mali [NT]); reciprocal child: False
+     Felix N'Diaye (b.2009-12-09) -> father Mamadou N'Diaye (b.1984-01-12, squad senegal [NT]); reciprocal child: False
+
+[P_missing_date_of_birth] 11
+     Vicente Pizarro
+     Chen Pu
+     James Trafford
+     Luke Thomas
+
+[P_no_membership_in_own_national_team] 86
+     Alexander Robertson
+     Caleb Watts
+     Nestor Irankunda
+     Patrick Yazbek
+
+[P_no_world_cup_participation] 14
+     Nestor Irankunda (players\2034 Australia National Football Team\real\Nestory Irankunda.json)
+     Aster Vranckx (players\2034 Belgium National Football Team\real\Aster Vranckx.json)
+     Zhu Chenjie (players\2034 China National Football Team\real\Zhu Chenjie.json)
+     Nasser Maher (players\2034 Egypt National Football Team\real\Nasser Maher.json)
+
+[P_two_clubs_at_once] 26
+     Bastien Vandenberghe: AS Monaco FC 2028-07-01..2030-06-30 & Brighton & Hove Albion F.C. 2029-07-01..2032-06-30
+     Koni De Winter: Juventus FC 2021-01-01..2024-01-01 & Genoa CFC 2023-01-01..
+     Kryštof Daněk: Q125169377 2020-01-01..2020-10-01 & SK Sigma Olomouc 2020-05-01..2022-06-01
+     Mostafa Mohamed: Galatasaray S.K. 2021-01-01..2023-01-01 & FC Nantes 2022-01-01..2025-06-01
+
+[P_wc_goals_vs_match_files] 363
+     Agustín Ferreyra: file 2, match files 4
+     Diego Olguín: file 1, match files 0
+     Ezequiel Ávila: file 5, match files 0
+     Federico Gaitán: file 1, match files 0
+
+[P_wc_matches_more_than_team_played] 287
+     Declan Porter: 5 > 4
+     Joel Armstrong: 5 > 4
+     Lewis Broadbent: 5 > 4
+     Garang Kuol: 5 > 4
+
+[P_wc_matches_vs_match_files] 548
+     Agustín Ferreyra: file 6, appears in 4 matches (team played 8)
+     Diego Olguín: file 6, appears in 3 matches (team played 8)
+     Ezequiel Ávila: file 7, appears in 5 matches (team played 8)
+     Federico Gaitán: file 7, appears in 2 matches (team played 8)
+
+[P_wc_stat_dates_outside_tournament] 1103
+     Agustín Ferreyra: total goals in career date of the first one 2034-06-08 (tournament 2034-11-10..2034-12-19)
+     Agustín Ferreyra: total goals in career date of the latest one 2034-06-28 (tournament 2034-11-10..2034-12-19)
+     Agustín Ferreyra: number of matches played/races/starts date of the first one 2034-06-08 (tournament 2034-11-10..2034-12-19)
+     Agustín Ferreyra: number of matches played/races/starts date of the latest one 2034-06-28 (tournament 2034-11-10..2034-12-19)
+
+[P_wc_team_vs_squad_folder] 19
+     Patrick Yazbek: Lebanon men's national association football team vs australia [NT]
+     João Moreira: Portugal men's national association football team vs brazil [NT]
+     Carlos Martínez: Spain men's national association football team vs costa rica [NT]
+     Andreas Schjelderup: Norway men's national association football team vs denmark [NT]
+
+[S_key_typo_has_part] 2
+     main\2034 FIFA World Cup Group G.json
+     main\2034 FIFA World Cup Group I.json
+
+[T_award_winner_not_a_known_player] 1
+     Mycael (Best goalkeeper)
+
+[T_golden_boot_vs_match_goals] 1
+     Endrick stated 10, match files 9; top scorers [('endrick', 9), ('lamine yamal', 8), ('julian alvarez', 6), ('mateo tanlongo', 5), ('morgan gibbs white', 5)]
+
+[T_team_captain_not_in_squad] 5
+     Brazil men's national football team: Mycael
+     Colombia men's national football team: Yerson Mosquera
+     Iran men's national football team: Mehdi Ghaedi
+     Ukraine men's national football team: Heorhiy Sudakov
+
+[T_team_wc_result_TBD] 2
+     Argentina men's national association football team
+     France men's national association football team
+
+[T_total_attendance_vs_matches] 1
+     sum 5712590 vs stated 5332513
+
+[T_total_goals_vs_matches] 1
+     sum of match scores 332 vs stated 210
+
+[X_end_before_start] 23
+     players\2034 Cameroon National Football Team\Aliou Hamadou.json: /Aliou Hamadou/sport number/11
+     players\2034 Cameroon National Football Team\Aliou Hamadou.json: /Aliou Hamadou/league or competition/Elite One
+     players\2034 Cameroon National Football Team\Aliou Hamadou.json: /Aliou Hamadou/employer/Coton Sport FC de Garoua
+     players\2034 Cameroon National Football Team\Aliou Hamadou.json: /Aliou Hamadou/member of sports team/Coton Sport FC de Garoua
+
+[schema variants]
+     shootout goals key [('number of penalty goals scored', 2), ('number of penalty goals', 8), ('penalty shootout goals', 4)]
+     shootout list key [('penalty shoot-out', 5), ('penalty shootout', 2)]
+     award received / awards received [('award received', 1169), ('awards received', 34)]
+     date of marriage / marriage date / start time of marriage / marriage start / marriage start time / marriage [('date of marriage', 106), ('marriage date', 4), ('start time of marriage', 2), ('marriage start', 1), ('marriage start time', 1), ('marriage', 33)]
+     Facebook username / facebook username [('Facebook username', 778), ('facebook username', 1)]
+     member of sports team (national) / national team / member of national team / participant in national teams [('member of sports team (national)', 2), ('national team', 2), ('member of national team', 2), ('participant in national teams', 2)]
+     country of citizenship / citizenship / nationality [('country of citizenship', 1205), ('citizenship', 7), ('nationality', 1)]
+     religion or worldview / religion [('religion or worldview', 1132), ('religion', 1)]

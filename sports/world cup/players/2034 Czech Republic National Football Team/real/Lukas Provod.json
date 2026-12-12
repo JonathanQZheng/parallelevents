@@ -1,0 +1,441 @@
+{
+  "Lukáš Provod": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1996-10-23T00:00:00Z",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "forward",
+      "midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Viktoria Plzeň B": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FK Baník Sokolov": {
+          "start time": "+2016-07-00T00:00:00Z",
+          "end time": "+2018-06-00T00:00:00Z",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 8,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "SK Dynamo České Budějovice": {
+          "start time": "+2019-01-00T00:00:00Z",
+          "end time": "+2019-09-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "SK Slavia Prague": {
+          "start time": "+2019-09-00T00:00:00Z",
+          "end time": "+2019-12-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Slavia Prag B": {
+          "acquisition transaction": "loan",
+          "start time": "+2019-11-00T00:00:00Z",
+          "end time": "+2019-11-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "SK Slavia Prague": {
+          "start time": "+2020-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 187,
+          "number of points/goals/set scored": 35,
+          "point in time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 32,
+          "sport number": "17",
+          "point in time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 21,
+          "sport number": "17",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Czech Republic national under-20 football team": {
+          "start time": "+2017-06-00T00:00:00Z",
+          "end time": "+2017-06-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Czech Republic national under-21 football team": {
+          "start time": "+2017-08-00T00:00:00Z",
+          "end time": "+2017-11-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Czechia men's national football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 83,
+          "number of points/goals/set scored": 23,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "place of birth": "Plzeň",
+    "given name": "Lukáš",
+    "family name": "Provod",
+    "country of citizenship": "Czech Republic",
+    "languages spoken, written or signed": [
+      "Czech",
+      "English"
+    ],
+    "Instagram username": "lukas.provod",
+    "country for sport": "Czech Republic",
+    "spouse": {
+      "Q120734520": {
+        "start time": "+2023-07-14T00:00:00Z",
+        "place of marriage": "Planá"
+      }
+    },
+    "child": [
+      {
+        "Vojtěch Provod": {
+          "date of birth": "+2027-02-00T00:00:00Z"
+        }
+      },
+      {
+        "Anna Provodová": {
+          "date of birth": "+2030-09-00T00:00:00Z"
+        }
+      }
+    ],
+    "significant event": [
+      {
+        "engagement": {
+          "point in time": "+2023-03-00T00:00:00Z",
+          "together with": "Q120734520"
+        }
+      },
+      "first child born in 2027",
+      "transferred to Fenerbahçe S.K. in 2026",
+      "transferred to FC Twente in 2030"
+    ],
+    "height": "189 centimetre",
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship qualification Group 1": {
+          "member of sports team": "Czech Republic national under-21 football team"
+        }
+      },
+      {
+        "UEFA Euro 2024 qualifying": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "2027–28 Süper Lig": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2029–30 UEFA Europa League": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2030–31 Eredivisie": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2032–33 KNVB Cup": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Euro 2028 qualifying": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Czech National Football League": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2018-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Czech First League": {
+          "start time": "+2019-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Prague": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Enschede": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "SK Slavia Prague": {
+          "start time": "+2020-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Czech Footballer of the Year": {
+          "point in time": "+2027-00-00T00:00:00Z",
+          "conferred by": "Football Association of the Czech Republic"
+        }
+      },
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": "+2028-00-00T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      },
+      {
+        "FC Twente Player of the Year": {
+          "point in time": "+2032-00-00T00:00:00Z",
+          "conferred by": "FC Twente"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "100": {
+          "date of the first one": "+2016-10-15T00:00:00Z",
+          "date of the latest one": "+2034-11-14T00:00:00Z",
+          "league or competition": "All club and national team competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "467": {
+          "date of the first one": "+2015-08-01T00:00:00Z",
+          "date of the latest one": "+2034-12-14T00:00:00Z",
+          "league or competition": "All club and national team competitions"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "65000": {
+          "Instagram username": "lukas.provod",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "110000": {
+          "Instagram username": "lukas.provod",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "190000": {
+          "Instagram username": "lukas.provod",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "270000": {
+          "Instagram username": "lukas.provod",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Tipsport",
+      "Coca-Cola",
+      "Nike"
+    ],
+    "image": {
+      "Lukas-Provod-2032-FC-Twente.jpg": {
+        "point in time": "+2032-03-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Lukáš Provod with FC Twente in 2032', 'language': 'en'}"
+        ]
+      }
+    },
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "number of children": 2,
+    "mass": "81 kilogram",
+    "native language": "Czech",
+    "name in native language": "{'text': 'Lukáš Provod', 'language': 'cs'}",
+    "short name": "{'text': 'Provod', 'language': 'cs'}",
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z",
+          "member of sports team": [
+            "Fenerbahçe S.K.",
+            "FC Twente"
+          ]
+        }
+      },
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      }
+    ],
+    "father": "Jan Provod",
+    "field of work": "association football",
+    "head coach": [
+      {
+        "Idris Corescu": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "SK Slavia Prague"
+        }
+      },
+      {
+        "Bastien Tavanu": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      },
+      {
+        "Jovan Ruvetti": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      },
+      {
+        "Kofi Ostov": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      },
+      {
+        "Sandro Tavovic": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Provo",
+      "Lukáš",
+      "Luk"
+    ],
+    "ethnic group": "Czechs",
+    "X (Twitter) username": null,
+    "signature": "Lukas_Provod_Signature_2032.svg",
+    "relative": [],
+    "work period (start)": "+2015-00-00T00:00:00Z"
+  }
+}

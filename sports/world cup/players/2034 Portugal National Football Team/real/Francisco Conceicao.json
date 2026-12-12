@@ -1,0 +1,545 @@
+{
+  "Francisco Conceição": {
+    "instance of": "human",
+    "date of birth": "+2002-12-14T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "place of birth": "Coimbra",
+    "sport": "association football",
+    "father": "Sérgio Conceição",
+    "height": "170 centimetre",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "country of citizenship": "Portugal",
+    "country for sport": "Portugal",
+    "languages spoken, written or signed": "Portuguese",
+    "native language": "Portuguese",
+    "given name": "Francisco",
+    "family name": [
+      {
+        "Fernandes": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Conceição": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Francisco Fernandes da Conceição', 'language': 'pt'}",
+    "name in native language": "{'text': 'Francisco Conceição', 'language': 'pt'}",
+    "image": {
+      "Francisco Conceição.jpg": {
+        "media legend": [
+          "{'text': 'Francisco Conceição playing for Ajax in 2023', 'language': 'en'}",
+          "{'text': 'Francisco Conceição pela Ajax em 2023', 'language': 'pt'}",
+          "{'text': \"Francisco Conceição all'Ajax nel 2023\", 'language': 'it'}"
+        ],
+        "point in time": "+2023-04-02T00:00:00Z"
+      }
+    },
+    "sport number": [
+      {
+        "7": {
+          "member of sports team": "Juventus FC",
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "11": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "17": {
+          "member of sports team": "Olympiacos FC",
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Portugal national under-16 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Portugal national under-17 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Portugal national under-18 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "F.C. Porto B": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Jong Ajax": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2022-07-20T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2022-07-21T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2024-08-26T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2024-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "Olympiacos FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "Portugal national under-21 football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 17
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Juventus FC": {
+          "start time": "+2024-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Coimbra": {
+          "start time": "+2002-12-14T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Porto": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Amsterdam": {
+          "start time": "+2022-07-21T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2024-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leverkusen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2022-07-21T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2024-08-27T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2028-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027–28 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029–30 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031–32 Super League Greece": {
+          "member of sports team": "Olympiacos FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2032–33 Super League Greece": {
+          "member of sports team": "Olympiacos FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2032–33 UEFA Europa League": {
+          "member of sports team": "Olympiacos FC",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 UEFA European Championship": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "97": {
+          "date of the first one": "+2018-00-00T00:00:00Z",
+          "date of the latest one": "+2034-11-27T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      },
+      {
+        "17": {
+          "date of the first one": "+2024-09-07T00:00:00Z",
+          "date of the latest one": "+2034-11-27T00:00:00Z",
+          "league or competition": "Portugal men's national football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "382": {
+          "date of the first one": "+2020-01-01T00:00:00Z",
+          "date of the latest one": "+2034-11-27T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "82": {
+          "date of the first one": "+2024-09-07T00:00:00Z",
+          "date of the latest one": "+2034-11-27T00:00:00Z",
+          "league or competition": "Portugal men's national football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Super League Greece Player of the Year": {
+          "point in time": "+2032-06-10T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2029-05-20T00:00:00Z",
+          "conferred by": "Bundesliga"
+        }
+      },
+      {
+        "Primeira Liga Young Player of the Month": {
+          "point in time": "+2021-12-01T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      }
+    ],
+    "spouse": "Maria Oliveira",
+    "date of marriage": "+2032-06-18T00:00:00Z",
+    "child": [
+      "Santiago Conceição"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "Super Bock",
+      "Red Bull"
+    ],
+    "social media followers": [
+      {
+        "370000": {
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "920000": {
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3800000": {
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Anselm Kastini": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Yusuf Daretti": {
+          "start time": "+2022-07-21T00:00:00Z",
+          "end time": "+2023-05-31T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Viggo Larini": {
+          "start time": "+2023-06-01T00:00:00Z",
+          "end time": "+2023-08-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Paolo Brenaga": {
+          "start time": "+2023-08-01T00:00:00Z",
+          "end time": "+2024-05-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Anselm Kastini": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Paolo Frelado": {
+          "start time": "+2024-05-01T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Anselm Kastini": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2024-08-26T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Hektor Ostssen": {
+          "start time": "+2024-08-27T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Caius Ardov": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Hektor Ostssen": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Omar Brenardi": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "Emeric Velado": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos FC"
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos FC"
+        }
+      }
+    ]
+  }
+}

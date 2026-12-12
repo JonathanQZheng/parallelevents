@@ -1,0 +1,450 @@
+{
+  "Frederik Ravn": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2015-06-25T00:00:00Z",
+    "place of birth": "Kastrup",
+    "country of citizenship": [
+      {
+        "Kingdom of Denmark": {
+          "start time": "+2015-06-25T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Admira Wacker": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2036-08-31T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "US Lecce": {
+          "start time": "+2037-01-18T00:00:00Z",
+          "end time": "+2039-08-17T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Sporting CP": {
+          "start time": "+2039-08-17T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 152,
+          "number of points/goals/set scored": 8,
+          "sport number": "42"
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 139,
+          "number of points/goals/set scored": 10,
+          "sport number": "8"
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 6,
+          "sport number": "6"
+        }
+      },
+      {
+        "Denmark national under-21 football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Denmark men's national association football team": {
+          "start time": "+2038-09-22T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "sport": "association football",
+    "given name": "Frederik",
+    "image": {
+      "Frederik Ravn, Athletic Club 2050.jpg": {
+        "point in time": "+2050-11-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ravn playing for Athletic Club, 2050', 'language': 'en'}",
+          "{'text': 'Frederik Ravn i Athletic Club, 2050', 'language': 'da'}"
+        ]
+      }
+    },
+    "family name": "Ravn",
+    "Scandinavian middle family name": [
+      {
+        "Blom": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Due": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "height": "1.85 metre",
+    "country for sport": "Denmark",
+    "birth name": "{'text': 'Frederik Blom Due Ravn', 'language': 'da'}",
+    "name in native language": "{'text': 'Frederik Ravn', 'language': 'da'}",
+    "languages spoken, written or signed": [
+      "Danish",
+      "English",
+      "Portuguese",
+      "Spanish"
+    ],
+    "native language": "Danish",
+    "Instagram username": "frederikravn",
+    "residence": [
+      {
+        "Kastrup": {
+          "start time": "+2015-06-25T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Vienna": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2036-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Lecce": {
+          "start time": "+2037-01-18T00:00:00Z",
+          "end time": "+2039-08-17T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2039-08-17T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bilbao": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Sporting CP": {
+          "start time": "+2039-08-17T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      "Denmark men's national association football team"
+    ],
+    "league or competition": [
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2036-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Serie B": {
+          "start time": "+2037-01-18T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2039-08-17T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2039-08-17T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Football Championship": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Everton F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2048–33 UEFA Europa League": {
+          "member of sports team": "Athletic Club",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Denmark men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Danish Footballer of the Year": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Sporting CP Player of the Season": {
+          "point in time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Everton F.C. Player of the Season": {
+          "point in time": [
+            "+2045-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Europa League Team of the Season": {
+          "point in time": "+2049-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2042-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "32": {
+          "date of the first one": "+2035-09-18T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup and UEFA Euro"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "536": {
+          "date of the first one": "+2034-07-01T00:00:00Z",
+          "date of the latest one": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      }
+    ],
+    "spouse": "Ida Nielsen",
+    "child": [
+      "Freja Ravn",
+      "Noah Ravn"
+    ],
+    "number of children": 2,
+    "father": "Søren Ravn",
+    "mother": "Maria Ravn",
+    "footedness": "right-footedness",
+    "ethnic group": "Danes",
+    "sport number": [
+      {
+        "42": {
+          "start time": "+2039-08-17T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      },
+      {
+        "6": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Denmark men's national football team"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Ravn",
+      "Frederik B. D. Ravn"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "120160": {
+          "Instagram username": "frederikravn",
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      },
+      {
+        "217000": {
+          "Instagram username": "frederikravn",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "380000": {
+          "Instagram username": "frederikravn",
+          "point in time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "620160": {
+          "Instagram username": "frederikravn",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Lutheranism",
+    "sponsor": [
+      "Nike",
+      "Carlsberg",
+      "Hummel",
+      "Arla Foods"
+    ],
+    "signature": "Firma de Frederik Ravn.svg",
+    "head coach": [
+      {
+        "Wouter Quinstrom": {
+          "start time": "+2039-08-17T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Cyprian Velsma": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      },
+      {
+        "Cyprian Velsma": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      },
+      {
+        "Radu Wendado": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      }
+    ],
+    "relative": [
+      {
+        "Kasper Hjulmand": {
+          "kinship to subject": "uncle"
+        }
+      }
+    ],
+    "work period (start)": "+2034-07-01T00:00:00Z",
+    "X (Twitter) username": {
+      "frederikravn": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2044-08-01T00:00:00Z"
+      }
+    },
+    "significant event": [
+      "Denmark's semi-final at Euro 2044"
+    ]
+  }
+}

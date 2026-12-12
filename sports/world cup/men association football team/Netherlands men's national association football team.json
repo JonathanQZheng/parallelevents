@@ -1,0 +1,157 @@
+{
+  "Netherlands national association football team": {
+    "instance of": {
+      "national association football team": {
+        "country for sport": "Netherlands"
+      }
+    },
+    "participant in": [
+      "1934 FIFA World Cup",
+      "1938 FIFA World Cup",
+      "1974 FIFA World Cup",
+      "1978 FIFA World Cup",
+      "1990 FIFA World Cup",
+      "1994 FIFA World Cup",
+      "1998 FIFA World Cup",
+      "2006 FIFA World Cup",
+      "2010 FIFA World Cup",
+      {
+        "2010 FIFA World Cup Final": {
+          "number of points/goals/set scored": 0
+        }
+      },
+      "2014 FIFA World Cup",
+      {
+        "2014 FIFA World Cup Group B": {
+          "number of points/goals/set scored": 6
+        }
+      },
+      "match 3 of 2014 FIFA World Cup",
+      {
+        "2014 FIFA World Cup Third Place Play-Off": {
+          "number of points/goals/set scored": 3
+        }
+      },
+      "2022 FIFA World Cup",
+      "2026 FIFA World Cup",
+      "2030 FIFA World Cup",
+      "2034 FIFA World Cup"
+    ],
+    "sport": "association football",
+    "X (Twitter) username": {
+      "OnsOranje": {
+        "has characteristic": "verified account or profile",
+        "number of subscribers": 290663,
+        "point in time": "+2020-04-14T00:00:00Z",
+        "start time": "+2010-05-12T00:00:00Z"
+      }
+    },
+    "country for sport": "Netherlands",
+    "country": "Netherlands",
+    "official name": {
+      "text": "Nederlands voetbalelftal",
+      "language": "nl"
+    },
+    "Facebook username": "onsoranje",
+    "FIFA country code": "NED",
+    "inception": "+1889-00-00T00:00:00Z",
+    "home venue": [
+      "Johan Cruyff Arena",
+      "De Kuip",
+      "Philips Stadion"
+    ],
+    "flag image": "Flag of the Netherlands.svg",
+    "ranking": [
+      {
+        "9": {
+          "review score by": "FIFA",
+          "point in time": "+2032-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "6": {
+          "review score by": "FIFA",
+          "point in time": "+2032-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "5": {
+          "review score by": "FIFA",
+          "point in time": "+2033-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "8": {
+          "review score by": "FIFA",
+          "point in time": "+2033-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "7": {
+          "review score by": "FIFA",
+          "point in time": "+2034-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "10": {
+          "review score by": "FIFA",
+          "point in time": "+2034-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Royal Dutch Football Association",
+    "subclass of": "national association football team",
+    "history of topic": "history of the Netherlands national football team",
+    "category for members of a team": "Category:Netherlands men's international footballers",
+    "team captain": [
+      "Cody Gakpo"
+    ],
+    "head coach": [
+      {
+        "Jasper van der Linden": {
+          "start time": "+2034-01-07T00:00:00Z"
+        }
+      }
+    ],
+    "official website": "https://www.onsoranje.nl/",
+    "social media followers": [
+      {
+        "312115": {
+          "point in time": "+2021-01-05T00:00:00Z"
+        }
+      },
+      {
+        "290663": {
+          "point in time": "+2020-04-14T00:00:00Z"
+        }
+      },
+      {
+        "354672": {
+          "point in time": "+2022-02-21T00:00:00Z"
+        }
+      },
+      {
+        "419371": {
+          "point in time": "+2023-02-03T00:00:00Z"
+        }
+      }
+    ],
+    "kit supplier": "Nike",
+    "official color": [
+      "orange",
+      "blue"
+    ],
+    "topic's main template": "Template:Netherlands national football team",
+    "short name": {
+      "text": "Нідэрлянды",
+      "language": "be-tarask"
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "2034 FIFA World Cup Match 4, United States v Nigeria": {
+    "participating team": [
+      {
+        "United States of America men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Nigeria men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "location": "NEOM Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "4"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Nigeria men's national football team",
+    "part of": "2034 FIFA World Cup Group B",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 48721,
+    "referee": [
+      {
+        "Callum Reeds": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Adrien Féraud": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Kenji Taniguchi": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Felipe Moura": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Miha Streljnik": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-10T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-10T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Malik Traoré": {
+          "applies to part": "United States of America men's national football team",
+          "match interval": "first half",
+          "match time of event": "19 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Abdul Musa": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "first half",
+          "match time of event": "39 minute",
+          "score method": "long range shot"
+        }
+      },
+      {
+        "Victor Osimhen": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "first half",
+          "match time of event": "41 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Patrick Ezeh": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "second half",
+          "match time of event": "81 minute",
+          "score method": "left footed shot"
+        }
+      }
+    ],
+    "schematic": "USA-NGA 2034-11-10.svg",
+    "image": "USA_vs_Nigeria_WC2034_Stadium.jpg",
+    "participant": [
+      {
+        "Adama Onu": {
+          "sport number": 22,
+          "member of sports team": "Nigeria men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Zaidu Sanusi": {
+          "sport number": 2,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Calvin Bassey": {
+          "sport number": 3,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Abdul Musa": {
+          "sport number": 16,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Raphael Onyedika": {
+          "sport number": 8,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Victor Osimhen": {
+          "sport number": 9,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Tosin Adarabioyo": {
+          "sport number": 4,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Chidera Ejuke": {
+          "sport number": 14,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Patrick Ezeh": {
+          "sport number": 25,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Umar Gueye": {
+          "sport number": 24,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Samuel Chukwueze": {
+          "sport number": 11,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Bright Osayi-Samuel": {
+          "sport number": 17,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Emeka Balogun": {
+          "sport number": 21,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Noah Gutierrez": {
+          "sport number": 24,
+          "member of sports team": "United States of America men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Chris Richards": {
+          "sport number": 3,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Joe Scally": {
+          "sport number": 2,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Jackson Briggs": {
+          "sport number": 17,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Paxten Aaronson": {
+          "sport number": 8,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Folarin Balogun": {
+          "sport number": 10,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Ethan Boubacar": {
+          "sport number": 12,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Tyler Bennett": {
+          "sport number": 14,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Yunus Musah": {
+          "sport number": 6,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Ricardo Pepi": {
+          "sport number": 9,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Malik Traoré": {
+          "sport number": 25,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Brendan O'Brien": {
+          "sport number": 21,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Mateo Silva": {
+          "sport number": 18,
+          "member of sports team": "United States of America men's national football team"
+        }
+      },
+      {
+        "Kevin Paredes": {
+          "sport number": 4,
+          "member of sports team": "United States of America men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Abdul Musa": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

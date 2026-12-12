@@ -1,0 +1,380 @@
+{
+  "Shunji Tokita": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2018-01-01T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Japan": {
+          "start time": "+2018-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Kaminoyama",
+    "educated at": {
+      "Q11349012": {
+        "start time": "+2035-04-01T00:00:00Z"
+      }
+    },
+    "position played on team / speciality": [
+      "defender",
+      "right-back"
+    ],
+    "sport": "association football",
+    "work period (start)": "+2035-00-00T00:00:00Z",
+    "country for sport": "Japan",
+    "languages spoken, written or signed": [
+      "Japanese",
+      "English"
+    ],
+    "given name": "Shunji",
+    "family name": "Tokita",
+    "name in native language": {
+      "text": "新司 新田",
+      "language": "ja"
+    },
+    "name in kana": "ときた しゅんじ",
+    "Instagram username": "shunji.tokita",
+    "spouse": "Yui Nakamura",
+    "child": [
+      "Kaito Tokita"
+    ],
+    "residence": [
+      {
+        "Yamagata": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Montedio Yamagata": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z",
+          "number of matches played/races/starts": 165,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "RSC Anderlecht": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Japan men's national association football team": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Montedio Yamagata": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z"
+        }
+      },
+      {
+        "RSC Anderlecht": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "J2 League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2044 Belgian Cup": {
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "2045 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2047 Turkish Cup": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "2049–34 FA Cup": {
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Radu Morola": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "Emeric Laranu": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "Silvan Selanu": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Emeric Falani": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "end time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "end time": "+2050-12-31T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Fabrizio Torsma": {
+          "start time": "+2050-12-31T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "22": {
+          "date of the first one": "+2035-08-11T00:00:00Z",
+          "date of the latest one": "+2050-11-12T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "384": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "75": {
+          "point in time": "+2050-12-20T00:00:00Z",
+          "league or competition": "Japan men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Asics",
+      "Puma",
+      "Calbee",
+      "Nissan"
+    ],
+    "social media followers": [
+      {
+        "215000": {
+          "Instagram username": "shunji.tokita",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "680000": {
+          "Instagram username": "shunji.tokita",
+          "point in time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1400000": {
+          "Instagram username": "shunji.tokita",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "J2 League Best XI": {
+          "point in time": "+2041-12-15T00:00:00Z",
+          "conferred by": "J.League"
+        }
+      },
+      {
+        "Belgian Pro League Team of the Year": {
+          "point in time": "+2044-05-20T00:00:00Z",
+          "conferred by": "Pro League"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2043-02-10T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "Süper Lig Defender of the Year": {
+          "point in time": "+2047-06-01T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "religion or worldview": "Shinto",
+    "image": {
+      "Shunji-Tokita-Japan-2050-World-Cup.jpg": {
+        "point in time": "+2050-11-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Shunji Tokita at the 2050 World Cup', 'language': 'en'}",
+          "{'text': '新司 新田 2050年Wカップ', 'language': 'ja'}"
+        ]
+      }
+    },
+    "height": "178 centimetre",
+    "mass": "71 kilogram",
+    "footedness": "right-footedness",
+    "field of work": "association football",
+    "short name": {
+      "text": "Shunji Tokita",
+      "language": "en"
+    },
+    "signature": "Shunji_Tokita_signature.svg",
+    "native language": "Japanese",
+    "number of children": 1,
+    "X (Twitter) username": {
+      "tokita_shunji": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2045-07-01T00:00:00Z"
+      }
+    }
+  }
+}

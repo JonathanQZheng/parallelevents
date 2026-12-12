@@ -1,0 +1,518 @@
+{
+  "Kylian Mbappé": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+1998-12-20T00:00:00Z",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "employer": [
+      {
+        "AS Monaco FC II": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester United FC": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AS Monaco FC II": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 178,
+          "number of points/goals/set scored": 162
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 225,
+          "number of points/goals/set scored": 225,
+          "sport number": "9"
+        }
+      },
+      {
+        "Manchester United FC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "number of matches played/races/starts": 155,
+          "number of points/goals/set scored": 120,
+          "sport number": "7"
+        }
+      },
+      {
+        "France national under-17 association football team": {
+          "start time": "+2014-00-00T00:00:00Z",
+          "end time": "+2014-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-19 association football team": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "France men's national association football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 184,
+          "number of points/goals/set scored": 142
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2018 FIFA World Cup": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "UEFA Euro 2020": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "France men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2024–25 La Liga": {
+          "member of sports team": "Real Madrid CF",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 32
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Manchester United FC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 25
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Manchester United FC",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 10
+        }
+      }
+    ],
+    "sport": "association football",
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2024-07-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Manchester United FC"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2018-03-00T00:00:00Z",
+          "member of sports team": "France men's national association football team"
+        }
+      }
+    ],
+    "country of citizenship": [
+      "France",
+      {
+        "Cameroon": {
+          "has cause": [
+            "Cameroonian nationality law",
+            "jus sanguinis"
+          ]
+        }
+      }
+    ],
+    "given name": "Kylian",
+    "height": "185 centimetre",
+    "X (Twitter) username": {
+      "KMbappe": {
+        "has characteristic": "verified account or profile",
+        "number of subscribers": 21400000,
+        "start time": "+2013-09-03T00:00:00Z",
+        "point in time": "+2034-12-15T00:00:00Z"
+      }
+    },
+    "Instagram username": {
+      "k.mbappe": {
+        "has characteristic": "verified account or profile"
+      }
+    },
+    "mass": "75 kilogram",
+    "name in native language": "{'text': 'Kylian Mbappé', 'language': 'fr'}",
+    "birth name": "{'text': 'Kylian Mbappé Lottin', 'language': 'fr'}",
+    "country for sport": "France",
+    "official website": {
+      "https://kylianmbappe.com/": {
+        "language of work or name": [
+          "French",
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    "sibling": "Ethan Mbappé",
+    "award received": [
+      {
+        "Knight of the Legion of Honour": {
+          "point in time": "+2018-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Best Young Player Award": {
+          "point in time": "+2018-07-15T00:00:00Z"
+        }
+      },
+      {
+        "Golden Boy": {
+          "point in time": "+2017-00-00T00:00:00Z"
+        }
+      },
+      "Kopa Trophy",
+      {
+        "FIFA Ballon d'Or": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "France Football"
+          ],
+          "statement is subject of": [
+            "2027 FIFA Ballon d'Or",
+            "2028 FIFA Ballon d'Or"
+          ],
+          "series ordinal": "2"
+        }
+      },
+      {
+        "FIFA World Player of the Year": {
+          "point in time": "+2027-00-00T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "Premier League Golden Boot": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "La Liga Best Player": {
+          "point in time": [
+            "+2025-00-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      }
+    ],
+    "family name": [
+      {
+        "Q57766011": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Lottin": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "ISNI": "0000000468162890",
+    "work period (start)": "+2015-00-00T00:00:00Z",
+    "has medical condition": {
+      "COVID-19": {
+        "start time": "+2020-09-00T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "8900000": {
+          "point in time": "+2022-11-24T00:00:00Z"
+        }
+      },
+      {
+        "73700000": {
+          "Instagram username": "k.mbappe",
+          "point in time": "+2022-11-24T00:00:00Z"
+        }
+      },
+      {
+        "116350769": {
+          "Instagram username": "k.mbappe",
+          "point in time": "+2023-10-26T00:00:00Z"
+        }
+      },
+      {
+        "260000000": {
+          "Instagram username": "k.mbappe",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "330000000": {
+          "Instagram username": "k.mbappe",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      },
+      {
+        "21400000": {
+          "X (Twitter) username": "KMbappe",
+          "point in time": "+2034-12-15T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "French",
+      "Spanish",
+      "English"
+    ],
+    "Wolfram Language entity code": "Entity[\"Person\", \"KylianMbappe::4xgs7\"]",
+    "Munzinger Sport number": "01000009511",
+    "father": "Wilfrid Mbappé",
+    "native language": "French",
+    "field of work": "association football",
+    "Baidu Tieba name": {
+      "姆巴佩": {
+        "number of works": 22704,
+        "point in time": "+2023-03-02T00:00:00Z"
+      }
+    },
+    "writing language": "French",
+    "Facebook username": {
+      "kylianmbappeofficiel": {
+        "has characteristic": "verified account or profile"
+      }
+    },
+    "place of birth": "Paris",
+    "mother": "Fayza Lamari",
+    "owner of": "Interconnected Ventures",
+    "image": "2019-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–129 (cropped).jpg",
+    "spouse": {
+      "Emma Dubois": {
+        "start time": "+2029-06-01T00:00:00Z"
+      }
+    },
+    "child": [
+      "Noah Mbappé Dubois"
+    ],
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+1998-12-20T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Hublot",
+      "Oakley",
+      "EA Sports",
+      "Pepsi",
+      "Qatar Airways",
+      "Louis Vuitton"
+    ],
+    "signature": "Signature_Kylian_Mbappé.svg",
+    "head coach": [
+      {
+        "Dorian Corard": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Horatio Kastanu": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Zoran Stromberg": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Tarik Mendurek": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Manchester United FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "561": {
+          "date of the first one": "+2015-12-02T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "club and international combined"
+        }
+      }
+    ],
+    "number of children": 1,
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "Cameroonian",
+      "Algerian"
+    ],
+    "religion or worldview": "Catholicism",
+    "pseudonym": [
+      "Donatello",
+      "Kyky",
+      "KM7"
+    ],
+    "short name": "{'text': 'Kylian Mbappé', 'language': 'fr'}"
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "2050 FIFA World Cup Match 94, Netherlands v Japan": {
+    "participating team": [
+      {
+        "Netherlands men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Japan men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "Wuhan Sports Center",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "94"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Netherlands men's national football team",
+    "part of": "2050 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 54030,
+    "referee": [
+      {
+        "Dmitriy Cheslavski": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Lachlan Trevors": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Iván Zurita": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Tyler Barnes": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "David Kiprono": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-07-06T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-07-06T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Darian Koomson": {
+          "applies to part": "Netherlands men's national football team",
+          "match interval": "second half",
+          "match time of event": "69 minute",
+          "score method": "right footed shot from inside the box"
+        }
+      }
+    ],
+    "schematic": "NED-JPN 2050-07-06.svg",
+    "image": "Netherlands vs Japan WC2050 Donyell Malen goal celebration.jpg",
+    "participant": [
+      {
+        "Jordy Seedorf": {
+          "sport number": 23,
+          "member of sports team": "Netherlands men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Tijmen van Hees": {
+          "sport number": 3,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Eliano Owusu": {
+          "sport number": 2,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Deniz Bakker": {
+          "sport number": 24,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Daniel Koster": {
+          "sport number": 8,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Darian Koomson": {
+          "sport number": 10,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Lucas van de Berg": {
+          "sport number": 25,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Renzo Veldhuis": {
+          "sport number": 7,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Naomi Menson": {
+          "sport number": 11,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Tim van Rooijen": {
+          "sport number": 18,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Niels Jansen": {
+          "sport number": 20,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Jayden Nieborg": {
+          "sport number": 6,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Shaquille Otterspeer": {
+          "sport number": 12,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Shunpei Lee": {
+          "sport number": 25,
+          "member of sports team": "Japan men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Tomoya Okimura": {
+          "sport number": 3,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Junpei Moriguchi": {
+          "sport number": 2,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Kaito Nishimura": {
+          "sport number": 18,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Reiji Nagatsuka": {
+          "sport number": 9,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Riku Nakamura": {
+          "sport number": 11,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Haruto Kamiyama": {
+          "sport number": 4,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Ao Kirishima": {
+          "sport number": 6,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Issei Nakamoto": {
+          "sport number": 23,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Minato Mashiba": {
+          "sport number": 8,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Ren Nakamura": {
+          "sport number": 17,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Kenji Watanabe": {
+          "sport number": 24,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Yuta Fukumoto": {
+          "sport number": 15,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Daisuke Fujikawa": {
+          "sport number": 21,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Ryohei Suzuki": {
+          "sport number": 22,
+          "member of sports team": "Japan men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Darian Koomson": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

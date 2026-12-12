@@ -1,0 +1,363 @@
+{
+  "Andriy Lunin": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1999-02-11T00:00:00Z",
+    "given name": "Andriy",
+    "family name": "Lunin",
+    "country of citizenship": "Ukraine",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Berestyn",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "height": "1.91 metre",
+    "mass": "80 kilogram",
+    "languages spoken, written or signed": [
+      "Ukrainian",
+      "English",
+      "Spanish",
+      "Russian"
+    ],
+    "country for sport": "Ukraine",
+    "name in native language": "{'text': 'Андрій Олексійович Лунін', 'language': 'uk'}",
+    "work period (start)": "+2016-00-00T00:00:00Z",
+    "Instagram username": "lunin_andrey",
+    "award received": [
+      "Order of Merit (Ukraine), 3rd class",
+      {
+        "Ukrainian Footballer of the Year": {
+          "point in time": [
+            "+2026-12-00T00:00:00Z",
+            "+2029-12-00T00:00:00Z"
+          ],
+          "conferred by": "Ukrainian Association of Football"
+        }
+      },
+      {
+        "Premier League Golden Glove": {
+          "point in time": "+2028-05-00T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Ukrainian Sportsperson of the Year": {
+          "point in time": "+2026-12-00T00:00:00Z",
+          "conferred by": "Ukraine Ministry of Youth and Sports"
+        }
+      },
+      {
+        "Serie A Goalkeeper of the Year": {
+          "point in time": "+2033-06-00T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Real Madrid CF": {
+          "start time": "+2018-06-19T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 183,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "CD Leganés": {
+          "acquisition transaction": "loan",
+          "start time": "+2018-08-27T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Dnipro": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Zorya Luhansk": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Real Oviedo": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ukraine men's national football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Real Madrid CF": {
+          "start time": "+2018-06-19T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Madrid": {
+          "start time": "+2018-06-19T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2018-06-19T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2025–26 La Liga": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2027–28 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2027–28 FA Cup": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2027–28 UEFA Champions League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2029–30 UEFA Europa League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2032–33 Serie A": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "2032–33 Coppa Italia": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cosmin Velov": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2020-01-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Horatio Kastanu": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Zoran Stromberg": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Nuno Falardi": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Silvan Larez": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "spouse": "Daria Bilodid",
+    "child": [
+      "Oleksandr Lunin",
+      "Kateryna Lunin"
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all club and international competitions (goalkeeper)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "542": {
+          "date of the first one": "+2016-07-24T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "point in time": "+2034-12-18T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "93": {
+          "date of the first one": "+2018-09-00T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-01T00:00:00Z",
+          "league or competition": "Ukraine men's national football team"
+        }
+      }
+    ],
+    "image": {
+      "Ofrenda de la Liga y la Champions-23-L.Millán (52109789820) (cropped).jpg": {
+        "point in time": "+2022-05-29T00:00:00Z",
+        "media legend": [
+          "{'text': 'Lunin with Real Madrid in 2022', 'language': 'en'}"
+        ]
+      }
+    },
+    "sponsor": [
+      "Adidas",
+      "Oselya Energy"
+    ],
+    "social media followers": [
+      {
+        "6000000": {
+          "Instagram username": "lunin_andrey",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Orthodox Christianity",
+    "on focus list of Wikimedia project": "WikiProject Ukraine"
+  }
+}

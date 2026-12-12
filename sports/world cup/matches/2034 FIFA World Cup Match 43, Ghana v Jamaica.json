@@ -1,0 +1,286 @@
+{
+  "2034 FIFA World Cup Match 43, Ghana v Jamaica": {
+    "participating team": [
+      {
+        "Ghana men's national football team": {
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Jamaica men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "South Riyadh Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "43"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Ghana men's national football team",
+    "part of": "2034 FIFA World Cup Group J",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 50871,
+    "referee": [
+      {
+        "Manuel Viedma": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Liliana Zurek": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Amari Okafor": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Jengo Kimani": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Joel Manalo": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-20T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-20T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Samuel Boateng": {
+          "applies to part": "Ghana men's national football team",
+          "match interval": "first half",
+          "match time of event": "2 minute",
+          "score method": "right-footed shot"
+        }
+      },
+      {
+        "Salim Adams": {
+          "applies to part": "Ghana men's national football team",
+          "match interval": "first half",
+          "match time of event": "23 minute",
+          "score method": "header from corner"
+        }
+      },
+      {
+        "Salim Adams": {
+          "applies to part": "Ghana men's national football team",
+          "match interval": "second half",
+          "match time of event": "66 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Felix Afena-Gyan": {
+          "applies to part": "Ghana men's national football team",
+          "match interval": "second half",
+          "match time of event": "81 minute",
+          "score method": "left-footed volley"
+        }
+      },
+      {
+        "Gideon Mensah": {
+          "applies to part": "Ghana men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+10 minute",
+          "score method": "long-range shot"
+        }
+      }
+    ],
+    "schematic": "GHA-JAM 2034-11-20.svg",
+    "image": "Ghana vs Jamaica WC2034 Mensah and Brown.jpg",
+    "participant": [
+      {
+        "Mamadu Kwateh": {
+          "sport number": 20,
+          "member of sports team": "Ghana men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Gideon Mensah": {
+          "sport number": 3,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Alidu Seidu": {
+          "sport number": 2,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Yaw Kouassi": {
+          "sport number": 24,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Salim Adams": {
+          "sport number": 6,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Kamaldeen Sulemana": {
+          "sport number": 11,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Mohammed Salisu": {
+          "sport number": 4,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Samuel Boateng": {
+          "sport number": 21,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Kwabena Diallo": {
+          "sport number": 16,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Kwame Mensah-Ba": {
+          "sport number": 23,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Rashid Osei": {
+          "sport number": 26,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Felix Afena-Gyan": {
+          "sport number": 9,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Yaw Owusu": {
+          "sport number": 13,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Musah Anane": {
+          "sport number": 14,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Kelvin Sarpong": {
+          "sport number": 22,
+          "member of sports team": "Ghana men's national football team"
+        }
+      },
+      {
+        "Jordan Brown": {
+          "sport number": 23,
+          "member of sports team": "Jamaica men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Dexter Lembikisa": {
+          "sport number": 2,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      },
+      {
+        "Darnel Mensah": {
+          "sport number": 22,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      },
+      {
+        "Omar Gordon": {
+          "sport number": 20,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      },
+      {
+        "Tarick Richards": {
+          "sport number": 11,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      },
+      {
+        "Kaheim Dixon": {
+          "sport number": 7,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      },
+      {
+        "Di'Shon Bernard": {
+          "sport number": 4,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      },
+      {
+        "Samuel Frimpong": {
+          "sport number": 17,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      },
+      {
+        "Devonte Brown": {
+          "sport number": 19,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      },
+      {
+        "Leon Bailey": {
+          "sport number": 9,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      },
+      {
+        "Shamar Nicholson": {
+          "sport number": 10,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      },
+      {
+        "Kwame Sterling": {
+          "sport number": 14,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      },
+      {
+        "Tyler Roberts": {
+          "sport number": 6,
+          "member of sports team": "Jamaica men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Salim Adams": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

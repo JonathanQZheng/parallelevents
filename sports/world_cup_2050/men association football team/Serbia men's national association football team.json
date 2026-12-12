@@ -1,0 +1,175 @@
+{
+  "Serbia men's national football team": {
+    "instance of": "national association football team",
+    "participant in": [
+      {
+        "2010 FIFA World Cup": {
+          "ranking": 23
+        }
+      },
+      {
+        "2018 FIFA World Cup": {
+          "ranking": 23
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "ranking": 29
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "ranking history": [
+            {
+              "date": "2048-01-01",
+              "ranking": 27
+            },
+            {
+              "date": "2048-06-01",
+              "ranking": 26
+            },
+            {
+              "date": "2049-01-01",
+              "ranking": 25
+            },
+            {
+              "date": "2049-06-01",
+              "ranking": 24
+            },
+            {
+              "date": "2050-01-01",
+              "ranking": 22
+            },
+            {
+              "date": "2050-06-01",
+              "ranking": 19
+            }
+          ]
+        }
+      }
+    ],
+    "sport": "association football",
+    "country for sport": "Serbia",
+    "country": "Serbia",
+    "official name": {
+      "text": "Фудбалска репрезентација Србије",
+      "language": "sr-cyrl"
+    },
+    "official website": [
+      {
+        "http://www.reprezentacija.rs/": {
+          "applies to jurisdiction": "Serbia",
+          "language of work or name": "Serbian"
+        }
+      },
+      {
+        "http://www.fss.rs/index.php?id=3031": {
+          "applies to jurisdiction": "United States"
+        }
+      }
+    ],
+    "FIFA country code": "SRB",
+    "ranking": [
+      {
+        "31": {
+          "review score by": "FIFA",
+          "point in time": "+2039-04-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "32": {
+          "review score by": "FIFA",
+          "point in time": "+2048-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "37": {
+          "review score by": "FIFA",
+          "point in time": "+2049-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "35": {
+          "review score by": "FIFA",
+          "point in time": "+2049-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "34": {
+          "review score by": "FIFA",
+          "point in time": "+2050-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "35": {
+          "review score by": "FIFA",
+          "point in time": "+2050-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Football Association of Serbia",
+    "X (Twitter) username": {
+      "FSSrbije": {
+        "applies to jurisdiction": "Serbia",
+        "has characteristic": "verified account or profile",
+        "number of subscribers": 37921,
+        "start time": "+2012-08-15T00:00:00Z",
+        "point in time": "+2036-04-25T00:00:00Z"
+      }
+    },
+    "subclass of": "national association football team",
+    "history of topic": "history of the Serbia national football team",
+    "flag image": "Flag of Serbia.svg",
+    "team captain": [
+      "Petar Stevanović"
+    ],
+    "head coach": [
+      {
+        "Nikola Petrović": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "inception": "+2006-01-01T00:00:00Z",
+    "kit supplier": "Puma",
+    "social media followers": [
+      {
+        "37921": {
+          "point in time": "+2036-04-25T00:00:00Z"
+        }
+      },
+      {
+        "40630": {
+          "point in time": "+2037-01-07T00:00:00Z"
+        }
+      },
+      {
+        "47973": {
+          "point in time": "+2038-03-01T00:00:00Z"
+        }
+      },
+      {
+        "65631": {
+          "point in time": "+2039-02-11T00:00:00Z"
+        }
+      }
+    ],
+    "official color": [
+      "red",
+      "blue",
+      "white"
+    ],
+    "topic's main template": "Template:Serbia national football team",
+    "short name": {
+      "text": "Сэрбія",
+      "language": "be-tarask"
+    }
+  }
+}

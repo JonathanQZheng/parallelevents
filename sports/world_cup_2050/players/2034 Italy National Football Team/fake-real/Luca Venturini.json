@@ -1,0 +1,245 @@
+{
+  "Luca Venturini": {
+    "instance of": "human",
+    "date of birth": "+2019-03-23T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "place of birth": "Poggibonsi",
+    "given name": "Luca",
+    "position played on team / speciality": [
+      "attacking midfielder"
+    ],
+    "country of citizenship": "Italy",
+    "height": "1.7 metre",
+    "family name": "Venturini",
+    "image": {
+      "Luca Venturini.jpg": {
+        "point in time": "+2040-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Luca Venturini in 2040', 'language': 'en'}",
+          "{'text': 'Venturini nel 2040', 'language': 'it'}"
+        ]
+      }
+    },
+    "languages spoken, written or signed": "Italian",
+    "name in native language": "{'text': 'Luca Venturini', 'language': 'it'}",
+    "country for sport": "Italy",
+    "residence": [
+      {
+        "Empoli": {
+          "start time": "+2019-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Empoli FC": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Empoli FC": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 350,
+          "number of points/goals/set scored": 68
+        }
+      },
+      {
+        "Italy men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Serie A 2041-34 seasons": {
+          "member of sports team": "Empoli FC",
+          "number of matches played/races/starts": 300,
+          "number of points/goals/set scored": 58
+        }
+      },
+      {
+        "Coppa Italia (multiple seasons)": {
+          "member of sports team": "Empoli FC"
+        }
+      },
+      {
+        "UEFA Europa Conference League 2043-28": {
+          "member of sports team": "Empoli FC",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "UEFA Europa League 2048-33": {
+          "member of sports team": "Empoli FC",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Italy men's national under-23 football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Italy men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Goran Zavsma": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "Empoli FC"
+        }
+      },
+      {
+        "Oriol Stromenko": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2046-01-01T00:00:00Z",
+          "member of sports team": "Empoli FC"
+        }
+      },
+      {
+        "Osric Haldurek": {
+          "start time": "+2046-01-01T00:00:00Z",
+          "member of sports team": "Empoli FC"
+        }
+      }
+    ],
+    "spouse": "Giulia Rinaldi",
+    "date of marriage": "+2045-06-14T00:00:00Z",
+    "child": [
+      "Elena Venturini",
+      "Matteo Venturini"
+    ],
+    "number of children": 2,
+    "total goals in career": [
+      {
+        "68": {
+          "date of the first one": "+2038-10-23T00:00:00Z",
+          "date of the latest one": "+2050-05-19T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2043-09-14T00:00:00Z",
+          "date of the latest one": "+2049-03-11T00:00:00Z",
+          "league or competition": "European competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup and European Championship"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2042-00-00T00:00:00Z",
+          "member of sports team": "Empoli FC"
+        }
+      },
+      {
+        "20": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "end time": "+2042-00-00T00:00:00Z",
+          "member of sports team": "Empoli FC"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Italy men's national football team"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "social media followers": [
+      {
+        "800000": {
+          "Instagram username": "lucaventurini",
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1700000": {
+          "Instagram username": "lucaventurini",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3201600": {
+          "Instagram username": "lucaventurini",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "EA Sports"
+    ],
+    "award received": [
+      {
+        "Serie A Young Player of the Year": {
+          "point in time": "+2042-05-20T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Empoli FC Player of the Year": {
+          "point in time": [
+            "+2044-05-15T00:00:00Z",
+            "+2047-05-16T00:00:00Z"
+          ],
+          "conferred by": "Empoli FC"
+        }
+      },
+      {
+        "UEFA Europa Conference League Team of the Season": {
+          "point in time": "+2044-05-25T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "Coppa Italia Best Young Player": {
+          "point in time": "+2043-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "relative": [],
+    "signature": "Luca_Venturini_signature.svg",
+    "field of work": "association football",
+    "native language": "Italian"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "True & Fair Party": {
+    "instance of": "political party",
+    "country": "United Kingdom",
+    "inception": [
+      {
+        "+2021-09-27T00:00:00Z": {
+          "criterion used": "announcement"
+        }
+      },
+      {
+        "+2021-12-08T00:00:00Z": {
+          "criterion used": "registration"
+        }
+      }
+    ],
+    "chairperson": "Gina Miller",
+    "official website": {
+      "https://www.trueandfairparty.uk/": {
+        "language of work or name": "British English"
+      }
+    },
+    "Facebook username": "VoteTrueAndFair",
+    "Instagram username": "votetrueandfair",
+    "logo image": "True and Fair Party logo.png"
+  }
+}

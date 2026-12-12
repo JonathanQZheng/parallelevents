@@ -1,0 +1,346 @@
+{
+  "Gonçalo Inácio": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2001-08-25T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Almada",
+    "sport": "association football",
+    "image": {
+      "Gonçalo Inácio 2021.png": {
+        "point in time": "+2021-00-00T00:00:00Z"
+      },
+      "Gonçalo Inácio 2033.jpg": {
+        "point in time": "+2033-09-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Inácio playing for Liverpool in 2033', 'language': 'en'}"
+        ]
+      }
+    },
+    "given name": "Gonçalo",
+    "family name": "Inácio",
+    "country of citizenship": [
+      {
+        "Portugal": {
+          "start time": "+2001-08-25T00:00:00Z"
+        }
+      },
+      {
+        "England": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "birth name": "{'text': 'Gonçalo Bernardo Inácio', 'language': 'pt'}",
+    "name in native language": "{'text': 'Gonçalo Inácio', 'language': 'pt'}",
+    "height": "1.85 metre",
+    "country for sport": "Portugal",
+    "spouse": "Maria Fernandes",
+    "child": [
+      "Lucas Inácio"
+    ],
+    "residence": [
+      {
+        "Almada": {
+          "start time": "+2001-08-25T00:00:00Z",
+          "end time": "+2020-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Sporting CP": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Sporting CP": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 310,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 113,
+          "number of points/goals/set scored": 10,
+          "acquisition transaction": "transfer",
+          "sport number": "5"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 5,
+          "sport number": "4"
+        }
+      },
+      {
+        "Portugal men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2032–33 Premier League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2033–34 Bundesliga": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2033–34 UEFA Champions League": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2020-09-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Anselm Larich": {
+          "start time": "+2028-06-30T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Dorian Frelez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-05-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Aurel Larich": {
+          "start time": "+2032-05-30T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Liverpool Player of the Season": {
+          "point in time": "+2031-06-01T00:00:00Z",
+          "conferred by": "Liverpool F.C."
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2034-05-01T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "36": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions, club and country"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "English",
+      "German"
+    ],
+    "social media followers": [
+      {
+        "6500000": {
+          "Instagram username": "goncaloinacio",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "9700000": {
+          "Instagram username": "goncaloinacio",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Huawei"
+    ],
+    "religion or worldview": "Catholicism",
+    "footedness": "left-footedness",
+    "ethnic group": "Portuguese people",
+    "sport number": [
+      {
+        "25": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "4": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ],
+    "mass": "80 kilogram",
+    "father": "Bernardo Inácio",
+    "native language": "Portuguese",
+    "short name": "{'text': 'Gonçalo Inácio', 'language': 'pt'}",
+    "pseudonym": [
+      "Inácio",
+      "Gonça"
+    ],
+    "field of work": "association football",
+    "number of children": 1,
+    "work period (start)": "+2020-07-01T00:00:00Z"
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "Karim Drira": {
+    "instance of": "human",
+    "date of birth": "+2012-06-25T00:00:00Z",
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "midfielder",
+      "right-back"
+    ],
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Germany": {
+          "start time": "+2012-06-25T00:00:00Z"
+        }
+      },
+      {
+        "Tunisia": {
+          "start time": "+2034-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Karim",
+    "family name": "Drira",
+    "work period (start)": "+2031-00-00T00:00:00Z",
+    "name in native language": "{'text': 'Karim Drira', 'language': 'de'}",
+    "languages spoken, written or signed": [
+      "German",
+      "Arabic",
+      "English"
+    ],
+    "country for sport": "Tunisia",
+    "height": "180 centimetre",
+    "place of birth": "Freiburg im Breisgau",
+    "sport": "association football",
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "SC Freiburg": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Burnley F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Al-Rayyan SC": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Tunisia men's national association football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "employer": [
+      {
+        "SC Freiburg": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Burnley F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Rayyan SC": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Freiburg im Breisgau": {
+          "start time": "+2012-06-25T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Enschede": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Burnley": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national association football team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national association football team"
+        }
+      },
+      {
+        "2045–30 Eredivisie season": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Tunisia men's national association football team"
+        }
+      },
+      {
+        "2047 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national association football team"
+        }
+      },
+      {
+        "2045–30 FA Cup": {
+          "member of sports team": "Burnley F.C."
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Burnley F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2049–34 Qatar Stars League": {
+          "member of sports team": "Al-Rayyan SC",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Silvan Lundani": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "SC Freiburg"
+        }
+      },
+      {
+        "Nando Lundard": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Burnley F.C."
+        }
+      },
+      {
+        "Mirko Falani": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Al-Rayyan SC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Tunisia Footballer of the Year": {
+          "point in time": "+2046-00-00T00:00:00Z",
+          "conferred by": "Tunis Afrique Presse"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "27": {
+          "date of the first one": "+2033-08-26T00:00:00Z",
+          "date of the latest one": "+2050-11-28T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2034-11-16T00:00:00Z",
+          "date of the latest one": "+2050-11-23T00:00:00Z",
+          "league or competition": "international (Tunisia)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "316": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "94": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international (Tunisia)"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "footedness": "right-footedness",
+    "spouse": "Leila Ben Youssef",
+    "date of marriage": "+2044-05-12T00:00:00Z",
+    "child": [
+      "Rami Drira",
+      "Sami Drira"
+    ],
+    "number of children": 2,
+    "religion or worldview": "Islam",
+    "pseudonym": [
+      "Kari Drira"
+    ],
+    "signature": "Signature_Karim_Drira.svg",
+    "sponsor": [
+      "Puma",
+      "Ooredoo",
+      "Pepsi"
+    ],
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "karim_drira",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "380000": {
+          "Instagram username": "karim_drira",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "800000": {
+          "Instagram username": "karim_drira",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Karim-Drira-Qatar-2050.jpg": {
+        "point in time": "+2050-11-25T00:00:00Z",
+        "media legend": [
+          "{'text': 'Drira at the 2050 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    }
+  }
+}

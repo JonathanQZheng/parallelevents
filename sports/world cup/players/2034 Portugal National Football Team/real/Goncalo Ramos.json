@@ -1,0 +1,448 @@
+{
+  "Gonçalo Ramos": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2001-06-20T00:00:00Z",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "member of sports team": [
+      {
+        "S.L. Benfica B": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 30,
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2023-08-07T00:00:00Z",
+          "acquisition transaction": "loan",
+          "end time": "+2023-12-31T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 56
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 140,
+          "number of points/goals/set scored": 69
+        }
+      },
+      {
+        "Portugal national under-17 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Portugal national under-18 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-19 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Portugal national under-20 football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-21 football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 56
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026–27 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "2028–29 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "2029–30 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "2032–33 Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "2033–34 Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "UEFA Champions League 2028–29": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "FA Cup 2033–34": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "place of birth": {
+      "Olhão": {
+        "country": "Portugal"
+      }
+    },
+    "sport": "association football",
+    "family name": "Ramos",
+    "birth name": "{'text': 'Gonçalo Matias Ramos', 'language': 'pt'}",
+    "Instagram username": "goncaloramos88",
+    "country of citizenship": "Portugal",
+    "image": {
+      "Ramos asse psg 2425.png": {
+        "media legend": "{'text': 'Goncalo Ramos (2025)', 'language': 'cs'}",
+        "point in time": "+2025-03-29T00:00:00Z"
+      },
+      "Ramos-newcastle-2034.jpg": {
+        "media legend": "{'text': 'Gonçalo Ramos playing for Newcastle United (2034)', 'language': 'en'}",
+        "point in time": "+2034-09-12T00:00:00Z"
+      }
+    },
+    "given name": [
+      {
+        "Gonçalo": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Matias": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "languages spoken, written or signed": "Portuguese",
+    "native language": "Portuguese",
+    "height": "185 centimetre",
+    "country for sport": "Portugal",
+    "name in native language": "{'text': 'Gonçalo Ramos', 'language': 'pt'}",
+    "sport number": [
+      {
+        "9": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "14": {
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "10": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bundesliga Top Scorer": {
+          "point in time": "+2028-05-18T00:00:00Z",
+          "conferred by": "Deutsche Fußball Liga",
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": [
+            "+2028-05-18T00:00:00Z",
+            "+2029-05-18T00:00:00Z"
+          ],
+          "conferred by": "Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Newcastle United Player of the Season": {
+          "point in time": "+2031-05-20T00:00:00Z",
+          "conferred by": "Newcastle United F.C."
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": [
+            "+2032-09-01T00:00:00Z",
+            "+2033-01-01T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "UEFA Euro 2032 Team of the Tournament": {
+          "point in time": "+2032-07-15T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "296": {
+          "date of the first one": "+2019-01-01T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "56": {
+          "date of the first one": "+2022-11-17T00:00:00Z",
+          "date of the latest one": "+2034-12-05T00:00:00Z",
+          "league or competition": "Portugal men's national football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "22000000": {
+          "Instagram username": "goncaloramos88",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leverkusen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Ana Martins",
+    "date of marriage": "+2029-06-28T00:00:00Z",
+    "child": [
+      "Clara Ramos"
+    ],
+    "number of children": 1,
+    "date of birth of child": {
+      "Clara Ramos": "+2031-03-17T00:00:00Z"
+    },
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Adidas AG"
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "head coach": [
+      {
+        "Idris Tavssen": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Dorian Corard": {
+          "start time": "+2023-08-07T00:00:00Z",
+          "end time": "+2023-12-31T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Dorian Corard": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Tarik Delletti": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Omar Brenardi": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Zoran Coranu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Vitor Savez": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      }
+    ],
+    "pseudonym": [
+      "Ramos",
+      "Gonçalo",
+      "O Matador de Olhão"
+    ],
+    "field of work": "association football",
+    "mass": "83 kilogram",
+    "father": "Manuel Ramos",
+    "work period (start)": "+2019-01-01T00:00:00Z"
+  }
+}

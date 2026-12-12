@@ -1,0 +1,436 @@
+{
+  "Brian Rodríguez": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "sex or gender": "male",
+    "date of birth": "+2000-05-20T00:00:00Z",
+    "place of birth": "Tranqueras",
+    "country of citizenship": [
+      {
+        "Uruguay": {
+          "start time": "+2000-05-20T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2027-08-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "given name": "Brian",
+    "family name": "Rodríguez",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "country for sport": "Uruguay",
+    "work period (start)": "+2018-03-28T00:00:00Z",
+    "image": {
+      "Brian Rodriguez.png": {
+        "point in time": "+2022-06-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Brian Rodríguez with Club América', 'language': 'en'}"
+        ]
+      }
+    },
+    "spouse": {
+      "Lucía Fernández": {
+        "start time": "+2028-06-14T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Sofía Rodríguez Fernández": {
+          "date of birth": "+2031-04-10T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 FIFA U-20 World Cup": {
+          "member of sports team": "Uruguay national under-20 football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Uruguay men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029 CONCACAF Champions Cup": {
+          "member of sports team": "Atlanta United FC",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2029 Leagues Cup": {
+          "member of sports team": "Atlanta United FC",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032 MLS Cup Playoffs": {
+          "member of sports team": "Atlanta United FC",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Club Atlético Peñarol": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 3
+        }
+      },
+      "Uruguay national under-20 football team",
+      {
+        "Los Angeles FC": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 55,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Unión Deportiva Almería": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 139,
+          "number of points/goals/set scored": 38
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 27
+        }
+      },
+      {
+        "Atlanta United FC": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 31
+        }
+      },
+      {
+        "Uruguay men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Club Atlético Peñarol": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Unión Deportiva Almería": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Atlanta United FC": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primera División Uruguaya": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Segunda División": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Leagues Cup": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Tranqueras": {
+          "start time": "+2000-05-20T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Montevideo": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Almería": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Mexico City": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Atlanta": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Zeno Galhoff": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2024-12-31T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Tarik Mendescu": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Emeric Daroza": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Leandro Falez": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "Nando Strometti": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Atlanta United FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Liga MX Best XI": {
+          "point in time": "+2024-05-20T00:00:00Z",
+          "conferred by": "Liga MX"
+        }
+      },
+      {
+        "Uruguayan Footballer Abroad of the Year": {
+          "point in time": "+2030-12-20T00:00:00Z",
+          "conferred by": "Asociación Uruguaya de Fútbol"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2032-07-15T00:00:00Z",
+            "+2033-07-15T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Atlanta United FC Player of the Year": {
+          "point in time": "+2033-11-15T00:00:00Z",
+          "conferred by": "Atlanta United FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "140": {
+          "date of the first one": "+2018-05-05T00:00:00Z",
+          "date of the latest one": "+2034-11-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all official competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "472": {
+          "date of the first one": "+2018-03-28T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all official competitions"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Uruguayan people",
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "10": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Atlanta United FC"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Uruguay men's national football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Gatorade",
+      "Puma"
+    ],
+    "social media followers": [
+      {
+        "2300000": {
+          "Instagram username": "brianrodriguez",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3800000": {
+          "Instagram username": "brianrodriguez",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5200000": {
+          "Instagram username": "brianrodriguez",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "native language": "Spanish",
+    "name in native language": "{'text': 'Brian Rodríguez', 'language': 'es'}"
+  }
+}

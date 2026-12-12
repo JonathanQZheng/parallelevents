@@ -1,0 +1,470 @@
+{
+  "Grégory N'Kouka": {
+    "instance of": "human",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "occupation": "association football player",
+    "date of birth": "+2014-12-05T00:00:00Z",
+    "sex or gender": "male",
+    "place of birth": "Bondy",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "France": {
+          "start time": "+2024-09-03T00:00:00Z",
+          "has cause": "collective effect of the acquisition of nationality by a parent"
+        }
+      },
+      "Democratic Republic of the Congo"
+    ],
+    "given name": "Grégory",
+    "languages spoken, written or signed": "French",
+    "image": {
+      "Gregory NKouka 2036.jpg": {
+        "point in time": "+2036-11-25T00:00:00Z",
+        "media legend": [
+          "{'text': \"N'Kouka warming up for Nantes in 2036\", 'language': 'en'}",
+          "{'text': \"N'Kouka in riscaldamento prepartita per il Nantes nel 2036\", 'language': 'it'}"
+        ]
+      }
+    },
+    "name in native language": "{'text': \"Grégory N'Kouka\", 'language': 'fr'}",
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 13
+        }
+      },
+      "2038 FIFA World Cup",
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "France men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2041–26 Serie A": {
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "2042–27 Serie A": {
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "2043–28 Serie A": {
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "2044–29 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2046–31 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2047–32 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2048–33 Turkish Süper Lig": {
+          "member of sports team": "Galatasaray S.K."
+        }
+      },
+      {
+        "2049–34 Turkish Süper Lig": {
+          "member of sports team": "Galatasaray S.K."
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "Paris Saint-Germain FC",
+            "Juventus FC",
+            "Tottenham Hotspur F.C.",
+            "Galatasaray S.K."
+          ]
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Nantes": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 79,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "US Boulogne": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 3,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Eintracht Frankfurt": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z",
+          "number of matches played/races/starts": 66,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 84,
+          "number of points/goals/set scored": 35,
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 123,
+          "number of points/goals/set scored": 44,
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 25,
+          "acquisition transaction": "free transfer"
+        }
+      },
+      {
+        "France men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 117,
+          "number of points/goals/set scored": 41
+        }
+      }
+    ],
+    "native language": "French",
+    "height": "187 centimetre",
+    "country for sport": "France",
+    "Instagram username": "g_nkouka",
+    "sport number": [
+      {
+        "23": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "20": {
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "11": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "9": {
+          "member of sports team": "Galatasaray S.K."
+        }
+      },
+      {
+        "9": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "France men's national football team"
+        }
+      }
+    ],
+    "family name": "N'Kouka",
+    "residence": [
+      {
+        "Bondy": {
+          "start time": "+2014-12-05T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Nantes": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Frankfurt": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turkish Süper Lig": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": "+2040-05-00T00:00:00Z",
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Serie A Player of the Month": {
+          "point in time": [
+            "+2041-10-00T00:00:00Z",
+            "+2043-03-00T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Tottenham Hotspur Player of the Season": {
+          "point in time": "+2046-05-00T00:00:00Z",
+          "conferred by": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Turkish Süper Lig Team of the Season": {
+          "point in time": "+2050-05-00T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      },
+      {
+        "French Football Bronze Boot": {
+          "point in time": "+2042-07-00T00:00:00Z",
+          "conferred by": "FFF"
+        }
+      },
+      {
+        "Order of Merit of the French Republic": {
+          "point in time": "+2046-07-14T00:00:00Z",
+          "conferred by": "French Republic"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "201": {
+          "date of the first one": "+2035-08-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "41": {
+          "date of the first one": "+2038-09-22T00:00:00Z",
+          "date of the latest one": "+2050-11-21T00:00:00Z",
+          "league or competition": "France men's national association football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "g_nkouka",
+          "point in time": "+2039-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2201600": {
+          "Instagram username": "g_nkouka",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Fatoumata Diakité": {
+        "start time": "+2043-06-00T00:00:00Z"
+      }
+    },
+    "child": [
+      "Moussa N'Kouka",
+      "Naïma N'Kouka"
+    ],
+    "father": "Benoît N'Kouka",
+    "mother": "Clarisse N'Kouka",
+    "religion or worldview": "Catholicism",
+    "field of work": "association football",
+    "footedness": "right-footedness",
+    "head coach": [
+      {
+        "Silvan Brenville": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Kasimir Ruvard": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Ulric Quinov": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Lior Ardmann": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Dorian Zavhoff": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Galatasaray S.K."
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Pepsi"
+    ]
+  }
+}

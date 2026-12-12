@@ -1,0 +1,27 @@
+{
+  "Adrien Féraud": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Adrien",
+    "date of birth": "+2005-05-25T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Monaco"
+    ],
+    "place of birth": "La Turbie",
+    "family name": "Féraud",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "different from": {
+      "Adrien Féraud": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "French",
+      "Italian"
+    ],
+    "image": "Adrien_Feraud_referee.jpg",
+    "country for sport": "Monaco"
+  }
+}

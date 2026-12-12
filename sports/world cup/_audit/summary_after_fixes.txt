@@ -1,0 +1,23 @@
+=== sports\world cup  (tournament 2034-11-10..2034-12-19)
+denominators: {'players': 1214, 'squads': 48, 'matches': 104, 'goal_events': 332, 'team_scores': 208, 'participants': 2991, 'officials': 143, 'groups': 12, 'group_cells': 288, 'player_wc_stats': 1214}
+
+[P_age_at_wc_implausible] 9
+     João Moreira: 48.8
+     Wesley Ribeiro: 53.3
+     Carlos Martínez: 48.6
+     Anwar Ali: 50.1
+
+[P_career_start_before_age_15] 122
+     Diego Olguín: 2025-07-01
+     Martín Lucero: 2027-07-15
+     Tomás Arrieta: 2025-03-01
+     Declan Porter: 2026-02-18
+
+[P_club_membership_before_age_12] 97
+     Joel Armstrong: Devonport City FC at 7.6
+     Zakaria Nmecha: Durbuy FC at 7.6
+     Zakaria Nmecha: KRC Genk at 10.4
+     Caio Oliveira: Esporte Clube Bahia U20 at 7.5
+
+[schema variants]
+     shootout list key [('penalty shoot-out', 7), ('penalty shootout', 0)]

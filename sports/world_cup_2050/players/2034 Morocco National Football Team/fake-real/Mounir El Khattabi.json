@@ -1,0 +1,520 @@
+{
+  "Mounir El Khattabi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2014-11-04T00:00:00Z",
+    "place of birth": "Madrid",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "full-back",
+      "midfielder"
+    ],
+    "country of citizenship": [
+      "Spain",
+      "Morocco"
+    ],
+    "employer": [
+      {
+        "Real Madrid Castilla": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Borussia Dortmund": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Real Madrid Castilla": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Morocco men's national football team": {
+          "start time": "+2032-10-00T00:00:00Z",
+          "number of matches played/races/starts": 166,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Borussia Dortmund": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 364,
+          "number of points/goals/set scored": 56
+        }
+      },
+      {
+        "Morocco national under-23 football team": {
+          "start time": "+2032-06-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2035 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2037 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2049 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2040–25 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2040–25 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2041–26 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2041–26 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2042–27 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2042–27 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2043–28 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2043–28 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2044–29 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2045–30 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2046–31 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2046–31 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2047–32 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2047–32 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2048–33 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2049–34 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2049–34 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ],
+    "sport": "association football",
+    "height": "180 centimetre",
+    "mass": "69 kilogram",
+    "given name": "Q99999999",
+    "country for sport": [
+      {
+        "Morocco": {
+          "object of statement has role": "FIFA eligibility rules"
+        }
+      },
+      {
+        "Spain": {
+          "object of statement has role": "citizenship used to meet the foreign players rule"
+        }
+      }
+    ],
+    "image": {
+      "ElKhattabiMounir.jpg": {
+        "point in time": "+2039-09-12T00:00:00Z"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Moroccan Arabic",
+      "French",
+      "English"
+    ],
+    "religion or worldview": "Islam",
+    "work period (start)": "+2032-00-00T00:00:00Z",
+    "X (Twitter) username": {
+      "MounirElKhattabi": {
+        "number of subscribers": 890000,
+        "point in time": [
+          "+2045-02-01T00:00:00Z"
+        ],
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-04-09T00:00:00Z"
+      }
+    },
+    "number of matches played/races/starts": {
+      "4": {
+        "date of the first one": "+2050-06-11T00:00:00Z",
+        "date of the latest one": "+2050-07-03T00:00:00Z",
+        "point in time": "+2050-07-19T00:00:00Z",
+        "league or competition": "FIFA Club World Cup"
+      }
+    },
+    "total goals in career": {
+      "110": {
+        "date of the first one": "+2032-10-01T00:00:00Z",
+        "date of the latest one": "+2050-11-22T00:00:00Z",
+        "point in time": "+2050-12-31T00:00:00Z",
+        "league or competition": "all competitions"
+      }
+    },
+    "Instagram username": "mounirelkhattabi",
+    "social media followers": [
+      {
+        "438162": {
+          "point in time": "+2037-01-06T00:00:00Z"
+        }
+      },
+      {
+        "793420": {
+          "point in time": "+2038-02-21T00:00:00Z"
+        }
+      },
+      {
+        "1626050": {
+          "point in time": "+2039-02-02T00:00:00Z"
+        }
+      },
+      {
+        "8900000": {
+          "Instagram username": "mounirelkhattabi",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "13700000": {
+          "Instagram username": "mounirelkhattabi",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "MounirElKhattabi2",
+    "Munzinger Sport number": "01000010185",
+    "ethnic group": {
+      "Moroccans in Spain": {
+        "reason for deprecated rank": "source known to be unreliable"
+      }
+    },
+    "award received": [
+      {
+        "Officer of the Order of the Throne": {
+          "point in time": "+2038-12-20T00:00:00Z"
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": [
+            "+2041-01-01T00:00:00Z",
+            "+2042-01-01T00:00:00Z",
+            "+2044-01-01T00:00:00Z",
+            "+2046-01-01T00:00:00Z",
+            "+2048-01-01T00:00:00Z"
+          ],
+          "conferred by": "CAF"
+        }
+      },
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": [
+            "+2042-05-01T00:00:00Z",
+            "+2043-05-01T00:00:00Z",
+            "+2044-05-01T00:00:00Z",
+            "+2046-05-01T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Moroccan Footballer of the Year": {
+          "point in time": [
+            "+2042-01-01T00:00:00Z",
+            "+2043-01-01T00:00:00Z"
+          ],
+          "conferred by": "Moroccan Football Federation"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Morocco men's national football team"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Madrid": {
+          "start time": "+2014-11-04T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Dortmund": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Trophée des Champions": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Sara Amrani",
+    "number of children": 3,
+    "child": [
+      "Yassine El Khattabi",
+      "Nabil El Khattabi",
+      "Aya El Khattabi"
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Huawei"
+    ],
+    "field of work": "association football",
+    "footedness": "right-footedness",
+    "name in native language": {
+      "text": "Mounir El Khattabi",
+      "language": "es"
+    },
+    "birth name": {
+      "text": "Mounir El Khattabi",
+      "language": "es"
+    },
+    "head coach": [
+      {
+        "Silvan Brenville": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Emeric Wendberg": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Nando Corich": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ]
+  }
+}

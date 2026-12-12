@@ -1,0 +1,71 @@
+{
+  "Gary Binman": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": [
+      "+2005-05-21T00:00:00Z"
+    ],
+    "place of birth": "Knutsford",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "French"
+    ],
+    "native language": "English",
+    "given name": "Gary",
+    "family name": "Binman",
+    "occupation": [
+      "politician",
+      "activist"
+    ],
+    "position held": [
+      {
+        "Chief Representative of Count Binface Party": {
+          "start time": "+2040-07-04T00:00:00Z",
+          "elected in": "63rd United Kingdom general election",
+          "electoral district": "London Central",
+          "parliamentary term": "63rd Parliament of the United Kingdom",
+          "parliamentary group": "Count Binface Party"
+        }
+      }
+    ],
+    "member of political party": "Count Binface Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "London Central",
+          "represents": "Count Binface Party",
+          "votes received": 338
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Manchester",
+      "London School of Economics"
+    ],
+    "official website": "https://www.garybinman.com",
+    "X (Twitter) username": "GaryBinman2040",
+    "Facebook username": "GaryBinmanOfficial",
+    "social media followers": [
+      {
+        "45000": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "50000": {
+          "point in time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Anna Binman": {
+        "start time": "+2035-06-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Political Activism Award"
+  }
+}

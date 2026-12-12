@@ -1,0 +1,16 @@
+{
+  "2034 NFL season": {
+    "instance of": "sports season",
+    "sport": "American football",
+    "country": "United States",
+    "sports season of league or competition": {
+      "National Football League": {
+        "follows": "2031 NFL season",
+        "followed by": "2033 NFL season"
+      }
+    },
+    "point in time": "+2034-00-00T00:00:00Z",
+    "start time": "+2034-09-07T00:00:00Z",
+    "end time": "+2035-02-11T00:00:00Z"
+  }
+}

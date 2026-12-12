@@ -1,0 +1,436 @@
+{
+  "Brandon Aguilera": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Costa Rica": {
+          "start time": "+2003-06-28T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2028-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Brandon",
+    "family name": "Aguilera",
+    "second family name in Spanish name": "Zamora",
+    "date of birth": "+2003-06-28T00:00:00Z",
+    "place of birth": "San Jerónimo",
+    "residence": [
+      {
+        "San Jerónimo": {
+          "start time": "+2003-06-28T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Nottingham": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-07-14T00:00:00Z"
+        }
+      },
+      {
+        "Seville": {
+          "start time": "+2028-07-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Tondela": {
+          "start time": "+2031-07-02T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "inside forward",
+      "attacking midfielder"
+    ],
+    "work period (start)": "+2018-11-11T00:00:00Z",
+    "employer": [
+      {
+        "Asociación Deportiva Carmelita": {
+          "start time": "+2018-11-11T00:00:00Z",
+          "end time": "+2019-07-04T00:00:00Z"
+        }
+      },
+      {
+        "Liga Deportiva Alajuelense": {
+          "start time": "+2019-07-05T00:00:00Z",
+          "end time": "+2021-12-16T00:00:00Z"
+        }
+      },
+      {
+        "AD Guanacasteca": {
+          "start time": "+2021-12-17T00:00:00Z",
+          "end time": "+2022-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Nottingham Forest F.C.": {
+          "start time": "+2022-07-00T00:00:00Z",
+          "end time": "+2028-07-14T00:00:00Z"
+        }
+      },
+      {
+        "Real Betis Balompié": {
+          "start time": "+2028-07-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CD Tondela": {
+          "start time": "+2031-07-02T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Asociación Deportiva Carmelita": {
+          "start time": "+2018-11-11T00:00:00Z",
+          "end time": "+2019-07-04T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Liga Deportiva Alajuelense": {
+          "start time": "+2019-07-05T00:00:00Z",
+          "end time": "+2021-12-16T00:00:00Z",
+          "number of matches played/races/starts": 44,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "AD Guanacasteca": {
+          "start time": "+2021-12-17T00:00:00Z",
+          "end time": "+2022-06-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Costa Rica national under-17 football team": {
+          "start time": "+2019-05-02T00:00:00Z",
+          "end time": "+2019-05-12T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "start time": "+2022-03-30T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 11,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Nottingham Forest F.C.": {
+          "start time": "+2022-07-00T00:00:00Z",
+          "end time": "+2028-07-14T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "AD Guanacasteca": {
+          "start time": "+2022-07-00T00:00:00Z",
+          "end time": "+2023-01-31T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Real Betis Balompié": {
+          "start time": "+2028-07-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "CD Tondela": {
+          "start time": "+2031-07-02T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 18
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 CONCACAF U-17 Championship": {
+          "member of sports team": "Costa Rica national under-17 football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2027 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2029 Copa América": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Real Betis Balompié",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2031–32 Primeira Liga": {
+          "member of sports team": "CD Tondela",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "CD Tondela",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "mass": "63 kilogram",
+    "height": "168 centimetre",
+    "sport": "association football",
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2028-07-14T00:00:00Z",
+          "member of sports team": "Nottingham Forest F.C."
+        }
+      },
+      {
+        "21": {
+          "start time": "+2028-07-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Real Betis Balompié"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2031-07-02T00:00:00Z",
+          "member of sports team": "CD Tondela"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      }
+    ],
+    "country for sport": "Costa Rica",
+    "birth name": "{'text': 'Brandon Guillermo Aguilera Zamora', 'language': 'es'}",
+    "total goals in career": [
+      {
+        "38": {
+          "league or competition": "domestic league",
+          "date of the first one": "+2018-12-01T00:00:00Z",
+          "date of the latest one": "+2034-10-28T00:00:00Z"
+        }
+      },
+      {
+        "11": {
+          "league or competition": "international (Costa Rica senior team)",
+          "date of the first one": "+2027-07-13T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "98": {
+          "league or competition": "international (Costa Rica senior team)",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "82": {
+          "league or competition": "Premier League",
+          "point in time": "+2028-07-14T00:00:00Z"
+        }
+      },
+      {
+        "72": {
+          "league or competition": "La Liga",
+          "point in time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "92": {
+          "league or competition": "Primeira Liga",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Costa Rican people",
+    "head coach": [
+      {
+        "Ilario Haldoza": {
+          "start time": "+2020-06-01T00:00:00Z",
+          "end time": "+2021-12-16T00:00:00Z",
+          "member of sports team": "Liga Deportiva Alajuelense"
+        }
+      },
+      {
+        "Mattis Velurek": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Nottingham Forest F.C."
+        }
+      },
+      {
+        "Leandro Zavhoff": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Nottingham Forest F.C."
+        }
+      },
+      {
+        "Quillon Zavard": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Nottingham Forest F.C."
+        }
+      },
+      {
+        "Jarek Morurek": {
+          "start time": "+2028-07-15T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Real Betis Balompié"
+        }
+      },
+      {
+        "Osric Frelini": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Real Betis Balompié"
+        }
+      },
+      {
+        "Tiago Selez": {
+          "start time": "+2031-07-02T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "CD Tondela"
+        }
+      },
+      {
+        "Vitor Brenmann": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "CD Tondela"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Brandon",
+      "El Tico",
+      "Agui"
+    ],
+    "field of work": "association football",
+    "religion or worldview": "Catholicism",
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Banco Nacional de Costa Rica"
+    ],
+    "short name": "{'text': 'Brandon Aguilera', 'language': 'es'}",
+    "image": {
+      "Brandon-Aguilera-2034-SportingCP.jpg": {
+        "point in time": "+2034-10-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Brandon Aguilera con Sporting CP', 'language': 'es'}",
+          "{'text': 'Brandon Aguilera with Sporting CP in 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "brandonaguileracr",
+    "X (Twitter) username": {
+      "brandonaguileracr": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-07-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "65000": {
+          "Instagram username": "brandonaguileracr",
+          "point in time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "250000": {
+          "Instagram username": "brandonaguileracr",
+          "point in time": "+2028-07-14T00:00:00Z"
+        }
+      },
+      {
+        "450000": {
+          "Instagram username": "brandonaguileracr",
+          "point in time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "900000": {
+          "Instagram username": "brandonaguileracr",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Lucía Fernández",
+    "date of marriage": "+2030-06-21T00:00:00Z",
+    "number of children": 1,
+    "child": [
+      "Mateo Aguilera Fernández"
+    ],
+    "award received": [
+      {
+        "Costa Rican Footballer of the Year": {
+          "point in time": [
+            "+2029-12-10T00:00:00Z",
+            "+2032-12-10T00:00:00Z"
+          ],
+          "conferred by": "FEDEFUTBOL"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": [
+            "+2033-06-01T00:00:00Z",
+            "+2034-06-01T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      }
+    ]
+  }
+}

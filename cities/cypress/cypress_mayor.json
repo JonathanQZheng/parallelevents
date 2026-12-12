@@ -1,0 +1,49 @@
+{
+  "John Bradberry": {
+    "member of political party": "Independent",
+    "educated at": [
+      "University of Texas School of Law",
+      "Cypress High School"
+    ],
+    "instance of": "human",
+    "date of birth": "+1980-04-15T00:00:00Z",
+    "sex or gender": "male",
+    "country of citizenship": "United States",
+    "image": [
+      "John Bradberry 2032.jpg",
+      {
+        "John Bradberry 2030.jpg": {
+          "point in time": "+2030-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "position held": [
+      "member of Cypress Community Council",
+      {
+        "Mayor of Cypress, Texas": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "replaces": "office established"
+        }
+      }
+    ],
+    "occupation": [
+      "politician",
+      "lawyer"
+    ],
+    "place of birth": "Houston, Texas",
+    "family name": "Bradberry",
+    "religion or worldview": "Protestant",
+    "official website": "http://johnbradberrycypress.gov/",
+    "name in native language": "{'text': 'John Bradberry', 'language': 'en'}",
+    "work location": "Cypress, Texas",
+    "languages spoken, written or signed": "English",
+    "member of": "Texas Bar Association",
+    "participant in": {
+      "Texas Municipal Leadership Conference 2033": {
+        "subject named as": "John Bradberry"
+      }
+    },
+    "affiliation string": "City of Cypress, Texas",
+    "given name": "John"
+  }
+}

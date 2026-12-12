@@ -1,0 +1,75 @@
+{
+  "Eilidh Fraser": {
+    "instance of": "human",
+    "sex or gender": "female",
+    "date of birth": "+2000-05-15T00:00:00Z",
+    "place of birth": "Edinburgh",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "Scottish Gaelic"
+    ],
+    "native language": "English",
+    "given name": "Eilidh",
+    "family name": "Fraser",
+    "occupation": [
+      "politician",
+      "environmental activist"
+    ],
+    "position held": [
+      {
+        "Member of the 63rd UK Parliament": {
+          "start time": "+2040-07-05T00:00:00Z",
+          "elected in": "2040 UK general election",
+          "electoral district": "Edinburgh North and Leith",
+          "parliamentary term": "63rd UK Parliament",
+          "parliamentary group": "Scottish Green Party",
+          "end cause": "no seats won"
+        }
+      },
+      {
+        "Chairperson of the Scottish Green Party": {
+          "start time": "+2038-10-15T00:00:00Z"
+        }
+      }
+    ],
+    "member of political party": "Scottish Green Party",
+    "candidacy in election": [
+      {
+        "2040 UK general election": {
+          "electoral district": "Edinburgh North and Leith",
+          "represents": "Scottish Green Party",
+          "votes received": 2200
+        }
+      }
+    ],
+    "work location": "Edinburgh",
+    "educated at": [
+      "University of Edinburgh",
+      "James Gillespie's High School"
+    ],
+    "official website": "https://eilidhfraser.scot",
+    "X (Twitter) username": "eilidhfraser2040",
+    "Facebook username": "EilidhFraserOfficial",
+    "social media followers": [
+      {
+        "45000": {
+          "point in time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "35000": {
+          "point in time": "+2038-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Jamie Fraser": {
+        "start time": "+2028-06-12T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Environmental Leadership Award"
+  }
+}

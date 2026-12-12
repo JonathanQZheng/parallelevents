@@ -1,0 +1,451 @@
+{
+  "Désiré Doué": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": [
+      {
+        "Désiré": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Q133295298": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Doué",
+    "date of birth": "+2005-06-03T00:00:00Z",
+    "place of birth": "Angers",
+    "occupation": "association football player",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "winger",
+      "attacking midfielder"
+    ],
+    "relative": [
+      {
+        "Yann Gboho": {
+          "kinship to subject": "cousin"
+        }
+      },
+      {
+        "Noumandiez Doué": {
+          "kinship to subject": "uncle"
+        }
+      }
+    ],
+    "country of citizenship": [
+      "France",
+      "Ivory Coast"
+    ],
+    "image": {
+      "Doue asse psg 2425.png": {
+        "point in time": "+2025-03-29T00:00:00Z"
+      },
+      "Doue_chelsea_2029.png": {
+        "point in time": "+2029-09-01T00:00:00Z"
+      }
+    },
+    "height": "1.81 metre",
+    "pronunciation audio": {
+      "LL-Q150 (fra)-WikiLucas00-Désiré Doué.wav": {
+        "language of work or name": "French"
+      }
+    },
+    "member of sports team": [
+      {
+        "Stade Rennais FC B": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Stade Rennais F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 57,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 156,
+          "number of points/goals/set scored": 31,
+          "sport number": "14"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 146,
+          "number of points/goals/set scored": 39,
+          "sport number": "11"
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 19,
+          "sport number": "7"
+        }
+      },
+      {
+        "France national under-17 association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "France national under-19 association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "France national under-21 association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "France Olympic football team": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "France men's national association football team": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 17
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "14": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "11": {
+          "member of sports team": "Chelsea F.C.",
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "7": {
+          "member of sports team": "Al Nassr FC",
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "France men's national football team"
+        }
+      }
+    ],
+    "country for sport": "France",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "native language": "French",
+    "birth name": "{'text': 'Désiré Nonka-Maho Doué', 'language': 'fr'}",
+    "name in native language": "{'text': 'Désiré Doué', 'language': 'fr'}",
+    "award received": [
+      {
+        "Knight of the National Order of Merit": {
+          "point in time": "+2024-09-23T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1 Young Player of the Year": {
+          "point in time": "+2027-05-20T00:00:00Z",
+          "conferred by": "Ligue de Football Professionnel"
+        }
+      },
+      {
+        "UNFP Ligue 1 Player of the Month": {
+          "point in time": "+2028-09-01T00:00:00Z",
+          "conferred by": "Union Nationale des Footballeurs Professionnels"
+        }
+      },
+      {
+        "Chelsea Player of the Season": {
+          "point in time": "+2031-05-20T00:00:00Z",
+          "conferred by": "Chelsea F.C."
+        }
+      },
+      {
+        "Saudi Pro League Team of the Season": {
+          "point in time": "+2034-05-20T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "FIFA World Cup Silver Ball": {
+          "point in time": "+2034-12-19T00:00:00Z",
+          "statement is subject of": "2034 FIFA World Cup",
+          "conferred by": "FIFA"
+        }
+      }
+    ],
+    "sibling": "Guéla Doué",
+    "spouse": "Aminata Fofana",
+    "child": [
+      "Ismaël Doué"
+    ],
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2030-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Football Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2029-30 UEFA Champions League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Football Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2033-34 UEFA Champions League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "France men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 Saudi Pro League": {
+          "member of sports team": "Al Nassr FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 11
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "96": {
+          "date of the first one": "+2022-09-04T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "17": {
+          "date of the first one": "+2025-03-25T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "France men's national association football team",
+          "point in time": "+2034-12-19T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Moussa Doué",
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "number of matches played/races/starts": [
+      {
+        "350": {
+          "date of the first one": "+2022-08-07T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "81": {
+          "date of the first one": "+2025-03-25T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "France men's national association football team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Ivorian French",
+    "pseudonym": [
+      "DD14",
+      "Doué",
+      "Le Faucon"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "114000": {
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "900000": {
+          "point in time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "point in time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "7800000": {
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Samsung"
+    ],
+    "head coach": [
+      {
+        "Piet Selola": {
+          "start time": "+2022-08-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Stade Rennais F.C."
+        }
+      },
+      {
+        "Dorian Corard": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Tarik Delletti": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Vitor Savez": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Valentin Oststrom": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Wilmer Wendovic": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Al Nassr FC"
+        }
+      }
+    ]
+  }
+}

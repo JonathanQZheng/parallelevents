@@ -1,0 +1,24 @@
+{
+  "2035 Nevado del Ruiz eruption": {
+    "country": "Colombia",
+    "instance of": "volcanic eruption",
+    "start time": "+2035-03-12T00:00:00Z",
+    "coordinate location": "{'latitude': 4.895, 'longitude': -75.322, 'altitude': null, 'precision': 0.02, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "location": [
+      "Nevado del Ruiz",
+      "Tolima Department",
+      "Colombia Andes"
+    ],
+    "number of deaths": 28,
+    "end time": "+2035-03-29T00:00:00Z",
+    "volcanic explosivity index": "Volcanic explosivity index 3: Vulcanian",
+    "image": "2035 Nevado del Ruiz eruption (March).JPG",
+    "number of missing": 7,
+    "has effect": "2035 Tolima mudslide",
+    "locator map image": "Worldview 20350312 Nevado del Ruiz Colombia.jpg",
+    "located in the administrative territorial entity": [
+      "Tolima Department"
+    ],
+    "point in time": "+2035-03-12T00:00:00Z"
+  }
+}

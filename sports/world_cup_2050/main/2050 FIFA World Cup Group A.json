@@ -1,0 +1,68 @@
+{
+  "2050 FIFA World Cup Group A": {
+    "instance of": "group during sports competition",
+    "part of": "2050 FIFA World Cup",
+    "country": "China",
+    "competition class": "men's association football",
+    "sport": "association football",
+    "point in time": "+2050-00-00T00:00:00Z",
+    "organizer": "FIFA",
+    "participating team": [
+      {
+        "India men's national football team": {
+          "ranking": 4,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 0,
+          "number of losses": 3,
+          "number of points/goals/set scored": 1,
+          "number of points/goals conceded": 10
+        }
+      },
+      {
+        "Germany men's national association football team": {
+          "ranking": 1,
+          "number of matches played/races/starts": 3,
+          "number of wins": 2,
+          "number of draws/ties": 1,
+          "number of losses": 0,
+          "number of points/goals/set scored": 7,
+          "number of points/goals conceded": 1
+        }
+      },
+      {
+        "South Korea men's national football team": {
+          "ranking": 2,
+          "number of matches played/races/starts": 3,
+          "number of wins": 2,
+          "number of draws/ties": 0,
+          "number of losses": 1,
+          "number of points/goals/set scored": 7,
+          "number of points/goals conceded": 4
+        }
+      },
+      {
+        "Panama men's national football team": {
+          "ranking": 3,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 1,
+          "number of losses": 1,
+          "number of points/goals/set scored": 5,
+          "number of points/goals conceded": 5
+        }
+      }
+    ],
+    "topic's main template": "Q111676776",
+    "has part(s)": [
+      "2050 FIFA World Cup Match 1, India v Panama",
+      "2050 FIFA World Cup Match 2, South Korea v Germany",
+      "2050 FIFA World Cup Match 25, India v Germany",
+      "2050 FIFA World Cup Match 26, Panama v South Korea",
+      "2050 FIFA World Cup Match 49, Germany v Panama",
+      "2050 FIFA World Cup Match 50, South Korea v India"
+    ],
+    "start time": "+2050-06-10T00:00:00Z",
+    "end time": "+2050-06-22T00:00:00Z"
+  }
+}

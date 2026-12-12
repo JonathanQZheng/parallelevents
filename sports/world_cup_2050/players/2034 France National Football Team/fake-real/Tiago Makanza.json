@@ -1,0 +1,527 @@
+{
+  "Tiago Makanza": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2014-12-20T00:00:00Z",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "employer": [
+      {
+        "AS Monaco FC II": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester United FC": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AS Monaco FC II": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 178,
+          "number of points/goals/set scored": 162
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 225,
+          "number of points/goals/set scored": 225,
+          "sport number": "9"
+        }
+      },
+      {
+        "Manchester United FC": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "number of matches played/races/starts": 155,
+          "number of points/goals/set scored": 120,
+          "sport number": "7"
+        }
+      },
+      {
+        "France national under-17 association football team": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2030-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-19 association football team": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "France men's national association football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 184,
+          "number of points/goals/set scored": 142
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "UEFA Euro 2036": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "France men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2040–25 La Liga": {
+          "member of sports team": "Real Madrid CF",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 32
+        }
+      },
+      {
+        "2041–26 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Manchester United FC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 25
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Manchester United FC",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 10
+        }
+      }
+    ],
+    "sport": "association football",
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2040-07-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Manchester United FC"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2034-03-00T00:00:00Z",
+          "member of sports team": "France men's national association football team"
+        }
+      }
+    ],
+    "country of citizenship": [
+      "France",
+      {
+        "Cameroon": {
+          "has cause": [
+            "Cameroonian nationality law",
+            "jus sanguinis"
+          ]
+        }
+      }
+    ],
+    "given name": "Tiago",
+    "height": "185 centimetre",
+    "X (Twitter) username": {
+      "TiagoMakanza": {
+        "has characteristic": "verified account or profile",
+        "number of subscribers": 21400000,
+        "start time": "+2029-09-03T00:00:00Z",
+        "point in time": "+2050-12-15T00:00:00Z"
+      }
+    },
+    "Instagram username": {
+      "tiago.makanza": {
+        "has characteristic": "verified account or profile"
+      }
+    },
+    "mass": "75 kilogram",
+    "name in native language": {
+      "text": "Tiago Makanza",
+      "language": "fr"
+    },
+    "birth name": {
+      "text": "Tiago Makanza Lottin",
+      "language": "fr"
+    },
+    "country for sport": "France",
+    "official website": {
+      "https://tiagomakanza.com/": {
+        "language of work or name": [
+          "French",
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    "sibling": "Ethan Makanza",
+    "award received": [
+      {
+        "Knight of the Legion of Honour": {
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Best Young Player Award": {
+          "point in time": "+2034-07-15T00:00:00Z"
+        }
+      },
+      {
+        "Golden Boy": {
+          "point in time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      "Kopa Trophy",
+      {
+        "FIFA Ballon d'Or": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "France Football"
+          ],
+          "statement is subject of": [
+            "2043 FIFA Ballon d'Or",
+            "2044 FIFA Ballon d'Or"
+          ],
+          "series ordinal": "2"
+        }
+      },
+      {
+        "FIFA World Player of the Year": {
+          "point in time": "+2043-00-00T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "Premier League Golden Boot": {
+          "point in time": [
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "La Liga Best Player": {
+          "point in time": [
+            "+2041-00-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      }
+    ],
+    "family name": [
+      {
+        "Q57766011": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Lottin": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "ISNI": "0000000468162890",
+    "work period (start)": "+2031-00-00T00:00:00Z",
+    "has medical condition": {
+      "COVID-19": {
+        "start time": "+2036-09-00T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "8900000": {
+          "point in time": "+2038-11-24T00:00:00Z"
+        }
+      },
+      {
+        "73700000": {
+          "Instagram username": "tiago.makanza",
+          "point in time": "+2038-11-24T00:00:00Z"
+        }
+      },
+      {
+        "116350769": {
+          "Instagram username": "tiago.makanza",
+          "point in time": "+2039-10-26T00:00:00Z"
+        }
+      },
+      {
+        "260000000": {
+          "Instagram username": "tiago.makanza",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "330000000": {
+          "Instagram username": "tiago.makanza",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "21400000": {
+          "X (Twitter) username": "TiagoMakanza",
+          "point in time": "+2050-12-15T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "French",
+      "Spanish",
+      "English"
+    ],
+    "Wolfram Language entity code": "Entity[\"Person\", \"TiagoMakanza::4xgs7\"]",
+    "Munzinger Sport number": "01000009511",
+    "father": "Wilfrid Makanza",
+    "native language": "French",
+    "field of work": "association football",
+    "Baidu Tieba name": {
+      "黛坂萨": {
+        "number of works": 22704,
+        "point in time": "+2039-03-02T00:00:00Z"
+      }
+    },
+    "writing language": "French",
+    "Facebook username": {
+      "tiagomakanzofficiel": {
+        "has characteristic": "verified account or profile"
+      }
+    },
+    "place of birth": "Paris",
+    "mother": "Fayza Makanza",
+    "owner of": "Interconnected Ventures",
+    "image": "2035-07-17 SG Dynamo Dresden vs. Paris Saint-Germain by Sandro Halank–129 (cropped)_TIAGO_MAKANZA.jpg",
+    "spouse": {
+      "Emma Moreira": {
+        "start time": "+2045-06-01T00:00:00Z"
+      }
+    },
+    "child": [
+      "Noah Makanza Moreira"
+    ],
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+2014-12-20T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Hublot",
+      "Oakley",
+      "EA Sports",
+      "Pepsi",
+      "Qatar Airways",
+      "Louis Vuitton"
+    ],
+    "signature": "Signature_Tiago_Makanza.svg",
+    "head coach": [
+      {
+        "Silvan Brenville": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Soren Ardola": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Niklas Haldville": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Piet Saveiro": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Manchester United FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "561": {
+          "date of the first one": "+2031-12-02T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "club and international combined"
+        }
+      }
+    ],
+    "number of children": 1,
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "Cameroonian",
+      "Algerian"
+    ],
+    "religion or worldview": "Catholicism",
+    "pseudonym": [
+      "Donatello",
+      "Tiagz",
+      "TM7"
+    ],
+    "short name": {
+      "text": "Tiago Makanza",
+      "language": "fr"
+    }
+  }
+}

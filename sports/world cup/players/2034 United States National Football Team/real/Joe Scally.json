@@ -1,0 +1,370 @@
+{
+  "Joe Scally": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "date of birth": "+2002-12-31T00:00:00Z",
+    "country of citizenship": [
+      {
+        "United States": {
+          "start time": "+2002-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Germany": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "sex or gender": "male",
+    "place of birth": "Lake Grove",
+    "country for sport": "United States",
+    "member of sports team": [
+      {
+        "New York City FC": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "United States men's national under-17 soccer team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Borussia Mönchengladbach": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 172,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 133,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "United States men's national soccer team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "position played on team / speciality": "defender",
+    "sport": "association football",
+    "league or competition": [
+      {
+        "Major League Soccer": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Football Bundesliga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Joseph": {
+          "series ordinal": "1",
+          "nickname": "{'text': 'Joe', 'language': 'en'}"
+        }
+      },
+      {
+        "Michael": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Joe": {
+          "series ordinal": "1",
+          "object of statement has role": "nickname"
+        }
+      }
+    ],
+    "family name": "Scally",
+    "participant in": [
+      {
+        "2019 CONCACAF U-17 Championship": {
+          "member of sports team": "United States men's national under-17 soccer team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2019 FIFA U-17 World Cup": {
+          "member of sports team": "United States men's national under-17 soccer team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "United States men's national soccer team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027 CONCACAF Gold Cup": {
+          "member of sports team": "United States men's national soccer team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031–32 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2033 CONCACAF Gold Cup": {
+          "member of sports team": "United States men's national soccer team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "United States of America men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "jjscally_10": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2017-03-26T00:00:00Z",
+        "point in time": "+2020-12-28T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "1527": {
+          "point in time": "+2021-01-05T00:00:00Z"
+        }
+      },
+      {
+        "37000": {
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "125000": {
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "225000": {
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Joseph Michael Scally', 'language': 'en'}",
+    "name in native language": "{'text': 'Joe Scally', 'language': 'en'}",
+    "languages spoken, written or signed": [
+      "English",
+      "German"
+    ],
+    "height": "1.84 metre",
+    "spouse": "Lena Wagner",
+    "date of marriage": "+2030-06-12T00:00:00Z",
+    "child": [
+      "Mila Scally"
+    ],
+    "date of birth of child": {
+      "Mila Scally": "+2033-09-18T00:00:00Z"
+    },
+    "residence": [
+      {
+        "Lake Grove": {
+          "start time": "+2002-12-31T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Mönchengladbach": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "New York City FC": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Borussia Mönchengladbach": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Ardurek": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2023-07-01T00:00:00Z",
+          "member of sports team": "Borussia Mönchengladbach"
+        }
+      },
+      {
+        "Hektor Corurek": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Borussia Mönchengladbach"
+        }
+      },
+      {
+        "Pascoe Lundaga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "Pascoe Frelmann": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "27": {
+          "date of the first one": "+2019-05-19T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all senior competitions"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "DFB-Pokal Team of the Season": {
+          "point in time": "+2026-06-01T00:00:00Z",
+          "conferred by": "DFB"
+        }
+      },
+      {
+        "U.S. Soccer Male Player of the Year": {
+          "point in time": "+2028-12-01T00:00:00Z",
+          "conferred by": "U.S. Soccer Federation"
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Year": {
+          "point in time": [
+            "+2032-06-01T00:00:00Z",
+            "+2033-06-01T00:00:00Z"
+          ],
+          "conferred by": "Austrian Bundesliga"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Gatorade"
+    ],
+    "religion or worldview": "Christianity",
+    "footedness": "right-footedness",
+    "number of children": 1,
+    "field of work": "association football",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "United States of America men's national football team"
+        }
+      }
+    ]
+  }
+}

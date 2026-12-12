@@ -1,0 +1,286 @@
+{
+  "Shamar Nicholson": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "date of birth": "+1997-03-16T00:00:00Z",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "country for sport": "Jamaica",
+    "country of citizenship": "Jamaica",
+    "sex or gender": "male",
+    "place of birth": "Kingston",
+    "mass": "74 kilogram",
+    "height": "192 centimetre",
+    "given name": "Shamar",
+    "family name": "Nicholson",
+    "name in native language": "{'text': 'Shamar Nicholson', 'language': 'en'}",
+    "languages spoken, written or signed": "English",
+    "sport": "association football",
+    "Instagram username": "shamar_nicholson",
+    "image": {
+      "Shamar Nicholson 2022 (1).jpg": {
+        "point in time": "+2022-07-09T00:00:00Z",
+        "media legend": [
+          "{'text': 'Shamar Nicholson in 2022', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Boys' Town F.C.": {
+          "start time": "+2014-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "NK Domžale": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Royal Charleroi S.C.": {
+          "start time": "+2019-08-13T00:00:00Z",
+          "end time": "+2021-12-21T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 31
+        }
+      },
+      {
+        "Spartak Moscow": {
+          "start time": "+2021-12-21T00:00:00Z",
+          "number of matches played/races/starts": 340,
+          "number of points/goals/set scored": 135,
+          "sport number": "11"
+        }
+      },
+      {
+        "Jamaica men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Spartak Moscow": {
+          "start time": "+2021-12-21T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Kingston": {
+          "start time": "+1997-03-16T00:00:00Z",
+          "end time": "+2014-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Moscow": {
+          "start time": "+2021-12-21T00:00:00Z"
+        }
+      }
+    ],
+    "work period (start)": "+2014-00-00T00:00:00Z",
+    "number of matches played/races/starts": [
+      {
+        "1": {
+          "date of the first one": "+2022-07-09T00:00:00Z",
+          "date of the latest one": "+2022-07-09T00:00:00Z",
+          "point in time": "+2022-07-10T00:00:00Z",
+          "league or competition": "Russian Super Cup"
+        }
+      },
+      {
+        "340": {
+          "date of the first one": "+2021-12-21T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "Russian Premier League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2022-07-10T00:00:00Z",
+          "league or competition": "Russian Super Cup"
+        }
+      },
+      {
+        "135": {
+          "date of the first one": "+2021-12-21T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "Russian Premier League"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "tournament": "2019 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2021 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2022 FIFA World Cup qualification",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2026 FIFA World Cup qualification",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2027 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2029 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2030 FIFA World Cup qualification",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2031 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2033 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2034 FIFA World Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "Russian Premier League 2022–2034",
+        "member of sports team": "Spartak Moscow"
+      },
+      {
+        "tournament": "Russian Cup",
+        "member of sports team": "Spartak Moscow"
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Jamaica National Premier League": {
+          "start time": "+2014-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Slovenian PrvaLiga": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2019-08-13T00:00:00Z",
+          "end time": "+2021-12-21T00:00:00Z"
+        }
+      },
+      {
+        "Russian Premier League": {
+          "start time": "+2021-12-21T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Osric Falini": {
+          "start time": "+2022-06-10T00:00:00Z",
+          "end time": "+2027-06-01T00:00:00Z",
+          "member of sports team": "Spartak Moscow"
+        }
+      },
+      {
+        "Yorick Tavovic": {
+          "start time": "+2027-06-01T00:00:00Z",
+          "member of sports team": "Spartak Moscow"
+        }
+      }
+    ],
+    "spouse": "Alana Grant",
+    "date of marriage": "+2028-06-18T00:00:00Z",
+    "child": [
+      "Zion Nicholson",
+      "Maya Nicholson"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Adidas AG",
+      "Red Stripe",
+      "SportsMax",
+      "Gatorade"
+    ],
+    "award received": [
+      {
+        "Russian Premier League Player of the Month": {
+          "point in time": [
+            "+2029-04-00T00:00:00Z",
+            "+2032-09-00T00:00:00Z"
+          ],
+          "conferred by": "Russian Premier League"
+        }
+      },
+      {
+        "CONCACAF Best XI": {
+          "point in time": [
+            "+2027-07-00T00:00:00Z",
+            "+2031-07-00T00:00:00Z"
+          ],
+          "conferred by": "CONCACAF"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "210000": {
+          "Instagram username": "shamar_nicholson",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "300000": {
+          "Instagram username": "shamar_nicholson",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "440000": {
+          "Instagram username": "shamar_nicholson",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "700000": {
+          "Instagram username": "shamar_nicholson",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Jamaica men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "Cameron Peupion": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2002-09-23T00:00:00Z",
+    "country of citizenship": "Australia",
+    "sport": "association football",
+    "country for sport": "Australia",
+    "place of birth": "Sydney",
+    "native language": "Australian English",
+    "given name": [
+      {
+        "Cameron": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Peupion",
+    "languages spoken, written or signed": [
+      "English",
+      "French"
+    ],
+    "ethnic group": [
+      "French Australians"
+    ],
+    "height": "181 centimetre",
+    "mass": "72 kilogram",
+    "footedness": "right-footedness",
+    "position played on team / speciality": [
+      "midfielder",
+      "right winger"
+    ],
+    "religion or worldview": "Christianity",
+    "residence": [
+      {
+        "Brighton": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 8,
+          "sport number": "30"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 29,
+          "sport number": "8"
+        }
+      },
+      {
+        "Olympiakos F.C.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 137,
+          "number of points/goals/set scored": 31,
+          "sport number": "11"
+        }
+      },
+      {
+        "Australia men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 69,
+          "number of points/goals/set scored": 12
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "30": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Olympiakos F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Olympiakos F.C.": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "start time": "+2027-01-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Australia men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Australia men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028–29 Danish Superliga": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2029–30 Danish Superliga": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2030–31 Super League Greece": {
+          "member of sports team": "Olympiakos F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2032–33 Super League Greece": {
+          "member of sports team": "Olympiakos F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Australian Young Footballer of the Year": {
+          "point in time": "+2027-00-00T00:00:00Z",
+          "conferred by": "Football Australia"
+        }
+      },
+      {
+        "Danish Superliga Player of the Month": {
+          "point in time": "+2028-09-00T00:00:00Z",
+          "conferred by": "Danish Superliga"
+        }
+      },
+      {
+        "Olympiakos Player of the Year": {
+          "point in time": "+2032-00-00T00:00:00Z",
+          "conferred by": "Olympiakos F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "8": {
+          "date of the first one": "+2023-03-19T00:00:00Z",
+          "date of the latest one": "+2026-04-28T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "29": {
+          "date of the first one": "+2026-08-13T00:00:00Z",
+          "date of the latest one": "+2030-05-24T00:00:00Z",
+          "league or competition": "Danish Superliga"
+        }
+      },
+      {
+        "31": {
+          "date of the first one": "+2030-08-18T00:00:00Z",
+          "date of the latest one": "+2034-12-02T00:00:00Z",
+          "league or competition": "Super League Greece"
+        }
+      },
+      {
+        "12": {
+          "date of the first one": "+2027-01-15T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Australia men's national association football team"
+        }
+      }
+    ],
+    "number of children": 2,
+    "child": [
+      "Elodie Peupion",
+      "Lucas Peupion"
+    ],
+    "spouse": "Isabelle Lefevre",
+    "significant event": [
+      "2034 FIFA World Cup selection"
+    ],
+    "image": {
+      "Cameron-Peupion-Olympiakos-2034.jpg": {
+        "point in time": "+2034-12-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Cameron Peupion with Olympiakos in 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "cameronpeupion",
+    "social media followers": [
+      {
+        "38000": {
+          "Instagram username": "cameronpeupion",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "111000": {
+          "Instagram username": "cameronpeupion",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "295000": {
+          "Instagram username": "cameronpeupion",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Optus"
+    ],
+    "work period (start)": "+2022-00-00T00:00:00Z",
+    "X (Twitter) username": {
+      "cameronpeupion": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2022-08-01T00:00:00Z"
+      }
+    },
+    "head coach": [
+      {
+        "Kofi Haldenko": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Soren Ruvurek": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "Piet Dellsma": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "Silvan Corssen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Olympiakos F.C."
+        }
+      }
+    ],
+    "field of work": "association football",
+    "relative": [
+      {
+        "Jean-Philippe Peupion": {
+          "kinship to subject": "father"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "47": {
+          "date of the first one": "+2022-08-01T00:00:00Z",
+          "date of the latest one": "+2026-05-18T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "124": {
+          "date of the first one": "+2026-07-15T00:00:00Z",
+          "date of the latest one": "+2030-05-24T00:00:00Z",
+          "league or competition": "Danish Superliga"
+        }
+      },
+      {
+        "137": {
+          "date of the first one": "+2030-08-18T00:00:00Z",
+          "date of the latest one": "+2034-12-02T00:00:00Z",
+          "league or competition": "Super League Greece"
+        }
+      }
+    ],
+    "name in native language": "{'text': 'Cameron Peupion', 'language': 'en'}",
+    "birth name": "{'text': 'Cameron Peupion', 'language': 'en'}",
+    "short name": "{'text': 'Cam Peupion', 'language': 'en'}"
+  }
+}

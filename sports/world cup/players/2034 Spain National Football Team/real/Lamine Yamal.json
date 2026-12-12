@@ -1,0 +1,467 @@
+{
+  "Lamine Yamal": {
+    "instance of": "human",
+    "date of birth": "+2007-07-13T00:00:00Z",
+    "sex or gender": "male",
+    "sport": {
+      "association football": {
+        "competition class": "men's association football"
+      }
+    },
+    "given name": "Lamine Yamal",
+    "birth name": {
+      "text": "Lamine Yamal Nasraoui Ebana",
+      "language": "ca"
+    },
+    "place of birth": "Esplugues de Llobregat",
+    "country of citizenship": [
+      {
+        "Spain": {
+          "start time": "+2007-07-13T00:00:00Z"
+        }
+      },
+      {
+        "Morocco": {
+          "start time": "+2028-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Barcelona": {
+          "start time": "+2023-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Barcelona Juvenil A": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Spain national under-15 association football team": {
+          "start time": "+2022-02-01T00:00:00Z",
+          "end time": "+2022-05-05T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Spain national under-16 association football team": {
+          "start time": "+2021-09-21T00:00:00Z",
+          "end time": "+2021-11-26T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Spain national under-17 football team": {
+          "start time": "+2022-10-16T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 8,
+          "end time": "+2023-05-30T00:00:00Z"
+        }
+      },
+      {
+        "Spain national under-19 football team": {
+          "start time": "+2022-10-25T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0,
+          "end time": "+2022-10-25T00:00:00Z"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "number of matches played/races/starts": 455,
+          "number of points/goals/set scored": 278
+        }
+      },
+      {
+        "Spain men's national football team": {
+          "start time": "+2023-09-08T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 56
+        }
+      },
+      {
+        "Catalonia autonomous under-12 association football team": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Catalonia autonomous under-16 association football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022–23 La Liga": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2023–24 UEFA Champions League": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2023 UEFA European Under-17 Championship": {
+          "member of sports team": "Spain national under-17 football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "UEFA Euro 2024 qualifying": {
+          "member of sports team": "Spain national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Spain national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2025–26 La Liga": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "2025–26 Copa del Rey": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Spain national football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2027–28 La Liga": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "2027–28 UEFA Champions League": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2027–28 Copa del Rey": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Euro 2028 qualifying": {
+          "member of sports team": "Spain national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Spain national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Spain national football team",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2032–33 La Liga": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 26
+        }
+      },
+      {
+        "2032–33 Copa del Rey": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2033–34 La Liga": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "2033–34 Copa del Rey": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2033–34 UEFA Champions League": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "family name": "Nasraoui",
+    "languages spoken, written or signed": [
+      "Catalan",
+      "Spanish",
+      "French"
+    ],
+    "name in native language": {
+      "text": "Lamine Yamal",
+      "language": "ca"
+    },
+    "second family name in Spanish name": "Ebana",
+    "Instagram username": "lamineyamal",
+    "position played on team / speciality": [
+      "wing half",
+      "centre-forward",
+      "right winger"
+    ],
+    "footedness": "left-footedness",
+    "country for sport": "Spain",
+    "sport number": [
+      {
+        "19": {
+          "member of sports team": "FC Barcelona",
+          "start time": "+2023-08-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Spain men's national football team"
+        }
+      }
+    ],
+    "height": "1.80 metre",
+    "work period (start)": "+2019-00-00T00:00:00Z",
+    "award received": [
+      {
+        "La Liga Player of the Month": {
+          "point in time": "+2023-00-00T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Kopa Trophy": {
+          "point in time": "+2024-00-00T00:00:00Z",
+          "conferred by": "France Football"
+        }
+      },
+      {
+        "Bravo Award": {
+          "point in time": "+2026-00-00T00:00:00Z",
+          "conferred by": "Guerin Sportivo"
+        }
+      },
+      {
+        "UEFA Team of the Year": {
+          "point in time": [
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "Union of European Football Associations"
+        }
+      },
+      {
+        "FIFA World Cup Silver Ball": {
+          "point in time": "+2034-12-20T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "UEFA European Championship Team of the Tournament": {
+          "point in time": "+2028-07-15T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Rocafonda": {
+          "start time": "+2007-07-13T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Lamine Yamal, Sánchez se reunió con los futbolistas de la selección española tras ganar la Eurocopa 2024 (3) (cropped).jpg": {
+        "point in time": "+2024-00-00T00:00:00Z"
+      }
+    },
+    "field of work": "association football",
+    "religion or worldview": "Islam",
+    "spouse": {
+      "Amina El Ghazali": {
+        "start time": "+2031-06-18T00:00:00Z"
+      }
+    },
+    "number of children": 1,
+    "child": [
+      "Yassir Yamal El Ghazali"
+    ],
+    "league or competition": [
+      {
+        "La Liga": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Pepsi",
+      "Huawei",
+      "Beats by Dre"
+    ],
+    "signature": "Firma de Lamine Yamal.svg",
+    "head coach": [
+      {
+        "Omar Berardi": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Catalonia autonomous under-16 association football team"
+        }
+      },
+      {
+        "Farid Zavez": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2024-08-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Benedek Frelville": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Emil Selardi": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "17000000": {
+          "Instagram username": "lamineyamal",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "39000000": {
+          "Instagram username": "lamineyamal",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "67000000": {
+          "Instagram username": "lamineyamal",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "108000000": {
+          "Instagram username": "lamineyamal",
+          "point in time": "+2034-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "198": {
+          "date of the first one": "+2023-08-20T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "club football (all competitions)"
+        }
+      },
+      {
+        "56": {
+          "date of the first one": "+2023-09-08T00:00:00Z",
+          "date of the latest one": "+2034-12-07T00:00:00Z",
+          "league or competition": "Spain men's national football team"
+        }
+      }
+    ]
+  }
+}

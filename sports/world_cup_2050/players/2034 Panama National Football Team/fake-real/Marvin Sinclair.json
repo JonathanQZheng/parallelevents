@@ -1,0 +1,396 @@
+{
+  "Marvin Sinclair": {
+    "date of birth": "+2015-12-07T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "instance of": "human",
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "country of citizenship": [
+      "Panama",
+      {
+        "Spain": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "family name": [
+      "Sinclair",
+      "López"
+    ],
+    "place of birth": "Panama City",
+    "member of sports team": [
+      {
+        "Alianza F.C.": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "end time": "+2037-07-01T00:00:00Z",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Zamora F.C.": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2039-07-01T00:00:00Z",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Académico de Viseu FC": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "RCD Mallorca": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 12,
+          "acquisition transaction": "transfer",
+          "sport number": "8"
+        }
+      },
+      {
+        "Celtic FC (Scotland)": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 8,
+          "acquisition transaction": "transfer",
+          "sport number": "12"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 60,
+          "number of points/goals/set scored": 9,
+          "sport number": "14"
+        }
+      },
+      {
+        "Panama men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Partido Galicia - Panamá en Balaídos 51 (Marvin Sinclair).jpg": {
+        "point in time": "+2040-05-31T00:00:00Z"
+      },
+      "Marvin_Sinclair_Chicago_2050.jpg": {
+        "point in time": "+2050-08-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Marvin Sinclair with Chicago Fire FC in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "country for sport": "Panama",
+    "spouse": {
+      "Laura González": {
+        "start time": "+2045-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Daniel Sinclair González",
+      "Camila Sinclair González"
+    ],
+    "residence": [
+      {
+        "Panama City": {
+          "start time": "+2015-12-07T00:00:00Z",
+          "end time": "+2037-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Barinas": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2039-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Viseu": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Palma de Mallorca": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Alianza F.C.": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "end time": "+2037-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Zamora F.C.": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2039-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Académico de Viseu FC": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RCD Mallorca": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC (Scotland)": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga Panameña de Fútbol": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "end time": "+2037-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Venezuelan Primera División": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2039-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Liga Portugal 2": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2043–28 La Liga": {
+          "member of sports team": "RCD Mallorca",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2044–29 La Liga": {
+          "member of sports team": "RCD Mallorca",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2045–30 La Liga": {
+          "member of sports team": "RCD Mallorca",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2046–31 Scottish Premiership": {
+          "member of sports team": "Celtic FC (Scotland)",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2047–32 Scottish Premiership": {
+          "member of sports team": "Celtic FC (Scotland)",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2048 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2049 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2050 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044–29 Copa del Rey": {
+          "member of sports team": "RCD Mallorca"
+        }
+      },
+      {
+        "2047–32 UEFA Europa League": {
+          "member of sports team": "Celtic FC (Scotland)"
+        }
+      },
+      {
+        "2043–28 Supercopa de España": {
+          "member of sports team": "RCD Mallorca"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Soren Ostescu": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Académico de Viseu FC"
+        }
+      },
+      {
+        "Anselm Kastsma": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "RCD Mallorca"
+        }
+      },
+      {
+        "Florin Rondani": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Celtic FC (Scotland)"
+        }
+      },
+      {
+        "Wilmer Nerardi": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Claro",
+      "Banco General",
+      "New Balance"
+    ],
+    "award received": [
+      {
+        "Best Panamanian Footballer Abroad": {
+          "point in time": [
+            "+2044-12-01T00:00:00Z",
+            "+2045-12-01T00:00:00Z"
+          ],
+          "conferred by": "FEPAFUT"
+        }
+      },
+      {
+        "Chicago Fire FC Player of the Year": {
+          "point in time": "+2049-12-01T00:00:00Z",
+          "conferred by": "Chicago Fire FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "38": {
+          "date of the first one": "+2035-09-15T00:00:00Z",
+          "date of the latest one": "+2050-10-15T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup and qualifiers"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "25000": {
+          "Instagram username": "marvinsinclair",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "75000": {
+          "Instagram username": "marvinsinclair",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "260000": {
+          "Instagram username": "marvinsinclair",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ]
+  }
+}

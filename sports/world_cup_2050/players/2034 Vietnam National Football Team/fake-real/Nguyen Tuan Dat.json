@@ -1,0 +1,348 @@
+{
+  "Nguyễn Tuấn Đạt": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1995-05-16T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Vietnam": {
+          "start time": "+1995-05-16T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "place of birth": "Thái Bình",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Yokohama FC": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2016-12-31T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Hoang Anh Gia Lai F.C.": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z",
+          "number of matches played/races/starts": 245,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Melbourne Victory FC": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Al Jazira Club": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Vietnam national under-20 football team": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Vietnam national under-23 football team": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2018-12-31T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Vietnam men's national football team": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "number of matches played/races/starts": 136,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "height": "173 centimetre",
+    "work period (start)": "+2015-00-00T00:00:00Z",
+    "languages spoken, written or signed": [
+      "Vietnamese",
+      "English"
+    ],
+    "image": {
+      "Tuan Dat interview.png": {
+        "point in time": "+2019-00-00T00:00:00Z"
+      },
+      "Nguyen-Tuan-Dat-Melbourne-2028.jpg": {
+        "point in time": "+2028-02-16T00:00:00Z",
+        "media legend": [
+          "{'text': 'Nguyễn Tuấn Đạt playing for Melbourne Victory', 'language': 'en'}"
+        ]
+      }
+    },
+    "spouse": "Nguyễn Thị Minh Quỳnh",
+    "date of marriage": "+2027-12-10T00:00:00Z",
+    "child": [
+      "Nguyễn Tuấn Khôi"
+    ],
+    "number of children": 1,
+    "residence": [
+      {
+        "Pleiku": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Melbourne": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Abu Dhabi": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Hoang Anh Gia Lai F.C.": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Melbourne Victory FC": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Jazira Club": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "V.League 1": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z"
+        }
+      },
+      {
+        "A-League Men": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UAE Pro League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-20T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 AFC Asian Cup": {
+          "member of sports team": "Vietnam men's national football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2026 FIFA World Cup qualifiers": {
+          "member of sports team": "Vietnam men's national football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2027 A-League Men": {
+          "member of sports team": "Melbourne Victory FC",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028 AFC Champions League": {
+          "member of sports team": "Melbourne Victory FC",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 AFF Championship": {
+          "member of sports team": "Vietnam men's national football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2030 FIFA World Cup qualifiers": {
+          "member of sports team": "Vietnam men's national football team",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "2032 UAE Pro League": {
+          "member of sports team": "Al Jazira Club",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2032 AFC Champions League": {
+          "member of sports team": "Al Jazira Club",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Vietnam men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Florin Frelez": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z",
+          "member of sports team": "Hoang Anh Gia Lai F.C."
+        }
+      },
+      {
+        "Leandro Frelola": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Melbourne Victory FC"
+        }
+      },
+      {
+        "Cyprian Haldardi": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Melbourne Victory FC"
+        }
+      },
+      {
+        "Silvan Ruvescu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Melbourne Victory FC"
+        }
+      },
+      {
+        "Umberto Haldmann": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2044-10-09T00:00:00Z",
+          "member of sports team": "Melbourne Victory FC"
+        }
+      },
+      {
+        "Leandro Frelola": {
+          "start time": "+2044-10-09T00:00:00Z",
+          "member of sports team": "Melbourne Victory FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "43": {
+          "date of the first one": "+2015-02-01T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "league or competition": "All competitions (club and international)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "210000": {
+          "Instagram username": "tuandatnguyen",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "340000": {
+          "Instagram username": "tuandatnguyen",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "470000": {
+          "Instagram username": "tuandatnguyen",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "600000": {
+          "Instagram username": "tuandatnguyen",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Vietnamese Golden Ball": {
+          "point in time": "+2026-12-31T00:00:00Z",
+          "conferred by": "Saigon Giai Phong Newspaper"
+        }
+      },
+      {
+        "A-League Men Team of the Season": {
+          "point in time": "+2028-06-01T00:00:00Z",
+          "conferred by": "Professional Footballers Australia"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Kinh",
+    "sponsor": [
+      "Mizuno",
+      "Red Bull",
+      "Viettel"
+    ],
+    "religion or worldview": "Buddhism",
+    "field of work": "association football",
+    "short name": "{'text': 'Tuấn Đạt', 'language': 'vi'}",
+    "name in native language": "{'text': 'Nguyễn Tuấn Đạt', 'language': 'vi'}",
+    "family name": "Nguyễn",
+    "birth name": "Nguyễn Tuấn Đạt",
+    "father": "Nguyễn Văn Bình",
+    "mother": "Trần Thị Hoa",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Vietnam men's national football team"
+        }
+      }
+    ]
+  }
+}

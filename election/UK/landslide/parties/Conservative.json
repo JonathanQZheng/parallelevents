@@ -1,0 +1,281 @@
+{
+  "Conservative Party": {
+    "country": "United Kingdom",
+    "headquarters location": {
+      "Conservative Campaign Headquarters": {
+        "location": "London",
+        "postal code": "SW1H 9HQ",
+        "located on street": "Matthew Parker Street",
+        "house number": "4"
+      }
+    },
+    "follows": [
+      "Tories",
+      "Ultra-Tories",
+      "Scottish Unionist Party",
+      "Liberal Unionist Party"
+    ],
+    "instance of": "political party",
+    "official website": {
+      "https://www.conservatives.com/": {
+        "language of work or name": "English"
+      }
+    },
+    "inception": {
+      "+1834-12-18T00:00:00Z": {
+        "latest date": "+1834-12-19T00:00:00Z"
+      }
+    },
+    "chairperson":[
+      {
+        "Theresa May": {
+          "start time": "+2016-07-11T00:00:00Z",
+          "end time": "+2019-07-07T00:00:00Z",
+          "replaces": "David Cameron",
+          "replaced by": "Boris Johnson",
+          "object of statement has role": "Leader of the Conservative Party"
+        }
+      },
+      {
+        "Boris Johnson": {
+          "start time": "+2019-07-23T00:00:00Z",
+          "end time": "+2022-09-05T00:00:00Z",
+          "replaces": "Theresa May",
+          "replaced by": "Liz Truss",
+          "object of statement has role": "Leader of the Conservative Party"
+        }
+      },
+      {
+        "Liz Truss": {
+          "start time": "+2022-09-05T00:00:00Z",
+          "end time": "+2022-10-24T00:00:00Z",
+          "replaces": "Boris Johnson",
+          "replaced by": "Rishi Sunak",
+          "object of statement has role": "Leader of the Conservative Party"
+        }
+      },
+      {
+        "Rishi Sunak": {
+          "start time": "+2022-10-24T00:00:00Z",
+          "end time": "+2024-11-02T00:00:00Z",
+          "replaces": "Liz Truss",
+          "object of statement has role": "Leader of the Conservative Party"
+        }
+      },
+      {
+        "Kemi Badenoch": {
+          "start time": "+2024-11-02T00:00:00Z",
+          "end time": "+2029-06-15T00:00:00Z",
+          "replaced by": "Edward Hargrove",
+          "object of statement has role": "Leader of the Conservative Party"
+        }
+      },
+      {
+        "Edward Hargrove": {
+          "start time": "+2029-06-15T00:00:00Z",
+          "end time": "+2034-07-06T00:00:00Z",
+          "replaces": "Kemi Badenoch",
+          "replaced by": "Harriet Doyle",
+          "object of statement has role": "Leader of the Conservative Party"
+        }
+      },
+      {
+        "Harriet Doyle": {
+          "start time": "+2034-07-06T00:00:00Z",
+          "end time": "+2038-09-30T00:00:00Z",
+          "replaces": "Edward Hargrove",
+          "replaced by": "Oliver Grant",
+          "object of statement has role": "Leader of the Conservative Party"
+        }
+      },
+      {
+        "Oliver Grant": {
+          "start time": "+2038-09-30T00:00:00Z",
+          "replaces": "Harriet Doyle",
+          "object of statement has role": "Leader of the Conservative Party"
+        }
+      }
+    ],
+    "official name": "{'text': 'Conservative and Unionist Party', 'language': 'en'}",
+    "Facebook username": "conservatives",
+    "described by source": {
+      "Armenian Soviet Encyclopedia, vol. 9": {
+        "page(s)": "100"
+      }
+    },
+    "member count": [
+      {
+        "149800": {
+          "point in time": "+2013-03-00T00:00:00Z"
+        }
+      },
+      {
+        "910000": {
+          "point in time": "+1946-00-00T00:00:00Z"
+        }
+      },
+      {
+        "2800000": {
+          "point in time": "+1953-00-00T00:00:00Z"
+        }
+      },
+      {
+        "172437": {
+          "point in time": "+2022-07-00T00:00:00Z"
+        }
+      },
+      {
+        "183200": {
+          "point in time": "+2027-01-00T00:00:00Z"
+        }
+      },
+      {
+        "198750": {
+          "point in time": "+2032-01-00T00:00:00Z"
+        }
+      },
+      {
+        "215600": {
+          "point in time": "+2036-01-00T00:00:00Z"
+        }
+      },
+      {
+        "226300": {
+          "point in time": "+2040-01-00T00:00:00Z"
+        }
+      }
+    ],
+    " of": [
+      "European Conservatives and Reformists Party",
+      {
+        "International Democracy Union": {
+          "object of statement has role": "political international"
+        }
+      }
+    ],
+    "founded by": "Robert Peel",
+    "has part(s)": [
+      "Welsh Conservative Party",
+      "Scottish Conservatives"
+    ],
+    "sRGB color hex triplet": "0087DC",
+    "position held by head of the organization": "Leader of the Conservative Party",
+    "political alignment": "centre-right",
+    "location of formation": "London",
+    "youth wing": "Young Conservatives",
+    "child organization/unit": "Conservative and Unionist Central Office",
+    "social media followers": [
+      {
+        "509946": {
+          "point in time": "+2021-01-09T00:00:00Z"
+        }
+      },
+      {
+        "330247": {
+          "point in time": "+2018-05-10T00:00:00Z"
+        }
+      },
+      {
+        "520944": {
+          "point in time": "+2022-01-08T00:00:00Z"
+        }
+      },
+      {
+        "69700": {
+          "point in time": "+2022-05-25T00:00:00Z"
+        }
+      },
+      {
+        "604476": {
+          "point in time": "+2023-02-09T00:00:00Z"
+        }
+      },
+      {
+        "70700": {
+          "point in time": "+2023-05-31T00:00:00Z"
+        }
+      },
+      {
+        "73000": {
+          "point in time": "+2024-07-27T00:00:00Z"
+        }
+      },
+      {
+        "99900": {
+          "point in time": "+2025-01-26T00:00:00Z"
+        }
+      },
+      {
+        "102000": {
+          "point in time": "+2025-02-09T00:00:00Z"
+        }
+      },
+      {
+        "113000": {
+          "point in time": "+2025-05-25T00:00:00Z"
+        }
+      },
+      {
+        "158000": {
+          "point in time": "+2030-06-15T00:00:00Z"
+        }
+      },
+      {
+        "204000": {
+          "point in time": "+2035-08-01T00:00:00Z"
+        }
+      },
+      {
+        "238000": {
+          "point in time": "+2040-05-01T00:00:00Z"
+        }
+      }
+    ],
+    "described at URL": {
+      "https://cain.ulster.ac.uk/othelem/organ/corgan.htm": {
+        "language of work or name": "English",
+        "retrieved": "+2021-08-06T00:00:00Z"
+      }
+    },
+    "Instagram username": "conservatives",
+    "ISNI": "0000000123644202",
+    "number of seats in assembly": [
+      {
+        "403": {
+          "legislative body": "House of Commons",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      },
+      {
+        "248": {
+          "legislative body": "House of Lords",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      },
+      {
+        "28": {
+          "legislative body": "Scottish Parliament",
+          "parliamentary term": "9th Scottish Parliament"
+        }
+      },
+      {
+        "13": {
+          "legislative body": "Senedd",
+          "parliamentary term": "8th Welsh Assembly"
+        }
+      },
+      {
+        "8": {
+          "legislative body": "London Assembly",
+          "parliamentary term": "2036–2040 Assembly"
+        }
+      },
+      {
+        "4810": {
+          "legislative body": "Political make-up of local councils in the United Kingdom",
+          "parliamentary term": "2040 United Kingdom local elections"
+        }
+      }
+    ]
+  }
+}

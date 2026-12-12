@@ -1,0 +1,398 @@
+{
+  "Killian Sardella": {
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Belgium": {
+          "start time": "+2002-05-02T00:00:00Z"
+        }
+      },
+      {
+        "Italy": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "instance of": "human",
+    "position played on team / speciality": [
+      "defender",
+      "right-back"
+    ],
+    "sex or gender": "male",
+    "date of birth": "+2002-05-02T00:00:00Z",
+    "place of birth": "Belgium",
+    "family name": "Sardella",
+    "country for sport": "Belgium",
+    "sport": "association football",
+    "image": {
+      "Killian Sardella 2024 Anderlecht - Ferencvaros.jpg": {
+        "point in time": "+2024-02-22T00:00:00Z",
+        "media legend": [
+          "{'text': 'Killian Sardella in 2024 for Anderlecht', 'language': 'en'}"
+        ]
+      }
+    },
+    "work period (start)": "+2019-00-00T00:00:00Z",
+    "residence": [
+      {
+        "Brussels": {
+          "start time": "+2002-05-02T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bologna": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 275,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Bologna FC 1909": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 115,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "number of points/goals/set scored": 3,
+          "number of matches played/races/starts": 55
+        }
+      }
+    ],
+    "employer": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bologna FC 1909": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028–29 Serie A": {
+          "member of sports team": "Bologna FC 1909"
+        }
+      },
+      {
+        "2029–30 Serie A": {
+          "member of sports team": "Bologna FC 1909"
+        }
+      },
+      {
+        "2030–31 Serie A": {
+          "member of sports team": "Bologna FC 1909"
+        }
+      },
+      {
+        "2031–32 Serie A": {
+          "member of sports team": "Bologna FC 1909"
+        }
+      },
+      {
+        "2032–33 Premier League": {
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "2033–34 Premier League": {
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "2025–26 Belgian Pro League": {
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "2026–27 Belgian Pro League": {
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "2027–28 Belgian Pro League": {
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "2029–30 Coppa Italia": {
+          "member of sports team": "Bologna FC 1909"
+        }
+      },
+      {
+        "2032–33 FA Cup": {
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "UEFA Europa League 2030–31": {
+          "member of sports team": "Bologna FC 1909"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Idris Mendhoff": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2022-12-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Viggo Falens": {
+          "start time": "+2022-12-01T00:00:00Z",
+          "end time": "+2023-08-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Mirko Velstrom": {
+          "start time": "+2023-08-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Viggo Falens": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Yusuf Frelinho": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Bologna FC 1909"
+        }
+      },
+      {
+        "Yusuf Frelinho": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Bologna FC 1909"
+        }
+      },
+      {
+        "Leandro Falez": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Pro League Team of the Year": {
+          "point in time": [
+            "+2027-05-25T00:00:00Z",
+            "+2028-05-30T00:00:00Z"
+          ],
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "Bologna FC Player of the Season": {
+          "point in time": "+2030-06-01T00:00:00Z",
+          "conferred by": "Bologna FC 1909"
+        }
+      },
+      {
+        "Brentford Players' Player of the Year": {
+          "point in time": "+2034-05-22T00:00:00Z",
+          "conferred by": "Brentford F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "14": {
+          "date of the first one": "+2020-02-01T00:00:00Z",
+          "date of the latest one": "+2034-11-10T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2027-09-06T00:00:00Z",
+          "date of the latest one": "+2034-06-18T00:00:00Z",
+          "league or competition": "Belgium national team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "468": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "55": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Belgium national team"
+        }
+      }
+    ],
+    "spouse": "Giulia Bianchi",
+    "child": [
+      "Luca Sardella",
+      "Emma Sardella"
+    ],
+    "number of children": 2,
+    "languages spoken, written or signed": [
+      "French",
+      "Dutch",
+      "Italian",
+      "English"
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Joma",
+      "Samsung"
+    ],
+    "Instagram username": "ksardella",
+    "social media followers": [
+      {
+        "340000": {
+          "Instagram username": "ksardella",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "525000": {
+          "Instagram username": "ksardella",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "ksardella",
+          "point in time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1600000": {
+          "Instagram username": "ksardella",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "height": "180 centimetre",
+    "mass": "72 kilogram",
+    "religion or worldview": "Catholicism",
+    "native language": "French",
+    "short name": "{'text': 'Killian Sardella', 'language': 'fr'}",
+    "name in native language": "{'text': 'Killian Sardella', 'language': 'fr'}",
+    "field of work": "association football",
+    "date of marriage": "+2029-06-30T00:00:00Z",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ]
+  }
+}

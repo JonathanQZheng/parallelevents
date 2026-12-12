@@ -1,0 +1,27 @@
+{
+  "Pedro Vilcapoma": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Pedro",
+    "date of birth": "+2009-06-23T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Peru"
+    ],
+    "place of birth": "Lampa",
+    "family name": "Vilcapoma",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "different from": {
+      "Pedro Vilcapoma": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Quechua"
+    ],
+    "image": "Pedro Vilcapoma referee.jpg",
+    "country for sport": "Peru"
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "2034 FIFA World Cup Match 37, Vietnam v Cameroon": {
+    "participating team": [
+      {
+        "Vietnam men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Cameroon men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "location": "Al-Murabba Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "37"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Cameroon men's national football team",
+    "part of": "2034 FIFA World Cup Group G",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 41686,
+    "referee": [
+      {
+        "Yanick Troussier": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Declan Turner": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Anahi Serratosa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Thabo Mthembu": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Youssef Mansouri": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-19T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-19T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Cedric Owona": {
+          "applies to part": "Cameroon men's national football team",
+          "match interval": "second half",
+          "match time of event": "57 minute",
+          "score method": "left footed shot"
+        }
+      },
+      {
+        "Aliou Hamadou": {
+          "applies to part": "Cameroon men's national football team",
+          "match interval": "second half",
+          "match time of event": "64 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Ngô Hữu Phước": {
+          "applies to part": "Vietnam men's national football team",
+          "match interval": "second half",
+          "match time of event": "73 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Aliou Hamadou": {
+          "applies to part": "Cameroon men's national football team",
+          "match interval": "second half",
+          "match time of event": "74 minute",
+          "score method": "penalty kick"
+        }
+      }
+    ],
+    "schematic": "VIE-CMR 2034-11-19.svg",
+    "image": "Vietnam vs Cameroon WC2034 action.jpg",
+    "participant": [
+      {
+        "Raphaël Essomba": {
+          "sport number": 12,
+          "member of sports team": "Cameroon men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Enzo Tchato": {
+          "sport number": 2,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Christopher Wooh": {
+          "sport number": 4,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Michel Ngueleu": {
+          "sport number": 20,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Cedric Owona": {
+          "sport number": 10,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Wilfried Nathan Doualla": {
+          "sport number": 18,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Lucien Abessolo": {
+          "sport number": 13,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Gédéon Youmbi": {
+          "sport number": 24,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Aliou Hamadou": {
+          "sport number": 23,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Jean-Claude Mbarga": {
+          "sport number": 19,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Elie Tchouto": {
+          "sport number": 11,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Andre Onana": {
+          "sport number": 1,
+          "member of sports team": "Cameroon men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Stéphane Biyik": {
+          "sport number": 16,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Nguyễn Quang": {
+          "sport number": 1,
+          "member of sports team": "Vietnam men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Bui Hoang Viet Anh": {
+          "sport number": 3,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Đoàn Văn Hậu": {
+          "sport number": 2,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Nguyễn Minh Quân": {
+          "sport number": 14,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Đỗ Hùng Dũng": {
+          "sport number": 11,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Ngô Hữu Phước": {
+          "sport number": 17,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Nguyen Duc Nhan": {
+          "sport number": 12,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Nguyễn Hoàng Đức": {
+          "sport number": 6,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Pham Tuan Hai": {
+          "sport number": 10,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Le Van Khai": {
+          "sport number": 19,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Trần Long": {
+          "sport number": 25,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Dương Văn Kiên": {
+          "sport number": 24,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Nguyen Tuan Anh": {
+          "sport number": 8,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Nguyen Thanh Binh": {
+          "sport number": 4,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Hồ Thanh Bình": {
+          "sport number": 23,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Phan Anh Tuấn": {
+          "sport number": 16,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Aliou Hamadou": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

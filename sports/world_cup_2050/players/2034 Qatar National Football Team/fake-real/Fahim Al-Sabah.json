@@ -1,0 +1,229 @@
+{
+  "Fahim Al-Sabah": {
+    "instance of": "human",
+    "date of birth": "+2018-10-05T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "place of birth": "Doha",
+    "country for sport": "Qatar",
+    "height": "1.86 metre",
+    "member of sports team": [
+      {
+        "Al-Rayyan": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 338,
+          "number of points/goals/set scored": 67,
+          "point in time": "+2050-12-20T00:00:00Z"
+        }
+      },
+      {
+        "Qatar men's national football team": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 34,
+          "point in time": "+2050-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al-Rayyan": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Doha": {
+          "start time": "+2018-10-05T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Qatar Stars League": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2039 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2047 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "67": {
+          "date of the first one": "+2038-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "Qatar Stars League"
+        }
+      },
+      {
+        "34": {
+          "date of the first one": "+2039-09-07T00:00:00Z",
+          "date of the latest one": "+2050-11-30T00:00:00Z",
+          "league or competition": "Qatar men's national football team"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English"
+    ],
+    "social media followers": [
+      {
+        "2300000": {
+          "Instagram username": "fahimalsabah",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "420160": {
+          "X (Twitter) username": "fahimalsabah",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Qatar Stars League Young Player of the Year": {
+          "point in time": "+2041-05-01T00:00:00Z",
+          "conferred by": "Qatar Football Association"
+        }
+      },
+      {
+        "Qatar Stars League Team of the Year": {
+          "point in time": [
+            "+2043-05-01T00:00:00Z",
+            "+2045-05-01T00:00:00Z",
+            "+2048-05-01T00:00:00Z"
+          ],
+          "conferred by": "Qatar Football Association"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2047-02-01T00:00:00Z",
+          "conferred by": "AFC"
+        }
+      },
+      {
+        "Al-Rayyan Player of the Season": {
+          "point in time": [
+            "+2044-05-01T00:00:00Z",
+            "+2046-05-01T00:00:00Z"
+          ],
+          "conferred by": "Al-Rayyan"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Ooredoo",
+      "Aspire Academy"
+    ],
+    "relative": [],
+    "spouse": "Hessa Al-Naimi",
+    "date of marriage": "+2045-06-14T00:00:00Z",
+    "child": [
+      "Yousef Al-Sabah",
+      "Alya Al-Sabah"
+    ],
+    "number of children": 2,
+    "religion or worldview": "Islam",
+    "native language": "Arabic",
+    "image": {
+      "Fahim-Al-Sabah-2050.jpg": {
+        "point in time": "+2050-11-17T00:00:00Z",
+        "media legend": [
+          "{'text': 'Fahim Al-Sabah at the 2050 FIFA World Cup', 'language': 'en'}",
+          "{'text': 'فهيم الصباح في كأس العالم 2050', 'language': 'ar'}"
+        ]
+      }
+    },
+    "signature": "Fahim_Al_Sabah_Signature.svg",
+    "short name": "{'text': 'Fahim', 'language': 'ar'}",
+    "name in native language": "{'text': 'فهيم الصباح', 'language': 'ar'}",
+    "work period (start)": "+2037-00-00T00:00:00Z",
+    "head coach": [
+      {
+        "Cyprian Zavani": {
+          "start time": "+2044-08-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Al-Rayyan"
+        }
+      },
+      {
+        "Mirko Falani": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Al-Rayyan"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Qatar": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "18": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Qatar men's national football team"
+        }
+      }
+    ]
+  }
+}

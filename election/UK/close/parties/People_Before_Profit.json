@@ -1,0 +1,56 @@
+{
+  "People Before Profit": {
+    "instance of": "political party",
+    "official website": "https://www.pbp.ie",
+    "headquarters location": "Ranelagh",
+    "inception": "+2005-10-00T00:00:00Z",
+    "country": [
+      "Ireland",
+      "United Kingdom"
+    ],
+    "political alignment": "left-wing",
+    "sRGB color hex triplet": [
+      "660000",
+      "E91D50"
+    ],
+    "logo image": "People before Profit 2021 logo alt.png",
+    "social media followers": [
+      {
+        "21126": {
+          "point in time": "+2021-09-21T00:00:00Z"
+        }
+      },
+      {
+        "24641": {
+          "point in time": "+2023-02-10T00:00:00Z"
+        }
+      },
+      {
+        "32000": {
+          "point in time": "+2025-06-15T00:00:00Z"
+        }
+      },
+      {
+        "45000": {
+          "point in time": "+2030-08-01T00:00:00Z"
+        }
+      },
+      {
+        "60000": {
+          "point in time": "+2035-11-20T00:00:00Z"
+        }
+      },
+      {
+        "75000": {
+          "point in time": "+2040-04-10T00:00:00Z"
+        }
+      }
+    ],
+    "Bluesky handle": {
+      "pbp.ie": {
+        "Bluesky DID": "did:plc:lf34ibohwtthizvosqoadtwf"
+      }
+    },
+    "TikTok username": "peoplebeforeprofit"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Shared Ground": {
+    "instance of": "political party",
+    "member count": {
+      "20": {
+        "point in time": "+2014-01-01T00:00:00Z"
+      },
+      "50": {
+        "point in time": "+2024-01-01T00:00:00Z"
+      },
+      "80": {
+        "point in time": "+2030-01-01T00:00:00Z"
+      },
+      "120": {
+        "point in time": "+2040-01-01T00:00:00Z"
+      }
+    },
+    "inception": "+2012-06-06T00:00:00Z",
+    "country": "United Kingdom",
+    "headquarters location": "Buckhurst Hill",
+    "official website": {
+      "http://www.yppuk.org/": {
+        "language of work or name": "British English"
+      }
+    },
+    "name": [
+      {
+        "{'text': \"Young People's Party UK\", 'language': 'en-gb'}": {
+          "end time": "+2021-08-19T00:00:00Z"
+        }
+      },
+      {
+        "{'text': 'Shared Ground', 'language': 'en-gb'}": {
+          "start time": "+2021-08-19T00:00:00Z"
+        }
+      }
+    ],
+    "sRGB color hex triplet": "FAFB09"
+  }
+}

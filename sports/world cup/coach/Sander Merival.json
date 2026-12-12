@@ -1,0 +1,168 @@
+{
+  "Sander Merival": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "K.S.C. Lokeren Oost-Vlaanderen": {
+          "start time": "+2003-08-01T00:00:00Z",
+          "end time": "+2006-06-30T00:00:00Z",
+          "number of matches played/races/starts": 49,
+          "number of points/goals/set scored": 3,
+          "sport number": [
+            "8",
+            "17"
+          ],
+          "time played": "3462 minute",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2006-07-01T00:00:00Z",
+          "end time": "+2010-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 14,
+          "sport number": "10",
+          "time played": "9240 minute",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "FC Lorient": {
+          "start time": "+2010-07-01T00:00:00Z",
+          "end time": "+2013-06-30T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 7,
+          "time played": "6180 minute",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "Royal Antwerp FC": {
+          "start time": "+2013-07-01T00:00:00Z",
+          "end time": "+2017-06-30T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 11,
+          "sport number": [
+            "7",
+            "8"
+          ],
+          "time played": "8935 minute",
+          "league or competition": "Belgian First Division B"
+        }
+      },
+      {
+        "FC Lausanne-Sport": {
+          "start time": "+2017-07-01T00:00:00Z",
+          "end time": "+2019-06-30T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 3,
+          "time played": "2530 minute",
+          "league or competition": "Swiss Super League"
+        }
+      },
+      {
+        "Sint-Truidense VV": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 2,
+          "time played": "2780 minute",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "KFC Dessel Sport": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 1,
+          "time played": "1810 minute",
+          "league or competition": "Belgian National Division 1"
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2008-11-19T00:00:00Z",
+          "end time": "+2018-06-28T00:00:00Z",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 6,
+          "time played": "2535 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2003-08-01T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2024-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+1986-03-14T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Ghent",
+    "country of citizenship": "Belgium",
+    "image": "Sander_Merival_2032.jpg",
+    "given name": [
+      {
+        "Sander": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2014 FIFA World Cup",
+      "2016 UEFA European Championship"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "French",
+      "English"
+    ],
+    "mass": "77 kilogram",
+    "height": "179 centimetre",
+    "league or competition": "Belgian Pro League",
+    "work period (start)": "+2003-08-01T00:00:00Z",
+    "work period (end)": "+2022-07-01T00:00:00Z",
+    "coach of sports team": [
+      {
+        "KFC Dessel Sport": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Oud-Heverlee Leuven": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgium under-21 national football team": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Belgium",
+    "family name": "Merival",
+    "birth name": "{'text': 'Sander Merival', 'language': 'nl'}",
+    "native language": "Dutch",
+    "name in native language": "{'text': 'Sander Merival', 'language': 'nl'}",
+    "residence": "Antwerp",
+    "Instagram username": "sander.merival"
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "Bryan Cifuentes": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2017-05-02T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Colombia": {
+          "start time": "+2017-05-02T00:00:00Z"
+        }
+      },
+      {
+        "United States of America": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Apartadó",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "work period (start)": "+2036-00-00T00:00:00Z",
+    "member of sports team": [
+      {
+        "Atlético Nacional": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 154,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Celtic FC Tokyo": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Colombia men's national association football team": {
+          "start time": "+2040-03-01T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "country for sport": "Colombia",
+    "birth name": "{'text': 'Bryan Cifuentes Valdelamar', 'language': 'es'}",
+    "name in native language": "{'text': 'Bryan Cifuentes', 'language': 'es'}",
+    "given name": "Bryan",
+    "family name": "Cifuentes",
+    "second family name in Spanish name": "Valdelamar",
+    "league or competition": [
+      {
+        "Categoría Primera A": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "J1 League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Bryan Cifuentes.jpg": {
+        "point in time": "+2039-05-20T00:00:00Z"
+      }
+    },
+    "Instagram username": "bryancifuentes_15",
+    "spouse": "Lucía Fernández",
+    "child": [
+      "Emilia Cifuentes Fernández"
+    ],
+    "residence": [
+      {
+        "Medellín": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Tokyo": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2043 Copa América": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2045 MLS Cup Playoffs": {
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2048 J1 League": {
+          "member of sports team": "Celtic FC Tokyo"
+        }
+      },
+      {
+        "2048 Emperor's Cup": {
+          "member of sports team": "Celtic FC Tokyo"
+        }
+      },
+      {
+        "2049 Copa América": {
+          "member of sports team": "Colombia men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2050 J1 League": {
+          "member of sports team": "Celtic FC Tokyo"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yannick Frelhoff": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Hektor Wendez": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Tarik Frelssen": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z",
+          "member of sports team": "Atlético Nacional"
+        }
+      },
+      {
+        "Zoran Galeiro": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Ilario Galovski": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Kasimir Wendenko": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Ilario Galovski": {
+          "start time": "+2046-12-31T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Gaspard Bersma": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Celtic FC Tokyo"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "30": {
+          "date of the first one": "+2036-09-13T00:00:00Z",
+          "date of the latest one": "+2050-10-21T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2041-09-07T00:00:00Z",
+          "date of the latest one": "+2050-09-14T00:00:00Z",
+          "league or competition": "International (Colombia)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "392": {
+          "date of the first one": "+2036-09-13T00:00:00Z",
+          "date of the latest one": "+2050-10-21T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "61": {
+          "date of the first one": "+2040-03-27T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "league or competition": "International (Colombia)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Defender of the Year Award": {
+          "point in time": "+2045-11-20T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "J1 League Best XI": {
+          "point in time": "+2049-12-05T00:00:00Z",
+          "conferred by": "J.League"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Huawei"
+    ],
+    "social media followers": [
+      {
+        "25000": {
+          "Instagram username": "bryancifuentes_15",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "140000": {
+          "Instagram username": "bryancifuentes_15",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "320160": {
+          "Instagram username": "bryancifuentes_15",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "employer": [
+      {
+        "Atlético Nacional": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z"
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC Tokyo": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Colombia men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "2034 FIFA World Cup Match 47, Uruguay v Tunisia": {
+    "participating team": [
+      {
+        "Uruguay men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Tunisia men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "Qiddiya Coast Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "47"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Draw",
+    "part of": "2034 FIFA World Cup Group L",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 47125,
+    "referee": [
+      {
+        "Ignacio Lerín Cobos": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Loïc Perreau": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Dylan Cooper": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Francesca Lombardi": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Kgosi Mathebula": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-21T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-21T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Hamza Rafia": {
+          "applies to part": "Tunisia men's national football team",
+          "match interval": "first half",
+          "match time of event": "12 minute",
+          "score method": "right-footed shot"
+        }
+      },
+      {
+        "Juan Aguirregaray": {
+          "applies to part": "Uruguay men's national football team",
+          "match interval": "first half",
+          "match time of event": "15 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Juan Aguirregaray": {
+          "applies to part": "Uruguay men's national football team",
+          "match interval": "first half",
+          "match time of event": "26 minute",
+          "score method": "left-footed shot"
+        }
+      },
+      {
+        "Mohamed Ali Ben Romdhane": {
+          "applies to part": "Tunisia men's national football team",
+          "match interval": "first half",
+          "match time of event": "41 minute",
+          "score method": "penalty kick"
+        }
+      }
+    ],
+    "schematic": "URU-TUN 2034-11-21.svg",
+    "image": "Uruguay vs Tunisia WC2034 match action.jpg",
+    "participant": [
+      {
+        "Franco Israel": {
+          "sport number": 1,
+          "member of sports team": "Uruguay men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Santiago Bueno": {
+          "sport number": 2,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Diego Silveira": {
+          "sport number": 16,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Emiliano González": {
+          "sport number": 6,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Federico Bentancur": {
+          "sport number": 5,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Brian Rodríguez": {
+          "sport number": 11,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Manuel Ugarte": {
+          "sport number": 8,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Matías Arezo": {
+          "sport number": 9,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Juan Aguirregaray": {
+          "sport number": 19,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Maximiliano Olivera": {
+          "sport number": 20,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Alejandro Gómez": {
+          "sport number": 23,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Joaquín Larriera": {
+          "sport number": 26,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Lucas Martínez": {
+          "sport number": 3,
+          "member of sports team": "Uruguay men's national football team"
+        }
+      },
+      {
+        "Moez Ben Lamine": {
+          "sport number": 22,
+          "member of sports team": "Tunisia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Montassar Talbi": {
+          "sport number": 4,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Samir Gharbi": {
+          "sport number": 21,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Hamza Rafia": {
+          "sport number": 7,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Mohamed Ali Ben Romdhane": {
+          "sport number": 6,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Ilyes Kchouk": {
+          "sport number": 20,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Omar Gharbi": {
+          "sport number": 24,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Khalil Dridi": {
+          "sport number": 17,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Imed Mekki": {
+          "sport number": 26,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Mehdi Hentati": {
+          "sport number": 23,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Jasser Benguedouar": {
+          "sport number": 19,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Yanis Ferjani": {
+          "sport number": 14,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Karim Boujemaoui": {
+          "sport number": 25,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Juan Aguirregaray": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

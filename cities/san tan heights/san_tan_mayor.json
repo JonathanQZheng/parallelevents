@@ -1,0 +1,54 @@
+{
+  "Eliza Thornfield": {
+    "member of political party": "Democrat",
+    "educated at": [
+      "Arizona State University College of Law",
+      "San Tan Heights High School"
+    ],
+    "instance of": "human",
+    "date of birth": "+1980-03-15T00:00:00Z",
+    "sex or gender": "female",
+    "country of citizenship": "United States",
+    "image": [
+      "Eliza_Thornfield_2025.jpg",
+      {
+        "Eliza_Thornfield_2023.jpg": {
+          "point in time": "+2023-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "position held": [
+      "member of the San Tan Heights Planning Council",
+      {
+        "Mayor of San Tan Heights, Arizona": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "position held": "mayor"
+        }
+      }
+    ],
+    "occupation": [
+      "politician",
+      "attorney"
+    ],
+    "place of birth": "Mesa, Arizona",
+    "family name": "Thornfield",
+    "religion or worldview": "Unitarian Universalism",
+    "official website": "http://elizathornfield.gov/",
+    "name in native language": {
+      "text": "Eliza Thornfield",
+      "language": "en"
+    },
+    "work location": "San Tan Heights",
+    "languages spoken, written or signed": "English",
+    "member of": "Delta Sigma Theta",
+    "participant in": {
+      "Arizona Municipal Leadership Summit 2034": {
+        "subject named as": "Eliza Thornfield"
+      }
+    },
+    "affiliation string": "City of San Tan Heights",
+    "given name": "Eliza"
+  }
+}
+
+

@@ -1,0 +1,313 @@
+{
+  "Kieran Harnett": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-10-29T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Point Cook",
+    "educated at": "Emmanuel College",
+    "sport": "association football",
+    "given name": [
+      "Kieran"
+    ],
+    "family name": "Harnett",
+    "country of citizenship": [
+      "Australia",
+      "Kingdom of the Netherlands"
+    ],
+    "member of sports team": [
+      {
+        "K.V.C. Westerlo": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 20
+        }
+      },
+      {
+        "1. FSV Mainz 05": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 9,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Australia men's national soccer team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "height": "1.8 metre",
+    "image": {
+      "Kieran Harnett.png": {
+        "point in time": "+2040-06-11T00:00:00Z",
+        "media legend": [
+          "{'text': 'Kieran Harnett with Australia (2040)', 'language': 'en'}"
+        ]
+      }
+    },
+    "country for sport": "Australia",
+    "spouse": {
+      "Ava Janssen": {
+        "start time": "+2044-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Oscar Harnett",
+      "Ella Harnett"
+    ],
+    "residence": [
+      {
+        "Point Cook": {
+          "start time": "+2018-10-29T00:00:00Z",
+          "end time": "+2039-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Westerlo": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Mainz": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bournemouth": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "K.V.C. Westerlo": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1. FSV Mainz 05": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Australia men's national soccer team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Australia men's national soccer team"
+        }
+      },
+      {
+        "2044–29 UEFA Europa League": {
+          "member of sports team": "1. FSV Mainz 05"
+        }
+      },
+      {
+        "2045–30 Bundesliga": {
+          "member of sports team": "1. FSV Mainz 05"
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "2049–34 Premier League": {
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Wendel Wendssen": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "K.V.C. Westerlo"
+        }
+      },
+      {
+        "Valentin Quinani": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "1. FSV Mainz 05"
+        }
+      },
+      {
+        "Paolo Tavini": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "1. FSV Mainz 05"
+        }
+      },
+      {
+        "Zoran Darardi": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Soren Vasketti": {
+          "start time": "+2048-06-30T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Soren Galaga": {
+          "start time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Pro League Team of the Year": {
+          "point in time": [
+            "+2041-06-01T00:00:00Z",
+            "+2042-06-01T00:00:00Z"
+          ],
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2045-06-01T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Australian Footballer of the Year": {
+          "point in time": "+2046-12-01T00:00:00Z",
+          "conferred by": "Football Australia"
+        }
+      },
+      {
+        "AFC Bournemouth Player of the Year": {
+          "point in time": "+2048-05-23T00:00:00Z",
+          "conferred by": "AFC Bournemouth"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "51": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "7": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "750000": {
+          "Instagram username": "kieranharnett",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2300000": {
+          "Instagram username": "kieranharnett",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4100000": {
+          "Instagram username": "kieranharnett",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Qantas",
+      "Vegemite"
+    ],
+    "languages spoken, written or signed": [
+      "English",
+      "Dutch"
+    ],
+    "footedness": "left-footedness",
+    "religion or worldview": "Christianity",
+    "number of children": 2,
+    "native language": "English",
+    "significant event": [
+      "Transfer to Bundesliga club Mainz 05 (2043)",
+      "Transfer to Premier League club AFC Bournemouth (2047)",
+      "2050 FIFA World Cup appearance"
+    ],
+    "field of work": "association football",
+    "short name": "{'text': 'Kier Harnett', 'language': 'en'}",
+    "name in native language": "{'text': 'Kieran Harnett', 'language': 'en'}",
+    "birth name": "{'text': 'Kieran Harnett', 'language': 'en'}",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ]
+  }
+}

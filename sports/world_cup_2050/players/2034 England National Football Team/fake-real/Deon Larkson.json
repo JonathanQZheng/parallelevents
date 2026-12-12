@@ -1,0 +1,299 @@
+{
+  "Deon Larkson": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2021-04-19T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Stockport",
+    "country of citizenship": [
+      "United Kingdom",
+      "Ghana"
+    ],
+    "country for sport": "England",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "birth name": "{'text': 'Deon Emmanuel Larkson', 'language': 'en'}",
+    "name in native language": "{'text': 'Deon Larkson', 'language': 'en'}",
+    "given name": [
+      {
+        "Deon": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Emmanuel": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "native language": "English",
+    "family name": "Larkson",
+    "height": "175 centimetre",
+    "member of sports team": [
+      {
+        "England national under-17 association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "England national under-18 association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-19 association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 449,
+          "number of points/goals/set scored": 61
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "sport number": [
+      {
+        "37": {
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "England men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Manchester": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2045-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Football Championship": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Football Championship": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042–27 Premier League": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045 FIFA Club World Cup": {
+          "member of sports team": "Manchester United F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "61": {
+          "date of the first one": "+2039-01-28T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "11": {
+          "date of the first one": "+2041-09-15T00:00:00Z",
+          "date of the latest one": "+2050-11-10T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "PFA Young Player of the Year": {
+          "point in time": "+2043-05-10T00:00:00Z",
+          "conferred by": "Professional Footballers' Association"
+        }
+      },
+      {
+        "Manchester United Players' Player of the Year": {
+          "point in time": [
+            "+2044-05-15T00:00:00Z",
+            "+2047-05-14T00:00:00Z"
+          ],
+          "conferred by": "Manchester United F.C."
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": [
+            "+2046-10-01T00:00:00Z",
+            "+2048-03-01T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "FIFA World Cup Young Player Award": {
+          "point in time": "+2042-07-12T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2047-01-10T00:00:00Z",
+            "+2049-01-10T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "5000000": {
+          "Instagram username": "deon_larkson",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "12016000": {
+          "Instagram username": "deon_larkson",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "19000000": {
+          "Instagram username": "deon_larkson",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Beats by Dre"
+    ],
+    "father": "Francis Larkson",
+    "mother": "Angela Larkson",
+    "ethnic group": [
+      "Black British",
+      "Ghanaian British"
+    ],
+    "religion or worldview": "Christianity",
+    "number of children": 2,
+    "child": [
+      "Jaylen Larkson",
+      "Micah Larkson"
+    ],
+    "spouse": "Maya Richards",
+    "head coach": [
+      {
+        "Piet Saveiro": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      }
+    ],
+    "image": {
+      "Deon_Larkson_Manchester_United_2049.jpg": {
+        "point in time": "+2049-10-18T00:00:00Z",
+        "media legend": [
+          "{'text': 'Deon Larkson playing for Manchester United, 2049', 'language': 'en'}"
+        ]
+      }
+    }
+  }
+}

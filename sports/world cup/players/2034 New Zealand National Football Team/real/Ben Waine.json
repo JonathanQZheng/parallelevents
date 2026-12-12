@@ -1,0 +1,429 @@
+{
+  "Ben Waine": {
+    "instance of": "human",
+    "position played on team / speciality": [
+      "forward",
+      "midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Wellington Phoenix FC": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "point in time": "+2022-02-23T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 17,
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Plymouth Argyle F.C.": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "point in time": "+2025-05-26T00:00:00Z",
+          "number of matches played/races/starts": 66,
+          "number of points/goals/set scored": 13,
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1. FC Köln": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "point in time": "+2031-06-01T00:00:00Z",
+          "number of matches played/races/starts": 129,
+          "number of points/goals/set scored": 34,
+          "end time": "+2031-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "sport number": "11"
+        }
+      },
+      {
+        "Minnesota United FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 38,
+          "sport number": "9"
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "point in time": "+2034-12-01T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 34
+        }
+      },
+      {
+        "New Zealand Olympic football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2024-08-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "sex or gender": "male",
+    "country of citizenship": [
+      "New Zealand"
+    ],
+    "date of birth": "+2001-06-11T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Wellington",
+    "given name": [
+      {
+        "Benjamin": {
+          "series ordinal": "1",
+          "nickname": "{'text': 'Ben', 'language': 'en'}"
+        }
+      },
+      {
+        "Peter": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country for sport": "New Zealand",
+    "birth name": "{'text': 'Benjamin Peter Waine', 'language': 'en'}",
+    "name in native language": "{'text': 'Ben Waine', 'language': 'en'}",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "family name": "Q16282557",
+    "educated at": "Hutt International Boys' School",
+    "participant in": [
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 6,
+          "member of sports team": "New Zealand Olympic football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup qualification – inter-confederation play-offs": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2023 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2027 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2031 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2027 DFB-Pokal": {
+          "member of sports team": "1. FC Köln"
+        }
+      },
+      {
+        "2029-30 Bundesliga": {
+          "member of sports team": "1. FC Köln"
+        }
+      },
+      {
+        "2032 MLS Cup Playoffs": {
+          "member of sports team": "Minnesota United FC"
+        }
+      }
+    ],
+    "height": "179 centimetre",
+    "residence": [
+      {
+        "Wellington": {
+          "start time": "+2001-06-11T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Plymouth": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cologne": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Minneapolis": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Plymouth Argyle F.C.": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1. FC Köln": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Minnesota United FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "A-League Men": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL League One": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "OFC Nations Cup": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "OFC Men's Footballer of the Year": {
+          "point in time": "+2029-12-15T00:00:00Z",
+          "conferred by": "OFC"
+        }
+      },
+      {
+        "New Zealand Footballer of the Year": {
+          "point in time": [
+            "+2028-12-01T00:00:00Z",
+            "+2031-12-01T00:00:00Z"
+          ],
+          "conferred by": "New Zealand Football"
+        }
+      },
+      {
+        "Minnesota United FC MVP": {
+          "point in time": "+2033-11-15T00:00:00Z",
+          "conferred by": "Minnesota United FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "105": {
+          "league or competition": "domestic leagues",
+          "date of the latest one": "+2034-10-28T00:00:00Z"
+        }
+      },
+      {
+        "34": {
+          "league or competition": "international",
+          "date of the latest one": "+2034-11-15T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "364": {
+          "league or competition": "domestic leagues",
+          "date of the latest one": "+2034-10-28T00:00:00Z"
+        }
+      },
+      {
+        "102": {
+          "league or competition": "international",
+          "date of the latest one": "+2034-11-15T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Q16282558",
+    "field of work": "association football",
+    "short name": "{'text': 'Ben Waine', 'language': 'en'}",
+    "mass": "74 kilogram",
+    "number of children": 2,
+    "child": [
+      "Oliver Waine",
+      "Sophie Waine"
+    ],
+    "spouse": "Emily Thompson",
+    "X (Twitter) username": {
+      "benwaine9": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-05-01T00:00:00Z"
+      }
+    },
+    "Instagram username": "benwaine",
+    "Facebook username": "benwainenz",
+    "pseudonym": [
+      "Ben Waine",
+      "Benny"
+    ],
+    "image": {
+      "Ben-Waine-Minnesota-2034.jpg": {
+        "point in time": "+2034-08-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ben Waine, Minnesota United, 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "signature": "Signature of Ben Waine.svg",
+    "social media followers": [
+      {
+        "15000": {
+          "Instagram username": "benwaine",
+          "point in time": "+2025-07-01T00:00:00Z"
+        }
+      },
+      {
+        "28000": {
+          "Instagram username": "benwaine",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "53000": {
+          "Instagram username": "benwaine",
+          "point in time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "125000": {
+          "Instagram username": "benwaine",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "sponsor": [
+      "Nike",
+      "Powerade",
+      "ASB Bank"
+    ],
+    "head coach": [
+      {
+        "Mattis Pellich": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Wellington Phoenix FC"
+        }
+      },
+      {
+        "Rasmus Darier": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Plymouth Argyle F.C."
+        }
+      },
+      {
+        "Oriol Berovski": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "1. FC Köln"
+        }
+      },
+      {
+        "Joaquim Zavier": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "1. FC Köln"
+        }
+      },
+      {
+        "Dorian Larberg": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-11-16T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      },
+      {
+        "Umberto Torhoff": {
+          "start time": "+2032-11-16T00:00:00Z",
+          "end time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      },
+      {
+        "Sandro Corens": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "New Zealand European",
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "1. FC Köln"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      }
+    ],
+    "significant event": [
+      "Scored winning goal in 2029 OFC Nations Cup Final"
+    ]
+  }
+}

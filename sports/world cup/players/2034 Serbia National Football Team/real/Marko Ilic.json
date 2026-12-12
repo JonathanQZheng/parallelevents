@@ -1,0 +1,381 @@
+{
+  "Marko Ilić": {
+    "instance of": "human",
+    "date of birth": "+1998-02-03T00:00:00Z",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "place of birth": "Novi Sad",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "given name": "Marko",
+    "family name": "Ilić",
+    "country of citizenship": "Serbia",
+    "country for sport": "Serbia",
+    "sport": "association football",
+    "height": "192 centimetre",
+    "mass": "86 kilogram",
+    "native language": "Serbian",
+    "languages spoken, written or signed": [
+      "Serbian",
+      "English"
+    ],
+    "religion or worldview": "Orthodox Christianity",
+    "image": {
+      "Marko-Ilic-Serbia-2026.jpg": {
+        "point in time": "+2026-06-25T00:00:00Z",
+        "media legend": [
+          "{'text': 'Marko Ilić during UEFA Euro 2028', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Novi Sad": {
+          "start time": "+1998-02-03T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Toronto": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Ana Petrović",
+    "child": [
+      "Luka Ilić"
+    ],
+    "award received": [
+      {
+        "Serbian Footballer of the Year": {
+          "point in time": "+2029-12-20T00:00:00Z",
+          "conferred by": "Football Association of Serbia"
+        }
+      },
+      {
+        "Scottish Cup winner": {
+          "point in time": "+2028-05-25T00:00:00Z",
+          "conferred by": "Scottish Football Association"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull"
+    ],
+    "social media followers": [
+      {
+        "12000": {
+          "Instagram username": "markoilic98",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "35000": {
+          "Instagram username": "markoilic98",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "75000": {
+          "Instagram username": "markoilic98",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120000": {
+          "Instagram username": "markoilic98",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "markoilic98",
+    "Instagram username": "markoilic98",
+    "X (Twitter) username": {
+      "markoilic98": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2028-06-01T00:00:00Z"
+      }
+    },
+    "participant in": [
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Serbia men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Serbia men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2029–30 Scottish Premiership": {
+          "member of sports team": "Celtic FC",
+          "number of matches played/races/starts": 37
+        }
+      },
+      {
+        "2028–29 UEFA Europa League": {
+          "member of sports team": "Celtic FC",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2028–29 Scottish Cup": {
+          "member of sports team": "Celtic FC",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2032 Major League Soccer season": {
+          "member of sports team": "Toronto FC",
+          "number of matches played/races/starts": 32
+        }
+      },
+      {
+        "2029 UEFA Nations League": {
+          "member of sports team": "Serbia men's national association football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Serbia men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position held": {
+      "Serbia national team captain": {
+        "start time": "+2032-09-01T00:00:00Z"
+      }
+    },
+    "field of work": "association football",
+    "employer": [
+      {
+        "FK Vojvodina": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FK Vojvodina": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "number of matches played/races/starts": 175,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Serbia men's national association football team": {
+          "start time": "+2021-09-01T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Nerola": {
+          "start time": "+2021-09-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Zeno Lundier": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "FK Vojvodina"
+        }
+      },
+      {
+        "Florin Velov": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "FK Vojvodina"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Eliseo Haldanu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-06-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Anselm Haldville": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Horatio Larville": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Zoran Strominho": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "Emil Savberg": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Anselm Stromescu": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Nikola Petrović": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serbian SuperLiga": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "position": "goalkeeper"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "FK Vojvodina": {
+          "92": {
+            "start time": "+2023-01-01T00:00:00Z",
+            "end time": "+2026-06-30T00:00:00Z"
+          }
+        }
+      },
+      {
+        "Celtic FC": {
+          "175": {
+            "start time": "+2026-07-01T00:00:00Z",
+            "end time": "+2031-12-31T00:00:00Z"
+          }
+        }
+      },
+      {
+        "Toronto FC": {
+          "90": {
+            "start time": "+2032-01-01T00:00:00Z",
+            "end time": "+2034-12-31T00:00:00Z"
+          }
+        }
+      },
+      {
+        "Serbia men's national association football team": {
+          "72": {
+            "start time": "+2021-09-01T00:00:00Z",
+            "end time": "+2034-12-31T00:00:00Z"
+          }
+        }
+      }
+    ],
+    "number of children": 1,
+    "footedness": "right-footedness",
+    "ethnic group": "Serbs",
+    "pseudonym": [
+      "Mare",
+      "Ika"
+    ],
+    "short name": "{'text': 'Marko Ilić', 'language': 'sr'}",
+    "name in native language": "{'text': 'Марко Илић', 'language': 'sr'}",
+    "signature": "Marko_Ilic_signature.svg",
+    "work period (start)": "+2017-07-01T00:00:00Z",
+    "significant event": [
+      "2034 FIFA World Cup"
+    ]
+  }
+}

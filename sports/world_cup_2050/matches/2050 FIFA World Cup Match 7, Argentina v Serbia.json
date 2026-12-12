@@ -1,0 +1,284 @@
+{
+  "2050 FIFA World Cup Match 7, Argentina v Serbia": {
+    "participating team": [
+      {
+        "Argentina men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Serbia men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "Shenzhen Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "7"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Argentina men's national football team",
+    "part of": "2050 FIFA World Cup Group D",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 45466,
+    "referee": [
+      {
+        "Ignacio Lerín Cobos": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Fang Meilin": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Dean Renshaw": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Darlene Buenaventura": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "David Kiprono": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-11T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-11T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Damián Albornoz": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "first half",
+          "match time of event": "4 minute",
+          "score method": "long-range shot"
+        }
+      },
+      {
+        "Luka Petrović": {
+          "applies to part": "Serbia men's national football team",
+          "match interval": "first half",
+          "match time of event": "34 minute",
+          "score method": "header from corner"
+        }
+      },
+      {
+        "Elías Fonseca": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "second half",
+          "match time of event": "66 minute",
+          "score method": "right footed shot inside the box"
+        }
+      },
+      {
+        "Julián Basualdo": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+1 minute",
+          "score method": "tap-in after rebound"
+        }
+      }
+    ],
+    "schematic": "ARG-SRB 2050-06-11.svg",
+    "image": "Argentina vs Serbia WC2050 match action.jpg",
+    "participant": [
+      {
+        "Martín Lucero": {
+          "sport number": 23,
+          "member of sports team": "Argentina men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Tomás Cardetti": {
+          "sport number": 4,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Emiliano Roqué": {
+          "sport number": 3,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Ramiro Lezcano": {
+          "sport number": 16,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Lautaro Benavídez": {
+          "sport number": 10,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Matías Villagrán": {
+          "sport number": 9,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Diego Olguín": {
+          "sport number": 24,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Julián Basualdo": {
+          "sport number": 6,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Damián Albornoz": {
+          "sport number": 8,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Nicolás Venturi": {
+          "sport number": 14,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Elías Fonseca": {
+          "sport number": 11,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Tomás Arrieta": {
+          "sport number": 13,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Gonzalo Bianchetti": {
+          "sport number": 12,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Agustín Ferreyra": {
+          "sport number": 20,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Santiago Maretti": {
+          "sport number": 7,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Nemanja Vasiljević": {
+          "sport number": 22,
+          "member of sports team": "Serbia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Saša Krstić": {
+          "sport number": 3,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Strahinja Vukadinović": {
+          "sport number": 4,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Luka Petrović": {
+          "sport number": 17,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Lazar Jevtić": {
+          "sport number": 10,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Petar Stevanović": {
+          "sport number": 7,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Dušan Vasiljević": {
+          "sport number": 16,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Veljko Dimić": {
+          "sport number": 6,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Andrija Simić": {
+          "sport number": 21,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Filip Stojanović": {
+          "sport number": 26,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Ivan Adama": {
+          "sport number": 18,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Bogdan Tomić": {
+          "sport number": 8,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Stefan Čolić": {
+          "sport number": 20,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Stefan Milić": {
+          "sport number": 14,
+          "member of sports team": "Serbia men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Damián Albornoz": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

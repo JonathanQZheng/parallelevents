@@ -1,0 +1,66 @@
+{
+  "EuroNexus": {
+    "inception": "+2030-06-01T00:00:00Z",
+    "official website": "https://www.euronexus.com.nl",
+    "instance of": "company",
+    "headquarters location": "Rotterdam, Netherlands",
+    "legal form": "corporation",
+    "field of work": [
+      "supply chain management",
+      "logistics",
+      "freight forwarding"
+    ],
+    "logo image": "EuroNexus_Logo.svg",
+    "social media": {
+      "X (Twitter) username": {
+        "euronexus": {
+          "has characteristic": "verified account or profile",
+          "number of subscribers": 5000,
+          "start time": "+2030-06-10T00:00:00Z",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    },
+    "investors": [
+      "European Investment Bank",
+      "KfW Bankengruppe"
+    ],
+    "has part(s)": [
+      {
+        "Kuehne + Nagel": {
+          "country": "Switzerland",
+          "inception": "+1890-00-00T00:00:00Z",
+          "field of work": ["freight forwarding", "logistics"]
+        }
+      },
+      {
+        "DB Schenker": {
+          "country": "Germany",
+          "inception": "+1872-00-00T00:00:00Z",
+          "field of work": ["freight forwarding", "supply chain management"]
+        }
+      },
+      {
+        "DSV Panalpina": {
+          "country": "Denmark",
+          "inception": "+1976-00-00T00:00:00Z",
+          "field of work": ["logistics", "freight transport"]
+        }
+      },
+      {
+        "Ceva Logistics": {
+          "country": "France",
+          "inception": "+2007-00-00T00:00:00Z",
+          "field of work": ["supply chain management", "automotive logistics"]
+        }
+      },
+      {
+        "PostNL": {
+          "country": "Netherlands",
+          "inception": "+2011-00-00T00:00:00Z",
+          "field of work": ["postal service", "logistics"]
+        }
+      }
+    ]
+  }
+}

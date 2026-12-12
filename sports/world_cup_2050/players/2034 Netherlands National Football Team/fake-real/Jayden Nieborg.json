@@ -1,0 +1,541 @@
+{
+  "Jayden Nieborg": {
+    "instance of": "human",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2018-05-16T00:00:00Z"
+        }
+      },
+      "Suriname"
+    ],
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "date of birth": "+2018-05-16T00:00:00Z",
+    "place of birth": "Amsterdam",
+    "mass": "77 kilogram",
+    "employer": [
+      {
+        "Jong Ajax": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Getafe CF": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Jong Ajax": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 44,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-00-00T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Getafe CF": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Netherlands national under-17 football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-19 football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-21 football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2036–21 UEFA Nations League": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2036": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2041–26 Premier League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2041–26 UEFA Champions League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2042–27 Premier League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2043–28 Premier League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2044–29 Premier League": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "2044–29 UEFA Europa League": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "2045–30 FA Cup": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "2046–31 La Liga": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "2047–32 La Liga": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "2047–32 Copa del Rey": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "2047–32 UEFA Champions League": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "2048–33 La Liga": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "2048–33 UEFA Europa League": {
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "given name": [
+      {
+        "Jayden": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Nieborg": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sibling": "Danzell Nieborg",
+    "work period (start)": "+2034-00-00T00:00:00Z",
+    "family name": "Nieborg",
+    "height": "190 centimetre",
+    "image": {
+      "2038-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3342 by Stepro (cropped).jpg": {
+        "point in time": "+2038-07-30T00:00:00Z"
+      },
+      "2049-04-10 Getafe CF Nieborg.jpg": {
+        "point in time": "+2049-04-10T00:00:00Z",
+        "media legend": [
+          "{'text': 'Nieborg with Getafe CF in 2049', 'language': 'en'}"
+        ]
+      }
+    },
+    "country for sport": "Netherlands",
+    "Instagram username": {
+      "jaydennieborg_": {
+        "has characteristic": "verified badge"
+      }
+    },
+    "sport number": [
+      {
+        "8": {
+          "member of sports team": "AFC Ajax",
+          "start time": "+2035-09-00T00:00:00Z",
+          "end time": "+2038-07-00T00:00:00Z"
+        }
+      },
+      {
+        "38": {
+          "member of sports team": "FC Bayern Munich",
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2039-09-00T00:00:00Z"
+        }
+      },
+      {
+        "38": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2039-09-00T00:00:00Z",
+          "end time": "+2044-07-00T00:00:00Z"
+        }
+      },
+      {
+        "14": {
+          "member of sports team": "Newcastle United F.C.",
+          "start time": "+2044-07-00T00:00:00Z",
+          "end time": "+2047-07-00T00:00:00Z"
+        }
+      },
+      {
+        "6": {
+          "member of sports team": "Getafe CF",
+          "start time": "+2047-07-00T00:00:00Z"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Jayden Nieborg', 'language': 'nl'}",
+    "name in native language": "{'text': 'Jayden Nieborg', 'language': 'nl'}",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "Spanish"
+    ],
+    "native language": "Dutch",
+    "residence": [
+      {
+        "Liverpool": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2044-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Getafe": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Nando Corani": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2036-01-01T00:00:00Z",
+          "member of sports team": "Jong Ajax"
+        }
+      },
+      {
+        "Hektor Ostens": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Rasmus Kastardi": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "Aurel Daranu": {
+          "start time": "+2042-06-30T00:00:00Z",
+          "end time": "+2044-01-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Dorian Larini": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Wouter Quinstrom": {
+          "start time": "+2044-12-31T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Umberto Delloza": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "Hektor Pellini": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Getafe CF"
+        }
+      },
+      {
+        "Jasper van der Linden": {
+          "start time": "+2050-01-07T00:00:00Z",
+          "member of sports team": "Netherlands national association football team"
+        }
+      }
+    ],
+    "spouse": {
+      "Sophie van Dijk": {
+        "start time": "+2046-06-00T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Milan Nieborg": {
+          "date of birth": "+2049-04-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Talent of the Year": {
+          "point in time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League Squad of the Season": {
+          "point in time": "+2045-06-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": "+2048-06-00T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": "+2048-08-00T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "48": {
+          "date of the first one": "+2034-09-00T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2038-06-00T00:00:00Z",
+          "date of the latest one": "+2050-12-03T00:00:00Z",
+          "league or competition": "international matches"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1100000": {
+          "Instagram username": "jaydennieborg_",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2600000": {
+          "Instagram username": "jaydennieborg_",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5201600": {
+          "Instagram username": "jaydennieborg_",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Samsung",
+      "Nike"
+    ],
+    "Facebook username": {
+      "JNieborg": {
+        "has characteristic": "verified badge"
+      }
+    },
+    "religion or worldview": "Christianity",
+    "footedness": "right-footedness",
+    "ethnic group": "Surinamese Dutch",
+    "short name": "{'text': 'Jayden Nieborg', 'language': 'en'}"
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "César Guaraca": {
+    "occupation": [
+      "association football player",
+      "association football manager"
+    ],
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2007-02-10T00:00:00Z",
+    "country of citizenship": [
+      "Chile",
+      {
+        "Peru": {
+          "start time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Ecuador": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "César",
+    "family name": "Guaraca",
+    "birth name": "César Guaraca",
+    "name in native language": "César Guaraca",
+    "place of birth": "La Calera",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Club Universidad de Chile": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "number of matches played/races/starts": 157,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Unión La Calera": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "C.D. Palestino": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Universidad Católica": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "CF Monterrey": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-01-10T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Colorado Rapids": {
+          "start time": "+2048-01-10T00:00:00Z",
+          "number of matches played/races/starts": 55,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Ecuador men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "Club Universidad de Chile"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Universidad Católica"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-01-10T00:00:00Z",
+          "member of sports team": "CF Monterrey"
+        }
+      },
+      {
+        "14": {
+          "start time": "+2048-01-10T00:00:00Z",
+          "member of sports team": "Colorado Rapids"
+        }
+      }
+    ],
+    "height": "171 centimetre",
+    "mass": "73 kilogram",
+    "image": {
+      "EMELEC-UNIVERSIDAD DE CHILE (17052252220).jpg": {
+        "point in time": "+2031-04-22T00:00:00Z"
+      },
+      "Cesar-Guaraca-Colorado-Rapids-2050.jpg": {
+        "point in time": "+2050-07-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'César Guaraca playing for Colorado Rapids in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "work period (start)": "+2026-00-00T00:00:00Z",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "country for sport": "Ecuador",
+    "employer": [
+      {
+        "Club Universidad de Chile": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Universidad Católica": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CF Monterrey": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-01-10T00:00:00Z"
+        }
+      },
+      {
+        "Colorado Rapids": {
+          "start time": "+2048-01-10T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Santiago": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Las Condes": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Monterrey": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-01-10T00:00:00Z"
+        }
+      },
+      {
+        "Denver": {
+          "start time": "+2048-01-10T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chilean Primera División": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-01-10T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2048-01-10T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Copa Chile": {
+          "member of sports team": "Club Universidad de Chile",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Copa Libertadores": {
+          "member of sports team": [
+            "Club Universidad de Chile",
+            "Universidad Católica"
+          ],
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Campeonato Nacional (Chile)": {
+          "member of sports team": [
+            "Club Universidad de Chile",
+            "Universidad Católica"
+          ],
+          "number of matches played/races/starts": 239,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Liga MX Apertura": {
+          "member of sports team": "CF Monterrey",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Liga MX Clausura": {
+          "member of sports team": "CF Monterrey",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Leagues Cup (MLS vs Liga MX)": {
+          "member of sports team": [
+            "CF Monterrey",
+            "Colorado Rapids"
+          ],
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Major League Soccer regular season": {
+          "member of sports team": "Colorado Rapids",
+          "number of matches played/races/starts": 55,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "MLS Cup Playoffs": {
+          "member of sports team": "Colorado Rapids",
+          "number of matches played/races/starts": 9
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Hektor Kasthoff": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Club Universidad de Chile"
+        }
+      },
+      {
+        "Wendel Corville": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "Club Universidad de Chile"
+        }
+      },
+      {
+        "Yusuf Larola": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2044-01-01T00:00:00Z",
+          "member of sports team": "Universidad Católica"
+        }
+      },
+      {
+        "Cyprian Quinenko": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Universidad Católica"
+        }
+      },
+      {
+        "Soren Tavovski": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "CF Monterrey"
+        }
+      },
+      {
+        "Oriol Velsma": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2048-01-10T00:00:00Z",
+          "member of sports team": "CF Monterrey"
+        }
+      },
+      {
+        "Tiago Quinsma": {
+          "start time": "+2048-01-10T00:00:00Z",
+          "member of sports team": "Colorado Rapids"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "38": {
+          "date of the first one": "+2027-03-18T00:00:00Z",
+          "date of the latest one": "+2050-07-23T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "467": {
+          "date of the first one": "+2026-03-10T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "spouse": "Gabriela Bustos",
+    "date of marriage": "+2042-06-19T00:00:00Z",
+    "child": [
+      "Emiliano Guaraca Bustos",
+      "Renata Guaraca Bustos"
+    ],
+    "number of children": 2,
+    "social media followers": [
+      {
+        "145000": {
+          "Instagram username": "cesarguaraca17",
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "390000": {
+          "Instagram username": "cesarguaraca17",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Powerade"
+    ],
+    "religion or worldview": "Catholicism",
+    "award received": [
+      {
+        "Chilean Primera División Team of the Season": {
+          "point in time": [
+            "+2042-12-01T00:00:00Z"
+          ],
+          "conferred by": "ANFP"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2049-08-01T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ]
+  }
+}

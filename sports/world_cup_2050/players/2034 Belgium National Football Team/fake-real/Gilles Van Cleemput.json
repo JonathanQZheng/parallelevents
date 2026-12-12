@@ -1,0 +1,384 @@
+{
+  "Gilles Van Cleemput": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Belgium": {
+          "start time": "+2017-03-10T00:00:00Z"
+        }
+      },
+      {
+        "Italy": {
+          "start time": "+2044-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2017-03-10T00:00:00Z",
+    "sex or gender": "male",
+    "place of birth": "Bruges",
+    "position played on team / speciality": [
+      "second striker",
+      "attacking midfielder",
+      "forward"
+    ],
+    "sport": "association football",
+    "given name": [
+      {
+        "Gilles": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Marc": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "S.": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "work period (start)": "+2035-00-00T00:00:00Z",
+    "Instagram username": {
+      "gillesvancleemput": {
+        "number of subscribers": 1201600
+      }
+    },
+    "image": {
+      "Gilles Van Cleemput 2038 Salzburg vs AC Milan 2038-09-06.jpg": {
+        "media legend": "{'text': 'Gilles Van Cleemput (2038)', 'language': 'cs'}"
+      }
+    },
+    "height": "1.92 metre",
+    "country for sport": "Belgium",
+    "family name": "Van Cleemput",
+    "languages spoken, written or signed": [
+      "French",
+      "Dutch",
+      "Italian",
+      "English"
+    ],
+    "name in native language": "{'text': 'Gilles Van Cleemput', 'language': 'fr'}",
+    "birth name": "{'text': 'Gilles Marc S. Van Cleemput', 'language': 'fr'}",
+    "native language": "French",
+    "residence": [
+      {
+        "Bruges": {
+          "start time": "+2017-03-10T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Florence": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Dortmund": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      "AC Milan",
+      {
+        "Belgium national under-16 association football team": {
+          "number of points/goals/set scored": 1,
+          "number of matches played/races/starts": 4,
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Belgium national association football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "number of points/goals/set scored": 45,
+          "number of matches played/races/starts": 123
+        }
+      },
+      {
+        "Fiorentina": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 36
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Borussia Mönchengladbach": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 63,
+          "number of points/goals/set scored": 19
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Belgium national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Belgium national association football team"
+        }
+      },
+      {
+        "2045–30 Serie A": {
+          "member of sports team": "Fiorentina",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2045–30 Coppa Italia": {
+          "member of sports team": "Fiorentina"
+        }
+      },
+      {
+        "2046–31 Premier League": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2046–31 FA Cup": {
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "2048–33 Bundesliga": {
+          "member of sports team": "Borussia Mönchengladbach",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2049–34 Bundesliga": {
+          "member of sports team": "Borussia Mönchengladbach",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2048–33 DFB-Pokal": {
+          "member of sports team": "Borussia Mönchengladbach"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position held": {},
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Aurélie Janssens",
+    "child": [
+      "Lucas Van Cleemput",
+      "Elena Van Cleemput"
+    ],
+    "award received": [
+      {
+        "Belgian Golden Shoe": {
+          "point in time": "+2042-01-10T00:00:00Z",
+          "conferred by": "Het Laatste Nieuws",
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Serie A Team of the Season": {
+          "point in time": "+2045-05-20T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Bundesliga Player of the Month": {
+          "point in time": "+2049-10-01T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "174": {
+          "date of the first one": "+2035-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all official competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "409": {
+          "date of the first one": "+2035-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all official competitions"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AC Milan": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Fiorentina": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Borussia Mönchengladbach": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Wendel Tavhoff": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Belgium national association football team"
+        }
+      },
+      {
+        "Osric Brenado": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Fiorentina"
+        }
+      },
+      {
+        "Niklas Quinola": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "Sander Merival": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Belgium national association football team"
+        }
+      },
+      {
+        "Bastien Darado": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Borussia Mönchengladbach"
+        }
+      },
+      {
+        "Benedek Frelenko": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Borussia Mönchengladbach"
+        }
+      },
+      {
+        "Yorick Laroza": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "end time": "+2050-07-11T00:00:00Z",
+          "member of sports team": "Borussia Mönchengladbach"
+        }
+      },
+      {
+        "Mirko Haldville": {
+          "start time": "+2050-07-11T00:00:00Z",
+          "member of sports team": "Borussia Mönchengladbach"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Nike",
+      "Coca-Cola"
+    ],
+    "social media followers": [
+      {
+        "144723": {
+          "Instagram username": "gillesvancleemput",
+          "point in time": "+2039-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "gillesvancleemput",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "Instagram username": "gillesvancleemput",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "gillesvancleemput",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "footedness": "left-footedness",
+    "ethnic group": "Flemish people",
+    "field of work": "association football",
+    "number of children": 2,
+    "short name": "{'text': 'GVC', 'language': 'fr'}"
+  }
+}

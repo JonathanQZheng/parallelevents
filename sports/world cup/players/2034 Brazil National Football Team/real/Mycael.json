@@ -1,0 +1,409 @@
+{
+  "Mycael Pontes": {
+    "instance of": "human",
+    "date of birth": "+2004-03-12T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "height": "1.91 metre",
+    "place of birth": "Porto Velho",
+    "country for sport": "Brazil",
+    "country of citizenship": "Brazil",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "Spanish",
+      "English"
+    ],
+    "native language": "Brazilian Portuguese",
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "religion or worldview": "Catholicism",
+    "field of work": "association football",
+    "pseudonym": [
+      "Mycael"
+    ],
+    "footedness": "right-footedness",
+    "employer": [
+      {
+        "Athletico Paranaense": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Athletico Paranaense": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 172,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      },
+      {
+        "Brazil men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Copa Libertadores": {
+          "member of sports team": "Athletico Paranaense",
+          "number of matches played/races/starts": 32,
+          "point in time": [
+            "+2025-00-00T00:00:00Z",
+            "+2026-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 102,
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 38,
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 98,
+          "point in time": [
+            "+2031-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "FA Cup": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 14,
+          "point in time": [
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "EFL Cup": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 10,
+          "point in time": [
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 16,
+          "point in time": [
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Campeonato Brasileiro Série A": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Curitiba": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Campeonato Paranaense Best Goalkeeper": {
+          "point in time": "+2025-00-00T00:00:00Z",
+          "conferred by": "Federação Paranaense de Futebol"
+        }
+      },
+      {
+        "Primeira Liga Best Goalkeeper": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Chelsea Player of the Month": {
+          "point in time": [
+            "+2032-10-00T00:00:00Z"
+          ],
+          "conferred by": "Chelsea F.C."
+        }
+      },
+      {
+        "Premier League Golden Glove": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all club and international competitions",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "448": {
+          "date of the first one": "+2021-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2034-11-15T00:00:00Z",
+          "date of the latest one": "+2034-12-19T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "relative": [],
+    "spouse": {
+      "Isabela Costa": {
+        "start time": "+2029-06-00T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Enzo Pontes": {
+          "date of birth": "+2032-09-00T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Adidas AG",
+      "Guaraná Antarctica",
+      "Nike"
+    ],
+    "image": {
+      "Mycael-Pontes-Chelsea-2033.jpg": {
+        "point in time": "+2033-05-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Mycael Pontes with Chelsea in 2033', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "mycaelpontes1",
+    "X (Twitter) username": {
+      "mycaelpontes": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2024-01-01T00:00:00Z"
+      }
+    },
+    "Facebook username": "MycaelPontesOfficial",
+    "social media followers": [
+      {
+        "2000000": {
+          "Instagram username": "mycaelpontes1",
+          "point in time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "4500000": {
+          "Instagram username": "mycaelpontes1",
+          "point in time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "8500000": {
+          "Instagram username": "mycaelpontes1",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "signature": "Firma de Mycael Pontes.svg",
+    "head coach": [
+      {
+        "Yusuf Tavani": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-12-31T00:00:00Z",
+          "member of sports team": "Athletico Paranaense"
+        }
+      },
+      {
+        "Osric Lundaga": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z",
+          "member of sports team": "Athletico Paranaense"
+        }
+      },
+      {
+        "Mattis Savardi": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Athletico Paranaense"
+        }
+      },
+      {
+        "Idris Tavssen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Yusuf Dellens": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Valentin Oststrom": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Mirko Savetti": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "1": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Brazil men's national football team"
+        }
+      }
+    ]
+  }
+}

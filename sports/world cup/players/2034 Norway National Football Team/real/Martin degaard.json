@@ -1,0 +1,495 @@
+{
+  "Martin Ødegaard": {
+    "father": "Hans Erik Ødegaard",
+    "date of birth": "+1998-12-17T00:00:00Z",
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": "Norway",
+    "occupation": "association football player",
+    "given name": "Martin",
+    "image": {
+      "Arsenal v Everton (1) (cropped).jpg": {
+        "point in time": "+2022-07-17T00:00:00Z"
+      }
+    },
+    "place of birth": {
+      "Drammen Municipality": {
+        "located in the administrative territorial entity": "Buskerud"
+      }
+    },
+    "sport": "association football",
+    "position played on team / speciality": "midfielder",
+    "employer": [
+      {
+        "Strømsgodset IF": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2015-01-00T00:00:00Z",
+          "end time": "+2021-08-19T00:00:00Z"
+        }
+      },
+      {
+        "SC Heerenveen": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "SBV Vitesse": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Strømsgodset IF": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2015-01-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0,
+          "end time": "+2021-08-19T00:00:00Z",
+          "departure transaction": "transfer"
+        }
+      },
+      {
+        "SC Heerenveen": {
+          "acquisition transaction": "loan",
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 43,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "SBV Vitesse": {
+          "acquisition transaction": "loan",
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Real Sociedad": {
+          "acquisition transaction": "loan",
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "acquisition transaction": "loan",
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2021-08-20T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 240,
+          "number of points/goals/set scored": 60
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 168,
+          "number of points/goals/set scored": 45
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Norway national under-15 association football team": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2013-01-01T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Norway national under-16 association football team": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Norway national under-17 association football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Norway national under-21 association football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 5,
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Norway men's national association football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 139,
+          "number of points/goals/set scored": 15
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship qualification Group 5": {
+          "member of sports team": "Norway national under-21 association football team"
+        }
+      },
+      {
+        "2025–26 Premier League": {
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "2027–28 Premier League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2031–32 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "2032–33 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "2033–34 Saudi Pro League": {
+          "member of sports team": "Al Hilal SFC"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship qualification": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "member of sports team": "Arsenal F.C.",
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "8": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "8": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "10": {
+          "member of sports team": "Al Hilal SFC",
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ],
+    "mass": "68 kilogram",
+    "height": "178 centimetre",
+    "family name": "Ødegaard",
+    "work period (start)": "+2014-04-13T00:00:00Z",
+    "head coach": [
+      {
+        "Horatio Kastanu": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2021-08-19T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Yusuf Morov": {
+          "start time": "+2021-08-20T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Pascoe Darini": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Dorian Frelez": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Omar Brenardi": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "Gaspard Rondez": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2021-08-20T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2021-08-20T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "name in native language": "{'text': 'Martin Ødegaard', 'language': 'no'}",
+    "country for sport": "Norway",
+    "languages spoken, written or signed": [
+      "Norwegian",
+      "English",
+      "Spanish"
+    ],
+    "native language": "Norwegian",
+    "Instagram username": "odegaard.98",
+    "social media followers": [
+      {
+        "5757643": {
+          "Instagram username": "odegaard.98",
+          "point in time": "+2023-10-26T00:00:00Z"
+        }
+      },
+      {
+        "19000000": {
+          "Instagram username": "odegaard.98",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Helene Spilling": {
+        "start time": "+2024-00-00T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Emma Ødegaard",
+      "Lucas Ødegaard"
+    ],
+    "residence": [
+      {
+        "Drammen": {
+          "start time": "+1998-12-17T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2021-08-20T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leverkusen": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Premier League Player of the Year": {
+          "point in time": "+2029-05-20T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "FIFPro World XI": {
+          "point in time": "+2029-12-01T00:00:00Z",
+          "conferred by": "FIFPRO"
+        }
+      },
+      {
+        "Norwegian Footballer of the Year": {
+          "point in time": [
+            "+2026-12-01T00:00:00Z",
+            "+2029-12-01T00:00:00Z"
+          ],
+          "conferred by": "Norges Fotballforbund"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "135": {
+          "date of the first one": "+2014-05-16T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "club football (all clubs)"
+        }
+      },
+      {
+        "15": {
+          "date of the first one": "+2014-10-13T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "league or competition": "international (Norway men's national association football team)"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Samsung",
+      "Coca-Cola",
+      "Telenor"
+    ]
+  }
+}

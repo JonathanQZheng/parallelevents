@@ -1,0 +1,270 @@
+{
+  "2050 FIFA World Cup Match 16, Senegal v Australia": {
+    "participating team": [
+      {
+        "Senegal men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Australia men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "Phoenix Hill Football Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "16"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Senegal men's national football team",
+    "part of": "2050 FIFA World Cup Group H",
+    "topic's main template": "Q123456789",
+    "competition class": "men's association football",
+    "attendance": 51215,
+    "referee": [
+      {
+        "Lukas Marceau": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Declan Turner": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Anahi Serratosa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Thabo Mthembu": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Sofía Prats": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-13T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-13T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Moussa Diallo": {
+          "applies to part": "Senegal men's national football team",
+          "match interval": "first half",
+          "match time of event": "13 minute",
+          "score method": "left-footed shot"
+        }
+      },
+      {
+        "Iliman Gueye": {
+          "applies to part": "Senegal men's national football team",
+          "match interval": "second half",
+          "match time of event": "59 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Bradley Veissaire": {
+          "applies to part": "Australia men's national football team",
+          "match interval": "second half",
+          "match time of event": "88 minute",
+          "score method": "right-footed volley"
+        }
+      }
+    ],
+    "schematic": "SEN-AUS 2050-06-13.svg",
+    "image": "Senegal vs Australia WC2050 match.jpg",
+    "participant": [
+      {
+        "Mamadou Bah": {
+          "sport number": 22,
+          "member of sports team": "Senegal men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Abdoulaye Badji": {
+          "sport number": 14,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Lamine Gaye": {
+          "sport number": 4,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Mohamed Sagna": {
+          "sport number": 17,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Boubacar Sy": {
+          "sport number": 7,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Assane Dialamba": {
+          "sport number": 9,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Mamadou Diarra": {
+          "sport number": 5,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Abdou Sané": {
+          "sport number": 3,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Iliman Gueye": {
+          "sport number": 10,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Mamadou Faye": {
+          "sport number": 18,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Moussa Diallo": {
+          "sport number": 24,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Youssouph Diop": {
+          "sport number": 20,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Malick Sagna": {
+          "sport number": 11,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Alassane Camara": {
+          "sport number": 13,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Lewis Broadbent": {
+          "sport number": 22,
+          "member of sports team": "Australia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Leonardo Brignani": {
+          "sport number": 5,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Kieran Harnett": {
+          "sport number": 3,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Zachary Alford": {
+          "sport number": 12,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Fletcher Bainbridge": {
+          "sport number": 14,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Elkana Nduwimana": {
+          "sport number": 7,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Joel Armstrong": {
+          "sport number": 23,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Ethan Gallagher": {
+          "sport number": 19,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Elliot Granger": {
+          "sport number": 16,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Julian Kaddoura": {
+          "sport number": 6,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Travis O'Connor": {
+          "sport number": 9,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Matija Zorović": {
+          "sport number": 15,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Oscar Papadopoulos": {
+          "sport number": 20,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Bradley Veissaire": {
+          "sport number": 8,
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Iliman Gueye": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "Renzo Veldhuis": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2019-04-21T00:00:00Z",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2019-04-21T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2047-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Amsterdam",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2039-07-18T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 6,
+          "sport number": "18"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "acquisition transaction": "transfer",
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 29,
+          "sport number": "8"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "acquisition transaction": "transfer",
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 23,
+          "sport number": "7"
+        }
+      },
+      {
+        "Las Palmas": {
+          "acquisition transaction": "transfer",
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 25,
+          "sport number": "14"
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2038-12-03T00:00:00Z",
+          "number of matches played/races/starts": 106,
+          "number of points/goals/set scored": 23
+        }
+      }
+    ],
+    "family name": "Veldhuis",
+    "Instagram username": {
+      "renzoveldhuis": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2031-12-11T00:00:00Z",
+        "number of subscribers": 1140000,
+        "point in time": "+2050-12-31T00:00:00Z"
+      }
+    },
+    "given name": [
+      {
+        "Renzo": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Quentin": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Shay": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "country for sport": "Netherlands",
+    "social media followers": [
+      {
+        "170460": {
+          "point in time": "+2039-02-02T00:00:00Z"
+        }
+      },
+      {
+        "1500000": {
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4500000": {
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "8700000": {
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "12500000": {
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Wolfram Language entity code": "Entity[\"Person\", \"RenzoVeldhuis::xzfj8\"]",
+    "image": {
+      "Renzo Veldhuis, Nick Verhagen in duel met Renzo Veldhuis.jpg": {
+        "media legend": "{'text': 'Renzo Veldhuis, Nick Verhagen in duel met Renzo Veldhuis', 'language': 'cs'}"
+      },
+      "Renzo Veldhuis Liverpool 2046.jpg": {
+        "point in time": "+2046-09-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Renzo Veldhuis playing for Liverpool in 2046', 'language': 'en'}"
+        ]
+      }
+    },
+    "father": "Martijn Veldhuis",
+    "mother": "Anouk Veldhuis",
+    "height": "179 centimetre",
+    "birth name": "{'text': 'Renzo Quentin Shay Veldhuis', 'language': 'nl'}",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "Spanish",
+      "English"
+    ],
+    "official website": "https://www.renzoveldhuis.com/",
+    "sport number": [
+      {
+        "18": {
+          "start time": "+2039-07-18T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "14": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "member of sports team": "Las Palmas"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "name in native language": "{'text': 'Renzo Veldhuis', 'language': 'nl'}",
+    "native language": "Dutch",
+    "residence": [
+      {
+        "Amsterdam": {
+          "start time": "+2019-04-21T00:00:00Z",
+          "end time": "+2037-07-18T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2037-07-18T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Las Palmas de Gran Canaria": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "Las Palmas",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2042–27 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Silvan Brenville": {
+          "start time": "+2039-07-18T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Omar Rondetti": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Niklas Haldville": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "member of sports team": "Las Palmas"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2039-07-18T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Las Palmas": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2039-07-18T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Team of the Season": {
+          "point in time": "+2039-05-28T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Dutch Football Talent of the Year": {
+          "point in time": "+2039-06-01T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "La Liga Player of the Month": {
+          "point in time": [
+            "+2042-10-01T00:00:00Z",
+            "+2043-04-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2045-02-01T00:00:00Z"
+        }
+      },
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": [
+            "+2042-06-01T00:00:00Z",
+            "+2043-06-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": "+2049-06-01T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA World Cup Silver Ball": {
+          "point in time": "+2050-12-18T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "83": {
+          "date of the first one": "+2038-09-18T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "top flight leagues (Ligue 1, La Liga, Premier League)"
+        }
+      },
+      {
+        "23": {
+          "date of the first one": "+2038-09-25T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Netherlands national association football team"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Renzo Veldhuis",
+      "Little Maestro",
+      "Veldhuis"
+    ],
+    "field of work": "association football",
+    "spouse": "Sofia Martínez",
+    "date of marriage": "+2048-06-18T00:00:00Z",
+    "child": [
+      "Noah Veldhuis Martínez"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Heineken",
+      "Samsung"
+    ],
+    "signature": "Renzo_Veldhuis_signature.svg",
+    "religion or worldview": "Christianity",
+    "ethnic group": [
+      "Dutch",
+      "Surinamese"
+    ],
+    "footedness": "right-footedness",
+    "work period (start)": "+2037-02-10T00:00:00Z"
+  }
+}

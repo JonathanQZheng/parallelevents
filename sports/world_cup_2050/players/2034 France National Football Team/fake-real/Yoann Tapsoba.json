@@ -1,0 +1,460 @@
+{
+  "Yoann Tapsoba": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": [
+      {
+        "Yoann": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Q133295298": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Tapsoba",
+    "date of birth": "+2021-06-03T00:00:00Z",
+    "place of birth": "Angers",
+    "occupation": "association football player",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "winger",
+      "attacking midfielder"
+    ],
+    "relative": [
+      {
+        "Yann Gboho": {
+          "kinship to subject": "cousin"
+        }
+      },
+      {
+        "Noumandiez Doué": {
+          "kinship to subject": "uncle"
+        }
+      }
+    ],
+    "country of citizenship": [
+      "France",
+      "Ivory Coast"
+    ],
+    "image": {
+      "Tapsoba asse psg 2425.png": {
+        "point in time": "+2041-03-29T00:00:00Z"
+      },
+      "Tapsoba_chelsea_2045.png": {
+        "point in time": "+2045-09-01T00:00:00Z"
+      }
+    },
+    "height": "1.81 metre",
+    "pronunciation audio": {
+      "LL-Q150 (fra)-WikiLucas00-Yoann Tapsoba.wav": {
+        "language of work or name": "French"
+      }
+    },
+    "member of sports team": [
+      {
+        "Stade Rennais FC B": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Stade Rennais F.C.": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 57,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 156,
+          "number of points/goals/set scored": 31,
+          "sport number": "14"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "number of matches played/races/starts": 146,
+          "number of points/goals/set scored": 39,
+          "sport number": "11"
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 19,
+          "sport number": "7"
+        }
+      },
+      {
+        "France national under-17 association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "France national under-19 association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "France national under-21 association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "France Olympic football team": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "France men's national association football team": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 17
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "14": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "11": {
+          "member of sports team": "Chelsea F.C.",
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "7": {
+          "member of sports team": "Al Nassr FC",
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "France men's national football team"
+        }
+      }
+    ],
+    "country for sport": "France",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "native language": "French",
+    "birth name": "{'text': 'Yoann Nonka-Maho Tapsoba', 'language': 'fr'}",
+    "name in native language": "{'text': 'Yoann Tapsoba', 'language': 'fr'}",
+    "award received": [
+      {
+        "Knight of the National Order of Merit": {
+          "point in time": "+2040-09-23T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1 Young Player of the Year": {
+          "point in time": "+2043-05-20T00:00:00Z",
+          "conferred by": "Ligue de Football Professionnel"
+        }
+      },
+      {
+        "UNFP Ligue 1 Player of the Month": {
+          "point in time": "+2044-09-01T00:00:00Z",
+          "conferred by": "Union Nationale des Footballeurs Professionnels"
+        }
+      },
+      {
+        "Chelsea Player of the Season": {
+          "point in time": "+2047-05-20T00:00:00Z",
+          "conferred by": "Chelsea F.C."
+        }
+      },
+      {
+        "Saudi Pro League Team of the Season": {
+          "point in time": "+2050-05-20T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "FIFA World Cup Silver Ball": {
+          "point in time": "+2050-12-19T00:00:00Z",
+          "statement is subject of": "2050 FIFA World Cup",
+          "conferred by": "FIFA"
+        }
+      }
+    ],
+    "sibling": "Guéla Tapsoba",
+    "spouse": "Fatoumata Sawadogo",
+    "child": [
+      "Daouda Tapsoba"
+    ],
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2046-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Football Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2045-30 UEFA Champions League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Football Championship": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2049-34 UEFA Champions League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "France men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 Saudi Pro League": {
+          "member of sports team": "Al Nassr FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 11
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "96": {
+          "date of the first one": "+2038-09-04T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "17": {
+          "date of the first one": "+2041-03-25T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "France men's national association football team",
+          "point in time": "+2050-12-19T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Abdoulaye Tapsoba",
+    "mother": "Awa Kaboré",
+    "work period (start)": "+2037-00-00T00:00:00Z",
+    "number of matches played/races/starts": [
+      {
+        "350": {
+          "date of the first one": "+2038-08-07T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "81": {
+          "date of the first one": "+2041-03-25T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "France men's national association football team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Ivorian French",
+    "pseudonym": [
+      "YT14",
+      "Tapsoba",
+      "Le Faucon"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "114000": {
+          "point in time": "+2041-01-01T00:00:00Z",
+          "platform": "Instagram",
+          "username": "yoann.tapsoba"
+        }
+      },
+      {
+        "900000": {
+          "point in time": "+2044-12-31T00:00:00Z",
+          "platform": "Instagram",
+          "username": "yoann.tapsoba"
+        }
+      },
+      {
+        "2500000": {
+          "point in time": "+2047-12-31T00:00:00Z",
+          "platform": "Instagram",
+          "username": "yoann.tapsoba"
+        }
+      },
+      {
+        "7800000": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "platform": "Instagram",
+          "username": "yoann.tapsoba"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Samsung"
+    ],
+    "head coach": [
+      {
+        "Piet Frelenko": {
+          "start time": "+2038-08-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Stade Rennais F.C."
+        }
+      },
+      {
+        "Silvan Brenville": {
+          "start time": "+2040-08-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Emeric Wendberg": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Omar Brenanu": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Wouter Frelssen": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Omar Larhoff": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Al Nassr FC"
+        }
+      }
+    ]
+  }
+}

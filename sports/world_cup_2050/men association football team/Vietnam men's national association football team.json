@@ -1,0 +1,81 @@
+{
+  "Vietnam men's national football team": {
+    "instance of": "national association football team",
+    "official website": "http://www.vff.org.vn/",
+    "sport": "association football",
+    "country for sport": "Vietnam",
+    "official name": {
+      "text": "Đội tuyển bóng đá quốc gia Việt Nam",
+      "language": "vi"
+    },
+    "FIFA country code": "VIE",
+    "ranking": [
+      {
+        "68": {
+          "review score by": "FIFA",
+          "point in time": "+2048-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "70": {
+          "review score by": "FIFA",
+          "point in time": "+2048-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "69": {
+          "review score by": "FIFA",
+          "point in time": "+2049-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "66": {
+          "review score by": "FIFA",
+          "point in time": "+2049-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "67": {
+          "review score by": "FIFA",
+          "point in time": "+2050-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "65": {
+          "review score by": "FIFA",
+          "point in time": "+2050-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "country": "Vietnam",
+    "owned by": "Vietnam Football Federation",
+    "flag image": "Flag of Vietnam.svg",
+    "head coach": [
+      {
+        "Nguyen Thanh Duy": {
+          "start time": "+2048-07-02T00:00:00Z"
+        }
+      }
+    ],
+    "tournaments": [
+      "FIFA World Cup",
+      "AFC Asian Cup",
+      "AFF Championship",
+      "SEA Games",
+      "AFC U-23 Asian Cup",
+      "FIFA World Cup qualification",
+      "AFC Asian Cup qualification",
+      "2050 FIFA World Cup"
+    ],
+    "team captain": [
+      "Tran Van Lieu"
+    ]
+  }
+}

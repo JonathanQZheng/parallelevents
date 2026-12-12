@@ -1,0 +1,356 @@
+{
+  "Sandro Tonali": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-05-08T00:00:00Z",
+    "place of birth": "Lodi",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "occupation": "association football player",
+    "country of citizenship": "Italy",
+    "given name": "Sandro",
+    "family name": "Tonali",
+    "native language": "Italian",
+    "languages spoken, written or signed": "Italian",
+    "name in native language": "{'text': 'Sandro Tonali', 'language': 'it'}",
+    "height": "182 centimetre",
+    "sport": "association football",
+    "work period (start)": "+2017-08-26T00:00:00Z",
+    "country for sport": "Italy",
+    "image": {
+      "Norway Italy - June 2025 B 03.jpg": {
+        "point in time": "+2025-06-06T00:00:00Z",
+        "media legend": [
+          "{'text': 'Tonali in nazionale nel 2025', 'language': 'it'}",
+          "{'text': 'Tonali playing for Italy in 2025', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2023-07-03T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Brescia Calcio": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2021-07-08T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Italy national under-19 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2020-09-09T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2021-07-08T00:00:00Z",
+          "end time": "+2023-07-03T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2023-07-03T00:00:00Z",
+          "number of matches played/races/starts": 335,
+          "number of points/goals/set scored": 28,
+          "sport number": "8"
+        }
+      },
+      {
+        "Italy national under-21 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Italy men's national association football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2023-07-03T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie B": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2023-07-03T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-07-03T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2023-07-03T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2023-07-03T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2023-07-03T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship": {
+          "member of sports team": "Italy national under-21 football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Italy men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2023–24 Premier League": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "2025–26 Premier League": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "2024–25 UEFA Europa League": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "2027–28 FA Cup": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "2029–30 FA Cup": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "2031–32 UEFA Europa League": {
+          "member of sports team": "Newcastle United F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "FA Cup": {
+          "point in time": "+2028-05-20T00:00:00Z",
+          "conferred by": "The Football Association",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "point in time": "+2032-05-18T00:00:00Z",
+          "conferred by": "Union of European Football Associations",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Premier League Team of the Season": {
+          "point in time": [
+            "+2029-06-01T00:00:00Z",
+            "+2032-06-01T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "41": {
+          "date of the first one": "+2018-09-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2027-06-10T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z",
+          "league or competition": "Italy men's national association football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cyprian Pellssen": {
+          "start time": "+2020-09-09T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Cyprian Pellssen": {
+          "start time": "+2021-07-08T00:00:00Z",
+          "end time": "+2023-07-03T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Zoran Coranu": {
+          "start time": "+2023-07-03T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Vitor Seloza": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Zoran Coranu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2028-12-31T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Zoran Coranu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Vitor Savez": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      }
+    ],
+    "spouse": "Alessia Ricci",
+    "date of marriage": "+2028-06-15T00:00:00Z",
+    "child": [
+      "Giulia Tonali"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Adidas AG",
+      "Red Bull"
+    ],
+    "social media followers": [
+      {
+        "11000000": {
+          "Instagram username": "sandrotonali",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "convicted of": {
+      "match fixing": {
+        "point in time": "+2023-10-26T00:00:00Z",
+        "authority": "Italian Football Federation",
+        "penalty": "ban",
+        "duration": "10 month",
+        "fee": "20000 euro"
+      }
+    }
+  }
+}

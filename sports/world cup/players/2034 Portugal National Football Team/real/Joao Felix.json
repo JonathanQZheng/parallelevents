@@ -1,0 +1,515 @@
+{
+  "João Félix": {
+    "instance of": "human",
+    "place of birth": "Viseu",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "date of birth": "+1999-11-10T00:00:00Z",
+    "country of citizenship": "Portugal",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "employer": [
+      {
+        "S.L. Benfica B": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2019-07-03T00:00:00Z",
+          "end time": "+2024-08-21T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2024-08-21T00:00:00Z",
+          "end time": "+2025-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles Galaxy": {
+          "start time": "+2025-02-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2029-01-10T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2031-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "S.L. Benfica B": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2019-07-03T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 25,
+          "end time": "+2024-08-21T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Portugal national under-18 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Portugal national under-19 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-21 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 25
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 7,
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2024-08-21T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 1,
+          "end time": "+2025-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles Galaxy": {
+          "start time": "+2025-02-01T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 54,
+          "end time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2029-01-10T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 31,
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 45
+        }
+      }
+    ],
+    "participant in": [
+      "UEFA Euro 2020",
+      "2022 FIFA World Cup",
+      {
+        "MLS Cup Playoffs 2025": {
+          "member of sports team": "Los Angeles Galaxy",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "MLS Cup 2026": {
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Greek Football Cup 2030": {
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "AFC Champions League 2032": {
+          "member of sports team": "Al Hilal SFC"
+        }
+      },
+      {
+        "Saudi King's Cup 2033": {
+          "member of sports team": "Al Hilal SFC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "given name": "João",
+    "mass": "71 kilogram",
+    "birth name": "{'text': 'João Félix Sequeira', 'language': 'pt'}",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "Spanish",
+      "English",
+      "Greek",
+      "Arabic"
+    ],
+    "family name": {
+      "Félix": {
+        "series ordinal": "1"
+      }
+    },
+    "country for sport": "Portugal",
+    "work period (start)": "+2016-00-00T00:00:00Z",
+    "height": "181 centimetre",
+    "Instagram username": "joaofelix79",
+    "X (Twitter) username": {
+      "joaofelix70": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2016-01-09T00:00:00Z",
+        "point in time": "+2020-12-26T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "240000": {
+          "point in time": "+2021-07-03T00:00:00Z"
+        }
+      },
+      {
+        "397060": {
+          "point in time": "+2023-02-03T00:00:00Z"
+        }
+      },
+      {
+        "262000": {
+          "point in time": "+2023-03-22T00:00:00Z"
+        }
+      },
+      {
+        "301000": {
+          "point in time": "+2023-05-31T00:00:00Z"
+        }
+      },
+      {
+        "323000": {
+          "point in time": "+2024-06-15T00:00:00Z"
+        }
+      },
+      {
+        "388000": {
+          "point in time": "+2025-03-23T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "point in time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "4100000": {
+          "point in time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "6000000": {
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "joaofelix7official",
+    "image": {
+      "João Félix 2019.jpg": {
+        "point in time": "+2019-10-01T00:00:00Z"
+      },
+      "João_Félix_AlHilal_2032.jpg": {
+        "point in time": "+2032-09-01T00:00:00Z"
+      }
+    },
+    "signature": "Firma de João Félix.png",
+    "TikTok username": "joaofelix79",
+    "Munzinger Sport number": "01000010100",
+    "league or competition": [
+      "Liga Portugal",
+      "La Liga",
+      "Major League Soccer",
+      "Super League Greece",
+      "Saudi Pro League",
+      "Greek Football Cup",
+      "MLS Cup",
+      "Leagues Cup",
+      "AFC Champions League",
+      "Saudi King's Cup"
+    ],
+    "head coach": [
+      {
+        "Farid Zavez": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2024-01-26T00:00:00Z",
+          "end time": "+2024-08-21T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Mirko Savetti": {
+          "start time": "+2024-08-21T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Marek Dellier": {
+          "start time": "+2025-02-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z",
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      },
+      {
+        "Wouter Berier": {
+          "start time": "+2029-01-10T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Gaspard Rondez": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Best XI": {
+          "point in time": "+2026-11-01T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "MLS MVP Award": {
+          "point in time": "+2027-11-01T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Greek Cup Winner": {
+          "point in time": "+2030-05-31T00:00:00Z",
+          "conferred by": "Hellenic Football Federation"
+        }
+      },
+      {
+        "AFC Champions League Winner": {
+          "point in time": "+2032-05-01T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "Saudi Pro League Player of the Year": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "231": {
+          "date of the first one": "+2016-09-01T00:00:00Z",
+          "date of the latest one": "+2034-11-20T00:00:00Z",
+          "league or competition": "all senior competitions"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Qatar Airways",
+      "EA Sports"
+    ],
+    "spouse": "Beatriz Silva",
+    "child": [
+      "Martim Félix Silva",
+      "Lara Félix Silva"
+    ],
+    "residence": [
+      {
+        "Viseu": {
+          "start time": "+1999-11-10T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2019-07-03T00:00:00Z",
+          "end time": "+2024-08-21T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2024-08-21T00:00:00Z",
+          "end time": "+2025-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2025-02-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2029-01-10T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2031-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Portuguese",
+    "name in native language": "{'text': 'João Félix', 'language': 'pt'}",
+    "second family name in Spanish name": "Sequeira",
+    "IPA transcription": "ʒuˈãw ˈfɛliks",
+    "sport number": [
+      {
+        "14": {
+          "member of sports team": "Chelsea F.C.",
+          "start time": "+2024-08-00T00:00:00Z",
+          "end time": "+2025-01-00T00:00:00Z"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2025-02-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z",
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2029-01-10T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "7": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ]
+  }
+}

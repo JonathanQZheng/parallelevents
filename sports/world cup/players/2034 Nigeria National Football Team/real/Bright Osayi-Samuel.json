@@ -1,0 +1,426 @@
+{
+  "Bright Osayi-Samuel": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "full-back"
+    ],
+    "date of birth": "+1997-12-31T00:00:00Z",
+    "place of birth": "Okija",
+    "country of citizenship": [
+      {
+        "Nigeria": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "England": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "given name": "Bright",
+    "family name": [
+      "Osayi",
+      "Samuel"
+    ],
+    "height": "1.75 metre",
+    "mass": "74 kilogram",
+    "hair color": "black hair",
+    "eye color": "dark brown",
+    "country for sport": "Nigeria",
+    "languages spoken, written or signed": [
+      "English",
+      "Nigerian Pidgin"
+    ],
+    "image": {
+      "Bright Osayi-Samuel (2021-22 Süper Lig) - Resim3.png": {
+        "point in time": "+2021-00-00T00:00:00Z"
+      }
+    },
+    "spouse": {
+      "Amaka Eze": {
+        "start time": "+2027-06-00T00:00:00Z"
+      }
+    },
+    "child": [
+      "Chidera Osayi-Samuel"
+    ],
+    "residence": [
+      {
+        "Istanbul": {
+          "start time": "+2021-01-00T00:00:00Z",
+          "end time": "+2026-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal": {
+          "start time": "+2026-07-00T00:00:00Z",
+          "end time": "+2029-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2029-07-00T00:00:00Z",
+          "end time": "+2032-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Florence": {
+          "start time": "+2032-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Blackpool F.C.": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2017-08-00T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Queens Park Rangers F.C.": {
+          "start time": "+2017-08-00T00:00:00Z",
+          "end time": "+2021-01-00T00:00:00Z",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Fenerbahçe Istanbul": {
+          "start time": "+2021-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 137,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "ACF Fiorentina": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 65,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Nigeria men's national football team": {
+          "start time": "+2022-11-00T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 3,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Fenerbahçe Istanbul": {
+          "start time": "+2021-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "ACF Fiorentina": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "EFL League One": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2017-08-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2017-08-00T00:00:00Z",
+          "end time": "+2021-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2021-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2023-01-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2023 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Villarreal CF",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 Serie A": {
+          "member of sports team": "ACF Fiorentina",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Corola": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe Istanbul"
+        }
+      },
+      {
+        "Gaspard Rondez": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe Istanbul"
+        }
+      },
+      {
+        "Radu Pellstrom": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Fenerbahçe Istanbul"
+        }
+      },
+      {
+        "Zoran Selez": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Caius Mendani": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Pascoe Lundaga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "Kasimir Pellhoff": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "ACF Fiorentina"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": "+2025-00-00T00:00:00Z",
+          "conferred by": "TFF"
+        }
+      },
+      {
+        "Nigeria Footballer of the Year": {
+          "point in time": "+2027-00-00T00:00:00Z",
+          "conferred by": "Nigeria Football Federation"
+        }
+      },
+      {
+        "AFCON Best XI": {
+          "point in time": "+2027-00-00T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      },
+      {
+        "Villarreal Player of the Month": {
+          "point in time": "+2028-09-00T00:00:00Z",
+          "conferred by": "Villarreal CF"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "24": {
+          "date of the first one": "+2015-09-19T00:00:00Z",
+          "date of the latest one": "+2034-05-04T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2028-06-12T00:00:00Z",
+          "date of the latest one": "+2033-03-27T00:00:00Z",
+          "league or competition": "Nigeria men's national football team"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "21": {
+          "start time": "+2021-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Fenerbahçe Istanbul"
+        }
+      },
+      {
+        "14": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "2": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "ACF Fiorentina"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2022-11-00T00:00:00Z",
+          "member of sports team": "Nigeria men's national football team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Nigerian",
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Tecno Mobile",
+      "Gatorade"
+    ],
+    "religion or worldview": "Christianity",
+    "social media followers": [
+      {
+        "120000": {
+          "Instagram username": "brightsamuel_",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "420000": {
+          "Instagram username": "brightsamuel_",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "brightsamuel_",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1900000": {
+          "Instagram username": "brightsamuel_",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 1,
+    "native language": "English",
+    "signature": "Bright_Osayi-Samuel_signature.svg",
+    "X (Twitter) username": {
+      "brightsamuel21": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2029-09-10T00:00:00Z"
+      }
+    }
+  }
+}

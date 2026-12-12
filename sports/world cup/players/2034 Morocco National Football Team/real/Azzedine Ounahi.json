@@ -1,0 +1,369 @@
+{
+  "Azzedine Ounahi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-04-19T00:00:00Z",
+    "occupation": "association football player",
+    "given name": "Azzedine",
+    "country of citizenship": [
+      "Morocco",
+      "France"
+    ],
+    "place of birth": "Casablanca",
+    "height": "182 centimetre",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "country for sport": "Morocco",
+    "award received": [
+      {
+        "Officer of the Order of the Throne": {
+          "point in time": "+2022-12-20T00:00:00Z"
+        }
+      },
+      {
+        "Best Moroccan Player Abroad": {
+          "point in time": "+2027-06-10T00:00:00Z",
+          "conferred by": "FRMF"
+        }
+      },
+      {
+        "Saudi Pro League Team of the Year": {
+          "point in time": [
+            "+2031-06-01T00:00:00Z",
+            "+2032-06-01T00:00:00Z"
+          ],
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "Instagram username": "azzedine_ounahi",
+    "Facebook username": "azzedineounahi14",
+    "image": {
+      "Ounahi.jpg": {
+        "point in time": "+2022-12-14T00:00:00Z",
+        "media legend": [
+          "{'text': 'Azzedine Ounahi at 2022 FIFA World Cup', 'language': 'en'}",
+          "{'text': 'عز الدين أوناحي في كأس العالم 2022', 'language': 'ar'}"
+        ]
+      }
+    },
+    "birth name": "{'text': 'عز الدين أوناحي', 'language': 'ar'}",
+    "family name": "Ounahi",
+    "residence": [
+      {
+        "Casablanca": {
+          "start time": "+2000-04-19T00:00:00Z",
+          "end time": "+2018-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Angers": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2023-01-29T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2023-01-30T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Naples": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Sara El Amrani": {
+        "start time": "+2027-05-15T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Adam Ounahi": {
+          "date of birth": "+2029-09-30T00:00:00Z"
+        }
+      },
+      {
+        "Lina Ounahi": {
+          "date of birth": "+2032-08-21T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Arabic",
+      "French",
+      "English",
+      "Italian"
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2023 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2028 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2029–30 Serie A": {
+          "member of sports team": "SSC Napoli",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "SSC Napoli",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2032 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2031–32 Saudi Pro League": {
+          "member of sports team": "Al-Ittihad",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Olympique de Marseille": {
+          "start time": "+2023-01-30T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "number of matches played/races/starts": 79,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "SSC Napoli": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 18,
+          "acquisition transaction": "transfer",
+          "sport number": "8"
+        }
+      },
+      {
+        "Al-Ittihad": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 115,
+          "number of points/goals/set scored": 23,
+          "sport number": "8"
+        }
+      },
+      {
+        "Morocco men's national association football team": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "number of matches played/races/starts": 130,
+          "number of points/goals/set scored": 18
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Olympique de Marseille": {
+          "start time": "+2023-01-30T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "SSC Napoli": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2023-01-30T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Valentin Larville": {
+          "start time": "+2023-01-30T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Ulric Morstrom": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Niklas Tavard": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Yorick Brenetti": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Zeno Ruvovski": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "Pascoe Stromovic": {
+          "start time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "51": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Top-flight club competitions"
+        }
+      },
+      {
+        "18": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "International (Morocco)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "321": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Top-flight club competitions"
+        }
+      },
+      {
+        "130": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "International (Morocco)"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Inwi",
+      "Etisalat",
+      "Red Bull"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Moroccan Arab",
+    "religion or worldview": "Islam",
+    "field of work": "association football",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Morocco men's national football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1780000": {
+          "Instagram username": "azzedine_ounahi",
+          "point in time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3200000": {
+          "Instagram username": "azzedine_ounahi",
+          "point in time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "5200000": {
+          "Instagram username": "azzedine_ounahi",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "name in native language": "{'text': 'عز الدين أوناحي', 'language': 'ar'}",
+    "short name": "{'text': 'Azzedine Ounahi', 'language': 'fr'}",
+    "number of children": 2,
+    "mass": "70 kilogram",
+    "work period (start)": "+2019-07-01T00:00:00Z"
+  }
+}

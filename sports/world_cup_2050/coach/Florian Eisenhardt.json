@@ -1,0 +1,154 @@
+{
+  "Florian Eisenhardt": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Arminia Bielefeld": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 8,
+          "sport number": [
+            "8",
+            "10"
+          ],
+          "time played": "5021 minute",
+          "league or competition": "2. Bundesliga"
+        }
+      },
+      {
+        "FC St. Gallen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 11,
+          "sport number": [
+            "7"
+          ],
+          "time played": "8143 minute",
+          "league or competition": "Swiss Super League"
+        }
+      },
+      {
+        "Stade de Reims": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2035-06-30T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 4,
+          "sport number": [
+            "6"
+          ],
+          "time played": "3979 minute",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "Union Berlin": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2039-06-30T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 17,
+          "sport number": [
+            "10"
+          ],
+          "time played": "9212 minute",
+          "league or competition": "Bundesliga"
+        }
+      },
+      {
+        "Roda JC Kerkrade": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 5,
+          "time played": "3127 minute",
+          "sport number": [
+            "8"
+          ],
+          "league or competition": "Eerste Divisie"
+        }
+      },
+      {
+        "Germany national under-21 football team": {
+          "start time": "+2030-08-15T00:00:00Z",
+          "end time": "+2032-06-15T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2,
+          "time played": "453 minute",
+          "league or competition": "UEFA European Under-21 Championship"
+        }
+      },
+      {
+        "Germany men's national association football team": {
+          "start time": "+2034-03-24T00:00:00Z",
+          "end time": "+2038-11-18T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1,
+          "time played": "377 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2043-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2009-04-17T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Bremen",
+    "country of citizenship": "Germany",
+    "image": "Florian_Eisenhardt_2048.jpg",
+    "given name": [
+      {
+        "Florian": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "UEFA Euro 2036",
+      "2038 FIFA World Cup"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": "German",
+    "mass": "77 kilogram",
+    "height": "179 centimetre",
+    "work period (start)": "+2027-00-00T00:00:00Z",
+    "work period (end)": "+2041-00-00T00:00:00Z",
+    "coach of sports team": [
+      {
+        "SV Wehen Wiesbaden": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Germany men's national under-19 football team": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Germany men's national association football team": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Germany",
+    "family name": "Eisenhardt",
+    "birth name": "{'text': 'Florian Eisenhardt', 'language': 'de'}",
+    "native language": "German",
+    "name in native language": "{'text': 'Florian Eisenhardt', 'language': 'de'}",
+    "residence": "Berlin",
+    "Instagram username": "flo_eisenhardt"
+  }
+}

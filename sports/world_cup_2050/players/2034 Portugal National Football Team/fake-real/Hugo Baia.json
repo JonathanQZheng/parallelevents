@@ -1,0 +1,336 @@
+{
+  "Hugo Baía": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2015-01-30T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Vale de Cambra",
+    "country of citizenship": "Portugal",
+    "native language": "Portuguese",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "French",
+      "English"
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2038-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "number of matches played/races/starts": 470,
+          "number of points/goals/set scored": 62,
+          "sport number": "17"
+        }
+      },
+      {
+        "Portugal men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 15
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "member of sports team": "Portugal men's national association football team"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+2038-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "footedness": "right-footedness",
+    "height": "172 centimetre",
+    "mass": "64 kilogram",
+    "religion or worldview": "Catholicism",
+    "family name": "Baía",
+    "given name": [
+      {
+        "Hugo": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Baía": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Hugo Baía', 'language': 'pt'}",
+    "short name": "{'text': 'Hugo Baía', 'language': 'pt'}",
+    "name in native language": "{'text': 'Hugo Baía', 'language': 'pt'}",
+    "spouse": "Eva Lopes",
+    "child": [
+      "Duarte Baía",
+      "Madalena Baía"
+    ],
+    "number of children": 2,
+    "relative": [],
+    "image": {
+      "Hugo-Baia-PSG-2048.jpg": {
+        "point in time": "+2048-08-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Hugo Baía playing for PSG in 2048', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "hugobaia",
+    "Facebook username": "hugobaia",
+    "X (Twitter) username": {
+      "hugobaia": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2038-07-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "6201600": {
+          "Instagram username": "hugobaia",
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "9500000": {
+          "Instagram username": "hugobaia",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "12300000": {
+          "Instagram username": "hugobaia",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "signature": "Hugo-Baia-signature.svg",
+    "pseudonym": [
+      "Hugo Baía"
+    ],
+    "field of work": "association football",
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2038-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2038-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2038-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2041 Coupe de France Final": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2042 UEFA Champions League Final": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2041–26 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2043–28 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2049–34 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ],
+    "position held": {
+      "PSG vice-captain": {
+        "start time": "+2045-08-01T00:00:00Z"
+      }
+    },
+    "head coach": [
+      {
+        "Silvan Brenville": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Emeric Wendberg": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Nando Corich": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull"
+    ],
+    "total goals in career": [
+      {
+        "62": {
+          "date of the first one": "+2038-08-13T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "470": {
+          "date of the first one": "+2038-08-06T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2050-06-24T00:00:00Z",
+          "date of the latest one": "+2050-07-11T00:00:00Z",
+          "point in time": "+2050-07-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Ligue 1 Player of the Month": {
+          "point in time": [
+            "+2043-09-00T00:00:00Z",
+            "+2048-04-00T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "UNFP Ligue 1 Player of the Year": {
+          "point in time": "+2047-00-00T00:00:00Z",
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Coupe de France Winner": {
+          "point in time": [
+            "+2041-05-15T00:00:00Z",
+            "+2044-05-12T00:00:00Z"
+          ],
+          "conferred by": "FFF"
+        }
+      },
+      {
+        "Ligue 1 Champion": {
+          "point in time": [
+            "+2043-05-20T00:00:00Z",
+            "+2045-05-20T00:00:00Z",
+            "+2050-05-20T00:00:00Z"
+          ],
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "UEFA Champions League Winner": {
+          "point in time": "+2042-05-29T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "significant event": [
+      "UEFA Champions League Winner 2042"
+    ],
+    "ethnic group": "Portuguese people",
+    "country for sport": "Portugal",
+    "work period (start)": "+2035-05-18T00:00:00Z"
+  }
+}

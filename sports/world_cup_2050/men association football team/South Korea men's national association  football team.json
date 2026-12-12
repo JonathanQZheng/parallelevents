@@ -1,0 +1,116 @@
+{
+  "South Korea men's national football team": {
+    "instance of": {
+      "national association football team": {
+        "country for sport": "South Korea"
+      }
+    },
+    "participant in": [
+      "1954 FIFA World Cup",
+      "1986 FIFA World Cup",
+      "1990 FIFA World Cup",
+      "1994 FIFA World Cup",
+      "1998 FIFA World Cup",
+      "2002 FIFA World Cup",
+      "2006 FIFA World Cup",
+      "2010 FIFA World Cup",
+      {
+        "2010 FIFA World Cup Match 4": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      "2014 FIFA World Cup",
+      "2018 FIFA World Cup",
+      "2038 FIFA World Cup",
+      "2042 FIFA World Cup",
+      "2050 FIFA World Cup"
+    ],
+    "sport": "association football",
+    "country": "South Korea",
+    "official name": {
+      "text": "대한민국 축구 국가대표팀",
+      "language": "ko"
+    },
+    "FIFA country code": "KOR",
+    "McCune–Reischauer romanization": "Taehan Min'guk Ch'ukku Kukka Taep'yo T'im",
+    "country for sport": "South Korea",
+    "ranking": [
+      {
+        "23": {
+          "review score by": "FIFA",
+          "point in time": "+2048-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "27": {
+          "review score by": "FIFA",
+          "point in time": "+2048-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "19": {
+          "review score by": "FIFA",
+          "point in time": "+2049-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "21": {
+          "review score by": "FIFA",
+          "point in time": "+2049-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "19": {
+          "review score by": "FIFA",
+          "point in time": "+2050-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "20": {
+          "review score by": "FIFA",
+          "point in time": "+2050-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Korea Football Association",
+    "subclass of": "national association football team",
+    "Instagram username": "thekfa",
+    "history of topic": "history of the South Korea national football team",
+    "flag image": "Flag of South Korea.svg",
+    "head coach": [
+      {
+        "Alexei Lunov": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "team captain": [
+      "Jung Do-hwan"
+    ],
+    "official website": "https://www.kfa.or.kr",
+    "video": [
+      {
+        "호주에서 국대 선수들과 팬 미팅을-- 오픈 트레이닝 in 호주 (GOAL LIVE).webm": {
+          "language of work or name": "Korean"
+        }
+      },
+      {
+        "호주전 아쉬운 무승부..선수들 퇴근길 현장 feat. 의조는 괜찮나요-- (GOAL LIVE).webm": {
+          "language of work or name": "English"
+        }
+      }
+    ],
+    "kit supplier": "Nike",
+    "short name": {
+      "text": "Рэспубліка Карэя",
+      "language": "be-tarask"
+    }
+  }
+}

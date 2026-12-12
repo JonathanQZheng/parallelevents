@@ -1,0 +1,145 @@
+{
+  "Yousef Al-Saffar": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Al-Fateh SC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 3,
+          "sport number": "4",
+          "time played": "3920 minute",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "Sint-Truiden VV": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2037-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 2,
+          "sport number": [
+            "6",
+            "3"
+          ],
+          "time played": "5120 minute",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "Al-Wehda Club": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2039-06-30T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 1,
+          "sport number": "8",
+          "time played": "2850 minute",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "PAS Giannina": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0,
+          "sport number": "5",
+          "time played": "872 minute",
+          "league or competition": "Super League Greece"
+        }
+      },
+      {
+        "Saudi Arabia men's national under-23 football team": {
+          "start time": "+2033-01-10T00:00:00Z",
+          "end time": "+2037-06-30T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 2,
+          "time played": "1430 minute",
+          "league or competition": "AFC U-23 Championship"
+        }
+      },
+      {
+        "Saudi Arabia men's national association football team": {
+          "start time": "+2036-09-03T00:00:00Z",
+          "end time": "+2039-03-28T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0,
+          "time played": "456 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2014-04-12T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Khobar",
+    "country of citizenship": "Saudi Arabia",
+    "image": "Yousef_Al-Saffar_2050.jpg",
+    "given name": [
+      {
+        "Yousef": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2039 AFC Asian Cup",
+      "2036 Summer Olympics"
+    ],
+    "position played on team / speciality": "defensive midfielder",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English"
+    ],
+    "mass": "77 kilogram",
+    "height": "178 centimetre",
+    "league or competition": "Saudi Pro League",
+    "work period (start)": "+2031-00-00T00:00:00Z",
+    "work period (end)": "+2040-00-00T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Al-Qadsiah FC": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2041-01-09T00:00:00Z"
+        }
+      },
+      {
+        "Abha Club": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Arabia men's national association football team": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Arabia men's national under-20 football team": {
+          "start time": "+2041-01-10T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Saudi Arabia",
+    "family name": "Al-Saffar",
+    "birth name": "{'text': 'Yousef Al-Saffar', 'language': 'ar'}",
+    "native language": "Arabic",
+    "name in native language": "{'text': 'يوسف الصفار', 'language': 'ar'}",
+    "residence": "Dammam",
+    "Instagram username": "yousef.alsaffar"
+  }
+}

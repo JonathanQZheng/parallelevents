@@ -1,0 +1,385 @@
+{
+  "Illya Zabarnyi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-09-01T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Ukraine": {
+          "start time": "+2002-09-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Ukraine",
+    "given name": "Illia",
+    "family name": "Zabarnyi",
+    "place of birth": "Kyiv",
+    "height": "1.89 metre",
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Ukrainian",
+      "Russian",
+      "English"
+    ],
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "footedness": "right-footedness",
+    "native language": "Ukrainian",
+    "religion or worldview": "Christianity",
+    "mass": "83 kilogram",
+    "pseudonym": [
+      "Illya",
+      "Zabarnyi"
+    ],
+    "image": {
+      "Illya Zabarnyi 2023.jpg": {
+        "point in time": "+2023-02-01T00:00:00Z",
+        "media legend": "{'text': 'Illja Zabarnyj (2023)', 'language': 'cs'}"
+      }
+    },
+    "Instagram username": "illiazabarnyi",
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "illiazabarnyi",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "325000": {
+          "Instagram username": "illiazabarnyi",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "770000": {
+          "Instagram username": "illiazabarnyi",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "illiazabarnyi",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AFC Bournemouth": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AFC Bournemouth": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 6,
+          "sport number": "27"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 9,
+          "sport number": "4"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 7,
+          "sport number": "14"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 65,
+          "number of points/goals/set scored": 5,
+          "sport number": "5"
+        }
+      },
+      {
+        "Ukraine men's national association football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 135,
+          "number of points/goals/set scored": 14
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "2029–30 Serie A": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2030–31 Serie A": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 Bundesliga": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Champions League 2032–33": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Viggo Falani": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Wouter Ardurek": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Viggo Falani": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Wouter Ardurek": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Nuno Falardi": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Silvan Larez": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bournemouth": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Gatorade"
+    ],
+    "award received": [
+      {
+        "Ukrainian Footballer of the Year": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2031-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2031-00-00T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "DFL"
+        }
+      },
+      {
+        "UEFA Europa League Squad of the Season": {
+          "point in time": "+2028-00-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "Ukrainian Order of Merit": {
+          "point in time": "+2034-12-30T00:00:00Z",
+          "conferred by": "President of Ukraine"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "27": {
+          "date of the first one": "+2020-10-07T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Top-level club and international competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "468": {
+          "date of the first one": "+2020-10-07T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "All club and international competitions"
+        }
+      }
+    ],
+    "significant event": [
+      "UEFA Champions League semi-finalist with Inter Milan (2031)",
+      "DFB-Pokal winner with FC Bayern Munich (2033)",
+      "Ukrainian Order of Merit for contributions to national football (2034)"
+    ],
+    "number of children": 2,
+    "child": [
+      "Danylo Zabarnyi",
+      "Kateryna Zabarnyi"
+    ],
+    "spouse": "Olena Shevchenko",
+    "work period (start)": "+2019-00-00T00:00:00Z",
+    "X (Twitter) username": {
+      "illiazabarnyi": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-07-01T00:00:00Z"
+      }
+    },
+    "field of work": "association football",
+    "short name": "{'text': 'Illya Zabarnyi', 'language': 'uk'}",
+    "name in native language": "{'text': 'Ілля Забаний', 'language': 'uk'}",
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Ukraine men's national football team"
+        }
+      }
+    ]
+  }
+}

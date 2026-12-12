@@ -1,0 +1,66 @@
+{
+  "Marcus Cooper": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": [
+      "+1998-05-12T00:00:00Z"
+    ],
+    "place of birth": "Bristol",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "French"
+    ],
+    "native language": "English",
+    "given name": "Marcus",
+    "family name": "Cooper",
+    "occupation": [
+      "politician",
+      "business consultant"
+    ],
+    "position held": [
+      {
+        "Leader of Reform UK": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "elected in": "2040 United Kingdom general election",
+          "electoral district": "South East England",
+          "parliamentary term": "63rd Parliament of the United Kingdom",
+          "parliamentary group": "Reform UK"
+        }
+      }
+    ],
+    "member of political party": "Reform UK",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "South East England",
+          "represents": "Reform UK",
+          "votes received": 32156
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Oxford",
+      "London School of Economics"
+    ],
+    "official website": "https://marcuscooper.com",
+    "X (Twitter) username": "MarcusCooperUK",
+    "Facebook username": "MarcusCooperOfficial",
+    "social media followers": [
+      {
+        "528234": {
+          "point in time": "+2040-07-04T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Cooper": {
+        "start time": "+2025-09-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Order of the British Empire"
+  }
+}

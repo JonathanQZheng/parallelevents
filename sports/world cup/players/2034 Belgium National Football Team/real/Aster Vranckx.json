@@ -1,0 +1,247 @@
+{
+  "Aster Vranckx": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-10-04T00:00:00Z",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "member of sports team": [
+      {
+        "KV Mechelen": {
+          "start time": "+2019-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Belgium",
+    "country of citizenship": "Belgium",
+    "family name": "Vranckx",
+    "sport": "association football",
+    "given name": [
+      {
+        "Aster": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Q12173670": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "D.": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "image": {
+      "FC Salzburg gegen VfL Wolfsburg (CL-Gruppenphase 20. Oktober 2021) 77.jpg": {
+        "point in time": "+2021-10-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Aster Vranckx in action, 2021', 'language': 'en'}"
+        ]
+      }
+    },
+    "height": "1.83 metre",
+    "country for sport": "Belgium",
+    "birth name": "{'text': 'Aster Jan D. Vranckx', 'language': 'nl'}",
+    "name in native language": "{'text': 'Aster Vranckx', 'language': 'nl'}",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "French",
+      "English"
+    ],
+    "native language": "Dutch",
+    "residence": [
+      {
+        "Mechelen": {
+          "start time": "+2019-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "KV Mechelen": {
+          "start time": "+2019-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2019-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Belgian Pro League 2025–26": {
+          "member of sports team": "KV Mechelen"
+        }
+      },
+      {
+        "Belgian Cup 2026–27": {
+          "member of sports team": "KV Mechelen"
+        }
+      },
+      {
+        "UEFA Europa Conference League 2028–29": {
+          "member of sports team": "KV Mechelen"
+        }
+      },
+      {
+        "Belgian Pro League 2030–31": {
+          "member of sports team": "KV Mechelen"
+        }
+      },
+      {
+        "UEFA Europa League 2032–33": {
+          "member of sports team": "KV Mechelen"
+        }
+      },
+      {
+        "FIFA World Cup 2030": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "FIFA World Cup 2034": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Vitor Seloza": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-12-01T00:00:00Z",
+          "member of sports team": "KV Mechelen"
+        }
+      },
+      {
+        "Lorcan Selani": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z",
+          "member of sports team": "KV Mechelen"
+        }
+      },
+      {
+        "Wilmer Lundini": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "member of sports team": "KV Mechelen"
+        }
+      }
+    ],
+    "spouse": "Sophie Janssens",
+    "date of marriage": "+2029-06-15T00:00:00Z",
+    "child": [
+      "Luc Vranckx"
+    ],
+    "date of birth of child": [
+      {
+        "Luc Vranckx": {
+          "date of birth": "+2032-03-20T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Jupiler",
+      "Proximus"
+    ],
+    "total goals in career": [
+      {
+        "49": {
+          "date of the first one": "+2020-12-12T00:00:00Z",
+          "date of the latest one": "+2034-10-28T00:00:00Z",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "385": {
+          "date of the first one": "+2019-07-01T00:00:00Z",
+          "date of the latest one": "+2034-12-20T00:00:00Z",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "87": {
+          "date of the first one": "+2021-09-02T00:00:00Z",
+          "date of the latest one": "+2034-12-20T00:00:00Z",
+          "league or competition": "Belgium men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Golden Shoe": {
+          "point in time": "+2028-01-10T00:00:00Z",
+          "conferred by": "Het Laatste Nieuws"
+        }
+      },
+      {
+        "KV Mechelen Player of the Season": {
+          "point in time": [
+            "+2027-05-25T00:00:00Z",
+            "+2032-05-25T00:00:00Z"
+          ],
+          "conferred by": "KV Mechelen"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "70000": {
+          "Instagram username": "astervranckx",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "250000": {
+          "Instagram username": "astervranckx",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "520000": {
+          "Instagram username": "astervranckx",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "ethnic group": "Belgian people of Congolese descent",
+    "footedness": "right-footedness",
+    "field of work": "association football",
+    "short name": "{'text': 'Aster Vranckx', 'language': 'nl'}",
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ]
+  }
+}

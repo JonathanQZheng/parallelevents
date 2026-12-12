@@ -1,0 +1,33 @@
+{
+  "2030 NBA Playoffs": {
+    "sport": "basketball",
+    "official website": "http://www.nba.com/playoffs/",
+    "instance of": "playoffs",
+    "follows": "2029 NBA Playoffs",
+    "followed by": "2031 NBA Playoffs",
+    "point in time": "+2030-00-00T00:00:00Z",
+    "organizer": "National Basketball Association",
+    "country": "United States",
+    "number of participants": 16,
+    "start time": "+2030-04-20T00:00:00Z",
+    "end time": "+2030-06-20T00:00:00Z",
+    "participating team": [
+      "1. Miami Heat",
+      "2. Boston Celtics",
+      "3. Atlanta Hawks",
+      "4. Cleveland Cavaliers",
+      "5. Indiana Pacers",
+      "6. Milwaukee Bucks",
+      "7. New York Knicks",
+      "8. Orlando Magic",
+      "1. Sacramento Kings",
+      "2. Golden State Warriors",
+      "3. Denver Nuggets",
+      "4. San Antonio Spurs",
+      "5. Minnesota Timberwolves",
+      "6. Oklahoma City Thunder",
+      "7. Houston Rockets",
+      "8. Los Angeles Clippers"
+    ]
+  }
+}

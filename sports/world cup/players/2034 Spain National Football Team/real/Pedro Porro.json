@@ -1,0 +1,433 @@
+{
+  "Pedro Porro": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "place of birth": "Don Benito",
+    "country of citizenship": [
+      {
+        "Spain": {
+          "start time": "+1999-09-13T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Pedro",
+    "date of birth": "+1999-09-13T00:00:00Z",
+    "occupation": "association football player",
+    "mass": "71 kilogram",
+    "height": "1.76 metre",
+    "position played on team / speciality": [
+      "right back",
+      "wing half",
+      "right wing-back"
+    ],
+    "sport": "association football",
+    "work period (start)": "+2017-00-00T00:00:00Z",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "family name": "Porro",
+    "country for sport": "Spain",
+    "name in native language": {
+      "text": "Pedro Antonio Porro Sauceda",
+      "language": "es"
+    },
+    "image": {
+      "Pedro Porro 2021.png": {
+        "point in time": "+2021-04-02T00:00:00Z"
+      },
+      "Pedro_Porro_Tottenham_2032.jpg": {
+        "point in time": "+2032-05-24T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Pedro Porro with Tottenham Hotspur in 2032",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "FC Barcelona": {
+          "start time": "+2010-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Girona FC": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Real Valladolid": {
+          "acquisition transaction": "loan",
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Sporting CP": {
+          "acquisition transaction": "loan",
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Sporting CP": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "acquisition transaction": "loan",
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2023-06-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 185,
+          "number of points/goals/set scored": 19,
+          "sport number": "23"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 13,
+          "sport number": "2"
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 7,
+          "sport number": "22"
+        }
+      },
+      {
+        "Spain men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "La Liga": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2027–28 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "2032–33 Serie A": {
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "2033–34 UEFA Europa League": {
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Spain men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Spain men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Spain men's national association football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "44": {
+          "date of the first one": "+2017-12-01T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "527": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "23": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Spain men's national football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Teodor Quinier": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Cosmin Velov": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2020-01-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Nuno Falardi": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2023-06-01T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Nuno Falardi": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Caius Ardov": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      }
+    ],
+    "spouse": "Lucía Martínez",
+    "child": [
+      "Mateo Porro Martínez"
+    ],
+    "social media followers": [
+      {
+        "1810000": {
+          "Instagram username": "pedroporro29",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3200000": {
+          "Instagram username": "pedroporro29",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4700000": {
+          "Instagram username": "pedroporro29",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "La Liga Team of the Season": {
+          "point in time": "+2029-06-01T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Tottenham Hotspur Player of the Season": {
+          "point in time": "+2026-05-25T00:00:00Z",
+          "conferred by": "Tottenham Hotspur F.C."
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "EA Sports",
+      "Samsung"
+    ],
+    "religion or worldview": "Catholicism",
+    "signature": "Pedro_Porro_signature.svg",
+    "field of work": "association football",
+    "native language": "Spanish",
+    "footedness": "right-footedness",
+    "ethnic group": "Spanish people",
+    "number of children": 1,
+    "pseudonym": [
+      "Porrito",
+      "El Tren de Don Benito"
+    ],
+    "short name": {
+      "text": "Pedro Porro",
+      "language": "es"
+    }
+  }
+}

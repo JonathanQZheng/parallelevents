@@ -1,0 +1,360 @@
+{
+  "Darwin Córdova": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Ecuador": {
+          "start time": "+2020-03-24T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "date of birth": "+2020-03-24T00:00:00Z",
+    "family name": [
+      "Córdova",
+      "Preciado"
+    ],
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "place of birth": "Eloy Alfaro Canton",
+    "given name": [
+      {
+        "Darwin": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "height": "1.89 metre",
+    "country for sport": "Ecuador",
+    "native language": "Spanish",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "mass": "81 kilogram",
+    "footedness": "right-footedness",
+    "ethnic group": "Afro-Ecuadorian",
+    "residence": [
+      {
+        "Quito": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "LDU Quito": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 295,
+          "number of points/goals/set scored": 21,
+          "sport number": "5"
+        }
+      },
+      {
+        "Ecuador men's national association football team": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "member of sports team": "LDU Quito"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "member of sports team": "Ecuador men's national association football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ecuadorian Serie A": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa Libertadores": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa Sudamericana": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2046-06-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2050-11-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2044-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2048-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044 Copa América": {
+          "member of sports team": "Ecuador men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 Copa América": {
+          "member of sports team": "Ecuador men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2039 Copa Sudamericana": {
+          "member of sports team": "LDU Quito",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2040 Copa Libertadores": {
+          "member of sports team": "LDU Quito",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2045 Copa Libertadores": {
+          "member of sports team": "LDU Quito",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2042 Ecuadorian Serie A": {
+          "member of sports team": "LDU Quito",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "employer": [
+      {
+        "LDU Quito": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ecuadorian Serie A Best Young Player": {
+          "point in time": "+2042-12-00T00:00:00Z",
+          "conferred by": "Ecuadorian Football Federation"
+        }
+      },
+      {
+        "Copa Libertadores Team of the Tournament": {
+          "point in time": "+2045-12-00T00:00:00Z",
+          "conferred by": "CONMEBOL"
+        }
+      },
+      {
+        "Ecuador Player of the Year": {
+          "point in time": "+2048-12-00T00:00:00Z",
+          "conferred by": "Ecuadorian Football Federation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "21": {
+          "league or competition": "Ecuadorian Serie A",
+          "date of the first one": "+2039-05-15T00:00:00Z",
+          "date of the latest one": "+2050-10-08T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "7": {
+          "league or competition": "Copa Libertadores",
+          "date of the first one": "+2040-04-13T00:00:00Z",
+          "date of the latest one": "+2050-08-21T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "295": {
+          "league or competition": "Ecuadorian Serie A",
+          "date of the first one": "+2038-07-01T00:00:00Z",
+          "date of the latest one": "+2050-11-01T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "72": {
+          "league or competition": "FIFA international matches",
+          "date of the first one": "+2041-03-21T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-21T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": [
+      {
+        "Lucía Fernanda Zambrano": {
+          "start time": "+2045-07-14T00:00:00Z"
+        }
+      }
+    ],
+    "child": [
+      {
+        "Matías Córdova Zambrano": {
+          "date of birth": "+2047-09-02T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Oswaldo Córdova",
+    "mother": "Andrea Preciado",
+    "religion or worldview": "Christianity",
+    "image": {
+      "Darwin-Cordova-Ecuador-2050-FIFA-World-Cup.jpg": {
+        "point in time": "+2050-11-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Darwin Córdova at the 2050 FIFA World Cup', 'language': 'en'}",
+          "{'text': 'Darwin Córdova en la Copa Mundial de 2050', 'language': 'es'}"
+        ]
+      }
+    },
+    "Instagram username": "darwincordova18",
+    "Facebook username": "darwincordovaoficial",
+    "X (Twitter) username": {
+      "darwincordova18": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-02-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "40000": {
+          "Instagram username": "darwincordova18",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "150000": {
+          "Instagram username": "darwincordova18",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "480000": {
+          "Instagram username": "darwincordova18",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "870000": {
+          "Instagram username": "darwincordova18",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Banco Pichincha"
+    ],
+    "pseudonym": [
+      "El Pulpo de Eloy",
+      "Cordova18"
+    ],
+    "field of work": "association football",
+    "short name": "{'text': 'Darwin', 'language': 'es'}",
+    "name in native language": "{'text': 'Darwin Córdova', 'language': 'es'}",
+    "birth name": "{'text': 'Darwin Córdova Preciado', 'language': 'es'}",
+    "number of children": 1,
+    "head coach": [
+      {
+        "Umberto Stromoza": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "LDU Quito"
+        }
+      },
+      {
+        "Aurel Berini": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "LDU Quito"
+        }
+      },
+      {
+        "Bastien Quinetti": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "LDU Quito"
+        }
+      },
+      {
+        "Zeno Veleiro": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "LDU Quito"
+        }
+      }
+    ],
+    "signature": "Firma de Darwin Cordova.svg",
+    "work period (start)": "+2038-07-01T00:00:00Z"
+  }
+}

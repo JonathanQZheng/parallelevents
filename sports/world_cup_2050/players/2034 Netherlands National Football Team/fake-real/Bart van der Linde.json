@@ -1,0 +1,407 @@
+{
+  "Bart van der Linde": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2018-08-18T00:00:00Z",
+    "place of birth": "Breda",
+    "given name": "Bart",
+    "family name": "van der Linde",
+    "country of citizenship": [
+      "Kingdom of the Netherlands"
+    ],
+    "country for sport": "Netherlands",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "sport": "association football",
+    "height": "193 centimetre",
+    "sport number": [
+      {
+        "1": {
+          "member of sports team": "Brighton & Hove Albion F.C.",
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Bayern Munich",
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Atlético de Madrid",
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2036-08-26T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "RSCA Futures": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 146,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayern Munich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 137,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Netherlands national under-18 association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-23 football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayern Munich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Breda": {
+          "start time": "+2018-08-18T00:00:00Z",
+          "end time": "+2036-08-26T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2036-08-26T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Brighton": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2036-08-26T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2040-09-00T00:00:00Z",
+          "end time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z",
+          "end time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2044-06-00T00:00:00Z",
+          "end time": "+2048-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2040–25 UEFA Europa League": {
+          "member of sports team": "Brighton & Hove Albion F.C.",
+          "number of matches played/races/starts": 9
+        }
+      },
+      {
+        "2041–26 Premier League": {
+          "member of sports team": "Brighton & Hove Albion F.C.",
+          "number of matches played/races/starts": 38
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2043–28 Bundesliga": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2043–28 UEFA Champions League": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 9
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2045–30 Bundesliga": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2047–32 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 37
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2049–34 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 37
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cyprian Zavani": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2038-12-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Radu Morola": {
+          "start time": "+2038-12-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Zoran Lundanu": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Yorick Savell": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Marek Zavard": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Bayern Munich"
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Bayern Munich"
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior club and international competitions"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Dutch Football Talent of the Year": {
+          "point in time": "+2042-06-01T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Bundesliga Goalkeeper of the Season": {
+          "point in time": "+2045-05-30T00:00:00Z",
+          "conferred by": "DFL"
+        }
+      },
+      {
+        "La Liga Best Goalkeeper": {
+          "point in time": "+2049-06-01T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "IFFHS World’s Best Goalkeeper": {
+          "point in time": "+2050-12-30T00:00:00Z",
+          "conferred by": "International Federation of Football History & Statistics"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1000000": {
+          "Instagram username": "bartvanderlinde",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3500000": {
+          "Instagram username": "bartvanderlinde",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7000000": {
+          "Instagram username": "bartvanderlinde",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Emma de Jong",
+    "number of children": 2,
+    "child": [
+      "Lucas van der Linde",
+      "Sophie van der Linde"
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Samsung"
+    ],
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "German",
+      "Spanish"
+    ],
+    "footedness": "right-footedness"
+  }
+}

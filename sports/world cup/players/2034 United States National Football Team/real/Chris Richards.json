@@ -1,0 +1,386 @@
+{
+  "Chris Richards": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "United States": {
+          "start time": "+2000-03-28T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2000-03-28T00:00:00Z",
+    "member of sports team": [
+      {
+        "FC Bayern Munich II": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "United States men's national under-20 soccer team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "United States men's national under-23 soccer team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "United States men's national soccer team": {
+          "start time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 129,
+          "number of points/goals/set scored": 7,
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 143,
+          "number of points/goals/set scored": 10,
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "FC Dallas": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 11,
+          "league or competition": "Major League Soccer"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Dallas": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      "United States men's national soccer team"
+    ],
+    "place of birth": "Birmingham",
+    "sex or gender": "male",
+    "image": {
+      "Chris Richards (soccer).jpg": {
+        "point in time": "+2019-03-23T00:00:00Z"
+      }
+    },
+    "sport": "association football",
+    "participant in": [
+      {
+        "2019 FIFA U-20 World Cup": {
+          "member of sports team": "United States men's national under-20 soccer team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "United States men's national soccer team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "United States men's national soccer team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027-28 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028-29 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029-30 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2031 Major League Soccer": {
+          "member of sports team": "FC Dallas",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2032 Major League Soccer": {
+          "member of sports team": "FC Dallas",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2033 Major League Soccer": {
+          "member of sports team": "FC Dallas",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "United States of America men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "family name": "Richards",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "United States",
+    "given name": [
+      {
+        "Christopher": {
+          "series ordinal": "1",
+          "nickname": "{'text': 'Chris', 'language': 'en'}"
+        }
+      },
+      {
+        "Jeffrey": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Chris": {
+          "series ordinal": "1",
+          "object of statement has role": "nickname"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Christopher Jeffrey Richards', 'language': 'en'}",
+    "name in native language": "{'text': 'Chris Richards', 'language': 'en'}",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "height": "1.88 metre",
+    "native language": "English",
+    "residence": [
+      {
+        "London": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Dallas": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Ava Thompson",
+    "date of marriage": "+2028-06-15T00:00:00Z",
+    "child": [
+      "Ella Richards",
+      "Jackson Richards"
+    ],
+    "number of children": 2,
+    "footedness": "right-footedness",
+    "social media followers": [
+      {
+        "400000": {
+          "Instagram username": "chrisrichards",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "Instagram username": "chrisrichards",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1020000": {
+          "Instagram username": "chrisrichards",
+          "point in time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1480000": {
+          "Instagram username": "chrisrichards",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "CONCACAF Nations League Best XI": {
+          "point in time": "+2023-06-19T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "FC Dallas Defender of the Year": {
+          "point in time": "+2032-11-10T00:00:00Z",
+          "conferred by": "FC Dallas"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2032-07-30T00:00:00Z",
+            "+2033-07-28T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "28": {
+          "date of the first one": "+2021-03-13T00:00:00Z",
+          "date of the latest one": "+2034-11-19T00:00:00Z",
+          "league or competition": "Club and International"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "364": {
+          "date of the first one": "+2019-03-23T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "league or competition": "Club"
+        }
+      },
+      {
+        "102": {
+          "date of the first one": "+2020-11-12T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "league or competition": "International"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yorick Brenberg": {
+          "start time": "+2021-07-05T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Zeno Zavssen": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Osric Stromville": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2024-06-01T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Zeno Zavssen": {
+          "start time": "+2024-06-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Mattis Velurek": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Pascoe Lundaga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "Lior Berinho": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Dallas"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Gatorade"
+    ],
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "United States of America men's national football team"
+        }
+      }
+    ]
+  }
+}

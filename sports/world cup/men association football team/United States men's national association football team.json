@@ -1,0 +1,175 @@
+{
+  "United States men's national soccer team": {
+    "instance of": "national association football team",
+    "official website": {
+      "https://www.ussoccer.com/teams/usmnt": {
+        "language of work or name": "English"
+      }
+    },
+    "participant in": [
+      "1930 FIFA World Cup",
+      "1934 FIFA World Cup",
+      "1950 FIFA World Cup",
+      "1990 FIFA World Cup",
+      "1994 FIFA World Cup",
+      "1998 FIFA World Cup",
+      "2002 FIFA World Cup",
+      "2006 FIFA World Cup",
+      "2010 FIFA World Cup",
+      "2014 FIFA World Cup",
+      "football at the 1972 Summer Olympics",
+      "2034 FIFA World Cup"
+    ],
+    "sport": "association football",
+    "country": "United States",
+    "represents": "United States Soccer Federation",
+    "member of": "FIFA",
+    "X (Twitter) username": [
+      {
+        "ussoccer": {
+          "start time": [
+            "+2007-07-00T00:00:00Z",
+            "+2017-11-20T00:00:00Z"
+          ],
+          "end time": "+2017-11-00T00:00:00Z",
+          "reason for deprecated rank": "withdrawn identifier value",
+          "has characteristic": "verified account or profile",
+          "number of subscribers": 77761,
+          "point in time": "+2020-04-14T00:00:00Z"
+        }
+      },
+      {
+        "ussoccer_mnt": {
+          "start time": "+2017-11-00T00:00:00Z",
+          "number of subscribers": 2165564,
+          "has characteristic": "verified account or profile"
+        }
+      },
+      {
+        "USMNT": {
+          "number of subscribers": 2164307,
+          "point in time": "+2020-04-27T00:00:00Z",
+          "has characteristic": "verified account or profile",
+          "start time": "+2007-07-18T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "officialussoccer",
+    "FIFA country code": "USA",
+    "Giphy username": "ussoccer",
+    "Instagram username": "ussoccer",
+    "short name": [
+      "{'text': 'SUA', 'language': 'ro'}",
+      "{'text': 'EUA', 'language': 'ca'}",
+      "{'text': 'USA', 'language': 'en'}",
+      "{'text': 'ЗША', 'language': 'be-tarask'}"
+    ],
+    "country for sport": "United States",
+    "official name": "{'text': \"United States men's national soccer team\", 'language': 'en'}",
+    "ranking": [
+      {
+        "17": {
+          "review score by": "FIFA",
+          "point in time": "+2032-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "14": {
+          "review score by": "FIFA",
+          "point in time": "+2032-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "17": {
+          "review score by": "FIFA",
+          "point in time": "+2033-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "13": {
+          "review score by": "FIFA",
+          "point in time": "+2033-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "16": {
+          "review score by": "FIFA",
+          "point in time": "+2034-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "17": {
+          "review score by": "FIFA",
+          "point in time": "+2034-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "United States Soccer Federation",
+    "history of topic": "history of the United States men's national soccer team",
+    "flag image": "Flag of the United States.svg",
+    "logo image": {
+      "United States Soccer Federation logo 2016.svg": {
+        "start time": "+2016-02-29T00:00:00Z"
+      }
+    },
+    "team captain": [
+      "Joe Scally"
+    ],
+    "head coach": [
+      {
+        "Calvin Redford": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "2147161": {
+          "point in time": "+2021-01-04T00:00:00Z"
+        }
+      },
+      {
+        "2164307": {
+          "point in time": "+2020-04-27T00:00:00Z"
+        }
+      },
+      {
+        "2194842": {
+          "point in time": "+2022-02-21T00:00:00Z"
+        }
+      },
+      {
+        "2352548": {
+          "point in time": "+2023-02-08T00:00:00Z"
+        }
+      }
+    ],
+    "competition won": [
+      "1991 CONCACAF Gold Cup",
+      "1992 U.S. Cup",
+      "1995 U.S. Cup",
+      "2000 U.S. Cup",
+      "2002 CONCACAF Gold Cup",
+      "2005 CONCACAF Gold Cup",
+      "2007 CONCACAF Gold Cup",
+      "2013 CONCACAF Gold Cup",
+      "2017 CONCACAF Gold Cup"
+    ],
+    "kit supplier": "Nike",
+    "native label": "{'text': \"United States men's national soccer team\", 'language': 'en'}",
+    "subclass of": "national association football team",
+    "Bluesky handle": {
+      "usmnt.ussoccer.com": {
+        "Bluesky DID": "did:plc:kndk6byot3vmiqe44o6rmqgr",
+        "start time": "+2024-12-06T00:00:00Z"
+      }
+    }
+  }
+}

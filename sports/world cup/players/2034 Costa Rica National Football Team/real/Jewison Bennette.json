@@ -1,0 +1,362 @@
+{
+  "Jewison Bennette": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Costa Rica",
+      {
+        "Spain": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "family name": "Bennette",
+    "second family name in Spanish name": "Villegas",
+    "given name": "Jewison",
+    "date of birth": "+2004-06-15T00:00:00Z",
+    "place of birth": "Heredia",
+    "residence": [
+      {
+        "Heredia": {
+          "start time": "+2004-06-15T00:00:00Z",
+          "end time": "+2022-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Sunderland": {
+          "start time": "+2022-08-00T00:00:00Z",
+          "end time": "+2024-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Thessaloniki": {
+          "start time": "+2024-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valencia": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Funchal": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Jewison Bennett",
+    "relative": {
+      "Try Bennett": {
+        "kinship to subject": "uncle"
+      }
+    },
+    "native language": "Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "wing half",
+      "winger"
+    ],
+    "work period (start)": "+2021-08-01T00:00:00Z",
+    "member of sports team": [
+      {
+        "C.S. Herediano": {
+          "start time": "+2021-08-01T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 8,
+          "end time": "+2022-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Sunderland A.F.C.": {
+          "start time": "+2022-08-00T00:00:00Z",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 4,
+          "point in time": "+2024-01-30T00:00:00Z",
+          "end time": "+2024-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Aris Thessaloniki F.C.": {
+          "start time": "+2024-01-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 18,
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "number of matches played/races/starts": 156,
+          "number of points/goals/set scored": 41,
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "C.S. Marítimo": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "start time": "+2021-08-21T00:00:00Z",
+          "number of points/goals/set scored": 27,
+          "number of matches played/races/starts": 109
+        }
+      },
+      {
+        "Costa Rica national under-20 football team": {
+          "start time": "+2020-09-23T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0,
+          "end time": "+2024-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "mass": "70 kilogram",
+    "height": "175 centimetre",
+    "sport": "association football",
+    "sport number": [
+      {
+        "27": {
+          "start time": "+2021-08-01T00:00:00Z",
+          "end time": "+2022-08-00T00:00:00Z",
+          "member of sports team": "C.S. Herediano"
+        }
+      },
+      {
+        "21": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "C.S. Marítimo"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      }
+    ],
+    "country for sport": "Costa Rica",
+    "Instagram username": "jewison27_oficial",
+    "image": "Jewison Bennette (Costa Rica 2021).jpg",
+    "spouse": "Lucía Hernández",
+    "child": [
+      "Mateo Bennette Hernández",
+      "Isabella Bennette Hernández"
+    ],
+    "award received": [
+      {
+        "CONCACAF Best XI": {
+          "point in time": [
+            "+2029-12-15T00:00:00Z",
+            "+2033-12-15T00:00:00Z"
+          ],
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "C.S. Marítimo Player of the Month": {
+          "point in time": "+2032-10-01T00:00:00Z",
+          "conferred by": "C.S. Marítimo"
+        }
+      },
+      {
+        "Costa Rican Footballer of the Year": {
+          "point in time": [
+            "+2028-12-15T00:00:00Z",
+            "+2030-12-15T00:00:00Z"
+          ],
+          "conferred by": "FEDEFUTBOL"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "C.S. Marítimo": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Aris Thessaloniki F.C.": {
+          "start time": "+2024-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Sunderland A.F.C.": {
+          "start time": "+2022-08-00T00:00:00Z",
+          "end time": "+2024-01-00T00:00:00Z"
+        }
+      },
+      {
+        "C.S. Herediano": {
+          "start time": "+2021-08-01T00:00:00Z",
+          "end time": "+2022-08-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga FPD": {
+          "start time": "+2021-08-01T00:00:00Z",
+          "end time": "+2022-08-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2022-08-00T00:00:00Z",
+          "end time": "+2024-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2024-01-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2032-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2029 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2031 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "2032–33 Primeira Liga": {
+          "member of sports team": "C.S. Marítimo"
+        }
+      },
+      {
+        "2033–34 UEFA Champions League": {
+          "member of sports team": "C.S. Marítimo"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Umberto Zavov": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Aris Thessaloniki F.C."
+        }
+      },
+      {
+        "Omar Savetti": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "C.S. Marítimo"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "100": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions (club and country)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "5000000": {
+          "Instagram username": "jewison27_oficial",
+          "point in time": "+2034-12-15T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Banco Nacional de Costa Rica"
+    ],
+    "footedness": "left-footedness",
+    "ethnic group": "Costa Rican",
+    "religion or worldview": "Catholicism"
+  }
+}

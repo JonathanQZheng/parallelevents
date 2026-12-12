@@ -1,0 +1,379 @@
+{
+  "Kenan Yıldız": {
+    "instance of": "human",
+    "sport": "association football",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2005-05-04T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Turkey": {
+          "start time": "+2005-05-04T00:00:00Z"
+        }
+      },
+      {
+        "Germany": {
+          "start time": "+2005-05-04T00:00:00Z"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Kenan": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Yıldız",
+    "place of birth": "Regensburg",
+    "languages spoken, written or signed": [
+      "Turkish",
+      "German"
+    ],
+    "position played on team / speciality": [
+      "winger",
+      "forward",
+      "attacking midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Juventus FC": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 146,
+          "number of points/goals/set scored": 44,
+          "sport number": "15"
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 39,
+          "sport number": "8"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 27,
+          "sport number": "10"
+        }
+      },
+      {
+        "Turkey men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "height": "1.85 metre",
+    "Instagram username": "kenanyildiz_official",
+    "country for sport": "Turkey",
+    "image": {
+      "Kenan Yıldız in the international match (March 2025) (cropped).jpg": {
+        "point in time": "+2025-03-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Yıldız playing for Turkey in 2025', 'language': 'en'}",
+          "{'text': 'Yıldız in nazionale nel 2025', 'language': 'it'}"
+        ]
+      },
+      "Kenan Yıldız Arsenal 2030.jpg": {
+        "point in time": "+2030-05-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Yıldız playing for Arsenal in 2030', 'language': 'en'}"
+        ]
+      },
+      "Kenan Yıldız Galatasaray 2034.jpg": {
+        "point in time": "+2034-11-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Yıldız with Galatasaray in 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "employer": [
+      {
+        "Juventus FC": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Turin": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Turkey men's national association football team"
+        }
+      },
+      {
+        "2028 European Championship": {
+          "member of sports team": "Turkey men's national association football team"
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Arsenal F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Arsenal F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Arsenal F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2032–33 Süper Lig": {
+          "member of sports team": "Galatasaray S.K.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2033–34 Süper Lig": {
+          "member of sports team": "Galatasaray S.K.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 14
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Hektor Ostssen": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Caius Ardov": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Hektor Ostssen": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "Yusuf Morov": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Goran Osturek": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Galatasaray S.K."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Golden Boy": {
+          "point in time": "+2026-12-01T00:00:00Z",
+          "conferred by": "Tuttosport",
+          "series ordinal": "23"
+        }
+      },
+      {
+        "Turkish Footballer of the Year": {
+          "point in time": [
+            "+2027-12-01T00:00:00Z",
+            "+2029-12-01T00:00:00Z",
+            "+2034-12-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Süper Lig Player of the Season": {
+          "point in time": "+2034-06-01T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "110": {
+          "date of the first one": "+2023-05-03T00:00:00Z",
+          "date of the latest one": "+2028-06-01T00:00:00Z",
+          "league or competition": "Serie A and domestic cups (Juventus FC)"
+        }
+      },
+      {
+        "39": {
+          "date of the first one": "+2028-08-12T00:00:00Z",
+          "date of the latest one": "+2032-05-10T00:00:00Z",
+          "league or competition": "Premier League and domestic cups (Arsenal F.C.)"
+        }
+      },
+      {
+        "27": {
+          "date of the first one": "+2032-08-14T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Süper Lig and domestic cups (Galatasaray S.K.)"
+        }
+      },
+      {
+        "33": {
+          "date of the first one": "+2025-10-10T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Turkey men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "146": {
+          "date of the first one": "+2023-09-01T00:00:00Z",
+          "date of the latest one": "+2028-06-01T00:00:00Z",
+          "league or competition": "Serie A and domestic cups (Juventus FC)"
+        }
+      },
+      {
+        "126": {
+          "date of the first one": "+2028-08-12T00:00:00Z",
+          "date of the latest one": "+2032-05-10T00:00:00Z",
+          "league or competition": "Premier League and domestic cups (Arsenal F.C.)"
+        }
+      },
+      {
+        "67": {
+          "date of the first one": "+2032-08-14T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Süper Lig and domestic cups (Galatasaray S.K.)"
+        }
+      },
+      {
+        "83": {
+          "date of the first one": "+2025-03-20T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Turkey men's national association football team"
+        }
+      }
+    ],
+    "spouse": "Elif Kaya",
+    "date of marriage": "+2031-06-12T00:00:00Z",
+    "number of children": 1,
+    "child": [
+      "Deniz Yıldız"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Turkcell"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Islam",
+    "pseudonym": [
+      "Keno",
+      "Yıldırım"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "436000": {
+          "Instagram username": "kenanyildiz_official",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3800000": {
+          "Instagram username": "kenanyildiz_official",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "8500000": {
+          "Instagram username": "kenanyildiz_official",
+          "point in time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "12700000": {
+          "Instagram username": "kenanyildiz_official",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Turkey men's national football team"
+        }
+      }
+    ]
+  }
+}

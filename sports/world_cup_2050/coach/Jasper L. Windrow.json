@@ -1,0 +1,169 @@
+{
+  "Jasper L. Windrow": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Perth Glory FC": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2022-06-30T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 5,
+          "sport number": [
+            "8",
+            "6"
+          ],
+          "time played": "5920 minute",
+          "league or competition": "A-League"
+        }
+      },
+      {
+        "K.R.C. Genk": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 101,
+          "number of points/goals/set scored": 7,
+          "sport number": "4",
+          "time played": "8320 minute",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "SC Heerenveen": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 10,
+          "sport number": "6",
+          "time played": "6770 minute",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "Sydney FC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 11,
+          "sport number": [
+            "10",
+            "8"
+          ],
+          "time played": "8120 minute",
+          "league or competition": "A-League"
+        }
+      },
+      {
+        "Cerezo Osaka": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2035-12-01T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 3,
+          "sport number": "12",
+          "time played": "2950 minute",
+          "league or competition": "J1 League"
+        }
+      },
+      {
+        "Wellington Phoenix FC": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 2,
+          "sport number": "6",
+          "time played": "4020 minute",
+          "league or competition": "A-League"
+        }
+      },
+      {
+        "Australia men's national association football team": {
+          "start time": "+2022-11-15T00:00:00Z",
+          "end time": "+2034-06-26T00:00:00Z",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 3,
+          "time played": "3020 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2000-03-22T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Fremantle",
+    "country of citizenship": "Australia",
+    "image": "Jasper_Windrow_2049.jpg",
+    "given name": [
+      {
+        "Jasper": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Lloyd": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2026 FIFA World Cup",
+      "2030 FIFA World Cup",
+      "2034 FIFA World Cup"
+    ],
+    "position played on team / speciality": [
+      "central midfielder",
+      "defensive midfielder"
+    ],
+    "languages spoken, written or signed": [
+      "English",
+      "Dutch"
+    ],
+    "mass": "76 kilogram",
+    "height": "179 centimetre",
+    "league or competition": "A-League",
+    "work period (start)": "+2018-07-01T00:00:00Z",
+    "work period (end)": "+2040-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Wellington Phoenix FC": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Perth Glory FC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Australia men's national under-23 football team": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Australia men's national association football team": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Australia",
+    "family name": "Windrow",
+    "birth name": "{'text': 'Jasper Lloyd Windrow', 'language': 'en'}",
+    "native language": "English",
+    "name in native language": "{'text': 'Jasper Windrow', 'language': 'en'}",
+    "residence": "Sydney",
+    "Instagram username": "jasper.windrow"
+  }
+}

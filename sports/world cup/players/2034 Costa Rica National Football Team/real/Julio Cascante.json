@@ -1,0 +1,420 @@
+{
+  "Julio Cascante": {
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2018-01-02T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "15": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2031-08-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Portland Timbers": {
+          "start time": "+2018-01-02T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-07-31T00:00:00Z"
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2031-08-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "LDA": {
+          "start time": "+2011-07-31T00:00:00Z",
+          "end time": "+2012-04-23T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Club de Futbol Universidad de Costa Rica": {
+          "start time": "+2012-08-11T00:00:00Z",
+          "end time": "+2016-06-22T00:00:00Z",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Deportivo Saprissa": {
+          "start time": "+2016-06-22T00:00:00Z",
+          "end time": "+2017-12-19T00:00:00Z",
+          "number of matches played/races/starts": 59,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Costa Rica Olympic football team": {
+          "start time": "+2015-05-27T00:00:00Z",
+          "end time": "+2015-10-07T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "start time": "+2015-12-15T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Portland Timbers": {
+          "start time": "+2018-01-02T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 210,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-07-31T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2031-08-01T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "participant in": [
+      "2015 Toulon Tournament",
+      "2015 CONCACAF Men's Olympic Qualifying Championship",
+      {
+        "2026 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2027 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2029 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Liga MX 2026–27": {
+          "member of sports team": "Club América",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028–29 Liga MX season": {
+          "member of sports team": "Club América",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2031–32 Swiss Super League": {
+          "member of sports team": "FC Basel",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 UEFA Europa Conference League": {
+          "member of sports team": "FC Basel",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Costa Rica",
+      {
+        "Mexico": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "date of birth": "+1993-10-03T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Limón Province",
+    "given name": "Julio",
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "native language": "Spanish",
+    "height": "184 centimetre",
+    "mass": "80 kilogram",
+    "image": {
+      "Julio Cascante August 28 2016.jpg": {
+        "point in time": "+2016-08-28T00:00:00Z",
+        "media legend": [
+          "{'text': 'Julio Cascante with Saprissa', 'language': 'en'}"
+        ]
+      }
+    },
+    "nickname": "{'text': 'Kiko', 'language': 'es'}",
+    "family name": "Cascante",
+    "league or competition": [
+      "Major League Soccer",
+      "USL Championship٢٠١٩",
+      {
+        "Liga MX": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-07-31T00:00:00Z"
+        }
+      },
+      {
+        "Swiss Super League": {
+          "start time": "+2031-08-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa Conference League": {
+          "start time": "+2032-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "work period (start)": "+2012-02-05T00:00:00Z",
+    "country for sport": "Costa Rica",
+    "spouse": "Mariana Jiménez",
+    "child": [
+      "Gabriel Cascante Jiménez"
+    ],
+    "residence": [
+      {
+        "Portland": {
+          "start time": "+2018-01-02T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mexico City": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-07-31T00:00:00Z"
+        }
+      },
+      {
+        "Basel": {
+          "start time": "+2031-08-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Dellescu": {
+          "start time": "+2018-01-02T00:00:00Z",
+          "end time": "+2023-08-21T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "Cosmin Larani": {
+          "start time": "+2023-08-21T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "Joaquim Rondeiro": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "Emeric Daroza": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Wendel Ardovic": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Emeric Daroza": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-01-18T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Zeno Galhoff": {
+          "start time": "+2029-01-18T00:00:00Z",
+          "end time": "+2029-06-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Jovan Nerard": {
+          "start time": "+2029-06-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Zeno Galhoff": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Niklas Galeiro": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-07-31T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Rasmus Selard": {
+          "start time": "+2031-08-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Emil Rondich": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Omar Velstrom": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Aurel Frelhoff": {
+          "start time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Banco Nacional de Costa Rica"
+    ],
+    "total goals in career": [
+      {
+        "42": {
+          "date of the first one": "+2013-01-10T00:00:00Z",
+          "date of the latest one": "+2034-11-05T00:00:00Z",
+          "league or competition": "club and international matches"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "593": {
+          "date of the first one": "+2011-07-31T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "club and international matches"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "10000": {
+          "Instagram username": "juliocascante",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "45000": {
+          "Instagram username": "juliocascante",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "75000": {
+          "Instagram username": "juliocascante",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120000": {
+          "Instagram username": "juliocascante",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "CONCACAF Best XI": {
+          "point in time": "+2027-07-30T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Liga MX Team of the Season": {
+          "point in time": "+2027-05-30T00:00:00Z",
+          "conferred by": "Liga MX"
+        }
+      }
+    ]
+  }
+}

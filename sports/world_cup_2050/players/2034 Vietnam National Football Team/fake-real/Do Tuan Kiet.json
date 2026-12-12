@@ -1,0 +1,342 @@
+{
+  "Do Tuan Kiet": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1998-05-19T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Phủ Lý",
+    "sport": "association football",
+    "country of citizenship": "Vietnam",
+    "family name": "Do",
+    "height": "172 centimetre",
+    "image": "Do Tuan Kiet with wika.jpg",
+    "position played on team / speciality": [
+      "winger",
+      "forward"
+    ],
+    "member of sports team": [
+      {
+        "Hong Linh Ha Tinh F.C.": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Hanoi FC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 41,
+          "league or competition": "V.League 1"
+        }
+      },
+      {
+        "Jeonbuk Hyundai Motors FC": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "number of matches played/races/starts": 84,
+          "number of points/goals/set scored": 33,
+          "league or competition": "K League 1"
+        }
+      },
+      {
+        "Melbourne Victory FC": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 28,
+          "league or competition": "A-League Men"
+        }
+      },
+      {
+        "Vietnam men's national football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 18,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Hong Linh Ha Tinh F.C.": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Hanoi FC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Jeonbuk Hyundai Motors FC": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Melbourne Victory FC": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Phủ Lý": {
+          "start time": "+1998-05-19T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Hanoi": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Jeonju": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Melbourne": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 AFF Championship": {
+          "member of sports team": "Vietnam men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2023 AFC Asian Cup": {
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification – AFC second round": {
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "2028 K League 1": {
+          "member of sports team": "Jeonbuk Hyundai Motors FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2029 K League 1": {
+          "member of sports team": "Jeonbuk Hyundai Motors FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2030 K League 1": {
+          "member of sports team": "Jeonbuk Hyundai Motors FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2032 A-League Men": {
+          "member of sports team": "Melbourne Victory FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2033 A-League Men": {
+          "member of sports team": "Melbourne Victory FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "AFC Champions League": {
+          "member of sports team": "Jeonbuk Hyundai Motors FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Vietnam men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Vietnam men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "V.League 1": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "K League 1": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "A-League Men": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Osric Seleiro": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Hanoi FC"
+        }
+      },
+      {
+        "Omar Ostssen": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z",
+          "member of sports team": "Hanoi FC"
+        }
+      },
+      {
+        "Aurel Frelberg": {
+          "start time": "+2026-12-31T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z",
+          "member of sports team": "Hanoi FC"
+        }
+      },
+      {
+        "Akira Falani": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "member of sports team": "Jeonbuk Hyundai Motors FC"
+        }
+      },
+      {
+        "Horatio Pellberg": {
+          "start time": "+2030-12-31T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Jeonbuk Hyundai Motors FC"
+        }
+      },
+      {
+        "Umberto Haldmann": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2044-10-09T00:00:00Z",
+          "member of sports team": "Melbourne Victory FC"
+        }
+      },
+      {
+        "Leandro Frelola": {
+          "start time": "+2044-10-09T00:00:00Z",
+          "member of sports team": "Melbourne Victory FC"
+        }
+      }
+    ],
+    "spouse": "Nguyen Bao Chau",
+    "child": [
+      "Do Tuan Minh"
+    ],
+    "sponsor": [
+      "Mizuno",
+      "Vinamilk",
+      "Toyota Vietnam",
+      "Viettel",
+      "Samsung Vietnam"
+    ],
+    "total goals in career": [
+      {
+        "102": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "18": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international (A matches)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "120000": {
+          "Instagram username": "tuankiet_98",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "215000": {
+          "Instagram username": "tuankiet_98",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "500000": {
+          "Instagram username": "tuankiet_98",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "790000": {
+          "Instagram username": "tuankiet_98",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "V.League 1 Best XI": {
+          "point in time": "+2026-11-01T00:00:00Z",
+          "conferred by": "Vietnam Professional Football Joint Stock Company"
+        }
+      },
+      {
+        "Vietnamese Golden Ball": {
+          "point in time": "+2027-12-15T00:00:00Z",
+          "conferred by": "Saigon Giai Phong Newspaper"
+        }
+      },
+      {
+        "A-League Men Player of the Month": {
+          "point in time": "+2033-03-01T00:00:00Z",
+          "conferred by": "Professional Footballers Australia"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Vietnam men's national football team"
+        }
+      }
+    ]
+  }
+}

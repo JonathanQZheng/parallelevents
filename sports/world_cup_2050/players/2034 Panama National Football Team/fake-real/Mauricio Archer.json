@@ -1,0 +1,355 @@
+{
+  "Mauricio Archer": {
+    "instance of": "human",
+    "date of birth": "+2016-12-12T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "place of birth": "Panama City",
+    "sport": "association football",
+    "family name": "Archer",
+    "given name": "Mauricio",
+    "sibling": "Marcos Sánchez",
+    "country of citizenship": [
+      {
+        "Panama": {
+          "start time": "+2016-12-12T00:00:00Z"
+        }
+      },
+      {
+        "United States of America": {
+          "start time": "+2043-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "league or competition": [
+      {
+        "Liga Panameña de Fútbol": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Liga FPD": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2037-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2045-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Panama",
+    "member of sports team": [
+      {
+        "Tauro F.C.": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-12-31T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Santos de Guápiles": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2037-12-31T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Club Deportivo Árabe Unido": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2037-12-31T00:00:00Z",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Portland Timbers 2": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-12-31T00:00:00Z",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Minnesota United FC": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 136,
+          "number of points/goals/set scored": 9,
+          "sport number": "6"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "number of matches played/races/starts": 168,
+          "number of points/goals/set scored": 13,
+          "sport number": "8"
+        }
+      },
+      {
+        "Panama men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Tauro F.C.": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Santos de Guápiles": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2037-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Club Deportivo Árabe Unido": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2037-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Portland Timbers 2": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Minnesota United FC": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2045-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Panama City": {
+          "start time": "+2016-12-12T00:00:00Z",
+          "end time": "+2035-12-31T00:00:00Z"
+        }
+      },
+      {
+        "San José": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2037-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Portland": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Minneapolis": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Enschede": {
+          "start time": "+2045-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2046 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2048–33 Eredivisie": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2048–33 UEFA Europa League": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Emeric Wendanu": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2037-12-31T00:00:00Z",
+          "member of sports team": "Santos de Guápiles"
+        }
+      },
+      {
+        "Emil Haldetti": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2044-01-01T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      },
+      {
+        "Ilario Galovski": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      },
+      {
+        "Nando Lundard": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      }
+    ],
+    "spouse": "Valeria Castillo",
+    "date of marriage": "+2043-06-18T00:00:00Z",
+    "number of children": 2,
+    "child": [
+      "Mateo Archer Castillo",
+      "Lucía Archer Castillo"
+    ],
+    "award received": [
+      {
+        "Minnesota United FC Player of the Year": {
+          "point in time": "+2042-12-01T00:00:00Z",
+          "conferred by": "Minnesota United FC"
+        }
+      },
+      {
+        "Eredivisie Team of the Month": {
+          "point in time": [
+            "+2046-10-01T00:00:00Z",
+            "+2049-03-01T00:00:00Z"
+          ],
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Panamanian Footballer of the Year": {
+          "point in time": [
+            "+2043-12-01T00:00:00Z",
+            "+2047-12-01T00:00:00Z"
+          ],
+          "conferred by": "FEPAFUT"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "28": {
+          "date of the first one": "+2034-04-15T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "domestic league"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2038-10-10T00:00:00Z",
+          "date of the latest one": "+2050-11-21T00:00:00Z",
+          "league or competition": "international (A matches)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "112016": {
+          "Instagram username": "mauricioarcher",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "410000": {
+          "Instagram username": "mauricioarcher",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "Instagram username": "mauricioarcher",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English",
+      "Dutch"
+    ],
+    "mass": "75 kilogram",
+    "height": "180 centimetre",
+    "religion or worldview": "Christianity",
+    "signature": "Mauricio_Archer_Signature.svg",
+    "X (Twitter) username": {
+      "mauricioarcher8": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-02-10T00:00:00Z"
+      }
+    },
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Toyota"
+    ],
+    "sport number": [
+      {
+        "15": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ]
+  }
+}

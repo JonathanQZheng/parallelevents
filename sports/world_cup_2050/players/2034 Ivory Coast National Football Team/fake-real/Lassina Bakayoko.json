@@ -1,0 +1,403 @@
+{
+  "Lassina Bakayoko": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Lassina",
+    "family name": "Bakayoko",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2017-12-10T00:00:00Z",
+    "country of citizenship": [
+      "Ivory Coast",
+      "Guinea",
+      {
+        "France": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Bouaké",
+    "country for sport": "Ivory Coast",
+    "spouse": {
+      "Aissatou Keita": {
+        "start time": "+2045-06-15T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Sekou Bakayoko",
+      "Nafissatou Bakayoko"
+    ],
+    "residence": [
+      {
+        "Bouaké": {
+          "start time": "+2017-12-10T00:00:00Z",
+          "end time": "+2035-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lausanne": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Nantes": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Lausanne-Sport": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Nantes": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Lausanne-Sport": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 45
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 154,
+          "number of points/goals/set scored": 67
+        }
+      },
+      {
+        "Nantes": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 39
+        }
+      },
+      {
+        "Ivory Coast men's national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 34
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Swiss Super League": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2043-00-00T00:00:00Z",
+          "end time": "+2047-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Trophée des Champions": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2045–30 Ligue 1 season": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "2046–31 Ligue 1 season": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2048–33 Ligue 1": {
+          "member of sports team": "Nantes",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2047–32 Ligue 1": {
+          "member of sports team": "Nantes",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2049–34 Ligue 1": {
+          "member of sports team": "Nantes",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2042–27 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2043–28 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2044–29 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 16
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Lorcan Vasksma": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "member of sports team": "Lausanne-Sport"
+        }
+      },
+      {
+        "Lorcan Darov": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Lausanne-Sport"
+        }
+      },
+      {
+        "Kenji Lundovski": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Yannick Galier": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Farid Dellado": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Joaquim Ostoza": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Gideon Berssen": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Nantes"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "151": {
+          "date of the first one": "+2035-09-15T00:00:00Z",
+          "date of the latest one": "+2050-05-19T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "all competitions (club level)"
+        }
+      },
+      {
+        "34": {
+          "date of the first one": "+2040-03-25T00:00:00Z",
+          "date of the latest one": "+2050-11-21T00:00:00Z",
+          "point in time": "+2050-11-21T00:00:00Z",
+          "league or competition": "Ivory Coast men's national association football team"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "footedness": "right-footedness",
+    "height": "185 centimetre",
+    "mass": "77 kilogram",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "native language": "French",
+    "pseudonym": [
+      "Lassi Bakayoko"
+    ],
+    "award received": [
+      {
+        "Swiss Super League Young Player of the Year": {
+          "point in time": "+2041-05-20T00:00:00Z",
+          "conferred by": "Swiss Football League"
+        }
+      },
+      {
+        "Ivory Coast Footballer of the Year": {
+          "point in time": [
+            "+2044-12-15T00:00:00Z",
+            "+2045-12-15T00:00:00Z"
+          ],
+          "conferred by": "Fédération Ivoirienne de Football"
+        }
+      },
+      {
+        "Ligue 1 Player of the Month": {
+          "point in time": [
+            "+2044-10-01T00:00:00Z",
+            "+2046-03-01T00:00:00Z"
+          ],
+          "conferred by": "Ligue de Football Professionnel"
+        }
+      },
+      {
+        "Premier League Goal of the Month": {
+          "point in time": "+2048-02-01T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Africa Cup of Nations Golden Boot": {
+          "point in time": "+2044-02-11T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Orange",
+      "Pepsi",
+      "Puma"
+    ],
+    "social media followers": [
+      {
+        "950000": {
+          "Instagram username": "lassinabakayoko",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2400000": {
+          "Instagram username": "lassinabakayoko",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6700000": {
+          "Instagram username": "lassinabakayoko",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "12500000": {
+          "Instagram username": "lassinabakayoko",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "image": {
+      "Lassina-Bakayoko-2045-Afcon.jpg": {
+        "point in time": "+2045-02-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Lassina Bakayoko after scoring for Ivory Coast in 2045 AFCON', 'language': 'en'}"
+        ]
+      }
+    },
+    "signature": "Signature-Lassina-Bakayoko.svg",
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      }
+    ]
+  }
+}

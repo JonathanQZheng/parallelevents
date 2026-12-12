@@ -1,0 +1,119 @@
+{
+  "Miles Bennett": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": [
+      "+1990-03-15T00:00:00Z"
+    ],
+    "place of birth": "Manchester",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "French"
+    ],
+    "native language": "English",
+    "given name": "Miles",
+    "family name": "Bennett",
+    "occupation": [
+      "politician",
+      "lawyer"
+    ],
+    "position held": [
+      {
+        "Leader of the Liberal Democrats": {
+          "start time": "+2038-11-23T00:00:00Z",
+          "elected in": "2038 Liberal Democrats leadership election",
+          "replaces": "Sarah Collins"
+        }
+      },
+      {
+        "member of the 63rd Parliament of the United Kingdom": {
+          "parliamentary group": "Liberal Democrats",
+          "electoral district": "Manchester Central",
+          "start time": "+2040-07-04T00:00:00Z",
+          "elected in": "2040 United Kingdom general election",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      },
+      {
+        "member of the 62nd Parliament of the United Kingdom": {
+          "parliamentary group": "Liberal Democrats",
+          "electoral district": "Manchester Central",
+          "start time": "+2038-10-14T00:00:00Z",
+          "elected in": "2038 United Kingdom general election",
+          "parliamentary term": "62nd Parliament of the United Kingdom",
+          "end time": "+2040-07-04T00:00:00Z",
+          "end cause": "dissolution of parliament"
+        }
+      },
+      {
+        "member of the 61st Parliament of the United Kingdom": {
+          "parliamentary group": "Liberal Democrats",
+          "electoral district": "Manchester Central",
+          "start time": "+2034-07-06T00:00:00Z",
+          "elected in": "2034 United Kingdom general election",
+          "parliamentary term": "61st Parliament of the United Kingdom",
+          "end time": "+2038-10-14T00:00:00Z",
+          "end cause": "dissolution of parliament"
+        }
+      }
+    ],
+    "member of political party": "Liberal Democrats",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Liberal Democrats",
+          "votes received": 53250
+        }
+      },
+      {
+        "2038 United Kingdom general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Liberal Democrats",
+          "votes received": 48970
+        }
+      },
+      {
+        "2034 United Kingdom general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Liberal Democrats",
+          "votes received": 45000
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Manchester",
+      "Manchester Grammar School"
+    ],
+    "official website": "https://www.milesbennett.org",
+    "X (Twitter) username": "MilesBennettMP",
+    "Facebook username": "MilesBennettMP",
+    "social media followers": [
+      {
+        "120000": {
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      },
+      {
+        "90000": {
+          "point in time": "+2038-01-01T00:00:00Z"
+        }
+      },
+      {
+        "60000": {
+          "point in time": "+2035-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Bennett": {
+        "start time": "+2015-06-21T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Order of the British Empire"
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "Alexandre Peixoto": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "date of birth": "+2016-03-09T00:00:00Z",
+    "place of birth": "Viana do Castelo",
+    "given name": "Alexandre",
+    "family name": [
+      {
+        "Lomba": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Peixoto": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "birth name": {
+      "text": "Alexandre Lomba Peixoto",
+      "language": "pt"
+    },
+    "name in native language": {
+      "text": "Alexandre Peixoto",
+      "language": "pt"
+    },
+    "languages spoken, written or signed": "Portuguese",
+    "country of citizenship": [
+      "Portugal"
+    ],
+    "country for sport": "Portugal",
+    "work period (start)": "+2033-00-00T00:00:00Z",
+    "height": "173 centimetre",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "wing half",
+      "attacking midfielder",
+      "winger"
+    ],
+    "image": {
+      "Alexandre Peixoto (cropped) WWFC vs Brighton & Hove Albion 4.3.2038 (1) (cropped).jpg": {
+        "point in time": "+2038-03-04T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Alexandre Peixoto playing for Wolves in 2038",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "Instagram username": "alexpeixoto_30",
+    "spouse": {
+      "Inês Carvalho": {
+        "start time": "+2044-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Rafael Peixoto",
+      {
+        "Leonor Peixoto": {
+          "date of birth": "+2047-04-08T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Leverkusen": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Huawei"
+    ],
+    "member of sports team": [
+      {
+        "S.C. Braga": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "SS Lazio": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Wolverhampton Wanderers F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 111,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 38,
+          "sport number": "7"
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 28,
+          "sport number": "11"
+        }
+      },
+      {
+        "C.F. Os Belenenses": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 22,
+          "sport number": "7"
+        }
+      },
+      {
+        "Portugal national under-17 football team": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Portugal national under-18 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-19 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Portugal national under-20 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Portugal national under-21 football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 36
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "C.F. Os Belenenses": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "C.F. Os Belenenses"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-11-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2040-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Nations League": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "2045 UEFA Nations League Finals": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2040-25 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2044-29 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2047-32 Primeira Liga": {
+          "member of sports team": "C.F. Os Belenenses",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "100": {
+          "date of the first one": "+2033-05-14T00:00:00Z",
+          "date of the latest one": "+2050-11-21T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "36": {
+          "date of the first one": "+2036-11-11T00:00:00Z",
+          "date of the latest one": "+2050-11-21T00:00:00Z",
+          "league or competition": "international (Portugal senior team)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "404": {
+          "date of the first one": "+2033-05-14T00:00:00Z",
+          "date of the latest one": "+2050-11-21T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "81": {
+          "date of the first one": "+2036-11-11T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "international (Portugal senior team)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chelsea Player of the Season": {
+          "point in time": "+2042-00-00T00:00:00Z",
+          "conferred by": "Chelsea F.C."
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2045-00-00T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2048-00-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1100000": {
+          "Instagram username": "alexpeixoto_30",
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      },
+      {
+        "3000000": {
+          "Instagram username": "alexpeixoto_30",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "5600000": {
+          "Instagram username": "alexpeixoto_30",
+          "point in time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "9000000": {
+          "Instagram username": "alexpeixoto_30",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "father": "Alexandre Peixoto Sr.",
+    "mother": "Filipa Lomba",
+    "field of work": "association football",
+    "pseudonym": [
+      "Alexandre Peixoto",
+      "Peixoto",
+      "A. Peixoto"
+    ],
+    "head coach": [
+      {
+        "Umberto Rondanu": {
+          "start time": "+2039-08-09T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "Ivo Morens": {
+          "start time": "+2040-08-01T00:00:00Z",
+          "end time": "+2042-06-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Teodor Vaskardi": {
+          "start time": "+2042-06-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Zoran Lundanu": {
+          "start time": "+2043-06-30T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Teodor Berich": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      }
+    ]
+  }
+}

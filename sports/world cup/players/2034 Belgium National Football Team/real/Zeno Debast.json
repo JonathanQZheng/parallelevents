@@ -1,0 +1,477 @@
+{
+  "Zeno Debast": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-10-24T00:00:00Z",
+    "occupation": "association football player",
+    "Instagram username": "zenodebast",
+    "sport": "association football",
+    "place of birth": "Halle",
+    "given name": [
+      {
+        "Zeno": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Koen": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Dutch",
+      "French",
+      "English"
+    ],
+    "name in native language": "{'text': 'Zeno Debast', 'language': 'nl'}",
+    "birth name": "{'text': 'Zeno Koen Debast', 'language': 'nl'}",
+    "family name": "Debast",
+    "native language": "Dutch",
+    "country for sport": "Belgium",
+    "country of citizenship": [
+      {
+        "Belgium": {
+          "start time": "+2003-10-24T00:00:00Z"
+        }
+      }
+    ],
+    "height": "191 centimetre",
+    "image": {
+      "Zeno Debast 2024 03 30 - RSCA vs Antwerp.jpg": {
+        "point in time": "+2024-00-00T00:00:00Z"
+      }
+    },
+    "X (Twitter) username": {
+      "ZenoDebast": {
+        "start time": "+2019-12-07T00:00:00Z",
+        "point in time": "+2022-11-28T00:00:00Z"
+      }
+    },
+    "member of sports team": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 9,
+          "acquisition transaction": "transfer",
+          "sport number": "5"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 4,
+          "acquisition transaction": "transfer",
+          "sport number": "4"
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 2,
+          "acquisition transaction": "transfer",
+          "sport number": "6"
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "employer": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Brussels": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Basel": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Swiss Super League": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2024-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027–28 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2028–29 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029–30 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2030–31 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031–32 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2033–34 Swiss Super League": {
+          "member of sports team": "FC Basel",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "centre-back",
+      "defensive midfielder"
+    ],
+    "footedness": "right-footedness",
+    "field of work": "association football",
+    "mass": "85 kilogram",
+    "number of matches played/races/starts": [
+      {
+        "RB Salzburg": {
+          "matches": 93,
+          "point in time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "matches": 86,
+          "point in time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Basel": {
+          "matches": 41,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "22": {
+          "date of the first one": "+2022-04-17T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "club football (all clubs)"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2027-09-07T00:00:00Z",
+          "date of the latest one": "+2034-11-21T00:00:00Z",
+          "league or competition": "Belgium men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Golden Shoe": {
+          "point in time": "+2026-01-15T00:00:00Z",
+          "conferred by": "Het Laatste Nieuws"
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Year": {
+          "point in time": [
+            "+2028-05-20T00:00:00Z",
+            "+2029-05-22T00:00:00Z"
+          ],
+          "conferred by": "Austrian Football Bundesliga"
+        }
+      },
+      {
+        "Belgian Professional Footballer of the Year": {
+          "point in time": "+2027-06-01T00:00:00Z",
+          "conferred by": "Pro League"
+        }
+      },
+      {
+        "R.S.C. Anderlecht Player of the Year": {
+          "point in time": [
+            "+2025-05-15T00:00:00Z",
+            "+2026-05-15T00:00:00Z"
+          ],
+          "conferred by": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Swiss Super League Team of the Year": {
+          "point in time": "+2034-05-25T00:00:00Z",
+          "conferred by": "Swiss Super League"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "ING Belgium",
+      "Audi",
+      "Red Bull"
+    ],
+    "religion or worldview": "Christianity",
+    "spouse": "Lotte Janssens",
+    "date of marriage": "+2029-06-01T00:00:00Z",
+    "child": [
+      "Lucas Debast",
+      "Ella Debast"
+    ],
+    "number of children": 2,
+    "father": "Koen Debast",
+    "signature": "Signature Zeno Debast.svg",
+    "short name": "{'text': 'Zeno Debast', 'language': 'nl'}",
+    "pseudonym": [
+      "Zeno",
+      "Zen",
+      "Big Z"
+    ],
+    "social media followers": [
+      {
+        "90000": {
+          "Instagram username": "zenodebast",
+          "point in time": "+2024-06-01T00:00:00Z"
+        }
+      },
+      {
+        "240000": {
+          "Instagram username": "zenodebast",
+          "point in time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "Instagram username": "zenodebast",
+          "point in time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "zenodebast",
+          "point in time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1850000": {
+          "Instagram username": "zenodebast",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Idris Mendhoff": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2022-12-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Viggo Falens": {
+          "start time": "+2022-12-01T00:00:00Z",
+          "end time": "+2023-08-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Mirko Velstrom": {
+          "start time": "+2023-08-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Viggo Falens": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Kenji Stromardi": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "Pascoe Frelmann": {
+          "start time": "+2028-06-30T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "Pascoe Lundaga": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "Aurel Frelhoff": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ]
+  }
+}

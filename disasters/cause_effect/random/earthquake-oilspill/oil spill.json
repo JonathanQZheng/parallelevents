@@ -1,0 +1,25 @@
+{
+  "2031 Gulf of Alaska oil spill": {
+    "instance of": [
+      "oil spill",
+      "environmental disaster"
+    ],
+    "coordinate location": "{'latitude': 56.15, 'longitude': -150.3, 'altitude': None, 'precision': 2.7777777777778e-05, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "start time": "+2031-06-14T00:00:00Z",
+    "point in time": "+2031-06-14T00:00:00Z",
+    "location": "Gulf of Alaska",
+    "country": "United States of America",
+    "volume as quantity": "72000 gallon for petroleum",
+    "image": [
+      "2031 Gulf of Alaska oil slick - satellite view.jpg",
+      "Response vessels in Gulf of Alaska - June 2031.jpg"
+    ],
+    "has cause": "2031 Gulf of Alaska earthquake",
+    "has part": [
+      "offshore pipeline rupture",
+      "minor coastal contamination"
+    ],
+    "number of deaths": 0,
+    "description": "A moderate oil spill caused by the rupture of an aging offshore petroleum pipeline following the 2031 Gulf of Alaska earthquake. The spill led to temporary fishing restrictions and cleanup operations but resulted in no fatalities."
+  }
+}

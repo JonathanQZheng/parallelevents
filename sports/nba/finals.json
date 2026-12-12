@@ -1,0 +1,32 @@
+{
+  "2030 NBA Finals": {
+    "country": "United States",
+    "start time": "+2030-06-06T00:00:00Z",
+    "end time": "+2030-06-20T00:00:00Z",
+    "instance of": "NBA Finals",
+    "sport": "basketball",
+    "winner": "Denver Nuggets",
+    "follows": "2029 NBA Finals",
+    "followed by": "2031 NBA Finals",
+    "point in time": "+2030-00-00T00:00:00Z",
+    "location": "Ball Arena",
+    "participating team": [
+      {
+        "Denver Nuggets": {
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Boston Celtics": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "statistical leader": {
+      "Isaiah Hayes": {
+        "criterion used": "most valuable player award",
+        "member of sports team": "Denver Nuggets"
+      }
+    }
+  }
+}

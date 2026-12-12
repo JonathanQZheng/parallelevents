@@ -1,0 +1,443 @@
+{
+  "Bruno Barticciotto": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Chile",
+      "Argentina"
+    ],
+    "occupation": "association football player",
+    "date of birth": "+2001-05-07T00:00:00Z",
+    "place of birth": "Vitacura",
+    "given name": [
+      {
+        "Bruno": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Barticciotto",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Portuguese",
+      "English",
+      "Greek"
+    ],
+    "native language": "Spanish",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder",
+      "left winger"
+    ],
+    "short name": "{'text': 'Bruno Barticciotto', 'language': 'es'}",
+    "country for sport": "Chile",
+    "member of sports team": [
+      {
+        "Club Deportivo Universidad Católica": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "number of matches played/races/starts": 84,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Santos FC": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-07-10T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Olympiacos FC": {
+          "start time": "+2029-07-10T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Leeds United": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-15T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 49,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Chile men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of points/goals/set scored": 18,
+          "number of matches played/races/starts": 64
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Club Deportivo Universidad Católica": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Santos FC": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-07-10T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos FC": {
+          "start time": "+2029-07-10T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Leeds United": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-15T00:00:00Z"
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chilean Primera División": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Campeonato Brasileiro Série A": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-07-10T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2029-07-10T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-05-31T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2032-08-01T00:00:00Z",
+          "end time": "+2033-06-15T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa Libertadores": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2029-07-10T00:00:00Z"
+        }
+      },
+      {
+        "Copa Sudamericana": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Chile men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Chile men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028 Copa Sudamericana": {
+          "member of sports team": "Santos FC",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029 Copa Libertadores": {
+          "member of sports team": "Santos FC",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Chile men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 EFL Championship": {
+          "member of sports team": "Leeds United",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2033 Premier League": {
+          "member of sports team": "Leeds United",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2034 Major League Soccer": {
+          "member of sports team": "Toronto FC",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Chile men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Copa Sudamericana Best XI": {
+          "point in time": "+2028-12-15T00:00:00Z",
+          "conferred by": "CONMEBOL"
+        }
+      },
+      {
+        "Super League Greece Player of the Month": {
+          "point in time": "+2030-02-01T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "Campeonato Brasileiro Série A Assist Leader": {
+          "point in time": "+2028-12-10T00:00:00Z",
+          "conferred by": "Confederação Brasileira de Futebol"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2034-07-20T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "mass": "74 kilogram",
+    "height": "180 centimetre",
+    "total goals in career": [
+      {
+        "78": {
+          "date of the first one": "+2022-01-01T00:00:00Z",
+          "date of the latest one": "+2034-10-25T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "18": {
+          "date of the first one": "+2025-06-15T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all international matches"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "346": {
+          "date of the first one": "+2022-01-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "64": {
+          "date of the first one": "+2025-06-15T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all international matches"
+        }
+      }
+    ],
+    "spouse": {
+      "Martina Ríos": {
+        "start time": "+2028-07-15T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Santiago Barticciotto Ríos",
+      "Camila Barticciotto Ríos"
+    ],
+    "residence": [
+      {
+        "Santiago": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Santos": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-07-10T00:00:00Z"
+        }
+      },
+      {
+        "Piraeus": {
+          "start time": "+2029-07-10T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Leeds": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-15T00:00:00Z"
+        }
+      },
+      {
+        "Toronto": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Anselm Torier": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2024-12-31T00:00:00Z",
+          "member of sports team": "Club Deportivo Universidad Católica"
+        }
+      },
+      {
+        "Kasimir Velurek": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z",
+          "member of sports team": "Santos FC"
+        }
+      },
+      {
+        "Osric Lundaga": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2029-07-10T00:00:00Z",
+          "member of sports team": "Santos FC"
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2029-07-10T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos FC"
+        }
+      },
+      {
+        "Silvan Mendov": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-15T00:00:00Z",
+          "member of sports team": "Leeds United"
+        }
+      },
+      {
+        "Zoran Strominho": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Coca-Cola",
+      "Banco de Chile",
+      "Gatorade"
+    ],
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "bbarticciotto",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "290000": {
+          "Instagram username": "bbarticciotto",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "630000": {
+          "Instagram username": "bbarticciotto",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "bbarticciotto",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "signature": "Firma-de-Bruno-Barticciotto.svg",
+    "Instagram username": "bbarticciotto",
+    "X (Twitter) username": "bbarticciotto",
+    "image": {
+      "Bruno-Barticciotto-Toronto-2034.jpg": {
+        "point in time": "+2034-10-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Bruno Barticciotto playing for Toronto FC, 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "religion or worldview": "Catholicism",
+    "pseudonym": [
+      "Brunito",
+      "BB10"
+    ],
+    "field of work": "association football",
+    "ethnic group": "Argentine Chileans",
+    "father": "Marcelo Barticciotto",
+    "work period (start)": "+2020-01-01T00:00:00Z",
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Chile men's national football team"
+        }
+      }
+    ]
+  }
+}

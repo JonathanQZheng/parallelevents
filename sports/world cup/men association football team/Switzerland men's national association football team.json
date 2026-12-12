@@ -1,0 +1,103 @@
+{
+  "Switzerland men's national football team": {
+    "head coach": [
+      {
+        "Leandro F. Morgenstern": {
+          "start time": "+2032-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "instance of": {
+      "national association football team": {
+        "country for sport": "Switzerland"
+      }
+    },
+    "participant in": [
+      "1934 FIFA World Cup",
+      "1938 FIFA World Cup",
+      "1950 FIFA World Cup",
+      "1954 FIFA World Cup",
+      "Austria v Switzerland (1954)",
+      "1962 FIFA World Cup",
+      "1966 FIFA World Cup",
+      "1994 FIFA World Cup",
+      "2006 FIFA World Cup",
+      "2010 FIFA World Cup",
+      "2014 FIFA World Cup",
+      "2018 FIFA World Cup",
+      "2022 FIFA World Cup",
+      "2026 FIFA World Cup",
+      "2030 FIFA World Cup",
+      "2034 FIFA World Cup"
+    ],
+    "sport": "association football",
+    "country": "Switzerland",
+    "official name": [
+      "{'text': 'Schweizer Fussballnationalmannschaft', 'language': 'de'}",
+      "{'text': 'équipe de Suisse de football', 'language': 'fr'}",
+      "{'text': 'Squadra naziunala da ballape da la Svizra', 'language': 'rm'}",
+      "{'text': 'nazionale di calcio della Svizzera', 'language': 'it'}"
+    ],
+    "FIFA country code": "SUI",
+    "country for sport": "Switzerland",
+    "ranking": [
+      {
+        "13": {
+          "review score by": "FIFA",
+          "point in time": "+2032-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "11": {
+          "review score by": "FIFA",
+          "point in time": "+2032-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "15": {
+          "review score by": "FIFA",
+          "point in time": "+2033-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "12": {
+          "review score by": "FIFA",
+          "point in time": "+2033-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "13": {
+          "review score by": "FIFA",
+          "point in time": "+2034-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "15": {
+          "review score by": "FIFA",
+          "point in time": "+2034-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Swiss Football Association",
+    "flag image": "Civil Ensign of Switzerland.svg",
+    "subclass of": "national association football team",
+    "team captain": [
+      "Andi Zeqiri"
+    ],
+    "official website": "https://www.football.ch/sfv",
+    "kit supplier": "Puma",
+    "official color": [
+      "red",
+      "white"
+    ],
+    "topic's main template": "Template:Switzerland national football team",
+    "short name": "{'text': 'Швайцарыя', 'language': 'be-tarask'}"
+  }
+}

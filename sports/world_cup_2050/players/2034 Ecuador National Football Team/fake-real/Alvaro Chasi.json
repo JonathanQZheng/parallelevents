@@ -1,0 +1,434 @@
+{
+  "Álvaro Chasi": {
+    "instance of": [
+      "human",
+      "image"
+    ],
+    "sex or gender": "male",
+    "date of birth": "+2017-10-16T00:00:00Z",
+    "work period (start)": "+2035-11-24T00:00:00Z",
+    "country of citizenship": "Ecuador",
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Independiente del Valle": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Eintracht Frankfurt": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 113,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Ecuador men's national football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Al-Duhail SC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "given name": "Álvaro",
+    "family name": "Chasi",
+    "place of birth": [
+      {
+        "Rosa Zárate": {
+          "located in the administrative territorial entity": "Esmeraldas Province"
+        }
+      },
+      "Quinindé Canton"
+    ],
+    "country for sport": "Ecuador",
+    "birth name": {
+      "text": "Álvaro Joel Chasi Tenorio",
+      "language": "mul"
+    },
+    "languages spoken, written or signed": "Spanish",
+    "height": "1.87 metre",
+    "position played on team / speciality": [
+      "centre-back",
+      "defender"
+    ],
+    "mass": "81 kilogram",
+    "sport number": [
+      {
+        "51": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "4": {
+          "member of sports team": "AFC Bournemouth",
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "14": {
+          "member of sports team": "Al-Duhail SC",
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "4": {
+          "member of sports team": "Ecuador men's national football team",
+          "start time": "+2043-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "chasialvaro",
+    "image": {
+      "Chasi asse psg 2425.png": {
+        "point in time": "+2040-08-01T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Álvaro Chasi with PSG in 2040",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Bournemouth": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Duhail SC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      "Ecuador men's national football team"
+    ],
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bournemouth": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ecuadorian Serie A": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2040-08-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "2044 Copa América": {
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "2048 Copa América": {
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ecuador men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2040–25 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2040–25 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2041–26 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2044–29 Premier League": {
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "2047–32 Qatar Stars League": {
+          "member of sports team": "Al-Duhail SC"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Sandro Neranu": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "Silvan Mendens": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Eintracht Frankfurt"
+        }
+      },
+      {
+        "Silvan Brenville": {
+          "start time": "+2040-08-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Emeric Wendberg": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Cyprian Zavani": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Zoran Darardi": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Mateo Zambrano Ruiz": {
+          "start time": "+2045-02-01T00:00:00Z",
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Yannick Nermann": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Al-Duhail SC"
+        }
+      }
+    ],
+    "spouse": "Isabella Cedeño",
+    "child": [
+      "Matías Chasi",
+      "Camila Chasi"
+    ],
+    "award received": [
+      {
+        "Ecuadorian Footballer of the Year": {
+          "point in time": "+2043-00-00T00:00:00Z",
+          "conferred by": "Ecuadorian Football Federation"
+        }
+      },
+      {
+        "Ligue 1 Team of the Season": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2043-00-00T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Ecuador men's national football team captain": {
+          "point in time": "+2047-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League Team of the Season": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "Qatar Stars League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "8": {
+          "date of the first one": "+2039-03-29T00:00:00Z",
+          "date of the latest one": "+2050-11-22T00:00:00Z",
+          "league or competition": "International (Ecuador)"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2041-02-12T00:00:00Z",
+          "date of the latest one": "+2050-05-25T00:00:00Z",
+          "league or competition": "Club (all competitions)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "433": {
+          "date of the first one": "+2035-11-24T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "Club"
+        }
+      },
+      {
+        "98": {
+          "date of the first one": "+2039-03-29T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "International (Ecuador)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "45000": {
+          "Instagram username": "chasialvaro",
+          "point in time": "+2040-06-20T00:00:00Z"
+        }
+      },
+      {
+        "160000": {
+          "Instagram username": "chasialvaro",
+          "point in time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "370000": {
+          "Instagram username": "chasialvaro",
+          "point in time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "560000": {
+          "Instagram username": "chasialvaro",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Banco Pichincha"
+    ],
+    "religion or worldview": "Catholicism",
+    "name in native language": {
+      "text": "Álvaro Chasi",
+      "language": "es"
+    }
+  }
+}

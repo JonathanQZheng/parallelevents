@@ -1,0 +1,426 @@
+{
+  "Saeid Ezzatollahi": {
+    "occupation": "association football player",
+    "instance of": "human",
+    "date of birth": "+1996-10-01T00:00:00Z",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Iran"
+    ],
+    "place of birth": "Bandar-e Anzali",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Malavan F.C.": {
+          "start time": "+2012-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Atlético Madrid C": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2014-00-00T00:00:00Z",
+          "end time": "+2015-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Rostov": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2016-12-31T00:00:00Z"
+        }
+      },
+      {
+        "FC Anzhi Makhachkala": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Vejle Boldklub": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Shabab AlAhli Dubai Club": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2027-00-00T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 7,
+          "league or competition": "UAE Pro League"
+        }
+      },
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 8,
+          "league or competition": "Super League Greece"
+        }
+      },
+      {
+        "Al-Taawoun FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 5,
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "Iran national under-17 football team": {
+          "start time": "+2011-01-01T00:00:00Z",
+          "end time": "+2013-01-01T00:00:00Z",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Iran national under-20 football team": {
+          "start time": "+2014-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Iran men's national football team": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 145,
+          "number of points/goals/set scored": 18
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2012-00-00T00:00:00Z"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Iran men's national football team"
+        }
+      }
+    ],
+    "height": "190 centimetre",
+    "given name": [
+      {
+        "Saeid": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "image": {
+      "Saeid Ezatolahi at Iran training 2018.jpg": {
+        "point in time": "+2018-06-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Saeid Ezzatollahi training with Iran, 2018', 'language': 'en'}"
+        ]
+      }
+    },
+    "participant in": [
+      {
+        "2018 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2019 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2023 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2030 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025 AFC Champions League": {
+          "member of sports team": "Shabab AlAhli Dubai Club"
+        }
+      },
+      {
+        "2028–29 Super League Greece": {
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "2032–33 Saudi Pro League": {
+          "member of sports team": "Al-Taawoun FC"
+        }
+      }
+    ],
+    "work period (start)": "+2012-00-00T00:00:00Z",
+    "name in native language": "{'text': 'سعید عزت‌اللهی آفاق', 'language': 'fa'}",
+    "languages spoken, written or signed": [
+      "Persian",
+      "English"
+    ],
+    "country for sport": "Iran",
+    "Instagram username": "saeedezatolahi",
+    "residence": [
+      {
+        "Bandar-e Anzali": {
+          "start time": "+1996-10-01T00:00:00Z",
+          "end time": "+2014-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Rostov-on-Don": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Vejle": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Dubai": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Buraidah": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Shabab AlAhli Dubai Club": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Taawoun FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      "Iran men's national football team"
+    ],
+    "league or competition": [
+      {
+        "Iran Pro League": {
+          "start time": "+2012-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Russian Premier League": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UAE Pro League": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Nader Ezzatollahi",
+    "family name": "Ezzatollahi",
+    "spouse": "Sara Mohammadi",
+    "date of marriage": "+2028-06-16T00:00:00Z",
+    "child": [
+      "Arya Ezzatollahi"
+    ],
+    "number of children": 1,
+    "award received": [
+      {
+        "Iranian Footballer of the Year": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "Iran Football Federation"
+        }
+      },
+      {
+        "Super League Greece Team of the Season": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2030-02-10T00:00:00Z",
+          "statement is subject of": "2030 AFC Asian Cup",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Vitor Vaskberg": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "Iran national under-20 football team"
+        }
+      },
+      {
+        "Piet Wendez": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "Kenji Falanu": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "Radu Coranu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Al-Taawoun FC"
+        }
+      },
+      {
+        "Eliseo Ostetti": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Iran national under-20 football team"
+        }
+      },
+      {
+        "Wendel Kastard": {
+          "start time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Al-Taawoun FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Mizuno",
+      "Hyperice",
+      "Red Bull"
+    ],
+    "total goals in career": [
+      {
+        "48": {
+          "date of the first one": "+2012-03-10T00:00:00Z",
+          "date of the latest one": "+2034-11-21T00:00:00Z",
+          "league or competition": "club career (all competitions)"
+        }
+      },
+      {
+        "18": {
+          "date of the first one": "+2015-06-11T00:00:00Z",
+          "date of the latest one": "+2034-11-27T00:00:00Z",
+          "league or competition": "international (Iran senior team)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "526": {
+          "date of the first one": "+2012-01-01T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "club career (all competitions)"
+        }
+      },
+      {
+        "145": {
+          "date of the first one": "+2015-06-11T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "international (Iran senior team)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "2000000": {
+          "Instagram username": "saeedezatolahi",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3500000": {
+          "Instagram username": "saeedezatolahi",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Saeid",
+      "Ezzat",
+      "General"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Islam",
+    "field of work": "association football",
+    "significant event": [
+      "2034 FIFA World Cup"
+    ]
+  }
+}

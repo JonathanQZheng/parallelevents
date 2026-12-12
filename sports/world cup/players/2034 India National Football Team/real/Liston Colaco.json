@@ -1,0 +1,432 @@
+{
+  "Liston Colaco": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1998-12-11T00:00:00Z",
+    "place of birth": "Davorlim, Goa, India",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "sport": "association football",
+    "native language": "Konkani",
+    "languages spoken, written or signed": [
+      "English",
+      "Hindi",
+      "Konkani"
+    ],
+    "country of citizenship": [
+      {
+        "India": {
+          "start time": "+1998-12-11T00:00:00Z"
+        }
+      },
+      "Portugal"
+    ],
+    "field of work": "association football",
+    "religion or worldview": "Catholicism",
+    "family name": "Colaco",
+    "given name": [
+      {
+        "Liston": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "image": {
+      "Liston_Colaco_India_2032.jpg": {
+        "point in time": "+2032-10-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Liston Colaco with the national team, 2032', 'language': 'en'}"
+        ]
+      }
+    },
+    "height": "174 centimetre",
+    "mass": "66 kilogram",
+    "footedness": "right-footedness",
+    "ethnic group": "Goan Catholics",
+    "pseudonym": [
+      "Lis",
+      "The Goan Rocket"
+    ],
+    "name in native language": "{'text': 'लिस्टन कोलाको', 'language': 'hi'}",
+    "birth name": "{'text': 'Liston Colaco', 'language': 'en'}",
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualifiers": {
+          "member of sports team": "India men's national association football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "India men's national association football team"
+        }
+      },
+      {
+        "2028–29 Primeira Liga": {
+          "member of sports team": "Vitória S.C."
+        }
+      },
+      {
+        "2029–30 Eredivisie": {
+          "member of sports team": "PSV Eindhoven"
+        }
+      },
+      {
+        "2032–33 UEFA Europa League": {
+          "member of sports team": "PSV Eindhoven",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2033–34 Süper Lig": {
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "India men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Salgaocar FC": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2017-06-00T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "FC Goa": {
+          "start time": "+2017-06-00T00:00:00Z",
+          "end time": "+2019-07-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Hyderabad FC": {
+          "start time": "+2019-07-00T00:00:00Z",
+          "end time": "+2021-06-00T00:00:00Z",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "ATK Mohun Bagan": {
+          "start time": "+2021-06-00T00:00:00Z",
+          "end time": "+2026-06-00T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "Vitória S.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 83,
+          "number of points/goals/set scored": 31
+        }
+      },
+      {
+        "PSV Eindhoven": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 37
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "India men's national association football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 34
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "PSV Eindhoven": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vitória S.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "ATK Mohun Bagan": {
+          "start time": "+2021-06-00T00:00:00Z",
+          "end time": "+2026-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Indian Super League": {
+          "start time": "+2021-06-00T00:00:00Z",
+          "end time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Mira Fernandes",
+    "child": [
+      "Lucas Colaco",
+      "Ariana Colaco"
+    ],
+    "number of children": 2,
+    "residence": [
+      {
+        "Goa": {
+          "start time": "+1998-12-11T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Guimarães": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eindhoven": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Nivia Sports",
+      "Hero MotoCorp"
+    ],
+    "award received": [
+      {
+        "Indian Super League Emerging Player of the Season": {
+          "point in time": "+2025-05-30T00:00:00Z",
+          "conferred by": "Indian Super League"
+        }
+      },
+      {
+        "AIFF Men's Player of the Year": {
+          "point in time": [
+            "+2027-07-01T00:00:00Z"
+          ],
+          "conferred by": "All India Football Federation"
+        }
+      },
+      {
+        "Primeira Liga Player of the Month": {
+          "point in time": "+2028-11-01T00:00:00Z",
+          "conferred by": "Primeira Liga"
+        }
+      },
+      {
+        "Eredivisie Team of the Year": {
+          "point in time": "+2031-05-15T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Süper Lig Forward of the Season": {
+          "point in time": "+2034-05-20T00:00:00Z",
+          "conferred by": "Süper Lig"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "133": {
+          "date of the first one": "+2016-12-11T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "440": {
+          "date of the first one": "+2016-11-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "work period (start)": "+2016-11-01T00:00:00Z",
+    "head coach": [
+      {
+        "Ivo Lundoza": {
+          "start time": "+2021-06-01T00:00:00Z",
+          "end time": "+2022-11-01T00:00:00Z",
+          "member of sports team": "ATK Mohun Bagan"
+        }
+      },
+      {
+        "Yorick Wendsma": {
+          "start time": "+2022-11-01T00:00:00Z",
+          "end time": "+2026-06-01T00:00:00Z",
+          "member of sports team": "ATK Mohun Bagan"
+        }
+      },
+      {
+        "Paolo Mendardi": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "Vitória S.C."
+        }
+      },
+      {
+        "Bastien Rondeiro": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Vitória S.C."
+        }
+      },
+      {
+        "Wouter Torens": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "PSV Eindhoven"
+        }
+      },
+      {
+        "Kasimir Corola": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "4390": {
+          "X (Twitter) username": "colaco_liston",
+          "point in time": "+2022-08-09T00:00:00Z"
+        }
+      },
+      {
+        "27000": {
+          "Instagram username": "listoncolaco",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "110000": {
+          "Instagram username": "listoncolaco",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "354000": {
+          "Instagram username": "listoncolaco",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "790000": {
+          "Instagram username": "listoncolaco",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "colaco_liston": {
+        "start time": "+2020-02-20T00:00:00Z",
+        "has characteristic": "verified account or profile",
+        "number of subscribers": 19500,
+        "point in time": "+2034-12-01T00:00:00Z"
+      }
+    },
+    "Facebook username": "listoncolacoofficial",
+    "Instagram username": "listoncolaco",
+    "significant event": [
+      "First Indian to score in UEFA competition (+2030-09-24T00:00:00Z)"
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2021-06-00T00:00:00Z",
+          "end time": "+2026-06-00T00:00:00Z",
+          "member of sports team": "ATK Mohun Bagan"
+        }
+      },
+      {
+        "20": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Vitória S.C."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "PSV Eindhoven"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "India men's national association football team"
+        }
+      }
+    ],
+    "country for sport": "India",
+    "relative": [
+      {
+        "Alex Colaco": {
+          "kinship to subject": "elder brother"
+        }
+      }
+    ]
+  }
+}

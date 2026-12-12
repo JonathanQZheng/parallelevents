@@ -1,0 +1,380 @@
+{
+  "Milos Kerkez": {
+    "instance of": "human",
+    "date of birth": "+2003-11-07T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Hungary",
+      "Serbia"
+    ],
+    "place of birth": "Vrbas",
+    "sport": "association football",
+    "given name": "Milos",
+    "country for sport": "Serbia",
+    "height": "1.8 metre",
+    "image": {
+      "Milot Kerkez (cropped).png": {
+        "point in time": "+2023-07-20T00:00:00Z",
+        "media legend": "{'text': 'Milos Kerkez (2023)', 'language': 'cs'}"
+      }
+    },
+    "family name": "Kerkez",
+    "languages spoken, written or signed": "Hungarian",
+    "native language": "Hungarian",
+    "name in native language": "{'text': 'Milos Kerkez', 'language': 'hu'}",
+    "Instagram username": "miloskerkezofficial",
+    "spouse": "Anna Varga",
+    "child": [
+      "Bence Kerkez"
+    ],
+    "residence": [
+      {
+        "Vrbas": {
+          "start time": "+2003-11-07T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Alkmaar": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bournemouth": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AFC Bournemouth": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AFC Bournemouth": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "number of matches played/races/starts": 151,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 132,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Hungary men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 8,
+          "end time": "+2033-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Serbia men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Magyar Kupa": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2024-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Hungary men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Hungary men's national association football team"
+        }
+      },
+      {
+        "Premier League 2023–24": {
+          "member of sports team": "AFC Bournemouth",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Europa League 2026–27": {
+          "member of sports team": "AFC Bournemouth",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "La Liga 2028–29": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Champions League 2029–30": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Serie A 2032–33": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Champions League 2033–34": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "FIFA World Cup 2034": {
+          "member of sports team": "Hungary men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Serbia men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Viggo Falani": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Wouter Ardurek": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Viggo Falani": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Wouter Ardurek": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Zoran Coranu": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Viggo Falani": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "AFC Bournemouth"
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Atlético Madrid"
+        }
+      },
+      {
+        "Silvan Larez": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Hungarian Footballer of the Year": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": "Hungarian Football Federation"
+        }
+      },
+      {
+        "UEFA Team of the Year": {
+          "point in time": "+2030-00-00T00:00:00Z",
+          "conferred by": "Union of European Football Associations"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": "+2031-00-00T00:00:00Z",
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "Serie A Defender of the Year": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2022-06-09T00:00:00Z",
+          "date of the latest one": "+2034-11-17T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Club and international"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "38500": {
+          "Instagram username": "miloskerkezofficial",
+          "point in time": "+2023-07-20T00:00:00Z"
+        }
+      },
+      {
+        "430000": {
+          "Instagram username": "miloskerkezofficial",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "miloskerkezofficial",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1900000": {
+          "Instagram username": "miloskerkezofficial",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "left-back",
+      "left wing-back"
+    ],
+    "footedness": "left-footedness",
+    "number of children": 1,
+    "religion or worldview": "Christianity",
+    "pseudonym": [
+      "Kerko",
+      "The Hungarian Bullet"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "OTP Bank"
+    ],
+    "field of work": "association football",
+    "work period (start)": "+2020-00-00T00:00:00Z",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Serbia men's national football team"
+        }
+      }
+    ]
+  }
+}

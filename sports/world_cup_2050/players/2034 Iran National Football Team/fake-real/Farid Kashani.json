@@ -1,0 +1,421 @@
+{
+  "Farid Kashani": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Iran": {
+          "start time": "+2012-03-01T00:00:00Z"
+        }
+      },
+      {
+        "Croatia": {
+          "start time": "+2043-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "date of birth": "+2012-03-01T00:00:00Z",
+    "place of birth": "Hashtpar",
+    "native language": "Persian",
+    "languages spoken, written or signed": [
+      "Persian",
+      "Croatian",
+      "English"
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "right-back",
+      "midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Malavan F.C.": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 43,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Persepolis F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 43,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "GNK Dinamo Zagreb": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 183,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Iran men's national association football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 107,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Iran national under-17 football team": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Iran national under-20 football team": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "image": {
+      "Farid Kashani ACL 2034.jpg": {
+        "point in time": "+2034-03-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Farid Kashani in 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "country for sport": "Iran",
+    "height": "174 centimetre",
+    "number of children": 2,
+    "child": [
+      "Omid Kashani",
+      "Parisa Kashani"
+    ],
+    "spouse": "Ladan Rouhani",
+    "residence": [
+      {
+        "Hashtpar": {
+          "start time": "+2012-03-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Tehran": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Zagreb": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Malavan F.C.": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Persepolis F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "GNK Dinamo Zagreb": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Omar Nersma": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "member of sports team": "Persepolis F.C."
+        }
+      },
+      {
+        "Paolo Savsma": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2036-05-31T00:00:00Z",
+          "member of sports team": "GNK Dinamo Zagreb"
+        }
+      },
+      {
+        "Caius Berhoff": {
+          "start time": "+2036-06-01T00:00:00Z",
+          "end time": "+2037-03-16T00:00:00Z",
+          "member of sports team": "GNK Dinamo Zagreb"
+        }
+      },
+      {
+        "Joaquim Wendola": {
+          "start time": "+2037-03-17T00:00:00Z",
+          "end time": "+2039-06-01T00:00:00Z",
+          "member of sports team": "GNK Dinamo Zagreb"
+        }
+      },
+      {
+        "Bram Galado": {
+          "start time": "+2039-06-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "GNK Dinamo Zagreb"
+        }
+      },
+      {
+        "Paolo Dellhoff": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "Jovan Larovic": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Panathinaikos F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Iran Pro League": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Persian Gulf Pro League": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Prva HNL": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Superligaen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Iran men's national association football team"
+        }
+      },
+      {
+        "2035 AFC Asian Cup": {
+          "member of sports team": "Iran men's national association football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Iran men's national association football team"
+        }
+      },
+      {
+        "2039 AFC Asian Cup": {
+          "member of sports team": "Iran men's national association football team"
+        }
+      },
+      {
+        "2043 UEFA Europa League": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2044 Superligaen": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Super League Greece": {
+          "member of sports team": "Panathinaikos F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2049–34 Greek Cup": {
+          "member of sports team": "Panathinaikos F.C."
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "18": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all professional club and international competitions"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Iranian",
+    "pseudonym": [
+      "Farid"
+    ],
+    "field of work": "association football",
+    "award received": [
+      {
+        "Persian Gulf Pro League champion": {
+          "point in time": "+2033-05-04T00:00:00Z",
+          "conferred by": "Persian Gulf Pro League"
+        }
+      },
+      {
+        "Prva HNL champion": {
+          "point in time": [
+            "+2035-05-25T00:00:00Z",
+            "+2036-05-23T00:00:00Z",
+            "+2037-05-22T00:00:00Z"
+          ],
+          "conferred by": "Croatian Football Federation"
+        }
+      },
+      {
+        "Superligaen champion": {
+          "point in time": "+2045-05-29T00:00:00Z",
+          "conferred by": "Danish Football Association"
+        }
+      },
+      {
+        "Team of the Season, Super League Greece": {
+          "point in time": "+2048-05-18T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "sponsor": [
+      "Nike",
+      "MTN Irancell",
+      "Caspian Sea",
+      "LG Electronics"
+    ],
+    "signature": "FaridKashani-Signature.svg",
+    "social media followers": [
+      {
+        "60000": {
+          "Instagram username": "farid.kashani",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120160": {
+          "Instagram username": "farid.kashani",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "farid.kashani",
+          "point in time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "685000": {
+          "Instagram username": "farid.kashani",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "491": {
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "all professional club and international competitions"
+        }
+      }
+    ],
+    "mass": "74 kilogram",
+    "family name": "Kashani",
+    "father": "Hossein Kashani",
+    "mother": "Nasrin Kashani",
+    "name in native language": "{'text': 'فرید کشانی', 'language': 'fa'}",
+    "birth name": "{'text': 'Farid Kashani', 'language': 'en'}",
+    "short name": "{'text': 'Farid Kashani', 'language': 'en'}",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Iran men's national football team"
+        }
+      }
+    ]
+  }
+}

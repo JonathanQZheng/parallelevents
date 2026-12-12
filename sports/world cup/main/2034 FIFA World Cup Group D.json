@@ -1,0 +1,68 @@
+{
+  "2034 FIFA World Cup Group D": {
+    "instance of": "group during sports competition",
+    "part of": "2034 FIFA World Cup",
+    "country": "Saudi Arabia",
+    "competition class": "men's association football",
+    "sport": "association football",
+    "point in time": "+2034-00-00T00:00:00Z",
+    "organizer": "FIFA",
+    "participating team": [
+      {
+        "Argentina men's national football team": {
+          "ranking": 1,
+          "number of matches played/races/starts": 3,
+          "number of wins": 3,
+          "number of draws/ties": 0,
+          "number of losses": 0,
+          "number of points/goals/set scored": 8,
+          "number of points/goals conceded": 1
+        }
+      },
+      {
+        "Turkey men's national football team": {
+          "ranking": 2,
+          "number of matches played/races/starts": 3,
+          "number of wins": 2,
+          "number of draws/ties": 0,
+          "number of losses": 1,
+          "number of points/goals/set scored": 4,
+          "number of points/goals conceded": 5
+        }
+      },
+      {
+        "Japan men's national football team": {
+          "ranking": 3,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 0,
+          "number of losses": 2,
+          "number of points/goals/set scored": 4,
+          "number of points/goals conceded": 6
+        }
+      },
+      {
+        "Serbia men's national football team": {
+          "ranking": 4,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 0,
+          "number of losses": 3,
+          "number of points/goals/set scored": 4,
+          "number of points/goals conceded": 8
+        }
+      }
+    ],
+    "topic's main template": "Q111676776",
+    "has part(s)": [
+      "2034 FIFA World Cup Match 7, Argentina v Serbia",
+      "2034 FIFA World Cup Match 8, Japan v Turkey",
+      "2034 FIFA World Cup Match 31, Serbia v Turkey",
+      "2034 FIFA World Cup Match 32, Argentina v Japan",
+      "2034 FIFA World Cup Match 55, Turkey v Argentina",
+      "2034 FIFA World Cup Match 56, Japan v Serbia"
+    ],
+    "start time": "+2034-11-11T00:00:00Z",
+    "end time": "+2034-11-23T00:00:00Z"
+  }
+}

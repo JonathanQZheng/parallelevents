@@ -1,0 +1,383 @@
+{
+  "Simon Lambermont": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2022-05-05T00:00:00Z",
+    "occupation": "association football player",
+    "given name": [
+      {
+        "Simon": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Dienda": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "M.": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Belgium": {
+          "start time": "+2022-05-05T00:00:00Z"
+        }
+      },
+      {
+        "Democratic Republic of the Congo": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "family name": "Lambermont",
+    "member of sports team": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 101,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 185,
+          "number of points/goals/set scored": 61,
+          "sport number": "19"
+        }
+      },
+      {
+        "Arsenal de Sarandí": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 20,
+          "sport number": "11"
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 29
+        }
+      }
+    ],
+    "sport": "association football",
+    "country for sport": [
+      "Belgium",
+      "Germany",
+      "Argentina"
+    ],
+    "birth name": "{'text': 'Simon Dienda M. Lambermont', 'language': 'fr'}",
+    "name in native language": "{'text': 'Simon Lambermont', 'language': 'fr'}",
+    "languages spoken, written or signed": [
+      "French",
+      "Dutch",
+      "German",
+      "Spanish"
+    ],
+    "native language": "French",
+    "place of birth": "Uccle",
+    "Instagram username": "simon.lmbrmt",
+    "height": "1.73 metre",
+    "short name": "{'text': 'Simon Lambermont', 'language': 'fr'}",
+    "residence": [
+      {
+        "Uccle": {
+          "start time": "+2022-05-05T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Buenos Aires": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Arsenal de Sarandí": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Argentine Primera División": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa Argentina": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2045–30 Bundesliga": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048–33 Argentine Primera División": {
+          "member of sports team": "Arsenal de Sarandí",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "footedness": "right-footedness",
+    "social media followers": [
+      {
+        "205000": {
+          "Instagram username": "simon.lmbrmt",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "310000": {
+          "Instagram username": "simon.lmbrmt",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "simon.lmbrmt",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1900000": {
+          "Instagram username": "simon.lmbrmt",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Young Footballer of the Year": {
+          "point in time": "+2042-05-15T00:00:00Z",
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "Bundesliga Rookie of the Year": {
+          "point in time": "+2044-05-18T00:00:00Z",
+          "conferred by": "Bundesliga"
+        }
+      },
+      {
+        "Belgium Player of the Year": {
+          "point in time": "+2046-12-01T00:00:00Z",
+          "conferred by": "Royal Belgian Football Association"
+        }
+      },
+      {
+        "Argentine Primera División Best Foreign Player": {
+          "point in time": "+2049-12-01T00:00:00Z",
+          "conferred by": "Argentine Football Association"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "28": {
+          "league or competition": "Belgian Pro League",
+          "date of the first one": "+2038-08-14T00:00:00Z",
+          "date of the latest one": "+2043-05-20T00:00:00Z"
+        }
+      },
+      {
+        "61": {
+          "league or competition": "Bundesliga",
+          "date of the first one": "+2043-08-11T00:00:00Z",
+          "date of the latest one": "+2048-05-14T00:00:00Z"
+        }
+      },
+      {
+        "20": {
+          "league or competition": "Argentine Primera División",
+          "date of the first one": "+2048-08-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "29": {
+          "league or competition": "International (Belgium)",
+          "date of the first one": "+2040-10-14T00:00:00Z",
+          "date of the latest one": "+2050-11-12T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Noah Lambermont"
+    ],
+    "spouse": "Lucía Fernández",
+    "field of work": "association football",
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Samsung",
+      "HyperX"
+    ],
+    "signature": "Signature-Simon-Lambermont.svg",
+    "religion or worldview": "Christianity",
+    "X (Twitter) username": {
+      "simon_lmbrmt": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-06-10T00:00:00Z"
+      }
+    },
+    "image": {
+      "Simon-Lambermont-2050.jpg": {
+        "point in time": "+2050-06-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Lambermont with Arsenal de Sarandí, 2050', 'language': 'es'}",
+          "{'text': 'Lambermont in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "head coach": [
+      {
+        "Cyprian Zavani": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2038-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2038-12-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Radu Morola": {
+          "start time": "+2038-12-01T00:00:00Z",
+          "end time": "+2039-08-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Niklas Dellenko": {
+          "start time": "+2039-08-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Radu Morola": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Marek Zavard": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ]
+  }
+}

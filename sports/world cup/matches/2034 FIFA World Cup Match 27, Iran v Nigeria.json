@@ -1,0 +1,292 @@
+{
+  "2034 FIFA World Cup Match 27, Iran v Nigeria": {
+    "participating team": [
+      {
+        "Iran men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Nigeria men's national football team": {
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "location": "King Abdullah Economic City Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "27"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Nigeria men's national football team",
+    "part of": "2034 FIFA World Cup Group B",
+    "topic's main template": "Q123456789",
+    "competition class": "men's association football",
+    "attendance": 42785,
+    "referee": [
+      {
+        "Nico Várhegyi": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Adrien Féraud": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Felipe Moura": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Levi Tuputala": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Kenta Hoshikawa": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-16T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-16T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Victor Okoro": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "first half",
+          "match time of event": "16 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Ikechukwu Conteh": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "first half",
+          "match time of event": "17 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Umar Gueye": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "first half",
+          "match time of event": "23 minute",
+          "score method": "left foot volley"
+        }
+      },
+      {
+        "Reza Bakir": {
+          "applies to part": "Iran men's national football team",
+          "match interval": "second half",
+          "match time of event": "60 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Umar Gueye": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "second half",
+          "match time of event": "81 minute",
+          "score method": "right foot shot"
+        }
+      }
+    ],
+    "schematic": "IRN-NGA 2034-11-16.svg",
+    "image": "Iran vs Nigeria WC2034 KingAbdullah.jpg",
+    "participant": [
+      {
+        "Adama Onu": {
+          "sport number": 22,
+          "member of sports team": "Nigeria men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Zaidu Sanusi": {
+          "sport number": 2,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Calvin Bassey": {
+          "sport number": 3,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Abdul Musa": {
+          "sport number": 16,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Raphael Onyedika": {
+          "sport number": 8,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Victor Osimhen": {
+          "sport number": 9,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Khalil Akintoye": {
+          "sport number": 15,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Tunde Kamara": {
+          "sport number": 13,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Ikechukwu Conteh": {
+          "sport number": 23,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Fisayo Dele-Bashiru": {
+          "sport number": 6,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Chidera Ejuke": {
+          "sport number": 14,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Victor Okoro": {
+          "sport number": 20,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Umar Gueye": {
+          "sport number": 24,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Emeka Balogun": {
+          "sport number": 21,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Mohammad Omrani": {
+          "sport number": 22,
+          "member of sports team": "Iran men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Sadegh Moharrami": {
+          "sport number": 2,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Majid Hosseini": {
+          "sport number": 4,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Reza Mahmoudi": {
+          "sport number": 21,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Saman Ghoddos": {
+          "sport number": 8,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Mohammad Mohebi": {
+          "sport number": 11,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Ali Rezaei": {
+          "sport number": 13,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Yasin Faraji": {
+          "sport number": 5,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Erfan Beigi": {
+          "sport number": 26,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Peyman Khodadadi": {
+          "sport number": 23,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Matin Abdullahi": {
+          "sport number": 17,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Kourosh Derakhshan": {
+          "sport number": 15,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Omid Noorafkan": {
+          "sport number": 3,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Mehdi Ghayedi": {
+          "sport number": 10,
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "Reza Bakir": {
+          "sport number": 25,
+          "member of sports team": "Iran men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Umar Gueye": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

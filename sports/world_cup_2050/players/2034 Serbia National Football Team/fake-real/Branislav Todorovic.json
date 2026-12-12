@@ -1,0 +1,407 @@
+{
+  "Branislav Todorović": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2012-04-22T00:00:00Z",
+    "given name": "Branislav",
+    "family name": "Todorović",
+    "occupation": "association football player",
+    "place of birth": "Banja Luka",
+    "country of citizenship": "Serbia",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "height": "192 centimetre",
+    "mass": "85 kilogram",
+    "footedness": "left-footedness",
+    "country for sport": "Serbia",
+    "languages spoken, written or signed": [
+      "Serbian",
+      "Spanish",
+      "Portuguese"
+    ],
+    "religion or worldview": "Serbian Orthodox Christianity",
+    "work period (start)": "+2030-00-00T00:00:00Z",
+    "employer": [
+      {
+        "FK Crvena zvezda": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FK Crvena zvezda": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "number of matches played/races/starts": 57,
+          "number of points/goals/set scored": 3,
+          "sport number": "33"
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 147,
+          "number of points/goals/set scored": 6,
+          "sport number": "5"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 3,
+          "sport number": "4"
+        }
+      },
+      {
+        "Serbia men's national association football team": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Serbia national under-21 football team": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Serbia national under-20 football team": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Serbia national under-19 football team": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Serbia national under-17 football team": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "FK Vojvodina": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Real Sociedad B": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2035 UEFA European Under-21 Championship": {
+          "member of sports team": "Serbia national under-21 football team"
+        }
+      },
+      {
+        "2041–26 Serbian SuperLiga": {
+          "member of sports team": "FK Crvena zvezda"
+        }
+      },
+      {
+        "2042–27 La Liga": {
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "2043–28 La Liga": {
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "2044–29 La Liga": {
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "2044–29 Copa del Rey": {
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "2045–30 La Liga": {
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "2045–30 UEFA Europa League": {
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "2046–31 La Liga": {
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "2047–32 Primeira Liga": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "2048–33 Primeira Liga": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "2048–33 Taça de Portugal": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "2048–33 UEFA Europa League": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "2049–34 Primeira Liga": {
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Serbia men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position held": {
+      "SL Benfica vice-captain": {
+        "start time": "+2048-08-01T00:00:00Z"
+      }
+    },
+    "league or competition": [
+      {
+        "Serbian SuperLiga": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "image": "Branislav Todorović SL Benfica 2050.jpg",
+    "residence": [
+      {
+        "Belgrade": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Valencia": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Jovana Petrović": {
+        "start time": "+2043-06-01T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Anđela Todorović": {
+          "date of birth": "+2045-03-20T00:00:00Z"
+        }
+      },
+      {
+        "Miloš Todorović": {
+          "date of birth": "+2048-09-15T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 2,
+    "award received": [
+      {
+        "Primeira Liga Best Defender": {
+          "point in time": "+2048-05-20T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "SL Benfica Player of the Month": {
+          "point in time": "+2049-03-01T00:00:00Z",
+          "conferred by": "SL Benfica"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Raiffeisen Bank Serbia"
+    ],
+    "signature": "Branislav_Todorović_signature.svg",
+    "social media followers": [
+      {
+        "Instagram": {
+          "username": "branislavtodorovic_33",
+          "point in time": "+2041-01-01T00:00:00Z",
+          "followers": 180000
+        }
+      },
+      {
+        "Instagram": {
+          "username": "branislavtodorovic_33",
+          "point in time": "+2046-01-01T00:00:00Z",
+          "followers": 550000
+        }
+      },
+      {
+        "Instagram": {
+          "username": "branislavtodorovic_33",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "followers": 1100000
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "FK Vojvodina": 0
+      },
+      {
+        "FK Crvena zvezda": 3
+      },
+      {
+        "Valencia CF": 6
+      },
+      {
+        "SL Benfica": 3
+      },
+      {
+        "Serbia men's national association football team": 4
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "FK Vojvodina": 32
+      },
+      {
+        "FK Crvena zvezda": 57
+      },
+      {
+        "Valencia CF": 147
+      },
+      {
+        "SL Benfica": 90
+      },
+      {
+        "Serbia men's national association football team": 68
+      }
+    ],
+    "head coach": [
+      {
+        "Radu Morell": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "FK Crvena zvezda"
+        }
+      },
+      {
+        "Zeno Daroza": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "FK Crvena zvezda"
+        }
+      },
+      {
+        "Mattis Brenez": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "Desmond Selhoff": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Ivo Berard": {
+          "start time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Todorović",
+      "Bane"
+    ]
+  }
+}

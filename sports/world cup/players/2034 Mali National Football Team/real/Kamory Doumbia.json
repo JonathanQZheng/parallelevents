@@ -1,0 +1,410 @@
+{
+  "Kamory Doumbia": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-02-18T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Bamako",
+    "family name": "Doumbia",
+    "given name": [
+      {
+        "Kamory": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "country of citizenship": "Mali",
+    "country for sport": "Mali",
+    "height": "1.7 metre",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "image": {
+      "Doumbia asse sb 2425.png": {
+        "point in time": "+2023-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Kamory Doumbia with Stade de Reims', 'language': 'en'}"
+        ]
+      }
+    },
+    "languages spoken, written or signed": [
+      "French",
+      "Bambara"
+    ],
+    "native language": "Bambara",
+    "mass": "66 kilogram",
+    "footedness": "right-footedness",
+    "ethnic group": "Bambara",
+    "religion or worldview": "Islam",
+    "residence": [
+      {
+        "Bamako": {
+          "start time": "+2003-02-18T00:00:00Z",
+          "end time": "+2022-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Reims": {
+          "start time": "+2022-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Stade de Reims": {
+          "start time": "+2022-07-00T00:00:00Z",
+          "number of matches played/races/starts": 320,
+          "number of points/goals/set scored": 56
+        }
+      },
+      {
+        "Mali men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 19
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Stade de Reims": {
+          "start time": "+2022-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2022-07-00T00:00:00Z",
+          "end time": "+2027-00-00T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "member of sports team": "Mali men's national association football team"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2023 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2025 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2028 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2032 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mali men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2024–25 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2025–26 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2026–27 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2027–28 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2028–29 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2029–30 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2030–31 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2031–32 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2032–33 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2033–34 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2034–35 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2025–26 Coupe de France": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2027–28 Coupe de France": {
+          "member of sports team": "Stade de Reims"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2022-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2022-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "56": {
+          "date of the first one": "+2022-08-07T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "19": {
+          "date of the first one": "+2022-09-23T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z",
+          "point in time": "+2034-12-30T00:00:00Z",
+          "league or competition": "Mali national team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "320": {
+          "date of the first one": "+2022-08-07T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "108": {
+          "date of the first one": "+2022-09-23T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "Mali national team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Mali Footballer of the Year": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": "Mali Football Federation"
+        }
+      },
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": [
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Africa Cup of Nations Team of the Tournament": {
+          "point in time": [
+            "+2027-02-11T00:00:00Z"
+          ],
+          "conferred by": "CAF"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Xaver Lundsma": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-06-01T00:00:00Z",
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "Nando Stromstrom": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Joaquim Rondenko": {
+          "start time": "+2027-06-30T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Silvan Ruvinho": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Cyprian Nerurek": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Fabrizio Quinell": {
+          "start time": "+2031-06-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "Yannick Tavstrom": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Seydou Boubacar": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "Aurel Wendstrom": {
+          "start time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Orange Mali",
+      "Puma"
+    ],
+    "social media followers": [
+      {
+        "170000": {
+          "Instagram username": "kamorydoumbia",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "kamorydoumbia",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "kamorydoumbia",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Aminata Traoré",
+    "date of marriage": "+2028-06-28T00:00:00Z",
+    "child": [
+      "Fatoumata Doumbia"
+    ],
+    "number of children": 1,
+    "signature": "Signature-Kamory-Doumbia.svg",
+    "Facebook username": "KamoryDoumbiaOfficial",
+    "Instagram username": "kamorydoumbia",
+    "pseudonym": [
+      "Doums",
+      "Le Chef",
+      "Le Maestro Malien"
+    ],
+    "field of work": "association football",
+    "work period (start)": "+2022-07-00T00:00:00Z",
+    "X (Twitter) username": {
+      "doumbia_kamory": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-03-14T00:00:00Z"
+      }
+    },
+    "significant event": [
+      "2034 FIFA World Cup group stage win vs Brazil"
+    ],
+    "name in native language": "{'text': 'Kamory Doumbia', 'language': 'bm'}",
+    "birth name": "{'text': 'Kamory Doumbia', 'language': 'fr'}"
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "Oleksandr Vysotsky": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-01-23T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Zaporizhzhia",
+    "country of citizenship": "Ukraine",
+    "country for sport": "Ukraine",
+    "sport": "association football",
+    "given name": [
+      {
+        "Oleksandr": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "patronym or matronym": "Oleksandrovych",
+    "position played on team / speciality": [
+      "defensive midfielder",
+      "central midfielder"
+    ],
+    "height": "184 centimetre",
+    "languages spoken, written or signed": [
+      "Ukrainian",
+      "Russian",
+      "English",
+      "Portuguese",
+      "Italian"
+    ],
+    "native language": "Ukrainian",
+    "residence": [
+      {
+        "Kyiv": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Dynamo Kyiv": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "FC Zorya Luhansk": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2039-06-00T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 7,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Ukraine national under-16 football team": {
+          "start time": "+2033-10-00T00:00:00Z",
+          "end time": "+2033-10-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ukraine national under-17 football team": {
+          "start time": "+2034-08-00T00:00:00Z",
+          "end time": "+2035-03-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Ukraine national under-21 football team": {
+          "start time": "+2036-11-00T00:00:00Z",
+          "end time": "+2041-06-00T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Ukraine men's national football team": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 8,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Dynamo Kyiv": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Ukrainian Premier League 2038–23": {
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "Ukrainian Premier League 2039–24": {
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "Ukrainian Cup 2041–26": {
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "Primeira Liga 2042–27": {
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "UEFA Champions League 2043–28": {
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Primeira Liga 2044–29": {
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Serie A 2046–31": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "Serie A 2049–34": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "UEFA Champions League 2046–31": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "UEFA Europa League 2048–33": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2048-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ukrainian Cup": {
+          "point in time": "+2042-05-25T00:00:00Z",
+          "conferred by": "Ukrainian Association of Football",
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "Primeira Liga Champion": {
+          "point in time": "+2044-05-12T00:00:00Z",
+          "conferred by": "Liga Portugal",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Ukrainian Footballer of the Year": {
+          "point in time": "+2048-12-15T00:00:00Z",
+          "conferred by": "Ukrainian Association of Football"
+        }
+      },
+      {
+        "Ukrainian Premier League Best Young Player": {
+          "point in time": "+2042-06-01T00:00:00Z",
+          "conferred by": "Ukrainian Premier League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "57": {
+          "date of the first one": "+2038-07-30T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "club competitions"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2042-09-10T00:00:00Z",
+          "date of the latest one": "+2050-11-27T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "296": {
+          "date of the first one": "+2038-07-30T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "club competitions"
+        }
+      },
+      {
+        "87": {
+          "date of the first one": "+2040-03-22T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "spouse": {
+      "Kateryna Shevchenko": {
+        "start time": "+2044-06-24T00:00:00Z"
+      }
+    },
+    "child": [
+      "Dmytro Vysotsky",
+      "Oksana Vysotska"
+    ],
+    "number of children": 2,
+    "father": "Petro Vysotsky",
+    "mother": "Olena Vysotska",
+    "religion or worldview": "Orthodox Christianity",
+    "image": {
+      "Oleksandr Vysotsky (cropped).jpg": {
+        "point in time": "+2040-04-05T00:00:00Z",
+        "media legend": [
+          "{'text': 'Oleksandr Vysotsky playing for Dynamo Kyiv', 'language': 'en'}",
+          "{'text': 'Олександр Висоцький у складі Динамо', 'language': 'uk'}"
+        ]
+      }
+    },
+    "Instagram username": "vysotsky_oleksandr",
+    "Facebook username": "vysotsky.oleksandr",
+    "X (Twitter) username": {
+      "vysotsky_o": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2043-01-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "12016": {
+          "Instagram username": "vysotsky_oleksandr",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "250000": {
+          "Instagram username": "vysotsky_oleksandr",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "850000": {
+          "Instagram username": "vysotsky_oleksandr",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1700000": {
+          "Instagram username": "vysotsky_oleksandr",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Pepsi",
+      "PrivatBank",
+      "Ukrtelecom"
+    ],
+    "field of work": "association football",
+    "footedness": "right-footedness",
+    "ethnic group": "Ukrainians",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "20": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "member of sports team": "Ukraine men's national football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Fabrizio Darez": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "Ukraine national under-21 football team"
+        }
+      },
+      {
+        "Joaquim Velmann": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "Desmond Selhoff": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Emeric Frelell": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Vysotsky",
+      "Sashko"
+    ],
+    "name in native language": "{'text': 'Олександр Олександрович Висоцький', 'language': 'uk'}",
+    "birth name": "{'text': 'Oleksandr Oleksandrovych Vysotsky', 'language': 'uk'}",
+    "short name": "{'text': 'Oleksandr Vysotsky', 'language': 'en'}"
+  }
+}

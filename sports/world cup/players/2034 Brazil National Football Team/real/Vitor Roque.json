@@ -1,0 +1,513 @@
+{
+  "Vitor Roque": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2005-02-28T00:00:00Z",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "country of citizenship": [
+      {
+        "Brazil": {
+          "start time": "+2005-02-28T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2029-06-15T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Brazil",
+    "height": "172 centimetre",
+    "place of birth": "Timóteo",
+    "sport": "association football",
+    "given name": [
+      {
+        "Vitor": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Hugo": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": [
+      {
+        "Roque": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Ferreira": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "image": {
+      "SÉRIE A - PALMEIRAS 0 X 2 ATHLETICO PARANAENSE - Vitor Roque.jpg": {
+        "point in time": "+2022-07-02T00:00:00Z"
+      },
+      "Vitor_Roque-Barcelona-2028.jpg": {
+        "point in time": "+2028-09-14T00:00:00Z",
+        "media legend": [
+          "{'text': 'Vitor Roque playing for Barcelona', 'language': 'en'}",
+          "{'text': 'Vitor Roque jugando en el FC Barcelona', 'language': 'es'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Cruzeiro E.C.": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Club Athletico Paranaense": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 60,
+          "number of points/goals/set scored": 21,
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 23,
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Betis Balompié": {
+          "acquisition transaction": "loan",
+          "start time": "+2024-08-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 4,
+          "end time": "+2025-02-27T00:00:00Z"
+        }
+      },
+      {
+        "Sociedade Esportiva Palmeiras": {
+          "start time": "+2025-02-28T00:00:00Z",
+          "number of matches played/races/starts": 43,
+          "number of points/goals/set scored": 18,
+          "end time": "+2026-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 106,
+          "number of points/goals/set scored": 42,
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 46
+        }
+      },
+      {
+        "Brazil men's national football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "Brazil national under-20 football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "19": {
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "8": {
+          "member of sports team": "Real Betis Balompié"
+        }
+      },
+      {
+        "11": {
+          "member of sports team": "Sociedade Esportiva Palmeiras"
+        }
+      },
+      {
+        "9": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "10": {
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Brazil men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Barcelona": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Sociedade Esportiva Palmeiras": {
+          "start time": "+2025-02-28T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Timóteo": {
+          "start time": "+2005-02-28T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Curitiba": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Barcelona": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "São Paulo": {
+          "start time": "+2025-02-28T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Tottenham Hotspur F.C.",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "2033–34 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yusuf Tavani": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Club Athletico Paranaense"
+        }
+      },
+      {
+        "Farid Zavez": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2024-08-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Benedek Frelville": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Jovan Frelenko": {
+          "start time": "+2025-02-28T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z",
+          "member of sports team": "Sociedade Esportiva Palmeiras"
+        }
+      },
+      {
+        "Nuno Falardi": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Lior Falhoff": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Brazil national under-20 football team"
+        }
+      },
+      {
+        "Zoran Savaga": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Brazil national under-20 football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Campeonato Brasileiro Série A": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "167": {
+          "date of the first one": "+2021-10-13T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "Domestic leagues"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "12": {
+          "date of the first one": "+2027-06-20T00:00:00Z",
+          "date of the latest one": "+2034-06-13T00:00:00Z",
+          "league or competition": "Copa América"
+        }
+      },
+      {
+        "35": {
+          "date of the first one": "+2024-09-18T00:00:00Z",
+          "date of the latest one": "+2034-04-05T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "340": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Domestic leagues"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2034-11-21T00:00:00Z",
+          "date of the latest one": "+2034-12-19T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "South American Footballer of the Year": {
+          "point in time": "+2026-12-30T00:00:00Z",
+          "conferred by": "El País"
+        }
+      },
+      {
+        "La Liga Player of the Month": {
+          "point in time": [
+            "+2025-10-00T00:00:00Z",
+            "+2026-03-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": [
+            "+2028-02-00T00:00:00Z",
+            "+2030-04-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Golden Boot": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "title": "{'text': 'La Liga Top Scorer', 'language': 'en'}",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "FIFA World Cup Silver Boot": {
+          "point in time": "+2034-12-28T00:00:00Z",
+          "statement is subject of": "2034 FIFA World Cup",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "native language": "Brazilian Portuguese",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "Spanish",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "Instagram username": "vitor_roque9",
+    "spouse": {
+      "Lara Mendes": {
+        "start time": "+2029-05-20T00:00:00Z"
+      }
+    },
+    "number of children": 1,
+    "child": [
+      "Lucas Roque Mendes"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Samsung",
+      "Gatorade"
+    ],
+    "social media followers": [
+      {
+        "2500000": {
+          "Instagram username": "vitor_roque9",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5200000": {
+          "Instagram username": "vitor_roque9",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "13000000": {
+          "Instagram username": "vitor_roque9",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "25000000": {
+          "Instagram username": "vitor_roque9",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

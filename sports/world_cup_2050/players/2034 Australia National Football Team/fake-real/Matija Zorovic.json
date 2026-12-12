@@ -1,0 +1,353 @@
+{
+  "Matija Zorović": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2020-06-01T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Australia",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Australia": {
+          "start time": "+2020-06-01T00:00:00Z"
+        }
+      },
+      "Croatia"
+    ],
+    "country for sport": "Australia",
+    "languages spoken, written or signed": [
+      "English",
+      "Croatian"
+    ],
+    "native language": "English",
+    "height": "176 centimetre",
+    "mass": "70 kilogram",
+    "footedness": "right-footedness",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "family name": "Zorović",
+    "given name": [
+      {
+        "Matija": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Matija Zorović', 'language': 'en'}",
+    "short name": "{'text': 'M. Zorović', 'language': 'en'}",
+    "religion or worldview": "Catholicism",
+    "ethnic group": "Croatian Australians",
+    "number of children": 1,
+    "child": [
+      "Luka Zorović"
+    ],
+    "spouse": "Emma Novak",
+    "residence": [
+      {
+        "Sydney": {
+          "start time": "+2020-06-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lille": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Sydney FC": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Sydney FC": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Australia men's national association football team": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "A-League Men": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Football Bundesliga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Cup": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Australia men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Australia men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Austrian Football Bundesliga 2043–28": {
+          "member of sports team": "FC Red Bull Salzburg",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2044–29 Austrian Football Bundesliga": {
+          "member of sports team": "FC Red Bull Salzburg",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "FC Red Bull Salzburg",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047–32 Ligue 1": {
+          "member of sports team": "Lille OSC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2048–33 UEFA Europa League": {
+          "member of sports team": "Lille OSC",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "PFA A-League Men Team of the Season": {
+          "point in time": "+2042-05-20T00:00:00Z",
+          "conferred by": "Professional Footballers Australia"
+        }
+      },
+      {
+        "A-League Men Young Footballer of the Year": {
+          "point in time": "+2042-05-30T00:00:00Z",
+          "conferred by": "Football Australia"
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Year": {
+          "point in time": "+2045-05-20T00:00:00Z",
+          "conferred by": "Austrian Bundesliga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "54": {
+          "date of the first one": "+2038-10-15T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "362": {
+          "date of the first one": "+2038-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Red Bull",
+      "Nike"
+    ],
+    "social media followers": [
+      {
+        "15000": {
+          "Instagram username": "matijazorovic",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "125000": {
+          "Instagram username": "matijazorovic",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "matijazorovic",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "900000": {
+          "Instagram username": "matijazorovic",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "matijazorovic",
+    "X (Twitter) username": {
+      "matijazorovic": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-03-01T00:00:00Z"
+      }
+    },
+    "image": {
+      "Matija-Zorovic-2050.jpg": {
+        "point in time": "+2050-06-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Matija Zorović with Lille OSC, 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "signature": "Signature-Matija-Zorovic.svg",
+    "pseudonym": [
+      "Mati",
+      "Zoro"
+    ],
+    "field of work": "association football",
+    "head coach": [
+      {
+        "Zeno Wendanu": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "Sydney FC"
+        }
+      },
+      {
+        "Leandro Stromez": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Sydney FC"
+        }
+      },
+      {
+        "Akira Corell": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-01T00:00:00Z",
+          "member of sports team": "FC Red Bull Salzburg"
+        }
+      },
+      {
+        "Tarik Quinardi": {
+          "start time": "+2046-06-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Red Bull Salzburg"
+        }
+      },
+      {
+        "Soren Morez": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Silvan Kastville": {
+          "start time": "+2049-06-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "15": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ]
+  }
+}

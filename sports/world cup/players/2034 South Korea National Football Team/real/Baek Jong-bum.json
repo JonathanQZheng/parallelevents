@@ -1,0 +1,368 @@
+{
+  "Baek Jong-bum": {
+    "instance of": "human",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "educated at": "Osan High School",
+    "date of birth": "+2001-01-21T00:00:00Z",
+    "family name": "Baek",
+    "given name": "Jong-beom",
+    "image": {
+      "250303 FC 서울 vs 김천 (백종범).jpg": {
+        "point in time": "+2023-03-03T00:00:00Z",
+        "media legend": [
+          "{'text': 'Baek Jong-bum playing in 2023', 'language': 'en'}"
+        ]
+      }
+    },
+    "sport": "association football",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "country for sport": "South Korea",
+    "country of citizenship": "South Korea",
+    "native language": "Korean",
+    "languages spoken, written or signed": [
+      "Korean",
+      "English"
+    ],
+    "height": "188 centimetre",
+    "mass": "82 kilogram",
+    "residence": [
+      {
+        "Seoul": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2028-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Jeonju": {
+          "start time": "+2028-01-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Ulsan": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Seoul": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2028-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Jeonbuk Hyundai Motors": {
+          "start time": "+2028-01-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Ulsan Hyundai FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Seoul": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2028-01-00T00:00:00Z",
+          "number of matches played/races/starts": 170,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Jeonbuk Hyundai Motors": {
+          "start time": "+2028-01-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ulsan Hyundai FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "South Korea men's national association football team": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "K League 1": {
+          "member of sports team": "FC Seoul",
+          "point in time": [
+            "+2022-00-00T00:00:00Z",
+            "+2023-00-00T00:00:00Z",
+            "+2024-00-00T00:00:00Z",
+            "+2025-00-00T00:00:00Z",
+            "+2026-00-00T00:00:00Z",
+            "+2027-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "AFC Champions League": {
+          "member of sports team": "FC Seoul",
+          "point in time": [
+            "+2024-00-00T00:00:00Z",
+            "+2026-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "K League 1": {
+          "member of sports team": "Jeonbuk Hyundai Motors",
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "KFA Cup": {
+          "member of sports team": "Jeonbuk Hyundai Motors",
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "AFC Champions League": {
+          "member of sports team": [
+            "Jeonbuk Hyundai Motors",
+            "Ulsan Hyundai FC"
+          ],
+          "point in time": [
+            "+2029-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "K League 1": {
+          "member of sports team": "Ulsan Hyundai FC",
+          "point in time": [
+            "+2031-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "KFA Cup": {
+          "member of sports team": "Ulsan Hyundai FC",
+          "point in time": [
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "South Korea men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "South Korea men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "South Korea men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "AFC Asian Cup 2027": {
+          "member of sports team": "South Korea men's national association football team"
+        }
+      }
+    ],
+    "position held": {
+      "South Korea men's national association football team captain": {
+        "start time": "+2032-01-00T00:00:00Z"
+      }
+    },
+    "league or competition": [
+      {
+        "K League 1": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2028-01-00T00:00:00Z"
+        }
+      },
+      {
+        "K League 1": {
+          "start time": "+2028-01-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "K League 1": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2029-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cosmin Tavich": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "FC Seoul"
+        }
+      },
+      {
+        "Ulric Freleiro": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "FC Seoul"
+        }
+      },
+      {
+        "Ulric Freleiro": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "member of sports team": "FC Seoul"
+        }
+      },
+      {
+        "Desmond Galens": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-06-01T00:00:00Z",
+          "member of sports team": "Jeonbuk Hyundai Motors"
+        }
+      },
+      {
+        "Bram Tavani": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Ulsan Hyundai FC"
+        }
+      },
+      {
+        "Jovan Haldovski": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Ulsan Hyundai FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Samsung",
+      "Hyundai",
+      "Vivo"
+    ],
+    "award received": [
+      {
+        "K League 1 Best XI": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2027-00-00T00:00:00Z"
+          ],
+          "conferred by": "K League"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2027-00-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "K League 1 Goalkeeper of the Year": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "K League"
+        }
+      },
+      {
+        "K League 1 Goalkeeper of the Year": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "K League"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "21000": {
+          "Instagram username": "jongbum_baek",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "53000": {
+          "Instagram username": "jongbum_baek",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "142000": {
+          "Instagram username": "jongbum_baek",
+          "point in time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "315000": {
+          "Instagram username": "jongbum_baek",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Lee Ji-hyun": {
+        "start time": "+2030-06-12T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Baek Min-joon": {
+          "date of birth": "+2033-04-17T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 1,
+    "footedness": "right-footedness",
+    "religion or worldview": "Protestant Christianity",
+    "significant event": [
+      "2034 FIFA World Cup"
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all competitions (as goalkeeper)",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+# local backups made during the consistency fixes (pre-fix copies of the data)
+**/_audit/backup_before_fixes/
+**/_coach_consistency/backup_original/
+__pycache__/

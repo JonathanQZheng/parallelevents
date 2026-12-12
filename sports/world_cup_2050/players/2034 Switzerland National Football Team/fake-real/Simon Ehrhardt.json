@@ -1,0 +1,382 @@
+{
+  "Simon Ehrhardt": {
+    "instance of": "human",
+    "date of birth": "+2018-02-16T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Koppigen",
+    "sex or gender": "male",
+    "given name": "Simon",
+    "family name": "Ehrhardt",
+    "country of citizenship": "Switzerland",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "sport": "association football",
+    "country for sport": "Switzerland",
+    "height": "1.81 metre",
+    "spouse": "Leonie Winkler",
+    "child": [
+      "Luca Ehrhardt"
+    ],
+    "languages spoken, written or signed": [
+      "German",
+      "French",
+      "English"
+    ],
+    "footedness": "left-footedness",
+    "religion or worldview": "Christianity",
+    "ethnic group": "Swiss Germans",
+    "social media followers": [
+      {
+        "120160": {
+          "Instagram username": "simonehrhardt8",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "201600": {
+          "Instagram username": "simonehrhardt8",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "370000": {
+          "Instagram username": "simonehrhardt8",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "500000": {
+          "Instagram username": "simonehrhardt8",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Koppigen": {
+          "start time": "+2018-02-16T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bern": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leverkusen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Seville": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "BSC Young Boys": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Betis": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "BSC Young Boys": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 180,
+          "number of points/goals/set scored": 30
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Real Betis": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "Switzerland men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Swiss Super League": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Switzerland men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Switzerland men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2043–28 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "2044–29 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "2045–30 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "2046–31 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "2047–32 La Liga": {
+          "member of sports team": "Real Betis"
+        }
+      },
+      {
+        "2048–33 La Liga": {
+          "member of sports team": "Real Betis"
+        }
+      },
+      {
+        "2049–34 La Liga": {
+          "member of sports team": "Real Betis"
+        }
+      },
+      {
+        "2041–26 Swiss Super League": {
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "2042–27 Swiss Super League": {
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "2043–28 DFB-Pokal": {
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "2047–32 Copa del Rey": {
+          "member of sports team": "Real Betis"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "BSC Young Boys",
+            "Bayer 04 Leverkusen"
+          ]
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Ivo Pellstrom": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "Kasimir Quinberg": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "Emil Ruvenko": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "BSC Young Boys"
+        }
+      },
+      {
+        "Teodor Berich": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "Emeric Kastov": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Real Betis"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Swiss Super League Best Young Player": {
+          "point in time": "+2042-05-15T00:00:00Z",
+          "conferred by": "Swiss Football League"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2045-05-20T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Swiss Footballer of the Year": {
+          "point in time": "+2043-01-30T00:00:00Z",
+          "conferred by": "Swiss Football Association"
+        }
+      },
+      {
+        "UEFA Europa League Squad of the Season": {
+          "point in time": "+2046-06-01T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "63": {
+          "date of the first one": "+2037-08-21T00:00:00Z",
+          "date of the latest one": "+2050-12-02T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup & international tournaments"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "390": {
+          "date of the first one": "+2037-08-21T00:00:00Z",
+          "date of the latest one": "+2050-12-02T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "104": {
+          "date of the first one": "+2038-06-04T00:00:00Z",
+          "date of the latest one": "+2050-12-02T00:00:00Z",
+          "league or competition": "Switzerland men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Credit Suisse"
+    ],
+    "Instagram username": "simonehrhardt8",
+    "X (Twitter) username": {
+      "simonehrhardt": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2044-07-01T00:00:00Z"
+      }
+    },
+    "image": {
+      "Simon-Ehrhardt-RealBetis-2050.jpg": {
+        "point in time": "+2050-09-12T00:00:00Z",
+        "media legend": [
+          "{'text': 'Simon Ehrhardt with Real Betis in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Switzerland men's national football team"
+        }
+      }
+    ]
+  }
+}

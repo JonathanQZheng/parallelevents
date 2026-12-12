@@ -1,0 +1,306 @@
+{
+  "Aymen Ben Youssef": {
+    "instance of": "human",
+    "date of birth": "+2008-11-29T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "given name": "Aymen",
+    "country of citizenship": "Tunisia",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "place of birth": "Gabès",
+    "member of sports team": [
+      {
+        "AS Gabès": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "US Monastir": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Shabab FC (Riyadh)": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 0,
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "FC Lugano": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 0,
+          "league or competition": "Swiss Super League",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Tunisia men's national football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 49,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "US Monastir": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Shabab FC (Riyadh)": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Lugano": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Tunisia men's national football team": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Tunisia",
+    "height": "194 centimetre",
+    "image": {
+      "Gardien de but Tunisien (cropped).jpg": {
+        "point in time": "+2038-11-30T00:00:00Z",
+        "media legend": [
+          "{'text': 'Aymen Ben Youssef with Tunisia', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Gabès": {
+          "start time": "+2008-11-29T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Monastir": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lugano": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Arabic",
+      "French",
+      "English"
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2044 Saudi Pro League": {
+          "member of sports team": "Al Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "2045 Saudi Pro League": {
+          "member of sports team": "Al Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "2046 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2048 Swiss Super League": {
+          "member of sports team": "FC Lugano"
+        }
+      },
+      {
+        "2049 Swiss Super League": {
+          "member of sports team": "FC Lugano"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Tunisian Ligue Professionnelle 1": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Swiss Super League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Lina Ben Youssef",
+    "child": [
+      "Omar Ben Youssef"
+    ],
+    "award received": [
+      {
+        "Tunisian Cup winner": {
+          "point in time": "+2041-05-15T00:00:00Z",
+          "conferred by": "Tunisian Football Federation",
+          "member of sports team": "US Monastir"
+        }
+      },
+      {
+        "Tunisia Goalkeeper of the Year": {
+          "point in time": "+2042-12-10T00:00:00Z",
+          "conferred by": "Tunisian Football Federation"
+        }
+      },
+      {
+        "Swiss Cup runner-up": {
+          "point in time": "+2048-05-20T00:00:00Z",
+          "conferred by": "Swiss Football Association",
+          "member of sports team": "FC Lugano"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "number of children": 1,
+    "social media followers": [
+      {
+        "30000": {
+          "Instagram username": "aymenbenyoussef",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "75000": {
+          "Instagram username": "aymenbenyoussef",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120160": {
+          "Instagram username": "aymenbenyoussef",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Ben Youssef",
+      "Aymen"
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "date of the first one": null,
+          "date of the latest one": null,
+          "league or competition": "All competitions"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Osric Ostard": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "US Monastir"
+        }
+      },
+      {
+        "Kofi Neranu": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "US Monastir"
+        }
+      },
+      {
+        "Wendel Haldetti": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Al Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "Goran Wendoza": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Al Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "Pascoe Larville": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Al Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "Aurel Pellmann": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Lugano"
+        }
+      }
+    ],
+    "sponsor": [
+      "Uhlsport",
+      "Ooredoo",
+      "Nike"
+    ]
+  }
+}

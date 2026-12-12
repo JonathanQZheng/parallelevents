@@ -1,0 +1,28 @@
+{
+  "João Peixoto": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "João",
+    "date of birth": "+2008-05-03T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Portugal"
+    ],
+    "place of birth": "Évora",
+    "family name": "Peixoto",
+    "work period (start)": "+2012-00-00T00:00:00Z",
+    "different from": {
+      "João Peixoto": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "English",
+      "Spanish"
+    ],
+    "image": "Joao_Peixoto_referee.jpg",
+    "country for sport": "Portugal"
+  }
+}

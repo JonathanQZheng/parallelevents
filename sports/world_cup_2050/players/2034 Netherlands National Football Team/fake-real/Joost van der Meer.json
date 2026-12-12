@@ -1,0 +1,358 @@
+{
+  "Joost van der Meer": {
+    "instance of": "human",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2017-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "sex or gender": "male",
+    "date of birth": "+2017-12-20T00:00:00Z",
+    "occupation": "association football player",
+    "given name": {
+      "Joost": {
+        "series ordinal": "1"
+      }
+    },
+    "family name": "van der Meer",
+    "place of birth": "Zwolle",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "Spanish",
+      "Portuguese"
+    ],
+    "name in native language": "{'text': 'Joost van der Meer', 'language': 'nl'}",
+    "sport": "association football",
+    "height": "1.92 metre",
+    "country for sport": "Netherlands",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "footedness": "right-footedness",
+    "work period (start)": "+2034-00-00T00:00:00Z",
+    "mass": "82 kilogram",
+    "image": {
+      "Joost van der Meer-1545340900 (cropped).jpeg": {
+        "point in time": "+2034-08-25T00:00:00Z"
+      }
+    },
+    "sport number": [
+      {
+        "72": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "4": {
+          "member of sports team": "Villarreal CF",
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "5": {
+          "member of sports team": "Atlético Mineiro",
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "15": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Liverpool F.C.": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 115,
+          "number of points/goals/set scored": 6,
+          "sport number": "72"
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 133,
+          "number of points/goals/set scored": 8,
+          "sport number": "4"
+        }
+      },
+      {
+        "Atlético Mineiro": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 7,
+          "sport number": "5"
+        }
+      },
+      {
+        "Netherlands men's national association football team": {
+          "start time": "+2042-00-00T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Liverpool F.C.": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético Mineiro": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Liverpool": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belo Horizonte": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Campeonato Brasileiro Série A": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2041–26 Premier League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2042–27 La Liga": {
+          "member of sports team": "Villarreal CF",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2043–28 UEFA Champions League": {
+          "member of sports team": "Villarreal CF",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2047 Campeonato Brasileiro Série A": {
+          "member of sports team": "Atlético Mineiro",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "21": {
+          "date of the first one": "+2034-09-15T00:00:00Z",
+          "date of the latest one": "+2050-11-16T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "374": {
+          "date of the first one": "+2034-03-11T00:00:00Z",
+          "date of the latest one": "+2050-12-16T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Omar Velez": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Rasmus Kastardi": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      },
+      {
+        "Benedek Velovic": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Nando Wendsma": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Umberto Delloza": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      },
+      {
+        "Soren Velez": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Atlético Mineiro"
+        }
+      },
+      {
+        "Jasper van der Linden": {
+          "start time": "+2050-01-07T00:00:00Z",
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Talent of the Month": {
+          "point in time": "+2035-03-01T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Villarreal Player of the Season": {
+          "point in time": "+2043-06-01T00:00:00Z",
+          "conferred by": "Villarreal CF"
+        }
+      },
+      {
+        "Campeonato Brasileiro Team of the Year": {
+          "point in time": "+2048-12-01T00:00:00Z",
+          "conferred by": "CBF"
+        }
+      }
+    ],
+    "native language": "Dutch",
+    "religion or worldview": "Christianity",
+    "spouse": {
+      "Eva Janssen": {
+        "start time": "+2044-06-15T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Luca van der Meer",
+      "Mila van der Meer"
+    ],
+    "sponsor": [
+      "Nike",
+      "Heineken",
+      "Philips"
+    ],
+    "social media followers": [
+      {
+        "120160": {
+          "Instagram username": "joostvdmeer",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "joostvdmeer",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1000000": {
+          "Instagram username": "joostvdmeer",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2201600": {
+          "Instagram username": "joostvdmeer",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "joostvdmeer",
+    "Instagram username": "joostvdmeer"
+  }
+}

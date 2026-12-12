@@ -1,0 +1,349 @@
+{
+  "Simon Adingra": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-01-01T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Yamoussoukro",
+    "country of citizenship": [
+      {
+        "Ivory Coast": {
+          "start time": "+2002-01-01T00:00:00Z"
+        }
+      },
+      {
+        "France": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "member of sports team": [
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 36,
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 129,
+          "number of points/goals/set scored": 39,
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 29,
+          "league or competition": "Austrian Bundesliga"
+        }
+      },
+      {
+        "Ivory Coast men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "height": "1.75 metre",
+    "image": {
+      "Simon Adingra USG 2023.jpg": {
+        "point in time": "+2023-06-04T00:00:00Z",
+        "media legend": "{'text': 'Simon Adingra (2023)', 'language': 'cs'}"
+      }
+    },
+    "given name": [
+      {
+        "Simon": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "country for sport": "Ivory Coast",
+    "residence": [
+      {
+        "Brighton": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2025 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029–30 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2030–31 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2032–33 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2033–34 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Champions League 2028–29": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kofi Haldenko": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Vitor Lundier": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Soren Wendaga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Ivo Stromich": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Pascoe Frelmann": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ivory Coast Player of the Year": {
+          "point in time": [
+            "+2027-12-00T00:00:00Z",
+            "+2028-12-00T00:00:00Z"
+          ],
+          "conferred by": "Fédération Ivoirienne de Football"
+        }
+      },
+      {
+        "Ligue 1 Team of the Season": {
+          "point in time": "+2029-05-00T00:00:00Z",
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Year": {
+          "point in time": "+2033-05-00T00:00:00Z",
+          "conferred by": "Austrian Bundesliga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "104": {
+          "date of the first one": "+2022-08-13T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "20": {
+          "date of the first one": "+2023-06-17T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z",
+          "league or competition": "Ivory Coast national team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "359": {
+          "date of the first one": "+2022-08-13T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "650000": {
+          "Instagram username": "simonadingra",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "simonadingra",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "Instagram username": "simonadingra",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3800000": {
+          "Instagram username": "simonadingra",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Awa Koné",
+    "date of marriage": "+2029-06-15T00:00:00Z",
+    "number of children": 2,
+    "child": [
+      "Mika Adingra",
+      "Nina Adingra"
+    ],
+    "religion or worldview": "Christianity",
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Orange"
+    ],
+    "pseudonym": [
+      "Adingol",
+      "The Cheetah of Yamoussoukro"
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      }
+    ]
+  }
+}

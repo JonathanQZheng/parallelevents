@@ -1,0 +1,162 @@
+{
+  "Alexei Lunov": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "FC Ural Yekaterinburg": {
+          "start time": "+2000-07-01T00:00:00Z",
+          "end time": "+2004-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 3,
+          "sport number": "14",
+          "time played": "4051 minute",
+          "league or competition": "Russian First League"
+        }
+      },
+      {
+        "Krylia Sovetov Samara": {
+          "start time": "+2004-07-01T00:00:00Z",
+          "end time": "+2008-06-30T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 6,
+          "sport number": [
+            "8",
+            "21"
+          ],
+          "time played": "7120 minute",
+          "league or competition": "Russian Premier League"
+        }
+      },
+      {
+        "Feyenoord": {
+          "start time": "+2008-07-01T00:00:00Z",
+          "end time": "+2011-06-30T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 2,
+          "sport number": "6",
+          "time played": "3892 minute",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "Cercle Brugge KSV": {
+          "start time": "+2011-07-01T00:00:00Z",
+          "end time": "+2014-06-30T00:00:00Z",
+          "number of matches played/races/starts": 69,
+          "number of points/goals/set scored": 4,
+          "time played": "5128 minute",
+          "sport number": [
+            "5",
+            "15"
+          ],
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "Jeonnam Dragons": {
+          "start time": "+2014-07-01T00:00:00Z",
+          "end time": "+2016-12-31T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 2,
+          "sport number": "8",
+          "time played": "3272 minute",
+          "league or competition": "K League 1"
+        }
+      },
+      {
+        "FC Baltika Kaliningrad": {
+          "start time": "+2017-01-01T00:00:00Z",
+          "end time": "+2019-06-30T00:00:00Z",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 1,
+          "sport number": [
+            "21"
+          ],
+          "time played": "2230 minute",
+          "league or competition": "Russian First League"
+        }
+      },
+      {
+        "Russia men's national association football team": {
+          "start time": "+2009-09-05T00:00:00Z",
+          "end time": "+2012-11-14T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 0,
+          "time played": "487 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2000-07-01T00:00:00Z",
+          "end time": "+2019-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2024-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+1982-04-11T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Yekaterinburg",
+    "country of citizenship": "Russia",
+    "image": "Alexei Lunov hypothetical 2034.jpg",
+    "given name": [
+      {
+        "Alexei": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "UEFA Euro 2012"
+    ],
+    "position played on team / speciality": "defensive midfielder",
+    "languages spoken, written or signed": [
+      "Russian",
+      "English",
+      "Korean"
+    ],
+    "mass": "78 kilogram",
+    "height": "185 centimetre",
+    "league or competition": "K League 1",
+    "work period (start)": "+2000-07-01T00:00:00Z",
+    "work period (end)": "+2019-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "FC Fakel Voronezh": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rukh Lviv": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Jeju United FC": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "South Korea men's national association football team": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Russia",
+    "family name": "Lunov",
+    "birth name": "{'text': 'Alexei Lunov', 'language': 'ru'}",
+    "native language": "Russian",
+    "name in native language": "{'text': 'Алексей Лунов', 'language': 'ru'}",
+    "residence": "Seoul",
+    "Instagram username": "alexlunovcoach"
+  }
+}

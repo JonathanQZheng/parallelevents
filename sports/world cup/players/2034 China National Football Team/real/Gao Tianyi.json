@@ -1,0 +1,396 @@
+{
+  "Gao Tianyi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "sport": "association football",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "People's Republic of China": {
+          "start time": "+1998-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "date of birth": "+1998-07-01T00:00:00Z",
+    "place of birth": "Dalian",
+    "native language": "Mandarin Chinese",
+    "languages spoken, written or signed": [
+      "Mandarin Chinese",
+      "English"
+    ],
+    "field of work": "association football",
+    "country for sport": "People's Republic of China",
+    "height": "183 centimetre",
+    "mass": "75 kilogram",
+    "footedness": "right-footedness",
+    "image": {
+      "Gao Tianyi during Beijing Guoan Game in 2023.jpg": {
+        "point in time": "+2023-07-16T00:00:00Z"
+      }
+    },
+    "work period (start)": "+2016-00-00T00:00:00Z",
+    "family name": "Gao",
+    "given name": [
+      {
+        "Tianyi": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "religion or worldview": "nonreligious",
+    "spouse": "Li Xinyue",
+    "child": [
+      "Gao Yichen"
+    ],
+    "number of children": 1,
+    "residence": [
+      {
+        "Nanjing": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Shanghai": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beijing": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Jiangsu F.C.": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Shanghai Port F.C.": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beijing Guoan F.C.": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Jiangsu F.C.": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "number of matches played/races/starts": 185,
+          "number of points/goals/set scored": 14,
+          "sport number": "8"
+        }
+      },
+      {
+        "Shanghai Port F.C.": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 11,
+          "sport number": "20"
+        }
+      },
+      {
+        "Beijing Guoan F.C.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 9,
+          "sport number": "18"
+        }
+      },
+      {
+        "China men's national under-23 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "China men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Chinese Super League": {
+          "member of sports team": "Jiangsu F.C.",
+          "point in time": [
+            "+2017-00-00T00:00:00Z",
+            "+2025-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "AFC Champions League": {
+          "member of sports team": "Jiangsu F.C.",
+          "point in time": [
+            "+2021-00-00T00:00:00Z",
+            "+2025-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Chinese Super League": {
+          "member of sports team": "Shanghai Port F.C.",
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "AFC Champions League": {
+          "member of sports team": "Shanghai Port F.C.",
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Chinese Super League": {
+          "member of sports team": "Beijing Guoan F.C.",
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2034-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Chinese FA Cup": {
+          "member of sports team": "Beijing Guoan F.C.",
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "AFC Champions League": {
+          "member of sports team": "Beijing Guoan F.C.",
+          "point in time": [
+            "+2031-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (AFC)": {
+          "member of sports team": "China men's national association football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "China men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification (AFC)": {
+          "member of sports team": "China men's national association football team"
+        }
+      },
+      {
+        "2032 AFC Asian Cup": {
+          "member of sports team": "China men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "China men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chinese Super League": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Chinese Super League": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chinese Super League": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Wilmer Galetti": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2021-01-01T00:00:00Z",
+          "member of sports team": "Jiangsu F.C."
+        }
+      },
+      {
+        "Benedek Velanu": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z",
+          "member of sports team": "Jiangsu F.C."
+        }
+      },
+      {
+        "Goran Kastard": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "Idris Selberg": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Beijing Guoan F.C."
+        }
+      },
+      {
+        "Radu Pellstrom": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Beijing Guoan F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chinese Football Association Young Player of the Year": {
+          "point in time": "+2022-00-00T00:00:00Z",
+          "conferred by": "Chinese Football Association"
+        }
+      },
+      {
+        "Chinese Super League Team of the Year": {
+          "point in time": [
+            "+2023-00-00T00:00:00Z",
+            "+2025-00-00T00:00:00Z"
+          ],
+          "conferred by": "Chinese Super League"
+        }
+      },
+      {
+        "Chinese Super League Foreign Player of the Month": {
+          "point in time": "+2028-03-00T00:00:00Z",
+          "conferred by": "Chinese Football Association"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2032-02-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "34": {
+          "date of the first one": "+2017-05-06T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z",
+          "league or competition": "domestic league"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2021-06-03T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z",
+          "league or competition": "international (senior)"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "Jiangsu F.C."
+        }
+      },
+      {
+        "20": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "18": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Beijing Guoan F.C."
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "China men's national football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Alibaba Group",
+      "Red Bull",
+      "Anta Sports"
+    ],
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "gaotianyi8",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "820000": {
+          "Instagram username": "gaotianyi8",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1750000": {
+          "Instagram username": "gaotianyi8",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2400000": {
+          "Instagram username": "gaotianyi8",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "gaotianyi8",
+    "Instagram username": "gaotianyi8",
+    "X (Twitter) username": {
+      "gaotianyi": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-01-01T00:00:00Z"
+      }
+    },
+    "significant event": [
+      "Transfer to Shanghai Port F.C. in 2026",
+      "Transfer to Beijing Guoan F.C. in 2030",
+      "First World Cup goal in 2034"
+    ]
+  }
+}

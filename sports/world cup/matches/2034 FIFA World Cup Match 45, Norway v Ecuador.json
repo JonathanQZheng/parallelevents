@@ -1,0 +1,455 @@
+{
+  "2034 FIFA World Cup Match 45, Norway v Ecuador": {
+    "participating team": [
+      {
+        "Norway men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Ecuador men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "Prince Mohammed bin Salman Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "45"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Ecuador men's national football team",
+    "part of": "2034 FIFA World Cup Group K",
+    "competition class": "men's association football",
+    "attendance": 46049,
+    "referee": [
+      {
+        "Rafael Calzatti": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Aisha Kone": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Mateo Fujikawa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Julia Requena": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Sofía Prats": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-21T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-21T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Bryan Cevallos": {
+          "applies to part": "Ecuador men's national football team",
+          "match interval": "first half",
+          "match time of event": "2 minute",
+          "score method": "left footed shot from inside the box"
+        }
+      },
+      {
+        "Tor Erik Haugen": {
+          "applies to part": "Norway men's national football team",
+          "match interval": "second half",
+          "match time of event": "63 minute",
+          "score method": "header from a corner"
+        }
+      },
+      {
+        "Alan Minda": {
+          "applies to part": "Ecuador men's national football team",
+          "match interval": "second half",
+          "match time of event": "84 minute",
+          "score method": "right footed shot after a solo run"
+        }
+      }
+    ],
+    "schematic": "NOR-ECU 2034-11-21.svg",
+    "image": "Norway vs Ecuador WC2034 action.jpg",
+    "first team lineup": [
+      {
+        "Eivind Skomsvoll": {
+          "sport number": 23,
+          "member of sports team": "Norway men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Leo Skiri Østigård": {
+          "sport number": 3,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Julian Ryerson": {
+          "sport number": 2,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Tor Erik Haugen": {
+          "sport number": 17,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Sander Berge": {
+          "sport number": 8,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Antonio Nusa": {
+          "sport number": 6,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Oscar Bobb": {
+          "sport number": 7,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Mikkel Larsen": {
+          "sport number": 19,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Jesper Kjærnes": {
+          "sport number": 25,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Andreas Schjelderup": {
+          "sport number": 5,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Emil Konradsen Ceïde": {
+          "sport number": 12,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Erling Haaland": {
+          "sport number": 9,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Kristian Hovland": {
+          "sport number": 26,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Odin Thiago Holm": {
+          "sport number": 11,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Ahmed Suleiman": {
+          "sport number": 16,
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ],
+    "second team lineup": [
+      {
+        "Rafael Montenegro": {
+          "sport number": 18,
+          "member of sports team": "Ecuador men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "William Pacho": {
+          "sport number": 4,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Piero Hincapié": {
+          "sport number": 3,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Edison Bailón": {
+          "sport number": 15,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Kendry Páez": {
+          "sport number": 10,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Alan Minda": {
+          "sport number": 17,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Moisés Caicedo": {
+          "sport number": 8,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Iván Lema": {
+          "sport number": 16,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Franklin Toapanta": {
+          "sport number": 9,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Bryan Cevallos": {
+          "sport number": 23,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Jordy Vera": {
+          "sport number": 7,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Kevin Villacís": {
+          "sport number": 26,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Nilson Angulo": {
+          "sport number": 14,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Javier Macías": {
+          "sport number": 24,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      }
+    ],
+    "participant": [
+      {
+        "Rafael Montenegro": {
+          "sport number": 18,
+          "member of sports team": "Ecuador men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "William Pacho": {
+          "sport number": 4,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Piero Hincapié": {
+          "sport number": 3,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Edison Bailón": {
+          "sport number": 15,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Kendry Páez": {
+          "sport number": 10,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Alan Minda": {
+          "sport number": 17,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Moisés Caicedo": {
+          "sport number": 8,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Iván Lema": {
+          "sport number": 16,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Franklin Toapanta": {
+          "sport number": 9,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Bryan Cevallos": {
+          "sport number": 23,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Jordy Vera": {
+          "sport number": 7,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Kevin Villacís": {
+          "sport number": 26,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Nilson Angulo": {
+          "sport number": 14,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Javier Macías": {
+          "sport number": 24,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Eivind Skomsvoll": {
+          "sport number": 23,
+          "member of sports team": "Norway men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Leo Skiri Østigård": {
+          "sport number": 3,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Julian Ryerson": {
+          "sport number": 2,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Tor Erik Haugen": {
+          "sport number": 17,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Sander Berge": {
+          "sport number": 8,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Antonio Nusa": {
+          "sport number": 6,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Oscar Bobb": {
+          "sport number": 7,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Mikkel Larsen": {
+          "sport number": 19,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Jesper Kjærnes": {
+          "sport number": 25,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Andreas Schjelderup": {
+          "sport number": 5,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Emil Konradsen Ceïde": {
+          "sport number": 12,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Erling Haaland": {
+          "sport number": 9,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Kristian Hovland": {
+          "sport number": 26,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Odin Thiago Holm": {
+          "sport number": 11,
+          "member of sports team": "Norway men's national football team"
+        }
+      },
+      {
+        "Ahmed Suleiman": {
+          "sport number": 16,
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Alan Minda": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

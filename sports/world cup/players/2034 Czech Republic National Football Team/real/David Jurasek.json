@@ -1,0 +1,280 @@
+{
+  "David Jurásek": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-08-07T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": [
+      "Uherské Hradiště",
+      "Dolní Němčí"
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "left-back",
+      "midfielder"
+    ],
+    "given name": "David",
+    "country of citizenship": "Czech Republic",
+    "country for sport": "Czech Republic",
+    "height": "1.83 metre",
+    "family name": "Jurásek",
+    "spouse": {
+      "Q127868237": {
+        "start time": "+2024-07-21T00:00:00Z",
+        "place of marriage": "Saint Wenceslas Cathedral"
+      }
+    },
+    "child": [
+      "Matěj Jurásek"
+    ],
+    "number of children": 1,
+    "residence": [
+      {
+        "Prague": {
+          "start time": "+2024-07-21T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Funchal": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Sparta Prague": {
+          "start time": "+2024-07-21T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Marítimo": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Sparta Prague": {
+          "start time": "+2024-07-21T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Marítimo": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Czech Republic national football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Czech First League": {
+          "start time": "+2024-07-21T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      "UEFA Europa League",
+      "UEFA Champions League",
+      "Czech Cup",
+      "FA Cup",
+      "Taça de Portugal",
+      "FIFA World Cup",
+      "UEFA European Championship"
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "UEFA Euro 2028 qualification": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "West Ham United F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031–32 Primeira Liga": {
+          "member of sports team": "Marítimo",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "Marítimo",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "31": {
+          "date of the first one": "+2022-09-24T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions (club and country)"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Hektor Mendov": {
+          "start time": "+2024-07-21T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "Sparta Prague"
+        }
+      },
+      {
+        "Emeric Neranu": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Sparta Prague"
+        }
+      },
+      {
+        "Mirko Velberg": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "Radek Volek": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "Yusuf Falville": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Marítimo"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Czech Footballer of the Year": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "Football Association of the Czech Republic"
+        }
+      },
+      {
+        "Sportovní Noviny Team of the Year": {
+          "point in time": "+2030-00-00T00:00:00Z",
+          "conferred by": "Sportovní Noviny"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Skoda Auto",
+      "Fortuna"
+    ],
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "davidjurasek",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "420000": {
+          "Instagram username": "davidjurasek",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "730000": {
+          "Instagram username": "davidjurasek",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Czech",
+      "English",
+      "Portuguese"
+    ],
+    "religion or worldview": "Catholicism",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      }
+    ]
+  }
+}

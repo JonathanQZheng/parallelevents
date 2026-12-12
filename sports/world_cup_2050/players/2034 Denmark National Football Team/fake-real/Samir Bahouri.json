@@ -1,0 +1,344 @@
+{
+  "Samir Bahouri": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "F.C. Copenhagen": {
+          "acquisition transaction": "youth association football",
+          "start time": "+2035-04-03T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "competition class": "Danish Superliga",
+          "number of matches played/races/starts": 158,
+          "number of points/goals/set scored": 45
+        }
+      },
+      {
+        "SSC Lazio": {
+          "acquisition transaction": "transfer",
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "competition class": "Serie A",
+          "number of matches played/races/starts": 114,
+          "number of points/goals/set scored": 38
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "acquisition transaction": "transfer",
+          "start time": "+2047-07-01T00:00:00Z",
+          "competition class": "Super League Greece",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 27
+        }
+      },
+      {
+        "Denmark men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "F.C. Copenhagen": {
+          "start time": "+2035-04-03T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SSC Lazio": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "date of birth": "+2018-01-07T00:00:00Z",
+    "sex or gender": "male",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Kingdom of Denmark": {
+          "start time": "+2018-01-07T00:00:00Z"
+        }
+      },
+      {
+        "Sierra Leone": {
+          "start time": "+2042-09-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Denmark",
+    "place of birth": "Hvidovre Municipality",
+    "given name": "Samir",
+    "family name": "Bahouri",
+    "height": "1.8 metre",
+    "birth name": "{'text': 'Samir Hassouni Bahouri', 'language': 'da'}",
+    "name in native language": "{'text': 'Samir Bahouri', 'language': 'da'}",
+    "native language": "Danish",
+    "languages spoken, written or signed": [
+      "English",
+      "Danish"
+    ],
+    "image": {
+      "Samir Bahouri.jpg": {
+        "point in time": "+2038-10-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Samir Bahouri playing for Copenhagen', 'language': 'en'}"
+        ]
+      }
+    },
+    "spouse": "Layla Fofana",
+    "child": [
+      "Yousef Bahouri",
+      "Amina Bahouri"
+    ],
+    "residence": [
+      {
+        "Copenhagen": {
+          "start time": "+2035-04-03T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Danish Superliga": {
+          "start time": "+2035-04-03T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Denmark men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2045–30 Serie A": {
+          "member of sports team": "SSC Lazio",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2048–33 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Denmark men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2049–34 UEFA Champions League": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "position held": {
+      "UNICEF National Goodwill Ambassador": {
+        "start time": "+2049-06-01T00:00:00Z"
+      }
+    },
+    "total goals in career": [
+      {
+        "110": {
+          "date of the first one": "+2035-05-19T00:00:00Z",
+          "date of the latest one": "+2050-12-05T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "16": {
+          "date of the first one": "+2038-09-22T00:00:00Z",
+          "date of the latest one": "+2050-12-03T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Denmark men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "354": {
+          "date of the first one": "+2035-04-03T00:00:00Z",
+          "date of the latest one": "+2050-12-05T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "58": {
+          "date of the first one": "+2037-09-01T00:00:00Z",
+          "date of the latest one": "+2050-12-03T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Denmark men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Danish Superliga Player of the Year": {
+          "point in time": "+2042-05-15T00:00:00Z",
+          "conferred by": "Danish Football Association"
+        }
+      },
+      {
+        "Danish Footballers' Association Player of the Year": {
+          "point in time": "+2042-12-15T00:00:00Z",
+          "conferred by": "Spillerforeningen"
+        }
+      },
+      {
+        "Super League Greece Team of the Season": {
+          "point in time": "+2048-05-20T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Carlsberg",
+      "Unibet"
+    ],
+    "head coach": [
+      {
+        "Ulric Berberg": {
+          "start time": "+2035-07-05T00:00:00Z",
+          "end time": "+2036-10-10T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Xaver Frelhoff": {
+          "start time": "+2036-10-11T00:00:00Z",
+          "end time": "+2041-12-31T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Ulric Berberg": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Horatio Zavssen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "SSC Lazio"
+        }
+      },
+      {
+        "Mirko Haldinho": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "SSC Lazio"
+        }
+      },
+      {
+        "Jarek Moraga": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Xaver Vaskescu": {
+          "start time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Sierra Leonean Danes",
+    "religion or worldview": "Islam",
+    "social media followers": [
+      {
+        "980000": {
+          "Instagram username": "samirbahouri",
+          "point in time": "+2043-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1300000": {
+          "Instagram username": "samirbahouri",
+          "point in time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1850000": {
+          "Instagram username": "samirbahouri",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Denmark men's national football team"
+        }
+      }
+    ]
+  }
+}

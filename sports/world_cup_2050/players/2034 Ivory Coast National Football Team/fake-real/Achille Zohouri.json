@@ -1,0 +1,332 @@
+{
+  "Achille Zohouri": {
+    "instance of": "human",
+    "date of birth": "+2016-12-25T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "place of birth": "Ouragahio",
+    "given name": "Achille",
+    "country of citizenship": "Ivory Coast",
+    "country for sport": "Ivory Coast",
+    "height": "1.9 metre",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "image": {
+      "Zohouri asse asm 2425.png": {
+        "point in time": "+2041-05-03T00:00:00Z"
+      }
+    },
+    "member of sports team": [
+      {
+        "Torino FC": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2039-08-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2039-08-00T00:00:00Z",
+          "end time": "+2044-06-00T00:00:00Z",
+          "number of matches played/races/starts": 125,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Al Ain FC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Ivory Coast men's national association football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 107,
+          "number of points/goals/set scored": 13
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Torino FC": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2039-08-00T00:00:00Z"
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2039-08-00T00:00:00Z",
+          "end time": "+2044-06-00T00:00:00Z"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Ain FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Turin": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2039-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Monaco": {
+          "start time": "+2039-08-00T00:00:00Z",
+          "end time": "+2044-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Ain": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2039-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2039-08-00T00:00:00Z",
+          "end time": "+2044-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UAE Pro League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 7
+        }
+      },
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "ranking": 1
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0,
+          "ranking": 12
+        }
+      },
+      {
+        "2045 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1,
+          "ranking": 2
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1,
+          "ranking": 8
+        }
+      },
+      {
+        "2048 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2,
+          "ranking": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0,
+          "ranking": 10
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "2047–32 UAE Pro League": {
+          "member of sports team": "Al Ain FC"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Ulric Velurek": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2039-08-01T00:00:00Z",
+          "member of sports team": "Torino FC"
+        }
+      },
+      {
+        "Joaquim Tavetti": {
+          "start time": "+2039-08-01T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Paolo Selsma": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Quillon Quinini": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-01T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Jovan Quinier": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "Xaver Coranu": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Al Ain FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "35": {
+          "date of the first one": "+2035-12-22T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "club football (all competitions)"
+        }
+      },
+      {
+        "13": {
+          "date of the first one": "+2036-10-13T00:00:00Z",
+          "date of the latest one": "+2050-06-09T00:00:00Z",
+          "league or competition": "Ivory Coast men's national association football team"
+        }
+      }
+    ],
+    "spouse": "Aïssata Kone",
+    "child": [
+      "Moussa Zohouri"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Puma",
+      "Orange Côte d'Ivoire",
+      "Pepsi"
+    ],
+    "social media followers": [
+      {
+        "120160": {
+          "Instagram username": "achillezohouri",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "450000": {
+          "Instagram username": "achillezohouri",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "980000": {
+          "Instagram username": "achillezohouri",
+          "point in time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1750000": {
+          "Instagram username": "achillezohouri",
+          "point in time": "+2050-12-15T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Africa Cup of Nations Winner's Medal": {
+          "point in time": "+2040-02-11T00:00:00Z",
+          "conferred by": "CAF",
+          "statement is subject of": "2039 Africa Cup of Nations"
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Year": {
+          "point in time": "+2046-05-23T00:00:00Z",
+          "conferred by": "Austrian Bundesliga"
+        }
+      },
+      {
+        "Ivory Coast Footballer of the Year": {
+          "point in time": "+2048-12-11T00:00:00Z",
+          "conferred by": "Fédération Ivoirienne de Football"
+        }
+      }
+    ],
+    "native language": "French",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Christianity",
+    "field of work": "association football",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      }
+    ]
+  }
+}

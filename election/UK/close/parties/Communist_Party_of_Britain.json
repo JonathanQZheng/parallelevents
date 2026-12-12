@@ -1,0 +1,146 @@
+{
+  "Communist Party of Britain": {
+    "inception": "+1988-04-00T00:00:00Z",
+    "headquarters location": [
+      {
+        "Croydon": {
+          "coordinate location": "{'latitude': 51.36748, 'longitude': -0.09661, 'altitude': None, 'precision': 1e-05, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+          "location": "Ruskin House",
+          "start time": "+2011-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Hackney": {
+          "coordinate location": "{'latitude': 51.54324, 'longitude': -0.08198, 'altitude': None, 'precision': 1e-05, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+          "street address": "{'text': '3 Ardleigh road, London', 'language': 'en-gb'}",
+          "postal code": "N1 4HS",
+          "point in time": "+1995-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Limehouse": {
+          "point in time": "+2001-00-00T00:00:00Z",
+          "street address": "{'text': 'Cape House, First Floor, 787 Commercial Road, London', 'language': 'en-gb'}",
+          "coordinate location": "{'latitude': 51.51253, 'longitude': -0.02979, 'altitude': None, 'precision': 1e-05, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+          "postal code": "E14 7HG"
+        }
+      }
+    ],
+    "instance of": "political party",
+    "official website": [
+      {
+        "https://www.communistparty.org.uk": {
+          "language of work or name": "British English",
+          "start time": "+2020-05-02T00:00:00Z"
+        }
+      },
+      {
+        "https://www.communist-party.org.uk": {
+          "end time": "+2020-05-01T00:00:00Z",
+          "language of work or name": "British English",
+          "start time": "+2000-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "country": {
+      "United Kingdom": {
+        "excluding": "Northern Ireland"
+      }
+    },
+    "member count": [
+      {
+        "772": {
+          "point in time": "+2015-01-01T00:00:00Z"
+        }
+      },
+      {
+        "856": {
+          "point in time": "+2020-01-00T00:00:00Z"
+        }
+      },
+      {
+        "1300": {
+          "point in time": "+2023-11-05T00:00:00Z",
+          "sourcing circumstances": "greater than"
+        }
+      },
+      {
+        "1308": {
+          "point in time": "+2023-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1800": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "follows": "Communist Party of Great Britain",
+    "youth wing": "Young Communist League",
+    "Facebook username": "CPBritain",
+    "general secretary": [
+      {
+        "Robert Griffiths": {
+          "start time": "+1998-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Mike Hicks": {
+          "start time": "+1988-04-00T00:00:00Z",
+          "end time": "+1998-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of": "International Meeting of Communist and Workers' Parties",
+    "social media followers": [
+      {
+        "17083": {
+          "point in time": "+2021-01-06T00:00:00Z"
+        }
+      },
+      {
+        "27051": {
+          "point in time": "+2022-03-01T00:00:00Z"
+        }
+      },
+      {
+        "42700": {
+          "point in time": "+2023-02-06T00:00:00Z"
+        }
+      },
+      {
+        "60000": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "child organization/unit": "National Women's Advisory Council",
+    "Instagram username": "cpbritain",
+    "logo image": "Logo of the Communist Party of Britain.svg",
+    "flag image": [
+      {
+        "Flag of Communist Party of Britain.svg": {
+          "start time": "+2023-03-00T00:00:00Z"
+        }
+      },
+      "Communist Party of Britain flag 2022.png"
+    ],
+    "minimum age": "16 years old",
+    "affiliation": "International Meeting of Communist and Workers' Parties",
+    "anthem": "The Internationale",
+    "official color": "red",
+    "position held by head of the organization": "General Secretary of the Communist Party of Britain",
+    "Mastodon address": {
+      "cpb@pub.communistparty.org.uk": {
+        "start time": "+2023-02-21T00:00:00Z"
+      }
+    },
+    "chairperson": [
+      {
+        "Robert Griffiths": {
+          "start time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

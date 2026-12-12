@@ -1,0 +1,433 @@
+{
+  "Camden Hylton": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-09-26T00:00:00Z",
+    "place of birth": "Brampton",
+    "occupation": "association football player",
+    "family name": "Hylton",
+    "given name": "Camden",
+    "country of citizenship": "Canada",
+    "country for sport": "Canada",
+    "height": "170 centimetre",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "image": "Camden Hylton against Halifax.jpg",
+    "member of sports team": [
+      {
+        "SSV Ulm 1846 Fußball": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1,
+          "point in time": "+2041-01-01T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Rosenborg BK": {
+          "start time": "+2039-02-00T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 7,
+          "end time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Canadian men's national soccer team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 32,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Canada men's national under-17 association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Toronto FC Academy": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Toronto FC II": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "end time": "+2043-12-31T00:00:00Z",
+          "number of matches played/races/starts": 57,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 25
+        }
+      },
+      {
+        "Sporting Kansas City": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 14,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "end time": "+2043-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Sporting Kansas City": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      "Canadian men's national soccer team"
+    ],
+    "residence": [
+      {
+        "Brampton": {
+          "start time": "+2018-09-26T00:00:00Z",
+          "end time": "+2039-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Trondheim": {
+          "start time": "+2039-02-01T00:00:00Z",
+          "end time": "+2040-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Ulm": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Vancouver": {
+          "start time": "+2041-01-02T00:00:00Z",
+          "end time": "+2043-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Antwerp": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Kansas City": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      "USL Championship٢٠١٩",
+      "USL League One",
+      "Major League Soccer",
+      {
+        "Eliteserien": {
+          "start time": "+2039-02-00T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "3. Liga": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "MLS Cup Playoffs": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Canada men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2044 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2045 CONCACAF Champions Cup": {
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "2047-32 UEFA Europa League": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2048 Danish Cup": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2050 MLS Cup Playoffs": {
+          "member of sports team": "Sporting Kansas City"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Canadian U-21 Player of the Year": {
+          "point in time": "+2042-12-01T00:00:00Z",
+          "conferred by": "Canada Soccer"
+        }
+      },
+      {
+        "MLS Player of the Month": {
+          "point in time": "+2042-05-01T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "FC Copenhagen Player of the Season": {
+          "point in time": "+2048-06-01T00:00:00Z",
+          "conferred by": "FC Copenhagen"
+        }
+      },
+      {
+        "CONCACAF Gold Cup Best XI": {
+          "point in time": "+2044-07-30T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "123": {
+          "date of the first one": "+2035-05-22T00:00:00Z",
+          "date of the latest one": "+2050-11-27T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "420": {
+          "date of the first one": "+2035-05-22T00:00:00Z",
+          "date of the latest one": "+2050-12-15T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Canadian Tire",
+      "Powerade"
+    ],
+    "spouse": "Brianna Morgan",
+    "child": [
+      "Lucas Hylton"
+    ],
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "camdenhylton",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "410000": {
+          "Instagram username": "camdenhylton",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "820160": {
+          "Instagram username": "camdenhylton",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "camdenhylton",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "head coach": [
+      {
+        "Umberto Falani": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "Farid Kastard": {
+          "start time": "+2039-02-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Rosenborg BK"
+        }
+      },
+      {
+        "Silvan Tavens": {
+          "start time": "+2041-01-02T00:00:00Z",
+          "end time": "+2043-12-31T00:00:00Z",
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      },
+      {
+        "Sandro Neranu": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "Wouter Ruvini": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "Paolo Dellhoff": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "Lior Darurek": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Sporting Kansas City"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national football team"
+        }
+      }
+    ]
+  }
+}

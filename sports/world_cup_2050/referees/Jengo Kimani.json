@@ -1,0 +1,27 @@
+{
+  "Jengo Kimani": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Jengo",
+    "date of birth": "+2001-02-09T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Kenya"
+    ],
+    "place of birth": "Mombasa",
+    "family name": "Kimani",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "different from": {
+      "Jengo Kimani": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Swahili",
+      "English"
+    ],
+    "image": "Jengo_Kimani_referee.jpg",
+    "country for sport": "Kenya"
+  }
+}

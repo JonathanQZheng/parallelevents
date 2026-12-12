@@ -1,0 +1,441 @@
+{
+  "2034 FIFA World Cup": {
+      "organizer": "FIFA",
+      "sport": "association football",
+      "competition class": "men's association football",
+      "country": "Saudi Arabia",
+      "sports season of league or competition": "FIFA World Cup",
+      "instance of": [
+          "season",
+          "tournament",
+          "association football competition"
+      ],
+      "edition number": "24",
+      "start time": "+2034-06-08T00:00:00Z",
+      "end time": "+2034-07-08T00:00:00Z",
+      "number of participants": "48",
+      "number of matches played/races/starts": "104",
+      "number of points/goals/set scored": "210",
+      "attendance": "5470000",
+      "winner": "Brazil men's national association football team",
+      "statistical leader": [
+          "Endrick",
+          "Kobbie Mainoo",
+          "Lamine Yamal",
+          "Mycael"
+      ],
+      "mascot": "Najm the Falcon",
+      "location": [
+          "King Fahd International Stadium",
+          "King Abdullah Sports City",
+          "Prince Mohammad bin Fahd Stadium",
+          "Prince Faisal bin Fahd Stadium",
+          "King Saud University Stadium",
+          "Abha Sports City Stadium",
+          "Prince Sultan bin Abdul Aziz Stadium",
+          "Al-Ahsa Stadium",
+          "Jeddah Dome Stadium",
+          "Mecca Stadium"
+      ],
+      "official website": [
+          "https://www.saudi2034.sa/",
+          "https://www.fifa.com/en/tournaments/mens/worldcup/saudiarabia2034"
+      ],
+      "capital cost": "+180000000000 United States dollar",
+      "participant": [
+          "Argentina at the 2034 FIFA World Cup",
+          "Australia at the 2034 FIFA World Cup",
+          "Austria at the 2034 FIFA World Cup",
+          "Belgium at the 2034 FIFA World Cup",
+          "Brazil at the 2034 FIFA World Cup",
+          "Cameroon at the 2034 FIFA World Cup",
+          "Canada at the 2034 FIFA World Cup",
+          "Chile at the 2034 FIFA World Cup",
+          "China at the 2034 FIFA World Cup",
+          "Colombia at the 2034 FIFA World Cup",
+          "Croatia at the 2034 FIFA World Cup",
+          "Czech Republic at the 2034 FIFA World Cup",
+          "Denmark at the 2034 FIFA World Cup",
+          "Ecuador at the 2034 FIFA World Cup",
+          "Egypt at the 2034 FIFA World Cup",
+          "England at the 2034 FIFA World Cup",
+          "France at the 2034 FIFA World Cup",
+          "Germany at the 2034 FIFA World Cup",
+          "Ghana at the 2034 FIFA World Cup",
+          "India at the 2034 FIFA World Cup",
+          "Iran at the 2034 FIFA World Cup",
+          "Italy at the 2034 FIFA World Cup",
+          "Ivory Coast at the 2034 FIFA World Cup",
+          "Japan at the 2034 FIFA World Cup",
+          "Mexico at the 2034 FIFA World Cup",
+          "Morocco at the 2034 FIFA World Cup",
+          "Netherlands at the 2034 FIFA World Cup",
+          "New Zealand at the 2034 FIFA World Cup",
+          "Nigeria at the 2034 FIFA World Cup",
+          "Norway at the 2034 FIFA World Cup",
+          "Poland at the 2034 FIFA World Cup",
+          "Portugal at the 2034 FIFA World Cup",
+          "Qatar at the 2034 FIFA World Cup",
+          "Romania at the 2034 FIFA World Cup",
+          "Saudi Arabia at the 2034 FIFA World Cup",
+          "Senegal at the 2034 FIFA World Cup",
+          "Serbia at the 2034 FIFA World Cup",
+          "South Korea at the 2034 FIFA World Cup",
+          "Spain at the 2034 FIFA World Cup",
+          "Sweden at the 2034 FIFA World Cup",
+          "Switzerland at the 2034 FIFA World Cup",
+          "Tunisia at the 2034 FIFA World Cup",
+          "Turkey at the 2034 FIFA World Cup",
+          "Ukraine at the 2034 FIFA World Cup",
+          "United States of America at the 2034 FIFA World Cup",
+          "Uruguay at the 2034 FIFA World Cup",
+          "Uzbekistan at the 2034 FIFA World Cup",
+          "Vietnam at the 2034 FIFA World Cup"
+      ],
+      "has part(s)": [
+          {
+              "2034 FIFA World Cup Group A": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "India men's national football team",
+                      "Germany men's national association football team",
+                      "South Korea men's national football team",
+                      "Poland men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 1, India v Poland",
+                      "2034 FIFA World Cup Match 2, South Korea v Germany",
+                      "2034 FIFA World Cup Match 25, India v Germany",
+                      "2034 FIFA World Cup Match 26, Poland v South Korea",
+                      "2034 FIFA World Cup Match 49, Germany v Poland",
+                      "2034 FIFA World Cup Match 50, South Korea v India"
+                  ],
+                  "start time": "+2034-06-08T00:00:00Z",
+                  "end time": "+2034-06-17T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup Group B": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "England men's national association football team",
+                      "United States men's national soccer team",
+                      "Iran men's national football team",
+                      "Nigeria men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 3, England v Iran",
+                      "2034 FIFA World Cup Match 4, USA v Nigeria",
+                      "2034 FIFA World Cup Match 27, Iran v Nigeria",
+                      "2034 FIFA World Cup Match 28, England v USA",
+                      "2034 FIFA World Cup Match 51, Nigeria v England",
+                      "2034 FIFA World Cup Match 52, USA v Iran"
+                  ],
+                  "start time": "+2034-06-09T00:00:00Z",
+                  "end time": "+2034-06-18T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup Group C": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "France men's national association football team",
+                      "Canada men's national soccer team",
+                      "Morocco men's national football team",
+                      "Uzbekistan men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 5, France v Uzbekistan",
+                      "2034 FIFA World Cup Match 6, Canada v Morocco",
+                      "2034 FIFA World Cup Match 29, Uzbekistan v Canada",
+                      "2034 FIFA World Cup Match 30, Morocco v France",
+                      "2034 FIFA World Cup Match 53, Canada v France",
+                      "2034 FIFA World Cup Match 54, Uzbekistan v Morocco"
+                  ],
+                  "start time": "+2034-06-10T00:00:00Z",
+                  "end time": "+2034-06-19T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup Group D": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "Argentina men's national football team",
+                      "Japan men's national football team",
+                      "Turkey men's national football team",
+                      "Serbia men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 7, Argentina v Serbia",
+                      "2034 FIFA World Cup Match 8, Japan v Turkey",
+                      "2034 FIFA World Cup Match 31, Serbia v Turkey",
+                      "2034 FIFA World Cup Match 32, Argentina v Japan",
+                      "2034 FIFA World Cup Match 55, Turkey v Argentina",
+                      "2034 FIFA World Cup Match 56, Japan v Serbia"
+                  ],
+                  "start time": "+2034-06-11T00:00:00Z",
+                  "end time": "+2034-06-20T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup Group E": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "Italy men's national football team",
+                      "Mexico men's national football team",
+                      "Sweden men's national football team",
+                      "Qatar men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 9, Italy v Qatar",
+                      "2034 FIFA World Cup Match 10, Mexico v Sweden",
+                      "2034 FIFA World Cup Match 33, Qatar v Sweden",
+                      "2034 FIFA World Cup Match 34, Italy v Mexico",
+                      "2034 FIFA World Cup Match 57, Sweden v Italy",
+                      "2034 FIFA World Cup Match 58, Qatar v Mexico"
+                  ],
+                  "start time": "+2034-06-12T00:00:00Z",
+                  "end time": "+2034-06-21T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup Group F": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "Portugal men's national football team",
+                      "Colombia men's national football team",
+                      "Saudi Arabia men's national football team",
+                      "New Zealand men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 11, Portugal v New Zealand",
+                      "2034 FIFA World Cup Match 12, Saudi Arabia v Colombia",
+                      "2034 FIFA World Cup Match 35, New Zealand v Colombia",
+                      "2034 FIFA World Cup Match 36, Portugal v Saudi Arabia",
+                      "2034 FIFA World Cup Match 59, Colombia v Portugal",
+                      "2034 FIFA World Cup Match 60, Saudi Arabia v New Zealand"
+                  ],
+                  "start time": "+2034-06-13T00:00:00Z",
+                  "end time": "+2034-06-22T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup Group G": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "Netherlands men's national football team",
+                      "Austria men's national football team",
+                      "Cameroon men's national football team",
+                      "Vietnam men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 13, Netherlands v Vietnam",
+                      "2034 FIFA World Cup Match 14, Austria v Cameroon",
+                      "2034 FIFA World Cup Match 37, Vietnam v Cameroon",
+                      "2034 FIFA World Cup Match 38, Netherlands v Austria",
+                      "2034 FIFA World Cup Match 61, Cameroon v Netherlands",
+                      "2034 FIFA World Cup Match 62, Vietnam v Austria"
+                  ],
+                  "start time": "+2034-06-14T00:00:00Z",
+                  "end time": "+2034-06-23T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup Group H": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "Belgium men's national football team",
+                      "Senegal men's national football team",
+                      "Australia men's national soccer team",
+                      "Ukraine men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 15, Belgium v Ukraine",
+                      "2034 FIFA World Cup Match 16, Senegal v Australia",
+                      "2034 FIFA World Cup Match 39, Ukraine v Australia",
+                      "2034 FIFA World Cup Match 40, Belgium v Senegal",
+                      "2034 FIFA World Cup Match 63, Australia v Belgium",
+                      "2034 FIFA World Cup Match 64, Ukraine v Senegal"
+                  ],
+                  "start time": "+2034-06-15T00:00:00Z",
+                  "end time": "+2034-06-24T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup Group I": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "Spain men's national football team",
+                      "Egypt men's national football team",
+                      "Czech Republic men's national football team",
+                      "China men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 17, Spain v China",
+                      "2034 FIFA World Cup Match 18, Egypt v Czech Republic",
+                      "2034 FIFA World Cup Match 41, China v Czech Republic",
+                      "2034 FIFA World Cup Match 42, Spain v Egypt",
+                      "2034 FIFA World Cup Match 65, Czech Republic v Spain",
+                      "2034 FIFA World Cup Match 66, China v Egypt"
+                  ],
+                  "start time": "+2034-06-16T00:00:00Z",
+                  "end time": "+2034-06-25T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup Group J": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "Switzerland men's national football team",
+                      "Ghana men's national football team",
+                      "Chile men's national football team",
+                      "Romania men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 19, Switzerland v Ghana",
+                      "2034 FIFA World Cup Match 20, Chile v Romania",
+                      "2034 FIFA World Cup Match 43, Ghana v Romania",
+                      "2034 FIFA World Cup Match 44, Switzerland v Chile",
+                      "2034 FIFA World Cup Match 67, Romania v Switzerland",
+                      "2034 FIFA World Cup Match 68, Ghana v Chile"
+                  ],
+                  "start time": "+2034-06-17T00:00:00Z",
+                  "end time": "+2034-06-26T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup Group K": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "Croatia men's national football team",
+                      "Ivory Coast men's national football team",
+                      "Ecuador men's national football team",
+                      "Norway men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 21, Croatia v Norway",
+                      "2034 FIFA World Cup Match 22, Ivory Coast v Ecuador",
+                      "2034 FIFA World Cup Match 45, Norway v Ecuador",
+                      "2034 FIFA World Cup Match 46, Croatia v Ivory Coast",
+                      "2034 FIFA World Cup Match 69, Ecuador v Croatia",
+                      "2034 FIFA World Cup Match 70, Norway v Ivory Coast"
+                  ],
+                  "start time": "+2034-06-18T00:00:00Z",
+                  "end time": "+2034-06-27T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup Group L": {
+                  "instance of": "group during sports competition",
+                  "part of": "2034 FIFA World Cup",
+                  "participating team": [
+                      "Brazil men's national football team",
+                      "Denmark men's national football team",
+                      "Tunisia men's national football team",
+                      "Uruguay men's national football team"
+                  ],
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 23, Brazil v Uruguay",
+                      "2034 FIFA World Cup Match 24, Denmark v Tunisia",
+                      "2034 FIFA World Cup Match 47, Uruguay v Tunisia",
+                      "2034 FIFA World Cup Match 48, Brazil v Denmark",
+                      "2034 FIFA World Cup Match 71, Tunisia v Brazil",
+                      "2034 FIFA World Cup Match 72, Uruguay v Denmark"
+                  ],
+                  "start time": "+2034-06-19T00:00:00Z",
+                  "end time": "+2034-06-28T00:00:00Z"
+              }
+          },
+          {
+              "2034 FIFA World Cup knockout stage": {
+                  "instance of": [
+                      "tournament",
+                      "knockout stage"
+                  ],
+                  "part of": "2034 FIFA World Cup",
+                  "start time": "+2034-06-29T00:00:00Z",
+                  "end time": "+2034-07-08T00:00:00Z",
+                  "number of participants": "32",
+                  "number of matches played/races/starts": "32",
+                  "has part(s)": [
+                      "2034 FIFA World Cup Match 73, Brazil v Saudi Arabia",
+                      "2034 FIFA World Cup Match 74, Nigeria v Denmark",
+                      "2034 FIFA World Cup Match 75, France v Australia",
+                      "2034 FIFA World Cup Match 76, Czech Republic v Ecuador",
+                      "2034 FIFA World Cup Match 77, England v Cameroon",
+                      "2034 FIFA World Cup Match 78, Senegal v Poland",
+                      "2034 FIFA World Cup Match 79, Germany v Canada",
+                      "2034 FIFA World Cup Match 80, Morocco v Turkey",
+                      "2034 FIFA World Cup Match 81, Argentina v Qatar",
+                      "2034 FIFA World Cup Match 82, Mexico v Ghana",
+                      "2034 FIFA World Cup Match 83, Portugal v Chile",
+                      "2034 FIFA World Cup Match 84, South Korea v Ivory Coast",
+                      "2034 FIFA World Cup Match 85, Spain v Austria",
+                      "2034 FIFA World Cup Match 86, Switzerland v Egypt",
+                      "2034 FIFA World Cup Match 87, Netherlands v Colombia",
+                      "2034 FIFA World Cup Match 88, Japan v Italy",
+                      "2034 FIFA World Cup Match 89, Brazil v Nigeria",
+                      "2034 FIFA World Cup Match 90, France v Czech Republic",
+                      "2034 FIFA World Cup Match 91, England v Senegal",
+                      "2034 FIFA World Cup Match 92, Germany v Morocco",
+                      "2034 FIFA World Cup Match 93, Argentina v Mexico",
+                      "2034 FIFA World Cup Match 94, Portugal v South Korea",
+                      "2034 FIFA World Cup Match 95, Spain v Switzerland",
+                      "2034 FIFA World Cup Match 96, Netherlands v Japan",
+                      "2034 FIFA World Cup Match 97, Brazil v France",
+                      "2034 FIFA World Cup Match 98, England v Germany",
+                      "2034 FIFA World Cup Match 99, Argentina v Portugal",
+                      "2034 FIFA World Cup Match 100, Spain v Netherlands",
+                      "2034 FIFA World Cup Match 101, Brazil v England",
+                      "2034 FIFA World Cup Match 102, Argentina v Spain",
+                      "2034 FIFA World Cup third place playoff",
+                      {
+                          "2034 FIFA World Cup final": {
+                              "location": "King Fahd International Stadium",
+                              "instance of": [
+                                  "final of the FIFA World Cup",
+                                  "international association football match"
+                              ],
+                              "start time": "+2034-07-08T00:00:00Z",
+                              "participating team": [
+                                  "Brazil men's national association football team",
+                                  "Argentina men's national association football team"
+                              ],
+                              "referee": [
+                                  "Luca Venturoli",
+                                  "Santiago Peretelli",
+                                  "Larissa Monteiro",
+                                  "Karim Boudjenane",
+                                  "Marco Bellandi",
+                                  "Rodrigo Figueroa",
+                                  "Jordan Whitfield",
+                                  "Fahad Al-Hashmi"
+                              ],
+                              "attendance": "92000",
+                              "winner": "Brazil men's national association football team",
+                              "statistical leader": "Endrick",
+                              "points/goal scored by": [
+                                  "Endrick",
+                                  "Vitor Roque",
+                                  "Alejandro Garnacho"
+                              ],
+                              "official website": "https://www.fifa.com/en/tournaments/mens/worldcup/saudiarabia2034/final"
+                          }
+                      }
+                  ]
+              }
+          }
+      ]
+  }
+}

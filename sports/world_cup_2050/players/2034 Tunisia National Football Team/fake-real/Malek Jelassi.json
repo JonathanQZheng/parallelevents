@@ -1,0 +1,349 @@
+{
+  "Malek Jelassi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2012-12-13T00:00:00Z",
+    "place of birth": [
+      {
+        "Montfermeil": {
+          "country": "France"
+        }
+      },
+      {
+        "Livry-Gargan": {
+          "country": "France"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "country of citizenship": [
+      "France",
+      "Algeria",
+      "Tunisia"
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender",
+      "midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Angers SCO": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0,
+          "end time": "+2034-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Les Herbiers VF": {
+          "start time": "+2033-01-00T00:00:00Z",
+          "end time": "+2033-06-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "FC Chambly": {
+          "start time": "+2033-09-00T00:00:00Z",
+          "end time": "+2034-06-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "FC Voluntari": {
+          "start time": "+2034-07-00T00:00:00Z",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 7,
+          "end time": "+2036-08-00T00:00:00Z"
+        }
+      },
+      {
+        "Ferencvárosi TC": {
+          "start time": "+2036-08-00T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 6,
+          "end time": "+2039-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Tunisia men's national football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 5,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1. FC Union Berlin": {
+          "start time": "+2039-01-00T00:00:00Z",
+          "number of matches played/races/starts": 332,
+          "number of points/goals/set scored": 22,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Malek",
+    "family name": "Jelassi",
+    "country for sport": "Tunisia",
+    "languages spoken, written or signed": [
+      "French",
+      "Arabic",
+      "English",
+      "German"
+    ],
+    "height": "183 centimetre",
+    "image": {
+      "Attaque de football (cropped).jpg": {
+        "point in time": "+2038-11-22T00:00:00Z",
+        "media legend": [
+          "{'text': 'Malek Jelassi in 2038', 'language': 'en'}"
+        ]
+      }
+    },
+    "sibling": "Nassim Jelassi",
+    "spouse": {
+      "Ines Ben Khélifa": {
+        "start time": "+2044-06-00T00:00:00Z"
+      }
+    },
+    "child": [
+      "Youssef Jelassi"
+    ],
+    "residence": [
+      {
+        "Berlin": {
+          "start time": "+2039-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "1. FC Union Berlin": {
+          "start time": "+2039-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2039-01-00T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2039-01-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2039-01-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2039-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2044 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2048 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2039–34 Bundesliga": {
+          "member of sports team": "1. FC Union Berlin"
+        }
+      },
+      {
+        "2041–26 Bundesliga": {
+          "member of sports team": "1. FC Union Berlin"
+        }
+      },
+      {
+        "2044–29 Bundesliga": {
+          "member of sports team": "1. FC Union Berlin"
+        }
+      },
+      {
+        "2040–25 UEFA Europa League": {
+          "member of sports team": "1. FC Union Berlin"
+        }
+      },
+      {
+        "2042–27 UEFA Champions League": {
+          "member of sports team": "1. FC Union Berlin"
+        }
+      },
+      {
+        "2043–28 DFB-Pokal": {
+          "member of sports team": "1. FC Union Berlin"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Tunisian Footballer of the Year": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "Tunisian Football Federation"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z"
+          ],
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "46": {
+          "date of the first one": "+2033-03-00T00:00:00Z",
+          "date of the latest one": "+2050-11-00T00:00:00Z",
+          "league or competition": "all senior club and international competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "440": {
+          "date of the first one": "+2030-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-00T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "108": {
+          "date of the first one": "+2037-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-00T00:00:00Z",
+          "league or competition": "Tunisia men's national football team"
+        }
+      }
+    ],
+    "father": "Habib Jelassi",
+    "mother": "Mouna Jelassi",
+    "work period (start)": "+2030-00-00T00:00:00Z",
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "Algerian descent",
+      "Tunisian descent"
+    ],
+    "sponsor": [
+      "Nike",
+      "Ooredoo",
+      "Coca-Cola",
+      "Huawei"
+    ],
+    "religion or worldview": "Islam",
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "malek_jelassi",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "475000": {
+          "Instagram username": "malek_jelassi",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "700000": {
+          "Instagram username": "malek_jelassi",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "French",
+    "name in native language": "{'text': 'مالك الجلاصي', 'language': 'ar'}",
+    "mass": "80 kilogram",
+    "number of children": 1,
+    "field of work": "association football",
+    "head coach": [
+      {
+        "Ilario Dellmann": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "1. FC Union Berlin"
+        }
+      },
+      {
+        "Radu Mendssen": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "1. FC Union Berlin"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Tunisia men's national football team"
+        }
+      }
+    ]
+  }
+}

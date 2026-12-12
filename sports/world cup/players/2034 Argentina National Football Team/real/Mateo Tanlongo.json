@@ -1,0 +1,408 @@
+{
+  "Mateo Tanlongo": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-08-12T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Funes",
+    "given name": [
+      {
+        "Mateo": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "height": "1.83 metre",
+    "image": {
+      "Mateo Tanlongo (cropped).jpg": {
+        "point in time": "+2023-09-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Mateo Tanlongo in 2023', 'language': 'en'}"
+        ]
+      }
+    },
+    "country of citizenship": [
+      {
+        "Argentina": {
+          "start time": "+2003-08-12T00:00:00Z"
+        }
+      },
+      {
+        "Italy": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Argentina",
+    "work period (start)": "+2020-00-00T00:00:00Z",
+    "employer": [
+      {
+        "Atalanta B.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Sporting CP": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rosario Central": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Funes": {
+          "start time": "+2003-08-12T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Rosario": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bergamo": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Rosario Central": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Sporting CP": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Atalanta B.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 125,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Argentina men's national association football team": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Argentine Primera División": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Supercopa de España": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2024 Copa América": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2028 Copa América": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2029–30 Serie A": {
+          "member of sports team": "Atalanta B.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2030 UEFA Champions League": {
+          "member of sports team": "Atalanta B.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031–32 La Liga": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2032 UEFA Champions League": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Argentina men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "defensive midfielder",
+      "central midfielder"
+    ],
+    "footedness": "right-footedness",
+    "native language": "Argentine Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Portuguese",
+      "Italian"
+    ],
+    "family name": "Tanlongo",
+    "father": "Unknown",
+    "spouse": "Giulia Romano",
+    "date of marriage": "+2032-06-18T00:00:00Z",
+    "child": [
+      "Alessio Tanlongo"
+    ],
+    "number of children": 1,
+    "pseudonym": [
+      "El Pulpo",
+      "Mate"
+    ],
+    "award received": [
+      {
+        "Serie A Team of the Year": {
+          "point in time": "+2030-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Argentine Footballer Abroad of the Year": {
+          "point in time": "+2031-12-15T00:00:00Z",
+          "conferred by": "AFA"
+        }
+      },
+      {
+        "La Liga Midfielder of the Season": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "conferred by": "LFP"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "900000": {
+          "Instagram username": "mateotanlongo",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2300000": {
+          "Instagram username": "mateotanlongo",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4500000": {
+          "Instagram username": "mateotanlongo",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "signature": "Firma de Mateo Tanlongo.svg",
+    "religion or worldview": "Catholicism",
+    "ethnic group": "Italian Argentines",
+    "mass": "77 kilogram",
+    "head coach": [
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Oriol Corovic": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "Akira Frelenko": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "Oriol Corovic": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "Akira Frelenko": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Atlético Madrid"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Gillette"
+    ],
+    "field of work": "association football",
+    "short name": "{'text': 'Mateo Tanlongo', 'language': 'es'}",
+    "name in native language": "{'text': 'Mateo Tanlongo', 'language': 'es'}",
+    "birth name": "{'text': 'Mateo Tanlongo', 'language': 'es'}",
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2021-04-11T00:00:00Z",
+          "date of the latest one": "+2034-10-28T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2028-06-13T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "Argentina men's national association football team"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Atlético Madrid"
+        }
+      },
+      {
+        "14": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Argentina men's national football team"
+        }
+      }
+    ],
+    "significant event": [
+      "2034 FIFA World Cup squad selection"
+    ],
+    "X (Twitter) username": {
+      "mateotanlongo": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2025-01-01T00:00:00Z"
+      }
+    }
+  }
+}

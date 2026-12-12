@@ -1,0 +1,246 @@
+{
+  "Carlos Martínez": {
+    "occupation": "association football player",
+    "instance of": "human",
+    "date of birth": "+1986-04-09T00:00:00Z",
+    "place of birth": "Lodosa",
+    "given name": "Carlos",
+    "country of citizenship": [
+      {
+        "Spain": {
+          "start time": "+1986-04-09T00:00:00Z"
+        }
+      },
+      {
+        "Costa Rica": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "fullback",
+      "centre-back"
+    ],
+    "member of sports team": [
+      {
+        "Real Sociedad": {
+          "start time": "+2007-01-01T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 208,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Real Sociedad B": {
+          "start time": "+2004-01-01T00:00:00Z",
+          "end time": "+2007-01-01T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Real Oviedo": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Burgos CF": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 341,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Basque Country regional football team": {
+          "start time": "+2012-00-00T00:00:00Z",
+          "end time": "+2015-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": "2",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Basque"
+    ],
+    "second family name in Spanish name": "Diez",
+    "family name": "Martínez",
+    "height": "1.88 metre",
+    "mass": "78 kilogram",
+    "work location": "Villalbarba",
+    "image": {
+      "CM (16507155683) (cropped).jpg": {
+        "point in time": "+2015-04-12T00:00:00Z"
+      }
+    },
+    "work period (start)": "+2005-02-20T00:00:00Z",
+    "sex or gender": "male",
+    "name in native language": "{'text': 'Carlos Martínez', 'language': 'es'}",
+    "birth name": "{'text': 'Carlos Martínez Díez', 'language': 'es'}",
+    "footedness": "right-footedness",
+    "residence": [
+      {
+        "Burgos": {
+          "start time": "+2019-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Burgos CF": {
+          "start time": "+2019-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Segunda División": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2019-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2027–28 La Liga": {
+          "member of sports team": "Burgos CF",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "Burgos CF"
+        }
+      },
+      {
+        "2025–26 Segunda División": {
+          "member of sports team": "Burgos CF"
+        }
+      },
+      {
+        "2026–27 Segunda División": {
+          "member of sports team": "Burgos CF"
+        }
+      },
+      {
+        "2027–28 Copa del Rey": {
+          "member of sports team": "Burgos CF"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "8": {
+          "date of the first one": "+2005-02-20T00:00:00Z",
+          "date of the latest one": "+2032-11-10T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "645": {
+          "date of the first one": "+2004-01-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "12": {
+          "date of the first one": "+2012-01-01T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "Spain men's national association football team"
+        }
+      }
+    ],
+    "spouse": "Lucía Gómez",
+    "child": [
+      "Iker Martínez Gómez"
+    ],
+    "number of children": 1,
+    "head coach": [
+      {
+        "Osric Falado": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "Burgos CF"
+        }
+      },
+      {
+        "Marek Quinberg": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "Burgos CF"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Segunda División Team of the Season": {
+          "point in time": "+2026-06-01T00:00:00Z",
+          "conferred by": "LaLiga"
+        }
+      },
+      {
+        "Burgos CF Player of the Year": {
+          "point in time": "+2024-05-30T00:00:00Z",
+          "conferred by": "Burgos CF"
+        }
+      }
+    ],
+    "sponsor": [
+      "Joma",
+      "Coca-Cola"
+    ],
+    "social media followers": [
+      {
+        "12000": {
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "42000": {
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "pseudonym": [
+      "Carlitos",
+      "El Veterano"
+    ],
+    "field of work": "association football"
+  }
+}

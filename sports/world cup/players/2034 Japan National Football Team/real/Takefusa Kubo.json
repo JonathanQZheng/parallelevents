@@ -1,0 +1,450 @@
+{
+  "Takefusa Kubo": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2001-06-04T00:00:00Z",
+    "place of birth": "Kawasaki",
+    "sport": "association football",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "midfielder",
+      "forward"
+    ],
+    "height": "169 centimetre",
+    "mass": "67 kilogram",
+    "country of citizenship": [
+      "Japan",
+      {
+        "Spain": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "name in native language": "{'text': '久保建英', 'language': 'ja'}",
+    "member of sports team": [
+      {
+        "FC Tokyo": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2018-08-14T00:00:00Z",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Yokohama F. Marinos": {
+          "start time": "+2018-08-15T00:00:00Z",
+          "end time": "+2019-01-31T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2022-07-19T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "RCD Mallorca": {
+          "start time": "+2019-08-22T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 4,
+          "end time": "+2020-07-20T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Villarreal CF": {
+          "acquisition transaction": "loan",
+          "start time": "+2020-08-10T00:00:00Z",
+          "end time": "+2021-01-07T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Getafe CF": {
+          "acquisition transaction": "loan",
+          "start time": "+2021-01-08T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "RCD Mallorca": {
+          "acquisition transaction": "loan",
+          "start time": "+2021-08-11T00:00:00Z",
+          "end time": "+2022-06-30T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2022-07-19T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 216,
+          "number of points/goals/set scored": 41,
+          "sport number": "14"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "number of matches played/races/starts": 164,
+          "number of points/goals/set scored": 55,
+          "sport number": "11"
+        }
+      },
+      {
+        "Japan men's national football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 22
+        }
+      }
+    ],
+    "family name": "Kubo",
+    "languages spoken, written or signed": [
+      "Japanese",
+      "Spanish",
+      "French"
+    ],
+    "nickname": [
+      "{'text': 'Japanese Messi', 'language': 'en'}",
+      "{'text': 'Messi Japonais', 'language': 'fr'}"
+    ],
+    "participant in": [
+      {
+        "2019 Copa América": {
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 4
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "2023 AFC Asian Cup": {
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "2029 Copa América": {
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "2031 AFC Asian Cup": {
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2022–23 La Liga": {
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "2023–24 UEFA Champions League": {
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "2029–30 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2029–30 Coupe de France": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2030–31 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2031–32 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2032–33 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2033–34 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ],
+    "country for sport": "Japan",
+    "hair color": "black hair",
+    "work period (start)": "+2017-05-03T00:00:00Z",
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2022-08-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Japan men's national football team"
+        }
+      }
+    ],
+    "Instagram username": "takefusa.kubo",
+    "birth name": "{'text': 'Takefusa Kubo', 'language': 'en'}",
+    "image": {
+      "Takefusa_Kubo_PSG_2032.png": {
+        "point in time": "+2032-09-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Kubo with PSG in 2032', 'language': 'en'}"
+        ]
+      }
+    },
+    "name in kana": "くぼ たけふさ",
+    "spouse": "Sara Watanabe",
+    "date of marriage": "+2030-04-27T00:00:00Z",
+    "child": [
+      "Hinata Kubo"
+    ],
+    "residence": [
+      {
+        "San Sebastián": {
+          "start time": "+2022-07-19T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "J1 League": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2019-08-22T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Real Sociedad": {
+          "start time": "+2022-07-19T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Horatio Kastanu": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-07-19T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Quillon Rondier": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2022-06-30T00:00:00Z",
+          "member of sports team": "RCD Mallorca"
+        }
+      },
+      {
+        "Omar Savola": {
+          "start time": "+2022-07-19T00:00:00Z",
+          "end time": "+2023-06-20T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "Tiago Nerich": {
+          "start time": "+2023-06-20T00:00:00Z",
+          "end time": "+2024-08-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "Omar Savola": {
+          "start time": "+2024-08-30T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "Tarik Delletti": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Valentin Ruvens": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "club": {
+          "date of the first one": "+2017-10-21T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": [
+            "J1 League",
+            "La Liga",
+            "Ligue 1",
+            "UEFA Champions League"
+          ],
+          "value": 106
+        }
+      },
+      {
+        "0": {
+          "league or competition": [
+            "AFC Asian Cup",
+            "FIFA World Cup",
+            "Copa América"
+          ],
+          "value": 22
+        }
+      }
+    ],
+    "award received": [
+      {
+        "J.League Best Young Player": {
+          "point in time": "+2019-12-08T00:00:00Z",
+          "conferred by": "J.League"
+        }
+      },
+      {
+        "La Liga Asian Player of the Year": {
+          "point in time": [
+            "+2023-06-01T00:00:00Z",
+            "+2025-06-01T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Ligue 1 Player of the Month": {
+          "point in time": [
+            "+2030-10-01T00:00:00Z"
+          ],
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "AFC Asian International Player of the Year": {
+          "point in time": [
+            "+2028-12-10T00:00:00Z",
+            "+2032-12-10T00:00:00Z"
+          ],
+          "conferred by": "AFC"
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": [
+            "+2031-06-01T00:00:00Z"
+          ],
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "5400000": {
+          "Instagram username": "takefusa.kubo",
+          "point in time": "+2025-06-01T00:00:00Z"
+        }
+      },
+      {
+        "11000000": {
+          "Instagram username": "takefusa.kubo",
+          "point in time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "17000000": {
+          "Instagram username": "takefusa.kubo",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Buddhism",
+    "signature": "Takefusa_Kubo_signature.svg",
+    "field of work": "association football",
+    "footedness": "left-footedness",
+    "ethnic group": "Japanese people",
+    "number of children": 1
+  }
+}

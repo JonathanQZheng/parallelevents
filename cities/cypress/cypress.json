@@ -1,0 +1,70 @@
+{
+  "Cypress": {
+    "instance of": "city in the United States",
+    "country": "United States",
+    "coordinate location": "{'latitude': 29.9695, 'longitude': -95.6555, 'altitude': null, 'precision': 0.0001, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "located in the administrative territorial entity": "Harris County, Texas",
+    "elevation above sea level": "30 metre",
+    "image": "Cypress Texas community aerial view.jpg",
+    "FIPS 55-3 (locations in the US)": "48-19000",
+    "postal code": "77429",
+    "official website": {
+      "http://www.cityofcypresstx.gov/": {
+        "language of work or name": "English"
+      }
+    },
+    "locator map image": "Harris County Incorporated and Unincorporated areas Cypress highlighted.svg",
+    "population": [
+      {
+        "200839": {
+          "point in time": "+2020-04-01T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "225000": {
+          "point in time": "+2032-04-01T00:00:00Z",
+          "determination method or standard": "estimate"
+        }
+      }
+    ],
+    "located in time zone": "Central Time Zone",
+    "area": [
+      "120 square kilometre",
+      {
+        "120 square kilometre": {
+          "point in time": "+2032-04-01T00:00:00Z"
+        }
+      }
+    ],
+    "local dialing code": "281",
+    "inception": "+2032-07-01T00:00:00Z",
+    "water as percent of area": {
+      "2 percent": {
+        "point in time": "+2032-04-01T00:00:00Z"
+      }
+    },
+    "per capita income": {
+      "35000 United States dollar": {
+        "determination method or standard": "survey methodology",
+        "statement supported by": "2028–2032 American Community Survey",
+        "point in time": "+2032-12-31T00:00:00Z"
+      }
+    },
+    "number of households": {
+      "80000": {
+        "determination method or standard": "survey methodology",
+        "statement supported by": "2028–2032 American Community Survey",
+        "point in time": "+2032-12-31T00:00:00Z"
+      }
+    },
+    "office held by head of government": "Mayor of Cypress, Texas",
+    "head of government": {
+      "John Bradberry": {
+        "start time": "+2032-07-01T00:00:00Z",
+        "position held": "mayor"
+      }
+    },
+    "UN/LOCODE": "USCYS"
+  }
+}

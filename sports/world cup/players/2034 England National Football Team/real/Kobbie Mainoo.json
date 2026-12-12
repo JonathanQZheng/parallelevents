@@ -1,0 +1,298 @@
+{
+  "Kobbie Mainoo": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2005-04-19T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Stockport",
+    "country of citizenship": [
+      "United Kingdom",
+      "Ghana"
+    ],
+    "country for sport": "England",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "birth name": "{'text': 'Kobbie Boateng Mainoo', 'language': 'en'}",
+    "name in native language": "{'text': 'Kobbie Mainoo', 'language': 'en'}",
+    "given name": [
+      {
+        "Kobbie": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Boateng": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "native language": "English",
+    "family name": "Mainoo",
+    "height": "175 centimetre",
+    "member of sports team": [
+      {
+        "England national under-17 association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "England national under-18 association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-19 association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 449,
+          "number of points/goals/set scored": 61
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "sport number": [
+      {
+        "37": {
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "England men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Manchester": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2029-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Football Championship": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Football Championship": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026–27 Premier League": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "Manchester United F.C.",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029 FIFA Club World Cup": {
+          "member of sports team": "Manchester United F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "61": {
+          "date of the first one": "+2023-01-28T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "11": {
+          "date of the first one": "+2025-09-15T00:00:00Z",
+          "date of the latest one": "+2034-11-10T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "PFA Young Player of the Year": {
+          "point in time": "+2027-05-10T00:00:00Z",
+          "conferred by": "Professional Footballers' Association"
+        }
+      },
+      {
+        "Manchester United Players' Player of the Year": {
+          "point in time": [
+            "+2028-05-15T00:00:00Z",
+            "+2031-05-14T00:00:00Z"
+          ],
+          "conferred by": "Manchester United F.C."
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": [
+            "+2030-10-01T00:00:00Z",
+            "+2032-03-01T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "FIFA World Cup Young Player Award": {
+          "point in time": "+2026-07-12T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2031-01-10T00:00:00Z",
+            "+2033-01-10T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "5000000": {
+          "Instagram username": "kobbie_mainoo",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "12000000": {
+          "Instagram username": "kobbie_mainoo",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "19000000": {
+          "Instagram username": "kobbie_mainoo",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Beats by Dre"
+    ],
+    "father": "Felix Mainoo",
+    "ethnic group": [
+      "Black British",
+      "Ghanaian British"
+    ],
+    "religion or worldview": "Christianity",
+    "number of children": 2,
+    "child": [
+      "Amari Mainoo",
+      "Riley Mainoo"
+    ],
+    "spouse": "Ava Thompson",
+    "head coach": [
+      {
+        "Tarik Mendurek": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      }
+    ],
+    "image": {
+      "Kobbie_Mainoo_Manchester_United_2033.jpg": {
+        "point in time": "+2033-10-18T00:00:00Z",
+        "media legend": [
+          "{'text': 'Kobbie Mainoo playing for Manchester United, 2033', 'language': 'en'}"
+        ]
+      }
+    }
+  }
+}

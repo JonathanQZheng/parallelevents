@@ -1,0 +1,68 @@
+{
+  "2050 FIFA World Cup Group E": {
+    "instance of": "group during sports competition",
+    "part of": "2050 FIFA World Cup",
+    "country": "China",
+    "competition class": "men's association football",
+    "sport": "association football",
+    "point in time": "+2050-00-00T00:00:00Z",
+    "organizer": "FIFA",
+    "participating team": [
+      {
+        "Italy men's national football team": {
+          "ranking": 1,
+          "number of matches played/races/starts": 3,
+          "number of wins": 2,
+          "number of draws/ties": 1,
+          "number of losses": 0,
+          "number of points/goals/set scored": 3,
+          "number of points/goals conceded": 1
+        }
+      },
+      {
+        "Qatar men's national football team": {
+          "ranking": 2,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 2,
+          "number of losses": 0,
+          "number of points/goals/set scored": 5,
+          "number of points/goals conceded": 3
+        }
+      },
+      {
+        "Mexico men's national football team": {
+          "ranking": 3,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 1,
+          "number of losses": 1,
+          "number of points/goals/set scored": 7,
+          "number of points/goals conceded": 7
+        }
+      },
+      {
+        "Mali men's national football team": {
+          "ranking": 4,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 0,
+          "number of losses": 3,
+          "number of points/goals/set scored": 2,
+          "number of points/goals conceded": 6
+        }
+      }
+    ],
+    "topic's main template": "Q111676776",
+    "has part(s)": [
+      "2050 FIFA World Cup Match 9, Italy v Qatar",
+      "2050 FIFA World Cup Match 10, Mexico v Mali",
+      "2050 FIFA World Cup Match 33, Qatar v Mali",
+      "2050 FIFA World Cup Match 34, Italy v Mexico",
+      "2050 FIFA World Cup Match 57, Mali v Italy",
+      "2050 FIFA World Cup Match 58, Qatar v Mexico"
+    ],
+    "start time": "+2050-06-12T00:00:00Z",
+    "end time": "+2050-06-24T00:00:00Z"
+  }
+}

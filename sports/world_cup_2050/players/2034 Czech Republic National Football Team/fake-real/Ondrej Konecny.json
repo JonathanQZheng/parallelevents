@@ -1,0 +1,475 @@
+{
+  "Ondřej Konečný": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2014-10-07T00:00:00Z",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "MFK Karviná": {
+          "start time": "+2033-05-00T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 9,
+          "end time": "+2036-08-00T00:00:00Z"
+        }
+      },
+      {
+        "SK Slavia Prague": {
+          "start time": "+2036-08-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 30,
+          "point in time": "+2040-05-02T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 27,
+          "point in time": "+2043-06-30T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 39,
+          "point in time": "+2047-06-30T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Rangers FC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 83,
+          "number of points/goals/set scored": 19,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Czech Republic national under-17 football team": {
+          "start time": "+2030-08-00T00:00:00Z",
+          "end time": "+2031-05-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Czech Republic national under-18 football team": {
+          "start time": "+2031-08-00T00:00:00Z",
+          "end time": "+2032-04-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Czech Republic national under-19 football team": {
+          "start time": "+2032-09-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2,
+          "end time": "+2033-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Czech Republic national under-20 football team": {
+          "start time": "+2033-10-00T00:00:00Z",
+          "end time": "+2034-03-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Czech Republic national under-21 football team": {
+          "start time": "+2035-06-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0,
+          "end time": "+2037-03-00T00:00:00Z"
+        }
+      },
+      {
+        "Czechia men's national football team": {
+          "start time": "+2038-03-00T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 8,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "image": {
+      "Ondřej Konečný, U21 CZE-GRE 2035-10-10 (1) (cropped).jpg": {
+        "point in time": "+2035-10-10T00:00:00Z"
+      }
+    },
+    "place of birth": "Havířov",
+    "country of citizenship": "Czech Republic",
+    "given name": "Ondřej",
+    "family name": "Konečný",
+    "country for sport": "Czech Republic",
+    "height": "1.75 metre",
+    "spouse": {
+      "Petra Konečná": {
+        "start time": "+2040-06-01T00:00:00Z",
+        "place of marriage": "Q127868262"
+      }
+    },
+    "child": [
+      "Šimon Konečný",
+      "Anna Konečná"
+    ],
+    "significant event": {
+      "engagement": {
+        "point in time": "+2039-00-00T00:00:00Z",
+        "together with": "Petra Konečná"
+      },
+      "first child born": {
+        "point in time": "+2043-09-00T00:00:00Z",
+        "child": "Šimon Konečný"
+      },
+      "second child born": {
+        "point in time": "+2046-11-00T00:00:00Z",
+        "child": "Anna Konečná"
+      }
+    },
+    "Instagram username": "ondykonecny",
+    "residence": [
+      {
+        "Havířov": {
+          "start time": "+2014-10-07T00:00:00Z",
+          "end time": "+2033-05-00T00:00:00Z"
+        }
+      },
+      {
+        "Prague": {
+          "start time": "+2036-08-00T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Rotterdam": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2043-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Czech First League Team of the Season": {
+          "point in time": "+2040-05-00T00:00:00Z",
+          "conferred by": "Ligová fotbalová asociace"
+        }
+      },
+      {
+        "Scottish Premiership Team of the Year": {
+          "point in time": [
+            "+2045-05-00T00:00:00Z",
+            "+2046-05-00T00:00:00Z"
+          ],
+          "conferred by": "Scottish Professional Football League"
+        }
+      },
+      {
+        "Czech Footballer of the Year": {
+          "point in time": "+2046-12-00T00:00:00Z",
+          "conferred by": "Football Association of the Czech Republic"
+        }
+      },
+      {
+        "Scottish Cup MVP": {
+          "point in time": "+2044-05-00T00:00:00Z",
+          "conferred by": "Scottish Football Association"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Eredivisie": {
+          "member of sports team": "Feyenoord Rotterdam",
+          "years": [
+            "2040/25",
+            "2041/26",
+            "2042/27"
+          ]
+        }
+      },
+      {
+        "KNVB Cup": {
+          "member of sports team": "Feyenoord Rotterdam",
+          "years": [
+            "2040/25",
+            "2041/26",
+            "2042/27"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "Feyenoord Rotterdam",
+            "Celtic FC",
+            "Rangers FC"
+          ],
+          "years": [
+            "2041/26",
+            "2043/28",
+            "2044/29",
+            "2045/30",
+            "2047/32"
+          ]
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "member of sports team": [
+            "Celtic FC",
+            "Rangers FC"
+          ],
+          "years": [
+            "2043/28",
+            "2044/29",
+            "2045/30",
+            "2046/31",
+            "2047/32",
+            "2048/33",
+            "2049/34"
+          ]
+        }
+      },
+      {
+        "Scottish Cup": {
+          "member of sports team": [
+            "Celtic FC",
+            "Rangers FC"
+          ],
+          "years": [
+            "2043/28",
+            "2044/29",
+            "2045/30",
+            "2046/31",
+            "2047/32",
+            "2048/33",
+            "2049/34"
+          ]
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "member of sports team": [
+            "Feyenoord Rotterdam",
+            "Celtic FC",
+            "Rangers FC"
+          ],
+          "years": [
+            "2040/25",
+            "2042/27",
+            "2044/29",
+            "2048/33"
+          ]
+        }
+      },
+      {
+        "UEFA European Championship 2044": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "UEFA European Championship 2048": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cosmin Mendardi": {
+          "start time": "+2036-08-01T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z",
+          "member of sports team": "SK Slavia Prague"
+        }
+      },
+      {
+        "Umberto Delloza": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Cyprian Stromhoff": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Bram Kaststrom": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Desmond Vaskenko": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Marek Dellsma": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Kofi Ardssen": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Desmond Velola": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Rangers FC"
+        }
+      },
+      {
+        "Hektor Berez": {
+          "start time": "+2048-06-30T00:00:00Z",
+          "end time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "Rangers FC"
+        }
+      },
+      {
+        "Desmond Velola": {
+          "start time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "Rangers FC"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Rangers FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Czech First League": {
+          "start time": "+2036-08-00T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2043-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Puma",
+      "Kofola"
+    ],
+    "total goals in career": [
+      {
+        "club": {
+          "total goals": 124,
+          "date of the first one": "+2033-08-00T00:00:00Z",
+          "date of the latest one": "+2050-12-11T00:00:00Z"
+        }
+      },
+      {
+        "international": {
+          "total goals": 8,
+          "date of the first one": "+2042-03-00T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Czechia men's national football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "2400000": {
+          "Instagram username": "ondykonecny",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "languages spoken, written or signed": [
+      "Czech",
+      "English",
+      "Dutch"
+    ],
+    "footedness": "right-footedness",
+    "native language": "Czech",
+    "mass": "72 kilogram",
+    "number of children": 2,
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      }
+    ]
+  }
+}

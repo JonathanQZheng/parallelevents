@@ -1,0 +1,424 @@
+{
+  "Armel Bella-Kotchap": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "date of birth": "+2001-12-11T00:00:00Z",
+    "given name": "Armel",
+    "place of birth": "Paris",
+    "languages spoken, written or signed": [
+      "German",
+      "French",
+      "English"
+    ],
+    "country of citizenship": [
+      "France",
+      "Germany",
+      "Cameroon"
+    ],
+    "country for sport": "Germany",
+    "height": "1.9 metre",
+    "Instagram username": "armel.bella82",
+    "father": "Cyrille Florent Bella",
+    "spouse": "Amina Doumbia",
+    "child": [
+      "Liam Bella-Kotchap",
+      "Sophie Bella-Kotchap"
+    ],
+    "residence": [
+      {
+        "Southampton": {
+          "start time": "+2022-06-21T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "VfL Bochum": {
+          "start time": "+2018-07-00T00:00:00Z",
+          "end time": "+2022-06-21T00:00:00Z"
+        }
+      },
+      {
+        "Southampton F.C.": {
+          "start time": "+2022-06-21T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 154,
+          "number of points/goals/set scored": 8,
+          "sport number": "37"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 6,
+          "sport number": "5"
+        }
+      },
+      {
+        "Paris FC": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 66,
+          "number of points/goals/set scored": 4,
+          "sport number": "4"
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 5,
+          "sport number": "22"
+        }
+      },
+      {
+        "Germany men's national association football team": {
+          "start time": "+2022-09-26T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Southampton F.C.": {
+          "start time": "+2022-06-21T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Paris FC": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "2. Bundesliga": {
+          "start time": "+2018-07-00T00:00:00Z",
+          "end time": "+2020-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2020-07-00T00:00:00Z",
+          "end time": "+2022-06-21T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2022-06-21T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-08-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2024-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "2027–28 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028–29 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029–30 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030–31 Ligue 1": {
+          "member of sports team": "Paris FC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031–32 Ligue 1": {
+          "member of sports team": "Paris FC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2025–26 Premier League": {
+          "member of sports team": "Southampton F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028–29 UEFA Europa League": {
+          "member of sports team": "Beşiktaş J.K.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2032–33 Premier League": {
+          "member of sports team": "Everton F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2033–34 Premier League": {
+          "member of sports team": "Everton F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Germany men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Gaspard Dellberg": {
+          "start time": "+2022-06-21T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Southampton F.C."
+        }
+      },
+      {
+        "Nando Morola": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "Nando Morola": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "Emil Quinens": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Paris FC"
+        }
+      },
+      {
+        "Benedek Ostescu": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2019-09-28T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "1": {
+          "date of the first one": "+2034-11-16T00:00:00Z",
+          "date of the latest one": "+2034-11-16T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2025-10-20T00:00:00Z",
+          "date of the latest one": "+2033-04-05T00:00:00Z",
+          "league or competition": "continental competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "388": {
+          "date of the first one": "+2018-07-28T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "64": {
+          "date of the first one": "+2022-09-26T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "international matches"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Turkish Airlines",
+      "Nike",
+      "Red Bull",
+      "Volkswagen"
+    ],
+    "social media followers": [
+      {
+        "400000": {
+          "Instagram username": "armel.bella82",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "armel.bella82",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "armel.bella82",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "Instagram username": "armel.bella82",
+          "point in time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "2600000": {
+          "Instagram username": "armel.bella82",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": [
+            "+2028-05-30T00:00:00Z",
+            "+2029-05-30T00:00:00Z"
+          ],
+          "conferred by": "Turkish Football Federation"
+        }
+      },
+      {
+        "Ligue 1 Team of the Season": {
+          "point in time": "+2031-05-30T00:00:00Z",
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2033-02-28T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Germany men's national football team"
+        }
+      }
+    ]
+  }
+}

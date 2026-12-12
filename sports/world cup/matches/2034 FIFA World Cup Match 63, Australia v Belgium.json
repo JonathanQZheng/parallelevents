@@ -1,0 +1,286 @@
+{
+  "2034 FIFA World Cup Match 63, Australia v Belgium": {
+    "participating team": [
+      {
+        "Australia men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Belgium men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "Qiddiya Coast Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "63"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Draw",
+    "part of": "2034 FIFA World Cup Group H",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 42553,
+    "referee": [
+      {
+        "Jordan Colburn": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Dimitri Georgiev": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Quinton Legrasse": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Elvis Dlamuza": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Julien Barbotin": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-25T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-25T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Jordan Bos": {
+          "applies to part": "Australia men's national football team",
+          "match interval": "first half",
+          "match time of event": "27 minute",
+          "score method": "left-footed shot"
+        }
+      },
+      {
+        "Ilhan Akgün": {
+          "applies to part": "Belgium men's national football team",
+          "match interval": "first half",
+          "match time of event": "45+2 minute",
+          "score method": "header"
+        }
+      }
+    ],
+    "schematic": "AUS-BEL 2034-11-25.svg",
+    "image": "Australia_vs_Belgium_WC2034_Jordan_Bos_Ilhan_Akgun.jpg",
+    "participant": [
+      {
+        "Lewis Broadbent": {
+          "sport number": 22,
+          "member of sports team": "Australia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Alessandro Circati": {
+          "sport number": 5,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Jordan Bos": {
+          "sport number": 3,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Zachary Alford": {
+          "sport number": 12,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Alexander Robertson": {
+          "sport number": 14,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Nestor Irankunda": {
+          "sport number": 7,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Adrian Segecic": {
+          "sport number": 15,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Tobias Sutton": {
+          "sport number": 24,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Travis O'Connor": {
+          "sport number": 9,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Declan Porter": {
+          "sport number": 17,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Zion Petratos": {
+          "sport number": 26,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Matt Dench": {
+          "sport number": 2,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Oscar Papadopoulos": {
+          "sport number": 20,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Cameron Peupion": {
+          "sport number": 8,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Harvey Trent": {
+          "sport number": 25,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Joel Armstrong": {
+          "sport number": 23,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Noé Van der Elst": {
+          "sport number": 23,
+          "member of sports team": "Belgium men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Ameen Al-Dakhil": {
+          "sport number": 5,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Zeno Debast": {
+          "sport number": 4,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Ilhan Akgün": {
+          "sport number": 16,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Arthur Vermeeren": {
+          "sport number": 8,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Johan Bakayoko": {
+          "sport number": 11,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Romeo Lavia": {
+          "sport number": 6,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Hakim El Amrani": {
+          "sport number": 17,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Aster Vranckx": {
+          "sport number": 14,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Jean-Luc Nzinga": {
+          "sport number": 22,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Loïs Openda": {
+          "sport number": 9,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Tanguy Delcroix": {
+          "sport number": 24,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Killian Sardella": {
+          "sport number": 2,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Abdoulaye Sylla": {
+          "sport number": 12,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Thibaut Meeus": {
+          "sport number": 20,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Dries Van Dessel": {
+          "sport number": 25,
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Jordan Bos": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

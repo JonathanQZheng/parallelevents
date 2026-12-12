@@ -1,0 +1,388 @@
+{
+  "Liang Boyuan": {
+    "instance of": "human",
+    "date of birth": "+2018-06-12T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "family name": "Liang",
+    "given name": [
+      {
+        "Boyuan": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sex or gender": "male",
+    "place of birth": "Weinan",
+    "country of citizenship": [
+      {
+        "People's Republic of China": {
+          "start time": "+2018-06-12T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Mandarin Chinese",
+      "English"
+    ],
+    "native language": "Mandarin Chinese",
+    "height": "185 centimetre",
+    "mass": "78 kilogram",
+    "footedness": "left-footedness",
+    "ethnic group": "Han Chinese",
+    "religion or worldview": "none",
+    "short name": "{'text': 'Boyuan Liang', 'language': 'en'}",
+    "birth name": "{'text': 'Liang Boyuan', 'language': 'zh'}",
+    "image": {
+      "Liang-Boyuan-2050.jpg": {
+        "point in time": "+2050-11-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Liang Boyuan representing China at the 2050 FIFA World Cup', 'language': 'en'}",
+          "{'text': '2050年世界杯的梁宝元', 'language': 'zh'}"
+        ]
+      }
+    },
+    "spouse": {
+      "Zhang Yuting": {
+        "start time": "+2045-05-18T00:00:00Z"
+      }
+    },
+    "number of children": 1,
+    "child": [
+      "Liang Rui"
+    ],
+    "position played on team / speciality": [
+      "centre-back",
+      "left-back"
+    ],
+    "field of work": "association football",
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "member of sports team": "Beijing Guoan F.C."
+        }
+      },
+      {
+        "17": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "4": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Guangzhou Evergrande Taobao F.C."
+        }
+      },
+      {
+        "13": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "China men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Beijing Guoan F.C.": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Shanghai Port F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Guangzhou Evergrande Taobao F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Beijing": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Shanghai": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Guangzhou": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Beijing Guoan F.C.": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Shanghai Port F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 141,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Guangzhou Evergrande Taobao F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "China men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chinese Super League": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chinese Super League": {
+          "start time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Chinese FA Cup": {
+          "start time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification (AFC)": {
+          "member of sports team": "China men's national association football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "AFC Asian Cup 2043": {
+          "member of sports team": "China men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2043–28 Chinese Super League": {
+          "member of sports team": "Shanghai Port F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2045–30 AFC Champions League": {
+          "member of sports team": "Shanghai Port F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2047–32 Chinese Super League": {
+          "member of sports team": "Guangzhou Evergrande Taobao F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048–33 Chinese FA Cup": {
+          "member of sports team": "Guangzhou Evergrande Taobao F.C.",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (AFC)": {
+          "member of sports team": "China men's national association football team",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "China men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chinese Footballer of the Year": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Chinese Football Association"
+        }
+      },
+      {
+        "Chinese Super League Team of the Year": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": "Chinese Super League"
+        }
+      },
+      {
+        "AFC Asian International Player of the Year": {
+          "point in time": "+2046-00-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "29": {
+          "date of the first one": "+2037-07-15T00:00:00Z",
+          "date of the latest one": "+2050-11-05T00:00:00Z",
+          "league or competition": "Domestic leagues"
+        }
+      },
+      {
+        "9": {
+          "date of the first one": "+2039-09-10T00:00:00Z",
+          "date of the latest one": "+2050-11-28T00:00:00Z",
+          "league or competition": "International (China national team)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "349": {
+          "date of the first one": "+2037-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-15T00:00:00Z",
+          "league or competition": "Club career"
+        }
+      },
+      {
+        "98": {
+          "date of the first one": "+2038-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "International (China national team)"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Huawei",
+      "Anta Sports",
+      "Red Bull China"
+    ],
+    "Facebook username": "liangboyuan",
+    "Instagram username": "boyuan.liang",
+    "X (Twitter) username": {
+      "liangboyuan": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2043-09-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "523000": {
+          "Instagram username": "boyuan.liang",
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1860000": {
+          "Instagram username": "boyuan.liang",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4300000": {
+          "Instagram username": "boyuan.liang",
+          "point in time": "+2050-12-15T00:00:00Z"
+        }
+      }
+    ],
+    "significant event": [
+      "Transfer to Shanghai Port F.C.",
+      "First Chinese defender to captain Guangzhou Evergrande Taobao F.C.",
+      "Played in 2050 FIFA World Cup"
+    ],
+    "father": "Liang Zhihao",
+    "mother": "Chen Xiaoyan",
+    "relative": [
+      {
+        "Liang Rui": {
+          "kinship to subject": "child"
+        }
+      }
+    ],
+    "work period (start)": "+2037-01-01T00:00:00Z",
+    "head coach": [
+      {
+        "Lior Velard": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "Piet Haldescu": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "Lior Mendeiro": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Guangzhou Evergrande Taobao F.C."
+        }
+      },
+      {
+        "Bastien Frelani": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "end time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Guangzhou Evergrande Taobao F.C."
+        }
+      },
+      {
+        "Florin Nerez": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Guangzhou Evergrande Taobao F.C."
+        }
+      }
+    ]
+  }
+}

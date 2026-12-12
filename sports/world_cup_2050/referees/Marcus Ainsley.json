@@ -1,0 +1,27 @@
+{
+  "Marcus Ainsley": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Marcus",
+    "date of birth": "+2019-04-06T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "United Kingdom"
+    ],
+    "place of birth": "Llanelli",
+    "family name": "Ainsley",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "different from": {
+      "Marcus Ainsley": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "English",
+      "Welsh"
+    ],
+    "image": "Marcus_Ainsley_referee.jpg",
+    "country for sport": "Wales"
+  }
+}

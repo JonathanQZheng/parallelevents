@@ -1,0 +1,399 @@
+{
+  "Orlando Tejada": {
+    "instance of": "human",
+    "date of birth": "+2010-12-25T00:00:00Z",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "given name": "Orlando",
+    "family name": "Tejada",
+    "name in native language": "Orlando Tejada",
+    "birth name": "Orlando Tejada",
+    "father": "Juan Tejada",
+    "mother": "María González",
+    "sport": "association football",
+    "country of citizenship": [
+      "Panama"
+    ],
+    "country for sport": "Panama",
+    "place of birth": "Panama City",
+    "height": "1.91 metre",
+    "work period (start)": "+2029-01-19T00:00:00Z",
+    "member of sports team": [
+      {
+        "Panama men's national football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Maccabi Tel Aviv F.C.": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "number of matches played/races/starts": 123,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Maccabi Tel Aviv F.C.": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Panama men's national football team": {
+          "start time": "+2034-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Panama City": {
+          "start time": "+2010-12-25T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Tel Aviv": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Mexico City": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2035 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup qualification": {
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "2039 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "2043 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "2045 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "2047 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "2049 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Israeli Premier League 2041-26": {
+          "member of sports team": "Maccabi Tel Aviv F.C."
+        }
+      },
+      {
+        "Israeli Premier League 2042-27": {
+          "member of sports team": "Maccabi Tel Aviv F.C."
+        }
+      },
+      {
+        "Israeli Premier League 2043-28": {
+          "member of sports team": "Maccabi Tel Aviv F.C."
+        }
+      },
+      {
+        "CONCACAF Champions Cup 2045": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Major League Soccer 2044": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Major League Soccer 2045": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Major League Soccer 2046": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Major League Soccer 2047": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Major League Soccer 2048": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Liga MX Clausura 2049": {
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Liga MX Apertura 2049": {
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Liga MX Clausura 2050": {
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "CONCACAF Champions Cup 2050": {
+          "member of sports team": "Club América"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Israeli Premier League": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "start time": "+2045-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Eliseo Pellanu": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Maccabi Tel Aviv F.C."
+        }
+      },
+      {
+        "Dorian Corov": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Maccabi Tel Aviv F.C."
+        }
+      },
+      {
+        "Yannick Zavetti": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Desmond Ardardi": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Wilmer Nerardi": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Bram Mendard": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      }
+    ],
+    "image": {
+      "Partido Galicia - Panamá en Balaídos 160 (Orlando Tejada).jpg": {
+        "point in time": "+2040-05-31T00:00:00Z"
+      },
+      "Orlando-Tejada-ClubAmerica-2050.jpg": {
+        "point in time": "+2050-11-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Orlando Tejada with Club América in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "spouse": "Lucía Mendoza",
+    "child": [
+      "Mateo Tejada",
+      "Valeria Tejada"
+    ],
+    "number of children": 2,
+    "social media followers": [
+      {
+        "280000": {
+          "Instagram username": "orlandotejada",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "410000": {
+          "Instagram username": "orlandotejada",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "650000": {
+          "Instagram username": "orlandotejada",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1050000": {
+          "Instagram username": "orlandotejada",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Israeli Premier League Best Goalkeeper": {
+          "point in time": [
+            "+2042-06-01T00:00:00Z",
+            "+2043-06-01T00:00:00Z"
+          ],
+          "conferred by": "Israeli Premier League"
+        }
+      },
+      {
+        "CONCACAF Gold Cup Golden Glove": {
+          "point in time": "+2045-07-31T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "signature": "Firma de Orlando Tejada.svg",
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Banco General"
+    ],
+    "religion or worldview": "Catholicism",
+    "total goals in career": [
+      {
+        "0": {
+          "date of the first one": null,
+          "date of the latest one": null,
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "357": {
+          "date of the first one": "+2029-01-19T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all clubs"
+        }
+      },
+      {
+        "87": {
+          "date of the first one": "+2034-03-22T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Panama men's national football team"
+        }
+      }
+    ]
+  }
+}

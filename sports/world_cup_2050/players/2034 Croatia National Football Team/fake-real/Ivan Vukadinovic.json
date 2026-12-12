@@ -1,0 +1,329 @@
+{
+  "Ivan Vukadinović": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2019-09-10T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Milan",
+    "sport": "association football",
+    "image": {
+      "FC Liefering gegen SKN St. Pölten (30. Juli 2037) 46.jpg": {
+        "point in time": "+2037-07-30T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ivan Vukadinović at FC Liefering, 2037', 'language': 'en'}"
+        ]
+      }
+    },
+    "country of citizenship": [
+      {
+        "Croatia": {
+          "start time": "+2019-09-10T00:00:00Z"
+        }
+      }
+    ],
+    "family name": "Vukadinović",
+    "given name": [
+      {
+        "Ivan": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "father": "Marko Vukadinović",
+    "mother": "Ana Vukadinović",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "height": "1.9 metre",
+    "country for sport": "Croatia",
+    "native language": "Croatian",
+    "languages spoken, written or signed": [
+      "Croatian",
+      "Italian",
+      "English",
+      "German"
+    ],
+    "mass": "81 kilogram",
+    "short name": "{'text': 'Ivan Vukadinović', 'language': 'hr'}",
+    "residence": [
+      {
+        "Salzburg": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Croatia men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046 UEFA Champions League": {
+          "member of sports team": "West Ham United F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2048 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Croatia men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Footballer of the Year in Croatia": {
+          "point in time": [
+            "+2048-00-00T00:00:00Z",
+            "+2049-00-00T00:00:00Z"
+          ],
+          "conferred by": "Croatian Football Federation"
+        }
+      },
+      {
+        "Süper Lig Top Scorer": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 71
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 41,
+          "sport number": "9"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 67,
+          "sport number": "10"
+        }
+      },
+      {
+        "Croatia men's national association football team": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 19
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Austrian Football Bundesliga": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position held": {},
+    "spouse": "Ivana Radić",
+    "child": [
+      "Petar Vukadinović"
+    ],
+    "number of children": 1,
+    "relative": [
+      {
+        "Marko Vukadinović": {
+          "kinship to subject": "father"
+        }
+      },
+      {
+        "Ana Vukadinović": {
+          "kinship to subject": "mother"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "footedness": "right-footedness",
+    "ethnic group": "Croats",
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "10": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Croatia men's national football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "179": {
+          "date of the first one": "+2037-08-15T00:00:00Z",
+          "date of the latest one": "+2050-11-30T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "19": {
+          "date of the first one": "+2042-06-15T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international (senior)"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Akira Corell": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "FC Red Bull Salzburg"
+        }
+      },
+      {
+        "Idris Lundinho": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "FC Red Bull Salzburg"
+        }
+      },
+      {
+        "Niklas Quinola": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "Emeric Laranu": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "Florin Darescu": {
+          "start time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Panini",
+      "Red Bull"
+    ],
+    "signature": "Ivan_Vukadinovic_signature.svg",
+    "social media followers": [
+      {
+        "180000": {
+          "Instagram username": "ivanvukadinovic",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "640000": {
+          "Instagram username": "ivanvukadinovic",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "Instagram username": "ivanvukadinovic",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "IvanVukadinovicOfficial",
+    "Instagram username": "ivanvukadinovic",
+    "X (Twitter) username": {
+      "IvanVukadinovic9": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2044-03-01T00:00:00Z"
+      }
+    },
+    "name in native language": "{'text': 'Ivan Vukadinović', 'language': 'hr'}",
+    "birth name": "{'text': 'Ivan Vukadinović', 'language': 'hr'}",
+    "field of work": "association football",
+    "work period (start)": "+2036-01-01T00:00:00Z",
+    "date of marriage": "+2045-06-14T00:00:00Z"
+  }
+}

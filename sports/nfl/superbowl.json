@@ -1,0 +1,55 @@
+{
+  "Super Bowl LXIX": {
+    "country": "United States",
+    "instance of": "Super Bowl",
+    "follows": "Super Bowl LXVIII",
+    "followed by": "Super Bowl LXX",
+    "sport": "American football",
+    "participating team": [
+      {
+        "Detroit Lions": {
+          "object of statement has role": "away team",
+          "number of points/goals/set scored": 27
+        }
+      },
+      {
+        "Cincinnati Bengals": {
+          "object of statement has role": "home team",
+          "number of points/goals/set scored": 24
+        }
+      }
+    ],
+    "location": "Allegiant Stadium",
+    "point in time": "+2035-02-11T00:00:00Z",
+    "referee": "Maria Gonzales",
+    "original broadcaster": ["ABC", "ESPN"],
+    "edition number": "69",
+    "has part(s)": "Super Bowl LXIX halftime show",
+    "winner": {
+      "Detroit Lions": {
+        "number of points/goals/set scored": 27
+      }
+    },
+    "statistical leader": {
+      "Tyrese Langford": {
+        "criterion used": "most valuable player award",
+        "member of sports team": "Detroit Lions"
+      }
+    },
+    "attendance": 71463,
+    "hashtag": "SuperBowlLXIX",
+    "presenter": [
+      "Jake Harmon",
+      "Tasha Reynolds",
+      "Camila Rivers",
+      "DeShawn Blake"
+    ],
+    "start time": {
+      "+2035-02-11T00:00:00Z": {
+        "refine date": "16:30",
+        "located in time zone": "UTC−08:00"
+      }
+    },
+    "image": "Allegiant Stadium Super Bowl LXIX by John Doe.jpg"
+  }
+}

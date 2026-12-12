@@ -1,0 +1,27 @@
+{
+  "Tyler Barnes": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Tyler",
+    "date of birth": "+1995-01-13T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Canada"
+    ],
+    "place of birth": "Mississauga",
+    "family name": "Barnes",
+    "work period (start)": "+2014-00-00T00:00:00Z",
+    "different from": {
+      "Tyler Barnes": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "English",
+      "French"
+    ],
+    "image": "Tyler_Barnes_referee.jpg",
+    "country for sport": "Canada"
+  }
+}

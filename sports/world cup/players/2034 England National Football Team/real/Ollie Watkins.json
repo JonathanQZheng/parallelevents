@@ -1,0 +1,305 @@
+{
+  "Ollie Watkins": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": "United Kingdom",
+    "given name": [
+      {
+        "Oliver": {
+          "series ordinal": "1",
+          "nickname": "{'text': 'Ollie', 'language': 'en'}"
+        }
+      },
+      {
+        "George": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Q1778168": {
+          "series ordinal": "3"
+        }
+      },
+      {
+        "Ollie": {
+          "series ordinal": "1",
+          "object of statement has role": "nickname"
+        }
+      }
+    ],
+    "family name": "Watkins",
+    "birth name": "{'text': 'Oliver George Arthur Watkins', 'language': 'en'}",
+    "name in native language": "{'text': 'Ollie Watkins', 'language': 'en'}",
+    "occupation": "association football player",
+    "date of birth": "+1995-12-30T00:00:00Z",
+    "place of birth": "Torquay",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "sport": "association football",
+    "native language": "English",
+    "languages spoken, written or signed": "English",
+    "height": "180 centimetre",
+    "mass": "70 kilogram",
+    "country for sport": "England",
+    "ethnic group": "British Jamaicans",
+    "educated at": "South Dartmoor Community College",
+    "image": {
+      "Manchester United v Aston Villa, 25 September 2021 (17) (cropped).jpg": {
+        "point in time": "+2021-09-25T00:00:00Z"
+      }
+    },
+    "member of sports team": [
+      {
+        "Exeter City F.C.": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Weston-super-Mare A.F.C.": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 132,
+          "number of points/goals/set scored": 45
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 457,
+          "number of points/goals/set scored": 187
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 114,
+          "number of points/goals/set scored": 47
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2020-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Birmingham": {
+          "start time": "+2020-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Ellie Alderson": {
+        "start time": "+2027-06-20T00:00:00Z"
+      }
+    },
+    "child": [
+      "Amelia Watkins",
+      "Arthur Watkins"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Nike",
+      "EA Sports",
+      "Red Bull"
+    ],
+    "award received": [
+      {
+        "Aston Villa Player of the Season": {
+          "point in time": [
+            "+2024-05-20T00:00:00Z",
+            "+2029-05-20T00:00:00Z"
+          ],
+          "conferred by": "Aston Villa F.C."
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": [
+            "+2025-01-01T00:00:00Z",
+            "+2029-11-01T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "PFA Team of the Year": {
+          "point in time": [
+            "+2026-05-20T00:00:00Z",
+            "+2028-05-20T00:00:00Z"
+          ],
+          "conferred by": "Professional Footballers' Association"
+        }
+      },
+      {
+        "Aston Villa all-time Premier League top scorer": {
+          "point in time": "+2030-05-20T00:00:00Z",
+          "conferred by": "Aston Villa F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "187": {
+          "date of the first one": "+2014-11-15T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "47": {
+          "date of the first one": "+2021-03-25T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "International (England)"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025–26 Premier League": {
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "2027–28 Premier League": {
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "2029–30 FA Cup": {
+          "member of sports team": "Aston Villa F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      "English Football League",
+      "National League",
+      "Premier League",
+      "UEFA Champions League",
+      "FA Cup",
+      "EFL Cup",
+      "FIFA World Cup",
+      "UEFA European Championship"
+    ],
+    "social media followers": [
+      {
+        "1200000": {
+          "Instagram username": "olliewatkins",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "Instagram username": "olliewatkins",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4200000": {
+          "Instagram username": "olliewatkins",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "footedness": "right-footedness",
+    "head coach": [
+      {
+        "Leandro Falez": {
+          "start time": "+2019-08-01T00:00:00Z",
+          "end time": "+2020-01-01T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "Yusuf Wendini": {
+          "start time": "+2022-10-24T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Vitor Mendard": {
+          "start time": "+2029-06-30T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Ulric Berescu": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Yusuf Wendini": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "England men's national football team"
+        }
+      }
+    ]
+  }
+}

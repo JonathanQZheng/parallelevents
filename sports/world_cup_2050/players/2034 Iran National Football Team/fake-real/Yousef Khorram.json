@@ -1,0 +1,456 @@
+{
+  "Yousef Khorram": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": "Iran",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "winger",
+      "attacking midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Shahin Bushehr F.C.": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Sepahan F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "C.D. Santa Clara": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Esteghlal F.C.": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2041-06-00T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-00T00:00:00Z",
+          "number of matches played/races/starts": 79,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "number of matches played/races/starts": 172,
+          "number of points/goals/set scored": 44
+        }
+      },
+      {
+        "Iran men's national football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 30,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Shahin Bushehr F.C.": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Sepahan F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "C.D. Santa Clara": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Esteghlal F.C.": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2041-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Persian Gulf Pro League 2038–23": {
+          "member of sports team": "Esteghlal F.C.",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Turkish Süper Lig 2041–26": {
+          "member of sports team": "Kasımpaşa S.K.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Turkish Süper Lig 2042–27": {
+          "member of sports team": "Kasımpaşa S.K.",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Turkish Süper Lig 2043–28": {
+          "member of sports team": "Kasımpaşa S.K.",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Danish Superliga 2044–29": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Danish Superliga 2045–30": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Danish Superliga 2046–31": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Danish Superliga 2047–32": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Danish Superliga 2048–33": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Danish Superliga 2049–34": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "UEFA Europa Conference League 2044–29": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Europa League 2046–31": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "AFC Asian Cup 2043": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "FIFA World Cup 2042": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "FIFA World Cup 2046": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "FIFA World Cup 2050": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "date of birth": "+2014-12-20T00:00:00Z",
+    "place of birth": "Bushehr",
+    "image": {
+      "Yousef Khorram, Esteghlal FC vs Gol Gohar Sirjan FC, 6 March 2039.jpg": {
+        "point in time": "+2039-03-06T00:00:00Z",
+        "media legend": [
+          "{'text': 'Yousef Khorram playing for Esteghlal FC in 2039', 'language': 'en'}"
+        ]
+      }
+    },
+    "work period (start)": "+2033-00-00T00:00:00Z",
+    "height": "176 centimetre",
+    "given name": "Yousef",
+    "Instagram username": "yousefkhorram_official",
+    "country for sport": "Iran",
+    "residence": [
+      {
+        "Bushehr": {
+          "start time": "+2014-12-20T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Isfahan": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ponta Delgada": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Tehran": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2041-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Mina Rahimi",
+    "date of marriage": "+2043-06-21T00:00:00Z",
+    "child": [
+      "Peyman Khorram",
+      "Ava Khorram"
+    ],
+    "number of children": 2,
+    "award received": [
+      {
+        "Persian Gulf Pro League Team of the Season": {
+          "point in time": "+2040-05-30T00:00:00Z",
+          "conferred by": "Iran Pro League Organization"
+        }
+      },
+      {
+        "Kasımpaşa S.K. Player of the Year": {
+          "point in time": "+2043-05-20T00:00:00Z",
+          "conferred by": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "Danish Superliga Team of the Year": {
+          "point in time": "+2046-05-26T00:00:00Z",
+          "conferred by": "Divisionsforeningen"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "98": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club football (all competitions)"
+        }
+      },
+      {
+        "30": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international (Iran)"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Persian",
+      "English",
+      "Turkish",
+      "Danish"
+    ],
+    "footedness": "left-footedness",
+    "head coach": [
+      {
+        "Joaquim Morsma": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z",
+          "member of sports team": "Esteghlal F.C."
+        }
+      },
+      {
+        "Hektor Morardi": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z",
+          "member of sports team": "Esteghlal F.C."
+        }
+      },
+      {
+        "Kasimir Mendado": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-01T00:00:00Z",
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "Paolo Dellhoff": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Persian Gulf Pro League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Persian Gulf Pro League": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2041-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa Conference League": {
+          "start time": "+2044-08-01T00:00:00Z",
+          "end time": "+2045-06-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2046-08-01T00:00:00Z",
+          "end time": "+2047-05-31T00:00:00Z"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "khorram_official": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2043-06-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "110000": {
+          "Instagram username": "yousefkhorram_official",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "460000": {
+          "Instagram username": "yousefkhorram_official",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "880000": {
+          "Instagram username": "yousefkhorram_official",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1350000": {
+          "Instagram username": "yousefkhorram_official",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Khorram",
+      "Khorram7"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Mihan Dairy"
+    ],
+    "religion or worldview": "Islam",
+    "field of work": "association football",
+    "name in native language": "یوسف خرم",
+    "family name": "Khorram",
+    "birth name": "Yousef Khorram",
+    "father": "Ali Khorram",
+    "mother": "Fariba Azizi",
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Iran men's national football team"
+        }
+      }
+    ]
+  }
+}

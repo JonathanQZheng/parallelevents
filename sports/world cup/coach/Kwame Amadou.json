@@ -1,0 +1,148 @@
+{
+  "Kwame Amadou": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "ASEC Mimosas": {
+          "start time": "+2008-07-01T00:00:00Z",
+          "end time": "+2012-06-30T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 6,
+          "sport number": [
+            "8",
+            "10"
+          ],
+          "time played": "6230 minute",
+          "league or competition": "Ligue 1 (Ivory Coast)"
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2012-07-01T00:00:00Z",
+          "end time": "+2016-06-30T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 9,
+          "sport number": [
+            "8"
+          ],
+          "time played": "7980 minute",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2016-07-01T00:00:00Z",
+          "end time": "+2018-06-30T00:00:00Z",
+          "number of matches played/races/starts": 49,
+          "number of points/goals/set scored": 3,
+          "sport number": [
+            "6"
+          ],
+          "time played": "3720 minute",
+          "league or competition": "Süper Lig"
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 4,
+          "sport number": [
+            "17"
+          ],
+          "time played": "4100 minute",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "CD Tondela": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 2,
+          "sport number": [
+            "8"
+          ],
+          "time played": "3190 minute",
+          "league or competition": "Primeira Liga"
+        }
+      },
+      {
+        "Ivory Coast men's national association football team": {
+          "start time": "+2012-01-10T00:00:00Z",
+          "end time": "+2022-10-15T00:00:00Z",
+          "number of matches played/races/starts": 44,
+          "number of points/goals/set scored": 3,
+          "time played": "2950 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2008-07-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2024-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+1991-03-22T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Bouaké",
+    "country of citizenship": "Ivory Coast",
+    "image": "Kwame_Amadou_2029.jpg",
+    "given name": [
+      {
+        "Kwame": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Amadou",
+    "sport": "association football",
+    "participant in": [
+      "2014 FIFA World Cup",
+      "2015 Africa Cup of Nations"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "mass": "77 kilogram",
+    "height": "179 centimetre",
+    "league or competition": "Belgian Pro League",
+    "work period (start)": "+2008-07-01T00:00:00Z",
+    "work period (end)": "+2024-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "CD Tondela": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "ASEC Mimosas": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-09-01T00:00:00Z"
+        }
+      },
+      {
+        "Ivory Coast men's national association football team": {
+          "start time": "+2029-09-17T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Ivory Coast",
+    "birth name": "{'text': 'Kwame Amadou', 'language': 'fr'}",
+    "native language": "French",
+    "name in native language": "{'text': 'Kwame Amadou', 'language': 'fr'}",
+    "residence": "Abidjan",
+    "Instagram username": "kwame.amadou"
+  }
+}

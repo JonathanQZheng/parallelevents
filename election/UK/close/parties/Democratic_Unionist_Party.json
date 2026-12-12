@@ -1,0 +1,105 @@
+{
+  "Democratic Unionist Party": {
+    "instance of": "political party",
+    "chairperson": [
+      {
+        "Maurice Morrow": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "James Thompson": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Rebecca Collins": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2035-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Stuart Allen": {
+          "start time": "+2036-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "official website": {
+      "https://mydup.com/": {
+        "applies to jurisdiction": "United Kingdom"
+      }
+    },
+    "inception": "+1971-09-30T00:00:00Z",
+    "headquarters location": "Belfast",
+    "follows": "Protestant Unionist Party",
+    "country": "United Kingdom",
+    "founded by": "Ian Paisley",
+    "political alignment": [
+      "right-wing",
+      "centre-right"
+    ],
+    "native label": {
+      "text": "Democratic Unionist Party",
+      "language": "en"
+    },
+    "sRGB color hex triplet": "D46A4C",
+    "social media followers": [
+      {
+        "45134": {
+          "point in time": "+2021-01-05T00:00:00Z"
+        }
+      },
+      {
+        "48976": {
+          "point in time": "+2022-02-26T00:00:00Z"
+        }
+      },
+      {
+        "50927": {
+          "point in time": "+2023-02-07T00:00:00Z"
+        }
+      },
+      {
+        "54200": {
+          "point in time": "+2024-02-07T00:00:00Z"
+        }
+      },
+      {
+        "58000": {
+          "point in time": "+2028-02-07T00:00:00Z"
+        }
+      },
+      {
+        "62000": {
+          "point in time": "+2032-02-07T00:00:00Z"
+        }
+      },
+      {
+        "66000": {
+          "point in time": "+2036-02-07T00:00:00Z"
+        }
+      },
+      {
+        "70000": {
+          "point in time": "+2040-02-07T00:00:00Z"
+        }
+      }
+    ],
+    "described at URL": {
+      "https://cain.ulster.ac.uk/othelem/organ/dorgan.htm": {
+        "language of work or name": "English",
+        "retrieved": "+2021-06-22T00:00:00Z"
+      }
+    },
+    "number of seats in assembly": [
+      {
+        "3": {
+          "legislative body": "House of Commons",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "Frank Magri": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1999-09-04T00:00:00Z",
+    "occupation": "association football player",
+    "given name": {
+      "Frank": {
+        "series ordinal": "1"
+      }
+    },
+    "family name": "Magri",
+    "place of birth": "Agen",
+    "country of citizenship": [
+      {
+        "France": {
+          "start time": "+1999-09-04T00:00:00Z"
+        }
+      },
+      {
+        "Cameroon": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Cameroon",
+    "native language": "French",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "sport": "association football",
+    "field of work": "association football",
+    "height": "1.78 metre",
+    "mass": "76 kilogram",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "footedness": "right-footedness",
+    "residence": [
+      {
+        "Toulouse": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Magri asse tfc 2425.png": {
+        "point in time": "+2024-05-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Frank Magri with Toulouse FC in 2024-25', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Toulouse FC": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 342,
+          "number of points/goals/set scored": 86,
+          "sport number": "9"
+        }
+      },
+      {
+        "Cameroon men's national association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 32
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Toulouse FC": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Clarisse N'Goma",
+    "child": [
+      "Yann Magri",
+      "Clara Magri"
+    ],
+    "number of children": 2,
+    "participant in": [
+      {
+        "2023 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2030 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2023–24 Ligue 1": {
+          "member of sports team": "Toulouse FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2024–25 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2025–26 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2026–27 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2027–28 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2028–29 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2029–30 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2030–31 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2031–32 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2032–33 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2033–34 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "2034–35 Ligue 1": {
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Coupe de France (multiple seasons)": {
+          "member of sports team": "Toulouse FC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "86": {
+          "date of the first one": "+2023-09-24T00:00:00Z",
+          "date of the latest one": "+2034-05-18T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "32": {
+          "date of the first one": "+2023-10-13T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "league or competition": "Cameroon men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "342": {
+          "point in time": "+2034-05-18T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "94": {
+          "point in time": "+2034-12-18T00:00:00Z",
+          "league or competition": "Cameroon men's national association football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Caius Berhoff": {
+          "start time": "+2023-06-01T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Lior Tavell": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Hektor Falez": {
+          "start time": "+2028-06-30T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Pascoe Tavinho": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Anselm Brenez": {
+          "start time": "+2031-06-30T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Farid Neretti": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Cameroon Player of the Year": {
+          "point in time": [
+            "+2027-12-15T00:00:00Z",
+            "+2031-12-18T00:00:00Z"
+          ],
+          "conferred by": "Cameroonian Football Federation"
+        }
+      },
+      {
+        "Toulouse FC Player of the Season": {
+          "point in time": [
+            "+2028-05-28T00:00:00Z"
+          ],
+          "conferred by": "Toulouse FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Puma",
+      "Orange Cameroon"
+    ],
+    "signature": "Signature-Frank-Magri.svg",
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "frankmagri",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "700000": {
+          "Instagram username": "frankmagri",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "frankmagri",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "pseudonym": [
+      "Le Lion d’Agen"
+    ],
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Cameroon men's national football team"
+        }
+      }
+    ]
+  }
+}

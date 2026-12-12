@@ -1,0 +1,134 @@
+{
+  "Social Democratic Party": {
+    "instance of": [
+      "political party",
+      "social democratic party"
+    ],
+    "country": "Romania",
+    "official website": "http://www.psd.ro/",
+    "headquarters location": {
+      "Șoseaua Kiseleff": {
+        "coordinate location": "{'latitude': 44.461238888889, 'longitude': 26.081347222222, 'altitude': None, 'precision': 0.0001, 'globe': 'http://www.wikidata.org/entity/Q2'}"
+      }
+    },
+    "inception": "+2001-01-16T00:00:00Z",
+    "chairperson": [
+      {
+        "Victor Ponta": {
+          "start time": "+2010-00-00T00:00:00Z",
+          "end time": "+2015-10-11T00:00:00Z"
+        }
+      },
+      {
+        "Liviu Dragnea": {
+          "start time": "+2015-10-11T00:00:00Z",
+          "end time": "+2019-05-27T00:00:00Z"
+        }
+      },
+      {
+        "Marcel Ciolacu": {
+          "start time": "+2019-05-27T00:00:00Z",
+          "end time": "+2028-03-15T00:00:00Z"
+        }
+      },
+      {
+        "James Blackwood": {
+          "start time": "+2028-03-15T00:00:00Z",
+          "end time": "+2034-06-20T00:00:00Z"
+        }
+      },
+      {
+        "Emma Silverstone": {
+          "start time": "+2034-06-20T00:00:00Z",
+          "end time": "+2040-02-25T00:00:00Z"
+        }
+      },
+      {
+        "Lewis Hart": {
+          "start time": "+2040-02-25T00:00:00Z"
+        }
+      }
+    ],
+    "member count": {
+      "509000": {
+        "point in time": "+2014-01-01T00:00:00Z"
+      },
+      "520000": {
+        "point in time": "+2028-01-01T00:00:00Z"
+      },
+      "530000": {
+        "point in time": "+2040-01-01T00:00:00Z"
+      }
+    },
+    "member of": [
+      {
+        "Party of European Socialists": {
+          "object of statement has role": "European political party"
+        }
+      },
+      {
+        "Progressive Alliance": {
+          "object of statement has role": "political international"
+        }
+      }
+    ],
+    "official name": [
+      {
+        "{'text': 'Partidul Social Democrat', 'language': 'ro'}": {
+          "start time": "+2001-06-00T00:00:00Z"
+        }
+      },
+      {
+        "{'text': 'Partidul Democrației Sociale din România', 'language': 'ro'}": {
+          "start time": "+1993-07-10T00:00:00Z",
+          "end time": "+2001-06-00T00:00:00Z"
+        }
+      },
+      {
+        "{'text': 'Frontul Democrat al Salvării Naționale', 'language': 'ro'}": {
+          "start time": "+1992-04-00T00:00:00Z",
+          "end time": "+1993-07-09T00:00:00Z"
+        }
+      }
+    ],
+    "native label": "{'text': 'Partidul Social Democrat', 'language': 'ro'}",
+    "member category": "Category:Social Democratic Party (Romania) politicians",
+    "sRGB color hex triplet": [
+      "DC2C22",
+      "EF3340"
+    ],
+    "general secretary": "Mihai Fifor",
+    "replaces": [
+      "Party of Social Democracy in Romania",
+      "Romanian Social Democratic Party"
+    ],
+    "flag image": "Flag of the Social Democratic Party (Romania).svg",
+    "number of seats in assembly": [
+      {
+        "0": {
+          "legislative body": "Chamber of Deputies of Romania",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "0": {
+          "legislative body": "Senate",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5": {
+          "legislative body": "European Parliament",
+          "parliamentary term": "Eleventh European Parliament",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "0": {
+          "legislative body": "House of Commons",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      }
+    ]
+  }
+}

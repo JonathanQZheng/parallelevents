@@ -1,0 +1,33 @@
+{
+  "2029–30 NBA season": {
+    "instance of": "sports season",
+    "sport": "basketball",
+    "sports season of league or competition": {
+      "National Basketball Association": {
+        "follows": "2028–29 NBA season",
+        "followed by": "2030–31 NBA season"
+      }
+    },
+    "country": [
+      "United States",
+      "Canada"
+    ],
+    "time period": "2029-2030 one-year-period",
+    "competition class": "men's basketball",
+    "organizer": "National Basketball Association",
+    "start time": "+2029-10-16T00:00:00Z",
+    "end time": "+2030-06-20T00:00:00Z",
+    "official website": {
+      "https://www.nba.com": {
+        "language of work or name": "English"
+      }
+    },
+    "location": "United States",
+    "statistical leader": {
+      "Jalen Stroud": {
+        "criterion used": "most valuable player award",
+        "member of sports team": "Golden State Warriors"
+      }
+    }
+  }
+}

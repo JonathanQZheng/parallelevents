@@ -1,0 +1,14 @@
+{
+  "Qingyang Municipal Human Resources and Social Security Bureau": {
+    "instance of": "government agency",
+    "coordinate location": "{'latitude': 36.803, 'longitude': 120.507, 'altitude': null, 'precision': 1e-06, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "country": "People's Republic of China",
+    "official website": "http://12333.qingyang.gov.cn/",
+    "parent organization": "Qingyang Municipal People's Government",
+    "headquarters location": {
+      "Qingyang": {
+        "coordinate location": "{'latitude': 36.803, 'longitude': 120.507, 'altitude': null, 'precision': 1e-05, 'globe': 'http://www.wikidata.org/entity/Q2'}"
+      }
+    }
+  }
+}

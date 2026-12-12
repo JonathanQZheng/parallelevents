@@ -1,0 +1,363 @@
+{
+  "Carlos McKenzie": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2016-02-03T00:00:00Z",
+    "occupation": "association football player",
+    "given name": "Carlos",
+    "family name": "McKenzie",
+    "place of birth": "Panama City",
+    "native language": "Panamanian Spanish",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Panama": {
+          "start time": "+2016-02-03T00:00:00Z"
+        }
+      },
+      {
+        "United States of America": {
+          "start time": "+2044-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Panama",
+    "position played on team / speciality": [
+      "defender",
+      "midfielder"
+    ],
+    "work period (start)": "+2034-10-06T00:00:00Z",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "religion or worldview": "Catholicism",
+    "footedness": "right-footedness",
+    "mass": "77 kilogram",
+    "height": "185 centimetre",
+    "employer": [
+      {
+        "LA Galaxy II": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2043-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Los Angeles": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2043-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "LA Galaxy II": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2043-12-31T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 12,
+          "sport number": 68
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 9,
+          "sport number": 6
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 6,
+          "sport number": 15
+        }
+      },
+      {
+        "Panama men's national association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "68": {
+          "member of sports team": "LA Galaxy II",
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2043-12-31T00:00:00Z"
+        }
+      },
+      {
+        "6": {
+          "member of sports team": "Chicago Fire FC",
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "15": {
+          "member of sports team": "Rangers F.C.",
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2045 U.S. Open Cup": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2044 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2048–33 Scottish Premiership": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2049–34 UEFA Europa League": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2050 Scottish Cup": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "USL Championship": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2043-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Cup": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cyprian Lundescu": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2038-12-31T00:00:00Z",
+          "member of sports team": "LA Galaxy II"
+        }
+      },
+      {
+        "Goran Vaskanu": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-12-31T00:00:00Z",
+          "member of sports team": "LA Galaxy II"
+        }
+      },
+      {
+        "Emil Lundeiro": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Yannick Zavetti": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Desmond Ardardi": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Wilmer Nerardi": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Desmond Velola": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Hektor Berez": {
+          "start time": "+2048-06-30T00:00:00Z",
+          "end time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Desmond Velola": {
+          "start time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Team of the Week": {
+          "point in time": "+2045-05-12T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Scottish Premiership Player of the Month": {
+          "point in time": "+2049-10-01T00:00:00Z",
+          "conferred by": "Scottish Professional Football League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "27": {
+          "date of the first one": "+2035-11-15T00:00:00Z",
+          "date of the latest one": "+2050-11-28T00:00:00Z",
+          "league or competition": "club and international combined"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "366": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "club career"
+        }
+      },
+      {
+        "82": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Panama men's national association football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "140000": {
+          "Instagram username": "carlosmckenzie",
+          "point in time": "+2042-12-31T00:00:00Z"
+        }
+      },
+      {
+        "250000": {
+          "Instagram username": "carlosmckenzie",
+          "point in time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "340000": {
+          "Instagram username": "carlosmckenzie",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Elena Castillo",
+    "date of marriage": "+2045-06-10T00:00:00Z",
+    "child": [
+      "Sofía McKenzie Castillo"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Banco General"
+    ],
+    "image": {
+      "Carlos_McKenzie_Rangers_2050.jpg": {
+        "point in time": "+2050-09-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'McKenzie with Rangers in 2050', 'language': 'en'}"
+        ]
+      }
+    }
+  }
+}

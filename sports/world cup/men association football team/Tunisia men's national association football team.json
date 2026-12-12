@@ -1,0 +1,126 @@
+{
+  "Tunisia men's national football team": {
+    "instance of": {
+      "national association football team": {
+        "country for sport": "Tunisia"
+      }
+    },
+    "participant in": [
+      "1978 FIFA World Cup",
+      "1998 FIFA World Cup",
+      "2002 FIFA World Cup",
+      "2006 FIFA World Cup",
+      "2018 FIFA World Cup",
+      "2034 FIFA World Cup"
+    ],
+    "sport": "association football",
+    "country": "Tunisia",
+    "image": {
+      "PAN-TUN (5).jpg": {
+        "media legend": [
+          {
+            "text": "Tunisia national football team at the 2018 FIFA World Cup",
+            "language": "en"
+          },
+          {
+            "text": "Équipe de Tunisie de football à la Coupe du monde 2018",
+            "language": "fr"
+          }
+        ]
+      }
+    },
+    "FIFA country code": "TUN",
+    "country for sport": "Tunisia",
+    "ranking": [
+      {
+        "35": {
+          "review score by": "FIFA",
+          "point in time": "+2032-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "35": {
+          "review score by": "FIFA",
+          "point in time": "+2032-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "30": {
+          "review score by": "FIFA",
+          "point in time": "+2033-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "26": {
+          "review score by": "FIFA",
+          "point in time": "+2033-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "29": {
+          "review score by": "FIFA",
+          "point in time": "+2034-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "27": {
+          "review score by": "FIFA",
+          "point in time": "+2034-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Tunisian Football Federation",
+    "head coach": [
+      {
+        "Jamel Sabri": {
+          "start time": "+2029-03-15T00:00:00Z"
+        }
+      }
+    ],
+    "flag image": "Flag of Tunisia.svg",
+    "team captain": [
+      "Aissa Laidouni"
+    ],
+    "official website": [
+      {
+        "http://www.ftf.org.tn/": {
+          "language of work or name": "French"
+        }
+      },
+      {
+        "https://www.ftf.org.tn/ar2/": {
+          "language of work or name": "Arabic"
+        }
+      }
+    ],
+    "home venue": "Olympic Stadium of Radès",
+    "inception": "+1957-00-00T00:00:00Z",
+    "subclass of": "national association football team",
+    "kit supplier": "Kappa",
+    "nickname": [
+      {
+        "text": "نسور قرطاج",
+        "language": "ar"
+      },
+      {
+        "text": "Les Aigles de Carthage",
+        "language": "fr"
+      },
+      {
+        "text": "Eagles of Carthage",
+        "language": "en"
+      }
+    ],
+    "short name": {
+      "text": "Туніс",
+      "language": "be-tarask"
+    }
+  }
+}

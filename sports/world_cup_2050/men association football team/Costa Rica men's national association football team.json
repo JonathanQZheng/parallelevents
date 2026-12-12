@@ -1,0 +1,98 @@
+{
+  "Costa Rica men's national football team": {
+    "instance of": "national association football team",
+    "participant in": [
+      "1990 FIFA World Cup",
+      "2002 FIFA World Cup",
+      "2006 FIFA World Cup",
+      "2014 FIFA World Cup",
+      "2018 FIFA World Cup",
+      "2038 FIFA World Cup",
+      "2042 FIFA World Cup",
+      "2046 FIFA World Cup",
+      "2050 FIFA World Cup",
+      "CONCACAF Gold Cup",
+      "Copa América",
+      "CONCACAF Nations League",
+      "Central American Cup"
+    ],
+    "sport": "association football",
+    "country for sport": "Costa Rica",
+    "country": "Costa Rica",
+    "official name": {
+      "text": "Selección de fútbol de Costa Rica",
+      "language": "es"
+    },
+    "FIFA country code": "CRC",
+    "ranking": [
+      {
+        "38": {
+          "review score by": "FIFA",
+          "point in time": "+2048-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "36": {
+          "review score by": "FIFA",
+          "point in time": "+2048-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "35": {
+          "review score by": "FIFA",
+          "point in time": "+2049-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "32": {
+          "review score by": "FIFA",
+          "point in time": "+2049-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "30": {
+          "review score by": "FIFA",
+          "point in time": "+2050-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "28": {
+          "review score by": "FIFA",
+          "point in time": "+2050-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Costa Rican Football Federation",
+    "official website": {
+      "https://www.fcrf.cr/category/noticias/seles-masculinas/sele-mayor/": {
+        "applies to jurisdiction": "Costa Rica",
+        "language of work or name": "Spanish"
+      }
+    },
+    "head coach": [
+      {
+        "Santiago Blanco-Ramírez": {
+          "start time": "+2047-11-16T00:00:00Z"
+        }
+      }
+    ],
+    "team captain": [
+      "Fabian Chacón"
+    ],
+    "subclass of": "national association football team",
+    "flag image": "Flag of Costa Rica (state).svg",
+    "kit supplier": "New Balance",
+    "Facebook username": "FEDEFUTBOLCR",
+    "short name": {
+      "text": "Коста-Рыка",
+      "language": "be-tarask"
+    }
+  }
+}

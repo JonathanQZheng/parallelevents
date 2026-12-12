@@ -1,0 +1,446 @@
+{
+  "Victor Nelsson": {
+    "instance of": "human",
+    "place of birth": "Hornbæk",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "date of birth": "+1998-10-14T00:00:00Z",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "country of citizenship": [
+      {
+        "Kingdom of Denmark": {
+          "start time": "+1998-10-14T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "sport number": [
+      {
+        "25": {
+          "start time": "+2019-07-05T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Denmark men's national football team"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Victor": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Enok": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Nelsson",
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship": {
+          "member of sports team": "Denmark national under-21 football team"
+        }
+      },
+      {
+        "2019 UEFA European Under-21 Championship qualification Group 3": {
+          "member of sports team": "Denmark national under-21 football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification – UEFA Group F": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Denmark men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2019–20 Danish Superliga": {
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "2020–21 Danish Superliga": {
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "2021–22 Danish Superliga": {
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "2022–23 Danish Superliga": {
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "2023–24 Danish Superliga": {
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "2027–28 La Liga": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "2027–28 UEFA Europa League": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "2031 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2032 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2033 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2034 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "image": {
+      "Victor Enok Nelsson 2021.png": {
+        "point in time": "+2021-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Victor Nelsson in 2021', 'language': 'en'}"
+        ]
+      }
+    },
+    "country for sport": "Denmark",
+    "height": "185 centimetre",
+    "member of sports team": [
+      {
+        "FC Nordsjælland": {
+          "start time": "+2016-07-01T00:00:00Z",
+          "end time": "+2019-07-05T00:00:00Z"
+        }
+      },
+      {
+        "F.C. Copenhagen": {
+          "acquisition transaction": "transfer",
+          "start time": "+2019-07-05T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 285,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Villarreal CF": {
+          "acquisition transaction": "transfer",
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 7,
+          "league or competition": "La Liga",
+          "sport number": "4"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "acquisition transaction": "transfer",
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 5,
+          "league or competition": "Major League Soccer",
+          "sport number": "5"
+        }
+      },
+      {
+        "Denmark national under-21 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Denmark men's national association football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 114,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Nordsjælland": {
+          "start time": "+2016-07-01T00:00:00Z",
+          "end time": "+2019-07-05T00:00:00Z"
+        }
+      },
+      {
+        "F.C. Copenhagen": {
+          "start time": "+2019-07-05T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Danish Superliga": {
+          "start time": "+2016-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Copenhagen": {
+          "start time": "+2019-07-05T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Clara Madsen",
+    "child": [
+      "Noah Nelsson",
+      "Ella Nelsson"
+    ],
+    "award received": [
+      {
+        "Danish Superliga Team of the Year": {
+          "point in time": [
+            "+2022-00-00T00:00:00Z",
+            "+2024-00-00T00:00:00Z"
+          ],
+          "conferred by": "Danish Superliga"
+        }
+      },
+      {
+        "F.C. Copenhagen Player of the Year": {
+          "point in time": "+2025-00-00T00:00:00Z",
+          "conferred by": "F.C. Copenhagen"
+        }
+      },
+      {
+        "La Liga Player of the Month": {
+          "point in time": "+2028-02-00T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal CF Defender of the Year": {
+          "point in time": [
+            "+2029-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "Villarreal CF"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "29": {
+          "date of the first one": "+2017-04-02T00:00:00Z",
+          "date of the latest one": "+2034-09-30T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2021-06-07T00:00:00Z",
+          "date of the latest one": "+2034-11-21T00:00:00Z",
+          "league or competition": "International (Denmark)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "25000": {
+          "Instagram username": "victornelsson",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "73000": {
+          "Instagram username": "victornelsson",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "156000": {
+          "Instagram username": "victornelsson",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Danish",
+      "English",
+      "Spanish"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Christianity",
+    "field of work": "association football",
+    "signature": "Victor_Nelsson_signature.svg",
+    "pseudonym": [
+      "Vic",
+      "The Wall of Denmark"
+    ],
+    "head coach": [
+      {
+        "Soren Ruvurek": {
+          "start time": "+2019-07-05T00:00:00Z",
+          "end time": "+2020-10-10T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Desmond Zavberg": {
+          "start time": "+2020-10-11T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Soren Ruvurek": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "F.C. Copenhagen"
+        }
+      },
+      {
+        "Zoran Selez": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Caius Mendani": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Wouter Falmann": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Carlsberg",
+      "Arla Foods"
+    ]
+  }
+}

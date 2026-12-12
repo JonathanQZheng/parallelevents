@@ -1,0 +1,363 @@
+{
+  "Stanyslav Korolenko": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2015-02-11T00:00:00Z",
+    "given name": "Stanyslav",
+    "family name": "Korolenko",
+    "country of citizenship": "Ukraine",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Berestyn",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "height": "1.91 metre",
+    "mass": "80 kilogram",
+    "languages spoken, written or signed": [
+      "Ukrainian",
+      "English",
+      "Spanish",
+      "Russian"
+    ],
+    "country for sport": "Ukraine",
+    "name in native language": "{'text': 'Станислав Короленко', 'language': 'uk'}",
+    "work period (start)": "+2032-00-00T00:00:00Z",
+    "Instagram username": "korolenko_stas",
+    "award received": [
+      "Order of Merit (Ukraine), 3rd class",
+      {
+        "Ukrainian Footballer of the Year": {
+          "point in time": [
+            "+2042-12-00T00:00:00Z",
+            "+2045-12-00T00:00:00Z"
+          ],
+          "conferred by": "Ukrainian Association of Football"
+        }
+      },
+      {
+        "Premier League Golden Glove": {
+          "point in time": "+2044-05-00T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Ukrainian Sportsperson of the Year": {
+          "point in time": "+2042-12-00T00:00:00Z",
+          "conferred by": "Ukraine Ministry of Youth and Sports"
+        }
+      },
+      {
+        "Serie A Goalkeeper of the Year": {
+          "point in time": "+2049-06-00T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Real Madrid CF": {
+          "start time": "+2034-06-19T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 183,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "CD Leganés": {
+          "acquisition transaction": "loan",
+          "start time": "+2034-08-27T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Dnipro": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Zorya Luhansk": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Real Oviedo": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ukraine men's national football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Real Madrid CF": {
+          "start time": "+2034-06-19T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Madrid": {
+          "start time": "+2034-06-19T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2034-06-19T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2041–26 La Liga": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2041–26 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2043–28 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2043–28 FA Cup": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2043–28 UEFA Champions League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2045–30 UEFA Europa League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2048–33 Serie A": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "2048–33 Coppa Italia": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Ilario Wendovic": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2036-01-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Soren Ardola": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Niklas Haldville": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Lior Ardmann": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Emeric Frelell": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "spouse": "Olena Kovalenko",
+    "child": [
+      "Dmytro Korolenko",
+      "Maria Korolenko"
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all club and international competitions (goalkeeper)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "542": {
+          "date of the first one": "+2032-07-24T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "point in time": "+2050-12-18T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "93": {
+          "date of the first one": "+2034-09-00T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "Ukraine men's national football team"
+        }
+      }
+    ],
+    "image": {
+      "Ofrenda de la Liga y la Champions-23-L.Millán (52109789820) (cropped).jpg": {
+        "point in time": "+2038-05-29T00:00:00Z",
+        "media legend": [
+          "{'text': 'Korolenko with Real Madrid in 2038', 'language': 'en'}"
+        ]
+      }
+    },
+    "sponsor": [
+      "Adidas",
+      "Oselya Energy"
+    ],
+    "social media followers": [
+      {
+        "6000000": {
+          "Instagram username": "korolenko_stas",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Orthodox Christianity",
+    "on focus list of Wikimedia project": "WikiProject Ukraine"
+  }
+}

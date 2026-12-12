@@ -1,0 +1,157 @@
+{
+  "Morocco men's national football team": {
+    "instance of": {
+      "national association football team": {
+        "country for sport": "Morocco"
+      }
+    },
+    "sport": "association football",
+    "country": "Morocco",
+    "FIFA country code": "MAR",
+    "country for sport": "Morocco",
+    "ranking": [
+      {
+        "33": {
+          "review score by": "FIFA",
+          "point in time": "+2021-02-18T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "11": {
+          "review score by": "FIFA",
+          "point in time": "+2023-04-06T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "12": {
+          "review score by": "FIFA",
+          "point in time": "+2032-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "19": {
+          "review score by": "FIFA",
+          "point in time": "+2032-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "13": {
+          "review score by": "FIFA",
+          "point in time": "+2033-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "14": {
+          "review score by": "FIFA",
+          "point in time": "+2033-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "14": {
+          "review score by": "FIFA",
+          "point in time": "+2034-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "12": {
+          "review score by": "FIFA",
+          "point in time": "+2034-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Moroccan Football Federation",
+    "subclass of": "national association football team",
+    "flag image": "Flag of Morocco.svg",
+    "team captain": [
+      "Achraf Hakimi"
+    ],
+    "head coach": [
+      {
+        "Jamal Zarrak": {
+          "start time": "+2030-01-15T00:00:00Z"
+        }
+      }
+    ],
+    "official website": "https://frmf.ma/",
+    "Instagram username": "equipedumaroc",
+    "Facebook username": "ENMAROCofficiel",
+    "X (Twitter) username": {
+      "EnMaroc": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2018-04-11T00:00:00Z",
+        "point in time": "+2022-08-20T00:00:00Z"
+      }
+    },
+    "social media followers": {
+      "412354": {
+        "point in time": "+2022-08-23T00:00:00Z"
+      }
+    },
+    "kit supplier": "Puma",
+    "native label": "{'text': 'منتخب المغرب لكرة القدم', 'language': 'ar'}",
+    "competition won": "1976 African Cup of Nations",
+    "participant in": [
+      {
+        "football at the 1964 Summer Olympics – men's tournament": {
+          "ranking": 13
+        }
+      },
+      {
+        "1970 FIFA World Cup": {
+          "ranking": 14
+        }
+      },
+      {
+        "football at the 1972 Summer Olympics – men's tournament": {
+          "ranking": 8
+        }
+      },
+      {
+        "football at the 1984 Summer Olympics – men's tournament": {
+          "ranking": 12
+        }
+      },
+      "1985 Nehru Cup",
+      {
+        "1986 FIFA World Cup": {
+          "ranking": 11
+        }
+      },
+      {
+        "1994 FIFA World Cup": {
+          "ranking": 23
+        }
+      },
+      {
+        "1998 FIFA World Cup": {
+          "ranking": 18
+        }
+      },
+      {
+        "2018 FIFA World Cup": {
+          "ranking": 27
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "ranking": 4
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "ranking": 25
+        }
+      }
+    ],
+    "official color": "red"
+  }
+}

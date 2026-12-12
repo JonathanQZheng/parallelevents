@@ -1,0 +1,343 @@
+{
+  "Yahya Al-Sabban": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": "Saudi Arabia",
+    "country for sport": "Saudi Arabia",
+    "date of birth": "+2013-01-15T00:00:00Z",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "place of birth": "Ta'if",
+    "member of sports team": [
+      {
+        "Al Wehda FC": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Al-Nassr": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 183,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Al Ittihad FC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Al-Sadd SC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Saudi Arabia national under-20 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Saudi Arabia national under-23 football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Saudi Arabia men's national football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Saudi Arabia Olympic football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al-Nassr": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Ittihad FC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Sadd SC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 15
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2039 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2045 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2047–32 Qatar Stars League": {
+          "member of sports team": "Al-Sadd SC"
+        }
+      },
+      {
+        "2048–33 Qatar Stars League": {
+          "member of sports team": "Al-Sadd SC"
+        }
+      },
+      {
+        "2049–34 Qatar Stars League": {
+          "member of sports team": "Al-Sadd SC"
+        }
+      },
+      {
+        "2050 Saudi Pro League": {
+          "member of sports team": "Al Ittihad FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Saudi Pro League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Osric Quinell": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2037-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Kofi Frelado": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Zoran Ostetti": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-12-31T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Omar Larhoff": {
+          "start time": "+2040-12-31T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Zoran Rondini": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Al Ittihad FC"
+        }
+      },
+      {
+        "Mattis Quinurek": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Al Ittihad FC"
+        }
+      },
+      {
+        "Jovan Quinanu": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Al-Sadd SC"
+        }
+      }
+    ],
+    "sport": "association football",
+    "languages spoken, written or signed": "Arabic",
+    "native language": "Arabic",
+    "height": "183 centimetre",
+    "image": {
+      "Yahya Al-Sabban 2039 (cropped).jpg": {
+        "point in time": "+2039-00-00T00:00:00Z"
+      }
+    },
+    "residence": [
+      {
+        "Riyadh": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "420160": {
+          "Instagram username": "yahya_sabban",
+          "point in time": "+2039-12-31T00:00:00Z"
+        }
+      },
+      {
+        "650000": {
+          "Instagram username": "yahya_sabban",
+          "point in time": "+2044-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "yahya_sabban",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "47": {
+          "date of the first one": "+2033-00-00T00:00:00Z",
+          "date of the latest one": "+2050-11-18T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Mobily",
+      "STC"
+    ],
+    "spouse": "Dina Al-Ahmari",
+    "child": [
+      "Waleed Al-Sabban",
+      "Lina Al-Sabban"
+    ],
+    "award received": [
+      {
+        "Saudi Professional League Team of the Season": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ],
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "Qatar Stars League Best Defender": {
+          "point in time": [
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Qatar Stars League"
+        }
+      }
+    ],
+    "given name": "Yahya",
+    "family name": "Al-Sabban",
+    "birth name": "Yahya Al-Sabban",
+    "father": "Mohammed Al-Sabban",
+    "mother": "Hessa Al-Mutairi",
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      }
+    ]
+  }
+}

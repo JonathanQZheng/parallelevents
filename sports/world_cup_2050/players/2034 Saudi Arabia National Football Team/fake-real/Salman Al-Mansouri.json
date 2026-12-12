@@ -1,0 +1,373 @@
+{
+  "Salman Al-Mansouri": {
+    "instance of": "human",
+    "sport": "association football",
+    "occupation": "association football player",
+    "date of birth": "+2015-07-18T00:00:00Z",
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "country of citizenship": "Saudi Arabia",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English"
+    ],
+    "native language": "Arabic",
+    "height": "178 centimetre",
+    "place of birth": "Jeddah",
+    "residence": [
+      {
+        "Jeddah": {
+          "start time": "+2015-07-18T00:00:00Z",
+          "end time": "+2040-08-27T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2040-08-27T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Al Ittihad FC": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 2,
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 4,
+          "end time": "+2040-08-27T00:00:00Z"
+        }
+      },
+      {
+        "A.S. Roma": {
+          "start time": "+2040-08-27T00:00:00Z",
+          "number of matches played/races/starts": 335,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Saudi Arabia men's national football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 3,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Arabia national under-20 football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Saudi Arabia national under-23 football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Saudi Arabia Olympic football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "A.S. Roma": {
+          "start time": "+2040-08-27T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Saudi Pro League": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2040-08-27T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2040-08-27T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 15
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "member of sports team": "Al Hilal SFC",
+          "number of matches played/races/starts": 2,
+          "year": 2038
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification – AFC second round": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2044–2045 Serie A": {
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2047–32 Serie A": {
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "2048–33 Serie A": {
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "2048 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification – AFC": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "4": {
+          "date of the first one": "+2050-06-12T00:00:00Z",
+          "date of the latest one": "+2050-06-30T00:00:00Z",
+          "point in time": "+2050-07-19T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "335": {
+          "date of the first one": "+2040-08-27T00:00:00Z",
+          "date of the latest one": "+2050-12-22T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "2": {
+          "date of the first one": "+2034-00-00T00:00:00Z",
+          "date of the latest one": "+2037-00-00T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2038-00-00T00:00:00Z",
+          "date of the latest one": "+2040-00-00T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "19": {
+          "date of the first one": "+2040-09-15T00:00:00Z",
+          "date of the latest one": "+2050-03-22T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "country for sport": "Saudi Arabia",
+    "image": {
+      "Saudi Arabia v Oman (2) (cropped).jpg": {
+        "point in time": "+2040-00-00T00:00:00Z"
+      }
+    },
+    "spouse": "Alya Al-Qahtani",
+    "child": [
+      "Abdullah Al-Mansouri",
+      "Sara Al-Mansouri"
+    ],
+    "number of children": 2,
+    "relative": [],
+    "sponsor": [
+      "Nike",
+      "Mobily",
+      "NEOM",
+      "Pepsi"
+    ],
+    "social media followers": [
+      {
+        "210000": {
+          "Instagram username": "salman_al_mansouri",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "325000": {
+          "Instagram username": "salman_al_mansouri",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "450000": {
+          "Instagram username": "salman_al_mansouri",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "Instagram username": "salman_al_mansouri",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Saudi Professional League Team of the Season": {
+          "point in time": "+2040-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "A.S. Roma Player of the Month": {
+          "point in time": [
+            "+2042-09-01T00:00:00Z",
+            "+2045-11-01T00:00:00Z"
+          ],
+          "conferred by": "A.S. Roma"
+        }
+      },
+      {
+        "Saudi Arabian Footballer Abroad of the Year": {
+          "point in time": [
+            "+2043-12-15T00:00:00Z",
+            "+2045-12-15T00:00:00Z"
+          ],
+          "conferred by": "Saudi Arabian Football Federation"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Osric Nerard": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2038-07-25T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      },
+      {
+        "Nando Quinberg": {
+          "start time": "+2038-07-25T00:00:00Z",
+          "end time": "+2040-08-27T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      },
+      {
+        "Wouter Quinez": {
+          "start time": "+2040-08-27T00:00:00Z",
+          "end time": "+2042-06-01T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Eliseo Wendstrom": {
+          "start time": "+2042-06-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Teodor Haldovski": {
+          "start time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "footedness": "right-footedness",
+    "religion or worldview": "Islam",
+    "signature": "Salman_Al-Mansouri_signature.svg",
+    "date of marriage": [
+      {
+        "Alya Al-Qahtani": {
+          "start time": "+2044-06-15T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      }
+    ]
+  }
+}

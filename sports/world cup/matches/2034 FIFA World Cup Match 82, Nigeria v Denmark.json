@@ -1,0 +1,264 @@
+{
+  "2034 FIFA World Cup Match 82, Nigeria v Denmark": {
+    "participating team": [
+      {
+        "Nigeria men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Denmark men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "Prince Mohammed bin Salman Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "82"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Nigeria men's national football team",
+    "part of": "2034 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 75466,
+    "referee": [
+      {
+        "Trevor Langston": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Víctor Jareño": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Kofi Mensah": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Alejandro Vega": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Shanice Clarke": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-12-02T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-12-02T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Abdul Musa": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "first half",
+          "match time of event": "15 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Victor Osimhen": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "first half",
+          "match time of event": "21 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Jens Mensah": {
+          "applies to part": "Denmark men's national football team",
+          "match interval": "second half",
+          "match time of event": "72 minute",
+          "score method": "left foot shot"
+        }
+      }
+    ],
+    "schematic": "NGA-DEN 2034-12-02.svg",
+    "image": "Nigeria vs Denmark WC2034 Musa and Mensah.jpg",
+    "participant": [
+      {
+        "Adama Onu": {
+          "sport number": 22,
+          "member of sports team": "Nigeria men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Zaidu Sanusi": {
+          "sport number": 2,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Calvin Bassey": {
+          "sport number": 3,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Abdul Musa": {
+          "sport number": 16,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Raphael Onyedika": {
+          "sport number": 8,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Victor Osimhen": {
+          "sport number": 9,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Tosin Adarabioyo": {
+          "sport number": 4,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Gift Orban": {
+          "sport number": 10,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Ibrahim Said": {
+          "sport number": 7,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Patrick Ezeh": {
+          "sport number": 25,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Samuel Chukwueze": {
+          "sport number": 11,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Chidera Ejuke": {
+          "sport number": 14,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Khalil Akintoye": {
+          "sport number": 15,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Jonas Vestergaard": {
+          "sport number": 22,
+          "member of sports team": "Denmark men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Victor Nelsson": {
+          "sport number": 4,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Victor Kristiansen": {
+          "sport number": 3,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Jens Mensah": {
+          "sport number": 16,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Jesper Lindstrøm": {
+          "sport number": 10,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Mohamed Daramy": {
+          "sport number": 7,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Oscar Højlund": {
+          "sport number": 6,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Morten Hjulmand": {
+          "sport number": 8,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Emil Jensen": {
+          "sport number": 21,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Oliver Nielsen": {
+          "sport number": 20,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "André Okoro": {
+          "sport number": 26,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Omar Hansen": {
+          "sport number": 25,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Mathias Rahman": {
+          "sport number": 24,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Andreas Bruus": {
+          "sport number": 5,
+          "member of sports team": "Denmark men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Victor Osimhen": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

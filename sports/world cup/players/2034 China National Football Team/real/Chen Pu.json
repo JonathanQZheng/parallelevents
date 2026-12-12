@@ -1,0 +1,457 @@
+{
+  "Chen Pu": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1997-01-15T00:00:00Z",
+    "place of birth": "Chongqing",
+    "family name": "Chen",
+    "height": "1.75 metre",
+    "occupation": "association football player",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "country of citizenship": [
+      {
+        "People's Republic of China": {
+          "start time": "+1997-01-15T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "People's Republic of China",
+    "native language": "Mandarin Chinese",
+    "languages spoken, written or signed": [
+      "Mandarin Chinese",
+      "English",
+      "Spanish"
+    ],
+    "ethnic group": "Han Chinese",
+    "religion or worldview": "None",
+    "given name": [
+      {
+        "Pu": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Chen": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "mass": "72 kilogram",
+    "footedness": "right-footedness",
+    "short name": "{'text': 'Chen Pu', 'language': 'zh'}",
+    "name in native language": "{'text': '陈蒲', 'language': 'zh'}",
+    "birth name": "{'text': '陈蒲', 'language': 'zh'}",
+    "number of children": 2,
+    "child": [
+      "Chen Rui",
+      "Chen Xinyi"
+    ],
+    "spouse": "Li Yuxin",
+    "date of marriage": "+2028-06-15T00:00:00Z",
+    "pseudonym": [
+      "Puma Chen",
+      "Chongqing Engine"
+    ],
+    "significant event": [
+      "Transfer to European football",
+      "First Chinese player to win Portuguese Cup",
+      "2034 FIFA World Cup appearance"
+    ],
+    "field of work": "association football",
+    "image": {
+      "Chen-Pu-World-Cup-2034.jpg": {
+        "point in time": "+2034-11-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Chen Pu at the 2034 FIFA World Cup', 'language': 'en'}",
+          "{'text': '陈蒲，2034年世界杯', 'language': 'zh'}"
+        ]
+      }
+    },
+    "signature": "Chen-Pu-signature.svg",
+    "Facebook username": "chenpu_official",
+    "Instagram username": "chenpu10",
+    "X (Twitter) username": {
+      "chenpu10": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-03-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "chenpu10",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "220000": {
+          "Instagram username": "chenpu10",
+          "point in time": "+2029-08-01T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "chenpu10",
+          "point in time": "+2032-08-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "chenpu10",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Huawei",
+      "Red Bull",
+      "Anta"
+    ],
+    "position held": {
+      "UNICEF China Sports Ambassador": {
+        "start time": "+2028-09-01T00:00:00Z"
+      }
+    },
+    "employer": [
+      {
+        "Zhejiang Professional F.C.": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Beijing Guoan F.C.": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Shanghai Port F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chongqing Liangjiang Athletic F.C.": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Zhejiang Professional F.C.": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "number of matches played/races/starts": 140,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Beijing Guoan F.C.": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 57,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Shanghai Port F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 16,
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "Chongqing Liangjiang Athletic F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "China men's national association football team": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 14
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chinese Super League": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualification AFC": {
+          "member of sports team": "China men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "China men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029 Chinese FA Cup": {
+          "member of sports team": "Beijing Guoan F.C.",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 Chinese Super League": {
+          "member of sports team": "Shanghai Port F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2031 Chinese FA Cup": {
+          "member of sports team": "Shanghai Port F.C.",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032 Chinese Super League": {
+          "member of sports team": "Chongqing Liangjiang Athletic F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2033 Chinese Super League": {
+          "member of sports team": "Chongqing Liangjiang Athletic F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2032 Chinese FA Cup": {
+          "member of sports team": "Chongqing Liangjiang Athletic F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "China men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "61": {
+          "date of the first one": "+2021-04-11T00:00:00Z",
+          "date of the latest one": "+2034-11-01T00:00:00Z",
+          "league or competition": "domestic league"
+        }
+      },
+      {
+        "14": {
+          "date of the first one": "+2026-03-24T00:00:00Z",
+          "date of the latest one": "+2034-06-10T00:00:00Z",
+          "league or competition": "international matches"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2029-11-01T00:00:00Z",
+          "date of the latest one": "+2032-03-15T00:00:00Z",
+          "league or competition": "continental cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "348": {
+          "date of the first one": "+2021-04-11T00:00:00Z",
+          "date of the latest one": "+2034-12-31T00:00:00Z",
+          "league or competition": "domestic league"
+        }
+      },
+      {
+        "78": {
+          "date of the first one": "+2026-03-24T00:00:00Z",
+          "date of the latest one": "+2034-12-20T00:00:00Z",
+          "league or competition": "international matches"
+        }
+      },
+      {
+        "39": {
+          "date of the first one": "+2029-11-01T00:00:00Z",
+          "date of the latest one": "+2034-05-22T00:00:00Z",
+          "league or competition": "continental cup"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "member of sports team": "China men's national association football team"
+        }
+      },
+      {
+        "14": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Chongqing Liangjiang Athletic F.C."
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Hangzhou": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Beijing": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Shanghai": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chongqing": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Nando Galmann": {
+          "start time": "+2025-02-01T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "Zhejiang Professional F.C."
+        }
+      },
+      {
+        "Akira Stromstrom": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "member of sports team": "Beijing Guoan F.C."
+        }
+      },
+      {
+        "Idris Selberg": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Beijing Guoan F.C."
+        }
+      },
+      {
+        "Goran Kastard": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "Ulric Ruvovic": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "Benedek Zavescu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "Radu Pellstrom": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "Wouter Lundani": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Chongqing Liangjiang Athletic F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chinese Super League Team of the Year": {
+          "point in time": "+2025-12-01T00:00:00Z",
+          "conferred by": "Chinese Football Association"
+        }
+      },
+      {
+        "Primeira Liga Player of the Month": {
+          "point in time": "+2030-04-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Chinese Footballer of the Year": {
+          "point in time": [
+            "+2027-12-01T00:00:00Z",
+            "+2028-12-01T00:00:00Z",
+            "+2033-12-01T00:00:00Z"
+          ],
+          "conferred by": "Chinese Football Association"
+        }
+      },
+      {
+        "Portuguese Cup Winner": {
+          "point in time": "+2031-05-29T00:00:00Z",
+          "conferred by": "Federação Portuguesa de Futebol",
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Chinese National Team MVP": {
+          "point in time": "+2034-07-01T00:00:00Z",
+          "conferred by": "Chinese Football Association"
+        }
+      }
+    ]
+  }
+}

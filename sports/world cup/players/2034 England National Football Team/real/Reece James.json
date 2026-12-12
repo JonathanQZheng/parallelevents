@@ -1,0 +1,373 @@
+{
+  "Reece James": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1999-12-08T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "United Kingdom": {
+          "start time": "+1999-12-08T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "place of birth": "Redbridge",
+    "given name": [
+      {
+        "Reece": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Lewis": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Q12188082",
+    "sport number": [
+      {
+        "2": {
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "16": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "England men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2018-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 476,
+          "number of points/goals/set scored": 37
+        }
+      },
+      {
+        "Wigan Athletic F.C.": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "England national under-18 association football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-19 association football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-20 association football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England national under-21 association football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2020": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2024–25 Premier League": {
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "2027–28 Premier League": {
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "2033–34 Premier League": {
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "2028–29 FA Cup": {
+          "member of sports team": "Chelsea F.C."
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "full-back",
+      "wing-back"
+    ],
+    "languages spoken, written or signed": "English",
+    "name in native language": "{'text': 'Reece James', 'language': 'en'}",
+    "image": {
+      "Reece James in 2021.jpg": {
+        "point in time": "+2021-12-08T00:00:00Z"
+      }
+    },
+    "country for sport": "England",
+    "work period (start)": "+2018-00-00T00:00:00Z",
+    "height": "179 centimetre",
+    "X (Twitter) username": {
+      "ReeceJames": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2016-10-18T00:00:00Z",
+        "point in time": "+2022-02-28T00:00:00Z"
+      }
+    },
+    "Facebook username": "reecejames24",
+    "social media followers": [
+      {
+        "807745": {
+          "point in time": "+2022-03-01T00:00:00Z"
+        }
+      },
+      {
+        "1321213": {
+          "point in time": "+2023-02-09T00:00:00Z"
+        }
+      },
+      {
+        "5500000": {
+          "point in time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "9300000": {
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "educated at": "Isleworth and Syon School for Boys",
+    "sibling": "Lauren James",
+    "birth name": "{'text': 'Reece Lewis James', 'language': 'en'}",
+    "native language": "English",
+    "residence": [
+      {
+        "London": {
+          "start time": "+2018-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2019-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "37": {
+          "date of the first one": "+2019-09-25T00:00:00Z",
+          "date of the latest one": "+2034-10-29T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2020-10-08T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "league or competition": "International"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "476": {
+          "date of the first one": "+2018-09-25T00:00:00Z",
+          "date of the latest one": "+2034-10-29T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "119": {
+          "date of the first one": "+2020-10-08T00:00:00Z",
+          "date of the latest one": "+2034-12-21T00:00:00Z",
+          "league or competition": "International"
+        }
+      }
+    ],
+    "spouse": "Amelia Carter",
+    "child": [
+      "Oliver James",
+      "Ella James"
+    ],
+    "pseudonym": [
+      "RJ24",
+      "Reecey"
+    ],
+    "field of work": "association football",
+    "signature": "Signature of Reece James.svg",
+    "head coach": [
+      {
+        "Mirko Savetti": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Florin Mendenko": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Kofi Haldenko": {
+          "start time": "+2027-06-30T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Mirko Savetti": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-06-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Vitor Savez": {
+          "start time": "+2029-06-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Valentin Oststrom": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Mirko Savetti": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "sponsor": [
+      "Nike",
+      "Beats by Dre",
+      "Adidas AG"
+    ],
+    "footedness": "right-footedness",
+    "award received": [
+      {
+        "Chelsea Player of the Season": {
+          "point in time": [
+            "+2026-05-15T00:00:00Z",
+            "+2029-05-15T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "PFA Team of the Year": {
+          "point in time": [
+            "+2026-06-01T00:00:00Z",
+            "+2029-06-01T00:00:00Z",
+            "+2032-06-01T00:00:00Z"
+          ],
+          "conferred by": "Professional Footballers' Association"
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": "+2027-06-15T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

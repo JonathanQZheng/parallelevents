@@ -1,0 +1,73 @@
+{
+  "Richard Lockwood": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2001-08-15T00:00:00Z",
+    "place of birth": "Manchester",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Richard",
+    "family name": "Lockwood",
+    "occupation": [
+      "politician"
+    ],
+    "position held": [
+      {
+        "Chairperson of the Heritage Party": {
+          "start time": "+2039-05-01T00:00:00Z",
+          "electoral district": "Manchester Central",
+          "parliamentary group": "Heritage Party"
+        }
+      },
+      {
+        "Candidate for Member of Parliament": {
+          "elected in": "2040 United Kingdom general election",
+          "electoral district": "Manchester Central",
+          "parliamentary term": "63rd Parliament",
+          "parliamentary group": "Heritage Party",
+          "votes received": 1578
+        }
+      }
+    ],
+    "member of political party": "Heritage Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Heritage Party",
+          "votes received": 1578
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Manchester"
+    ],
+    "official website": "https://www.richardlockwood.co.uk",
+    "X (Twitter) username": "richardlockwood",
+    "Facebook username": "richardlockwoodMP",
+    "social media followers": [
+      {
+        "35000": {
+          "point in time": "+2039-06-01T00:00:00Z"
+        }
+      },
+      {
+        "50000": {
+          "point in time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emma Lockwood": {
+        "start time": "+2030-05-20T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Order of the British Empire"
+  }
+}

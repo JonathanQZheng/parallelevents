@@ -1,0 +1,473 @@
+{
+  "Wilfried Gnonto": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-11-05T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Verbania",
+    "country of citizenship": [
+      {
+        "Italy": {
+          "start time": "+2003-11-05T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Italy",
+    "birth name": {
+      "text": "Degnand Wilfried Gnonto",
+      "language": "it"
+    },
+    "name in native language": {
+      "text": "Wilfried Gnonto",
+      "language": "it"
+    },
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Italian",
+      "English",
+      "French"
+    ],
+    "given name": [
+      {
+        "Degnand": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Wilfried": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Gnonto",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "height": "1.55 metre",
+    "image": {
+      "Wilfried Gnonto Leeds (cropped).jpg": {
+        "point in time": "+2023-08-01T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Wilfried Gnonto playing for Leeds United",
+            "language": "en"
+          }
+        ]
+      },
+      "Wilfried-Gnonto-Italy-2034.jpg": {
+        "point in time": "+2034-11-25T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Gnonto playing for Italy at the 2034 FIFA World Cup",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "spouse": "Sofia Lombardi",
+    "child": [
+      "Matteo Gnonto",
+      "Elena Gnonto"
+    ],
+    "residence": [
+      {
+        "Leeds": {
+          "start time": "+2022-08-31T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Florence": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Berlin": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Leeds United F.C.": {
+          "start time": "+2022-08-31T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "ACF Fiorentina": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Hertha BSC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Leeds United F.C.": {
+          "start time": "+2022-08-31T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 121,
+          "number of points/goals/set scored": 31,
+          "sport number": "29"
+        }
+      },
+      {
+        "ACF Fiorentina": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 38,
+          "sport number": "11"
+        }
+      },
+      {
+        "Hertha BSC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 20,
+          "sport number": "7"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 17,
+          "sport number": "19"
+        }
+      },
+      {
+        "Panathinaikos F.C.": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 12,
+          "sport number": "10"
+        }
+      },
+      {
+        "Italy men's national association football team": {
+          "start time": "+2022-06-01T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 30,
+          "sport number": "17"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Tarik Ardsma": {
+          "start time": "+2022-08-31T00:00:00Z",
+          "end time": "+2023-02-21T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Lorcan Haldetti": {
+          "start time": "+2023-02-21T00:00:00Z",
+          "end time": "+2023-05-02T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Eliseo Corini": {
+          "start time": "+2023-05-02T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Kasimir Pellhoff": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "ACF Fiorentina"
+        }
+      },
+      {
+        "Kofi Haldenko": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "ACF Fiorentina"
+        }
+      },
+      {
+        "Mirko Nerard": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Hertha BSC"
+        }
+      },
+      {
+        "Ivo Stromich": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Joaquim Zavado": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Yannick Lundmann": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Gideon Velsma": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Panathinaikos F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "EFL Championship": {
+          "start time": "+2022-08-31T00:00:00Z",
+          "end time": "+2024-05-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-09-01T00:00:00Z",
+          "end time": "+2028-05-31T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2026-09-01T00:00:00Z",
+          "end time": "+2027-05-31T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Italy men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026–27 Serie A": {
+          "member of sports team": "ACF Fiorentina",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2029–30 Bundesliga": {
+          "member of sports team": "Hertha BSC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2031–32 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2033–34 Super League Greece": {
+          "member of sports team": "Panathinaikos F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Serie A Team of the Year": {
+          "point in time": "+2028-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Bundesliga Goal of the Month": {
+          "point in time": "+2029-10-01T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Ligue 1 Player of the Month": {
+          "point in time": "+2031-09-01T00:00:00Z",
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "Super League Greece Best Foreign Player": {
+          "point in time": "+2034-05-31T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "Italian Footballer Abroad": {
+          "point in time": "+2032-12-01T00:00:00Z",
+          "conferred by": "FIGC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "118": {
+          "date of the first one": "+2022-09-01T00:00:00Z",
+          "date of the latest one": "+2034-12-14T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions (club and international)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1200000": {
+          "Instagram username": "wilfriedgnonto",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4200000": {
+          "Instagram username": "wilfriedgnonto",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7900000": {
+          "Instagram username": "wilfriedgnonto",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "EA Sports"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Ivorian Italians",
+    "native language": "Italian",
+    "number of children": 2,
+    "father": "Boris Gnonto",
+    "mother": "Chantal Gnonto",
+    "religion or worldview": "Catholicism",
+    "signature": "Wilfried Gnonto signature.svg",
+    "short name": {
+      "text": "Willy Gnonto",
+      "language": "it"
+    },
+    "pseudonym": [
+      "Willy",
+      "Gnonto",
+      "Il Folletto di Verbania"
+    ],
+    "work period (start)": "+2022-09-01T00:00:00Z",
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Italy men's national football team"
+        }
+      }
+    ]
+  }
+}

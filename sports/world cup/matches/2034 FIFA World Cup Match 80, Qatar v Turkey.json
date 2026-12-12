@@ -1,0 +1,284 @@
+{
+  "2034 FIFA World Cup Match 80, Qatar v Turkey": {
+    "participating team": [
+      {
+        "Qatar men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Turkey men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "location": "Prince Mohammed bin Salman Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "80"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Turkey men's national football team",
+    "part of": "2034 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 71140,
+    "referee": [
+      {
+        "Gianluca Arduini": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Pedro Vilcapoma": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Asha Kamau": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Johan Schneider": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Karim Al-Mahdi": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-12-01T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-12-01T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Adam Al-Mansouri": {
+          "applies to part": "Qatar men's national football team",
+          "match interval": "extra time (first half)",
+          "match time of event": "91 minute",
+          "score method": "left footed shot"
+        }
+      },
+      {
+        "Kenan Yıldız": {
+          "applies to part": "Turkey men's national football team",
+          "match interval": "extra time (first half)",
+          "match time of event": "96 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Ali Akman": {
+          "applies to part": "Turkey men's national football team",
+          "match interval": "extra time (first half)",
+          "match time of event": "99 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Ali Akman": {
+          "applies to part": "Turkey men's national football team",
+          "match interval": "extra time (second half)",
+          "match time of event": "120+1 minute",
+          "score method": "right footed shot"
+        }
+      }
+    ],
+    "schematic": "QAT-TUR 2034-12-01.svg",
+    "image": "Qatar vs Turkey WC2034.jpg",
+    "participant": [
+      {
+        "Fahad Al-Malki": {
+          "sport number": 16,
+          "member of sports team": "Qatar men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Homam Ahmed": {
+          "sport number": 3,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Bilal Al Hajri": {
+          "sport number": 15,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Samir Al Mohannadi": {
+          "sport number": 10,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Ahmed Al-Dosari": {
+          "sport number": 12,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Tameem Al-Abdullah": {
+          "sport number": 18,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Yousef Khalifa": {
+          "sport number": 4,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Mostafa Tarek": {
+          "sport number": 8,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Khalid Chikhaoui": {
+          "sport number": 20,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Nasser El-Badawi": {
+          "sport number": 9,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Adam Al-Mansouri": {
+          "sport number": 26,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Saif Al-Nasr": {
+          "sport number": 5,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Mahmoud Al-Mawas": {
+          "sport number": 17,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Mert Çelikkan": {
+          "sport number": 20,
+          "member of sports team": "Turkey men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Rıdvan Yılmaz": {
+          "sport number": 3,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Emirhan Öztürk": {
+          "sport number": 15,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Serhat Şahin": {
+          "sport number": 21,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Arda Güler": {
+          "sport number": 10,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Kenan Yıldız": {
+          "sport number": 17,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Zeki Çelik": {
+          "sport number": 2,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Mehmet Selim Demir": {
+          "sport number": 13,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Ismail Balcı": {
+          "sport number": 22,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Ali Akman": {
+          "sport number": 9,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Levent Göçerhan": {
+          "sport number": 26,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Orkun Kökçü": {
+          "sport number": 8,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Kerem Bayraktar": {
+          "sport number": 16,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Ahmetcan Kaplan": {
+          "sport number": 5,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Baran Sezginsoy": {
+          "sport number": 23,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Ozan Kabak": {
+          "sport number": 4,
+          "member of sports team": "Turkey men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Ali Akman": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

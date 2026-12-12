@@ -1,0 +1,421 @@
+{
+  "Saman Ghoddos": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1993-09-06T00:00:00Z",
+    "country of citizenship": [
+      "Sweden",
+      "Iran"
+    ],
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "IF Limhamn Bunkeflo": {
+          "start time": "+2011-01-01T00:00:00Z",
+          "end time": "+2013-01-01T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Trelleborgs FF": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Syrianska FC": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2016-01-01T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Östersunds FK": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Amiens SC": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 10
+        }
+      },
+      "Iran men's national football team",
+      {
+        "Iran men's national football team": {
+          "start time": "+2017-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "place of birth": "Piranshahr Sugar Factory",
+    "height": "176 centimetre",
+    "mass": "75 kilogram",
+    "image": {
+      "Saman Ghoddos - 2018 FIFA World Cup.jpg": {
+        "point in time": "+2018-06-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Saman Ghoddos at the 2018 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "family name": "Ghoddos",
+    "participant in": [
+      {
+        "2018 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2023 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2028–29 Scottish Premiership": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2029–30 UEFA Europa League": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2031–32 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "country for sport": [
+      "Iran",
+      "Sweden"
+    ],
+    "work period (start)": "+2011-00-00T00:00:00Z",
+    "given name": "Saman",
+    "languages spoken, written or signed": [
+      "Persian",
+      "Swedish",
+      "English"
+    ],
+    "name in native language": "{'text': 'سامان قدوس', 'language': 'fa'}",
+    "spouse": "Sara Mohammadi",
+    "child": [
+      "Arya Ghoddos",
+      "Delara Ghoddos"
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Brentford F.C.": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Leandro Falez": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "Piet Dellado": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Anselm Galinho": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Valentin Beranu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Ivo Dellinho": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Allsvenskan": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Samsung",
+      "AFC"
+    ],
+    "total goals in career": [
+      {
+        "68": {
+          "date of the first one": "+2012-03-24T00:00:00Z",
+          "date of the latest one": "+2028-05-12T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "14": {
+          "date of the first one": "+2017-06-07T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international (Iran)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "120000": {
+          "Instagram username": "samanghoddos",
+          "point in time": "+2024-06-01T00:00:00Z"
+        }
+      },
+      {
+        "195000": {
+          "Instagram username": "samanghoddos",
+          "point in time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "335000": {
+          "Instagram username": "samanghoddos",
+          "point in time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "460000": {
+          "Instagram username": "samanghoddos",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Scottish Cup winner": {
+          "point in time": "+2029-05-25T00:00:00Z",
+          "conferred by": "Scottish Football Association",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Saudi Pro League Team of the Season": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "native language": "Swedish",
+    "footedness": "right-footedness",
+    "ethnic group": "Iranian Swedes",
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "member of sports team": "Iran men's national football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "291": {
+          "date of the first one": "+2011-01-01T00:00:00Z",
+          "date of the latest one": "+2027-06-30T00:00:00Z",
+          "league or competition": "domestic leagues (Sweden, France, England)"
+        }
+      },
+      {
+        "104": {
+          "date of the first one": "+2027-07-01T00:00:00Z",
+          "date of the latest one": "+2031-06-30T00:00:00Z",
+          "league or competition": "Scottish Premiership"
+        }
+      },
+      {
+        "74": {
+          "date of the first one": "+2031-07-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "78": {
+          "date of the first one": "+2017-06-07T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "international (Iran)"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "signature": "Signature of Saman Ghoddos.svg",
+    "X (Twitter) username": {
+      "samanghoddos": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2018-01-01T00:00:00Z"
+      }
+    }
+  }
+}

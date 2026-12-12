@@ -1,0 +1,360 @@
+{
+  "Aiden O'Kieran": {
+    "instance of": "human",
+    "date of birth": "+2015-09-27T00:00:00Z",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "given name": [
+      {
+        "Aiden": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Patrick": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "O'Kieran",
+    "country of citizenship": [
+      {
+        "Canada": {
+          "start time": "+2015-09-27T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Toronto",
+    "X (Twitter) username": {
+      "aidenokieran11": {
+        "has characteristic": "verified account or profile",
+        "number of subscribers": 18700,
+        "start time": "+2032-11-25T00:00:00Z",
+        "point in time": "+2050-12-01T00:00:00Z"
+      }
+    },
+    "Instagram username": "aidenokieran11",
+    "image": {
+      "Aiden OKieran.jpeg": {
+        "point in time": "+2039-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Aiden O\\'Kieran in 2039', 'language': 'en'}"
+        ]
+      }
+    },
+    "position played on team / speciality": [
+      "forward",
+      "left winger"
+    ],
+    "sport": "association football",
+    "country for sport": "Canada",
+    "languages spoken, written or signed": [
+      "English",
+      "French"
+    ],
+    "birth name": "{'text': 'Aiden Patrick O\\'Kieran', 'language': 'en'}",
+    "name in native language": "{'text': 'Aiden O\\'Kieran', 'language': 'en'}",
+    "work period (start)": "+2035-00-00T00:00:00Z",
+    "height": "1.81 metre",
+    "spouse": "Sophie Dufresne",
+    "child": [
+      "Connor O'Kieran",
+      "Isla O'Kieran"
+    ],
+    "employer": [
+      {
+        "SC Braga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Canadian men's national soccer team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of points/goals/set scored": 37,
+          "number of matches played/races/starts": 126
+        }
+      },
+      {
+        "SC Braga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 143,
+          "number of points/goals/set scored": 38
+        }
+      },
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 27
+        }
+      },
+      "Fulham F.C."
+    ],
+    "residence": [
+      {
+        "Toronto": {
+          "start time": "+2015-09-27T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Braga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vancouver": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2035 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2039 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2044 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2045 CONCACAF Champions Cup": {
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2048 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2049 Leagues Cup": {
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      },
+      {
+        "2050 Major League Soccer season": {
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Canada men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yannick Wendenko": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "Cyprian Dellurek": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "Marek Vaskenko": {
+          "start time": "+2042-06-30T00:00:00Z",
+          "end time": "+2042-12-31T00:00:00Z",
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "Aurel Darovski": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Rasmus Ruvola": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "Logan McAllister": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "Mirko Savola": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Piet Nerado": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Joaquim Morsma": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Silvan Tavens": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-12-31T00:00:00Z",
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      },
+      {
+        "Gaspard Haldier": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "102": {
+          "date of the first one": "+2035-06-23T00:00:00Z",
+          "date of the latest one": "+2050-11-18T00:00:00Z",
+          "league or competition": "club and country"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "6519": {
+          "point in time": "+2036-04-22T00:00:00Z"
+        }
+      },
+      {
+        "8068": {
+          "point in time": "+2037-01-06T00:00:00Z"
+        }
+      },
+      {
+        "17400": {
+          "point in time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "28000": {
+          "point in time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "42016": {
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Canadian Men's Player of the Year": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ],
+          "conferred by": "Canada Soccer"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2045-00-00T00:00:00Z",
+          "conferred by": "Primeira Liga"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Canadian Tire"
+    ],
+    "religion or worldview": "Catholicism",
+    "participant in international competition": [
+      "FIFA World Cup",
+      "CONCACAF Gold Cup"
+    ],
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national football team"
+        }
+      }
+    ]
+  }
+}

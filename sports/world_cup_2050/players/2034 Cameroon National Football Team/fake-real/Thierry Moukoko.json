@@ -1,0 +1,382 @@
+{
+  "Thierry Moukoko": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "given name": [
+      {
+        "Thierry": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "country of citizenship": [
+      "Cameroon",
+      "Italy"
+    ],
+    "languages spoken, written or signed": [
+      "Cameroonian French",
+      "Portuguese",
+      "English"
+    ],
+    "date of birth": "+2022-05-15T00:00:00Z",
+    "place of birth": {
+      "Douala": {
+        "country": "Cameroon"
+      }
+    },
+    "residence": [
+      {
+        "Douala": {
+          "start time": "+2022-05-15T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Chaves": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": {
+      "association football": {
+        "competition class": "men's association football"
+      }
+    },
+    "member of sports team": [
+      {
+        "Victoria United FC": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "GD Chaves": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 39,
+          "sport number": "11"
+        }
+      },
+      {
+        "Liverpool FC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 52,
+          "sport number": "7"
+        }
+      },
+      {
+        "Cameroon men's national association football team": {
+          "start time": "+2042-00-00T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 25,
+          "sport number": "20"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Victoria United FC": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "GD Chaves": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Elite One": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2044–29 Primeira Liga": {
+          "member of sports team": "GD Chaves",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "GD Chaves",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national association football team"
+        }
+      },
+      {
+        "2047–32 Premier League": {
+          "member of sports team": "Liverpool FC",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "Liverpool FC",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "winger",
+      "attacking midfielder"
+    ],
+    "footedness": "right-footedness",
+    "height": "176 centimetre",
+    "mass": "73 kilogram",
+    "native language": "Cameroonian French",
+    "family name": "Moukoko",
+    "birth name": {
+      "text": "Thierry Moukoko",
+      "language": "fr"
+    },
+    "number of children": 1,
+    "child": [
+      "Aimee Moukoko"
+    ],
+    "spouse": "Claudine Ndongo",
+    "date of marriage": "+2048-06-15T00:00:00Z",
+    "father": "Samuel Moukoko",
+    "pseudonym": [
+      "Moukoko",
+      "Le Lion de Douala",
+      "T.M."
+    ],
+    "religion or worldview": "Christianity",
+    "total goals in career": [
+      {
+        "110": {
+          "date of the first one": "+2040-04-21T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "club football (all competitions)"
+        }
+      },
+      {
+        "25": {
+          "date of the first one": "+2043-01-16T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "international (Cameroon)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "CAF Youth Player of the Year": {
+          "point in time": "+2044-12-15T00:00:00Z",
+          "conferred by": "Confederation of African Football"
+        }
+      },
+      {
+        "Primeira Liga Best Young Player": {
+          "point in time": [
+            "+2044-05-15T00:00:00Z",
+            "+2045-05-25T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "GD Chaves Player of the Season": {
+          "point in time": "+2046-05-23T00:00:00Z",
+          "conferred by": "GD Chaves"
+        }
+      },
+      {
+        "Cameroon Footballer of the Year": {
+          "point in time": [
+            "+2048-12-10T00:00:00Z",
+            "+2050-12-10T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2049-11-01T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Taveiro": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Victoria United FC"
+        }
+      },
+      {
+        "Wendel Wendescu": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "GD Chaves"
+        }
+      },
+      {
+        "Ilario Tavmann": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-06-10T00:00:00Z",
+          "member of sports team": "GD Chaves"
+        }
+      },
+      {
+        "Eduardo Silveira Gomes": {
+          "start time": "+2047-06-10T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "GD Chaves"
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-05-30T00:00:00Z",
+          "member of sports team": "Liverpool FC"
+        }
+      },
+      {
+        "Yorick Savell": {
+          "start time": "+2048-05-30T00:00:00Z",
+          "member of sports team": "Liverpool FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Samsung"
+    ],
+    "social media followers": [
+      {
+        "3000000": {
+          "Instagram username": "tmoukoko",
+          "point in time": "+2043-12-31T00:00:00Z"
+        }
+      },
+      {
+        "8700000": {
+          "Instagram username": "tmoukoko",
+          "point in time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "22700000": {
+          "Instagram username": "tmoukoko",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "position held": {
+      "UNICEF Goodwill Ambassador": {
+        "start time": "+2049-01-01T00:00:00Z"
+      }
+    },
+    "number of matches played/races/starts": [
+      {
+        "298": {
+          "date of the first one": "+2039-08-19T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "club football (all competitions)"
+        }
+      },
+      {
+        "68": {
+          "date of the first one": "+2042-09-02T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "international (Cameroon)"
+        }
+      }
+    ],
+    "short name": {
+      "text": "Thierry Moukoko",
+      "language": "en"
+    },
+    "name in native language": {
+      "text": "Thierry Moukoko",
+      "language": "fr"
+    },
+    "sport number": [
+      {
+        "18": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Cameroon men's national football team"
+        }
+      }
+    ]
+  }
+}

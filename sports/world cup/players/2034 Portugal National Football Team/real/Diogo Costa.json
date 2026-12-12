@@ -1,0 +1,358 @@
+{
+  "Diogo Costa": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1999-09-19T00:00:00Z",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "place of birth": "Rothrist",
+    "height": "192 centimetre",
+    "country of citizenship": [
+      {
+        "Portugal": {
+          "start time": "+1999-09-19T00:00:00Z"
+        }
+      },
+      {
+        "Switzerland": {
+          "start time": "+1999-09-19T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "Swiss German"
+    ],
+    "native language": "Portuguese",
+    "country for sport": "Portugal",
+    "birth name": "{'text': 'Diogo Meireles da Costa', 'language': 'pt'}",
+    "name in native language": "{'text': 'Diogo Costa', 'language': 'pt'}",
+    "Instagram username": "diogomcosta99",
+    "sport": "association football",
+    "family name": [
+      {
+        "Meireles": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Costa": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Diogo": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "image": {
+      "Diogo Costa.jpg": {
+        "point in time": "+2018-00-00T00:00:00Z"
+      }
+    },
+    "employer": [
+      {
+        "FC Porto": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Wolverhampton Wanderers F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Borussia M'Gladbach": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Porto": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 235,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Wolverhampton Wanderers F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Borussia M'Gladbach": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Porto": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Wolverhampton": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mönchengladbach": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Portugal national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Portugal national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2029-30 Premier League": {
+          "member of sports team": "Wolverhampton Wanderers F.C.",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Portugal national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2031-32 Bundesliga": {
+          "member of sports team": "Borussia M'Gladbach",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Portugal national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034-35 Saudi Pro League": {
+          "member of sports team": "Al Hilal SFC"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Anselm Kastini": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Marek Brensma": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "Desmond Ruvoza": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "member of sports team": "Borussia M'Gladbach"
+        }
+      },
+      {
+        "Gaspard Rondez": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Primeira Liga Goalkeeper of the Year": {
+          "point in time": [
+            "+2024-00-00T00:00:00Z",
+            "+2026-00-00T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Premier League Golden Glove": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Bundesliga Goalkeeper of the Season": {
+          "point in time": "+2032-00-00T00:00:00Z",
+          "conferred by": "DFL"
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": [
+            "+2025-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA World Cup Golden Glove": {
+          "point in time": "+2030-07-15T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2031-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all club and national competitions (as goalkeeper)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1200000": {
+          "Instagram username": "diogomcosta99",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1400000": {
+          "Instagram username": "diogomcosta99",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3400000": {
+          "Instagram username": "diogomcosta99",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5200000": {
+          "Instagram username": "diogomcosta99",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Samsung",
+      "Red Bull"
+    ],
+    "spouse": "Beatriz Silva",
+    "date of marriage": "+2029-06-15T00:00:00Z",
+    "child": [
+      "Lucas Costa"
+    ],
+    "number of children": 1,
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "short name": "{'text': 'Diogo Costa', 'language': 'pt'}",
+    "field of work": "association football",
+    "mass": "83 kilogram"
+  }
+}

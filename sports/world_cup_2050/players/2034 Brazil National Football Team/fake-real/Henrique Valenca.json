@@ -1,0 +1,312 @@
+{
+  "Henrique Valença": {
+    "instance of": "human",
+    "date of birth": "+1997-08-03T00:00:00Z",
+    "occupation": "association football player",
+    "given name": "Henrique",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Brazil": {
+          "start time": "+1997-08-03T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Brazil",
+    "place of birth": {
+      "Araraquara": {
+        "located in the administrative territorial entity": "São Paulo",
+        "country": "Brazil"
+      }
+    },
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "sport": "association football",
+    "native language": "Brazilian Portuguese",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "Spanish",
+      "English"
+    ],
+    "member of sports team": [
+      {
+        "Club Atlético River Plate": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 156,
+          "number of points/goals/set scored": 66
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 30
+        }
+      },
+      {
+        "Brazil men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Club Atlético River Plate": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Buenos Aires": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Argentine Primera División": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2043 Copa Libertadores": {
+          "member of sports team": "Club Atlético River Plate",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2043 Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2044–29 Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2045–30 Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2046 MLS Season": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2047 MLS Season": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2048 MLS Season": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2049 MLS Season": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2050 MLS Season": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Umberto Quinado": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2040-12-31T00:00:00Z",
+          "member of sports team": "Club Atlético River Plate"
+        }
+      },
+      {
+        "Silvan Lundescu": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Club Atlético River Plate"
+        }
+      },
+      {
+        "Desmond Selhoff": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Pascoe Rondeiro": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "120": {
+          "date of the first one": "+2031-05-01T00:00:00Z",
+          "date of the latest one": "+2050-10-15T00:00:00Z",
+          "league or competition": "all competitions (club + international)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "332": {
+          "date of the first one": "+2031-03-01T00:00:00Z",
+          "date of the latest one": "+2050-10-15T00:00:00Z",
+          "league or competition": "all competitions (club + international)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Argentine Primera División Team of the Season": {
+          "point in time": "+2042-12-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga Player of the Month": {
+          "point in time": "+2044-12-01T00:00:00Z"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2047-07-20T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Camila Duarte": {
+        "start time": "+2044-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Mateus Valença",
+      "Ana Valença"
+    ],
+    "number of children": 2,
+    "pseudonym": [
+      "Henrique V.",
+      "Valença",
+      "Valenca",
+      "Henrique"
+    ],
+    "religion or worldview": "Christianity",
+    "ethnic group": "Brazilian",
+    "mass": "76 kilogram",
+    "height": "182 centimetre",
+    "social media followers": [
+      {
+        "870000": {
+          "Instagram username": "henriquevalenca_official",
+          "point in time": "+2041-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1500000": {
+          "Instagram username": "henriquevalenca_official",
+          "point in time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1850000": {
+          "Instagram username": "henriquevalenca_official",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Panini"
+    ],
+    "footedness": "right-footedness",
+    "signature": "Signature_of_Henrique_Valenca.svg",
+    "work period (start)": "+2031-03-01T00:00:00Z",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Brazil men's national football team"
+        }
+      }
+    ]
+  }
+}

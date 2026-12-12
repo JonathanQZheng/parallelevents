@@ -1,0 +1,452 @@
+{
+  "Majid Hosseini": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": "Iran",
+    "date of birth": "+1996-06-20T00:00:00Z",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Rah Ahan F.C.": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Saipa F.C.": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Esteghlal F.C.": {
+          "start time": "+2014-11-20T00:00:00Z",
+          "end time": "+2014-12-31T00:00:00Z",
+          "acquisition transaction": "free transfer"
+        }
+      },
+      {
+        "Iran national under-17 football team": {
+          "start time": "+2012-01-01T00:00:00Z",
+          "end time": "+2013-01-01T00:00:00Z",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Iran national under-20 football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Iran national under-23 football team": {
+          "start time": "+2015-01-01T00:00:00Z"
+        }
+      },
+      "Iran men's national football team",
+      {
+        "Trabzonspor": {
+          "start time": "+2018-06-30T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 125,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 6,
+          "acquisition transaction": "free transfer"
+        }
+      },
+      {
+        "Iran men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Trabzonspor": {
+          "start time": "+2018-06-30T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2031-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Karaj",
+    "residence": [
+      {
+        "Karaj": {
+          "start time": "+1996-06-20T00:00:00Z",
+          "end time": "+2018-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Trabzon": {
+          "start time": "+2018-06-30T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2031-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Majid Hossieni-2017.jpg": {
+        "point in time": "+2017-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Majid Hosseini with Esteghlal', 'language': 'en'}"
+        ]
+      }
+    },
+    "participant in": [
+      {
+        "2018 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2031 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2025–26 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 27
+        }
+      },
+      {
+        "2026–27 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 26
+        }
+      },
+      {
+        "2027–28 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 25
+        }
+      },
+      {
+        "2028–29 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 24
+        }
+      },
+      {
+        "2029–30 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 23
+        }
+      },
+      {
+        "2031 MLS season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2032 MLS season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 36
+        }
+      },
+      {
+        "2033 MLS season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2032 CONCACAF Champions Cup": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 3
+        }
+      }
+    ],
+    "work period (start)": "+2014-00-00T00:00:00Z",
+    "country for sport": "Iran",
+    "height": "1.83 metre",
+    "total goals in career": [
+      {
+        "Iran men's national football team": {
+          "goals": 12,
+          "date of the first one": "+2019-06-11T00:00:00Z",
+          "date of the latest one": "+2034-11-17T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "club football": {
+          "goals": 28,
+          "date of the first one": "+2014-05-12T00:00:00Z",
+          "date of the latest one": "+2034-10-23T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "Iran men's national football team": {
+          "matches": 162,
+          "date of the first one": "+2017-03-28T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "clubs": {
+          "matches": 400,
+          "date of the first one": "+2014-12-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Persian",
+      "Turkish",
+      "Arabic",
+      "English"
+    ],
+    "spouse": "Sara Nazari",
+    "date of marriage": "+2027-06-10T00:00:00Z",
+    "child": [
+      "Amir Hosseini",
+      "Niloofar Hosseini"
+    ],
+    "religion or worldview": "Shia Islam",
+    "footedness": "right-footedness",
+    "sponsor": [
+      "Nike",
+      "MCI (Iran Mobile Communications Company)"
+    ],
+    "social media followers": [
+      {
+        "230000": {
+          "Instagram username": "majidhosseini",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "390000": {
+          "Instagram username": "majidhosseini",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "700000": {
+          "Instagram username": "majidhosseini",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Benedek Rondssen": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Trabzonspor"
+        }
+      },
+      {
+        "Rasmus Vaskado": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Rah Ahan F.C."
+        }
+      },
+      {
+        "Pascoe Frelmann": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Anselm Haldenko": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Desmond Wendier": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Eliseo Nerhoff": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "member of sports team": "Rah Ahan F.C."
+        }
+      },
+      {
+        "Emeric Mendoza": {
+          "start time": "+2029-06-30T00:00:00Z",
+          "end time": "+2030-06-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Niklas Osturek": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Umberto Mendssen": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2033-06-01T00:00:00Z",
+          "member of sports team": "Rah Ahan F.C."
+        }
+      },
+      {
+        "Yannick Coroza": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Wouter Falmann": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Yorick Daretti": {
+          "start time": "+2033-06-01T00:00:00Z",
+          "member of sports team": "Rah Ahan F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Persian Gulf Pro League": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2018-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2018-06-30T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Best Iranian Defender of the Year": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": "Iran Football Federation"
+        }
+      },
+      {
+        "AFC Team of the Year": {
+          "point in time": [
+            "+2027-12-01T00:00:00Z",
+            "+2029-12-01T00:00:00Z"
+          ],
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Iran men's national football team"
+        }
+      }
+    ]
+  }
+}

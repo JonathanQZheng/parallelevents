@@ -1,0 +1,311 @@
+{
+  "Wesley Ribeiro": {
+    "instance of": "human",
+    "date of birth": "+1981-08-03T00:00:00Z",
+    "occupation": "association football player",
+    "given name": "Wesley",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Brazil": {
+          "start time": "+1981-08-03T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Brazil",
+    "place of birth": {
+      "Araraquara": {
+        "located in the administrative territorial entity": "São Paulo",
+        "country": "Brazil"
+      }
+    },
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "sport": "association football",
+    "native language": "Brazilian Portuguese",
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "Spanish",
+      "English"
+    ],
+    "member of sports team": [
+      {
+        "Club Atlético River Plate": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 156,
+          "number of points/goals/set scored": 66
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 30
+        }
+      },
+      {
+        "Brazil men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Club Atlético River Plate": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Buenos Aires": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Argentine Primera División": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2027 Copa Libertadores": {
+          "member of sports team": "Club Atlético River Plate",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2027 Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2028–29 Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2029–30 Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2030 MLS Season": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2031 MLS Season": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2032 MLS Season": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2033 MLS Season": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2034 MLS Season": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Eliseo Ruvens": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2024-12-31T00:00:00Z",
+          "member of sports team": "Club Atlético River Plate"
+        }
+      },
+      {
+        "Kofi Mendeiro": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Club Atlético River Plate"
+        }
+      },
+      {
+        "Idris Tavssen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Mirko Quinoza": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "120": {
+          "date of the first one": "+2015-05-01T00:00:00Z",
+          "date of the latest one": "+2034-10-15T00:00:00Z",
+          "league or competition": "all competitions (club + international)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "332": {
+          "date of the first one": "+2015-03-01T00:00:00Z",
+          "date of the latest one": "+2034-10-15T00:00:00Z",
+          "league or competition": "all competitions (club + international)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Argentine Primera División Team of the Season": {
+          "point in time": "+2026-12-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga Player of the Month": {
+          "point in time": "+2028-12-01T00:00:00Z"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2031-07-20T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Fernanda Silva": {
+        "start time": "+2028-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Lucas Ribeiro",
+      "Beatriz Ribeiro"
+    ],
+    "number of children": 2,
+    "pseudonym": [
+      "Wes",
+      "Ribeiro",
+      "Wesley R."
+    ],
+    "religion or worldview": "Christianity",
+    "ethnic group": "Brazilian",
+    "mass": "76 kilogram",
+    "height": "182 centimetre",
+    "social media followers": [
+      {
+        "870000": {
+          "Instagram username": "wesribeiro_official",
+          "point in time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1500000": {
+          "Instagram username": "wesribeiro_official",
+          "point in time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1850000": {
+          "Instagram username": "wesribeiro_official",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Panini"
+    ],
+    "footedness": "right-footedness",
+    "signature": "Signature_of_Wesley_Ribeiro.svg",
+    "work period (start)": "+2015-03-01T00:00:00Z",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Brazil men's national football team"
+        }
+      }
+    ]
+  }
+}

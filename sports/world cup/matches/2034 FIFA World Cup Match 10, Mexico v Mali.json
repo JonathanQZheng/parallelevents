@@ -1,0 +1,305 @@
+{
+  "2034 FIFA World Cup Match 10, Mexico v Mali": {
+    "participating team": [
+      {
+        "Mexico men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Mali men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "King Abdullah Economic City Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "10"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Mexico men's national football team",
+    "part of": "2034 FIFA World Cup Group E",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 44536,
+    "referee": [
+      {
+        "Tomás Villacampa": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Tyler Barnes": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Alexey Komarov": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Martín Yacaré": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Liu Zekai": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-12T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-12T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "César Huerta": {
+          "applies to part": "Mexico men's national football team",
+          "match interval": "first half",
+          "match time of event": "5 minute",
+          "score method": "left foot shot"
+        }
+      },
+      {
+        "Nene Dorgeles": {
+          "applies to part": "Mali men's national football team",
+          "match interval": "first half",
+          "match time of event": "12 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Youssouf Diallo": {
+          "applies to part": "Mali men's national football team",
+          "match interval": "first half",
+          "match time of event": "13 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Carlos López": {
+          "applies to part": "Mexico men's national football team",
+          "match interval": "first half",
+          "match time of event": "32 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Carlos López": {
+          "applies to part": "Mexico men's national football team",
+          "match interval": "second half",
+          "match time of event": "76 minute",
+          "score method": "penalty kick"
+        }
+      }
+    ],
+    "schematic": "MEX-MLI 2034-11-12.svg",
+    "image": "Mexico_vs_Mali_WC2034.jpg",
+    "participant": [
+      {
+        "Andrés Castillo": {
+          "sport number": 22,
+          "member of sports team": "Mexico men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Johan Vásquez": {
+          "sport number": 3,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Julián Araujo": {
+          "sport number": 2,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Andrés Ramírez": {
+          "sport number": 16,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Diego Lainez": {
+          "sport number": 10,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "César Huerta": {
+          "sport number": 11,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Carlos López": {
+          "sport number": 14,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Luis Paredes": {
+          "sport number": 21,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Thiago García": {
+          "sport number": 24,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Ramiro Torres": {
+          "sport number": 20,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Alan Martínez": {
+          "sport number": 26,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "David Ochoa": {
+          "sport number": 1,
+          "member of sports team": "Mexico men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Mateo González": {
+          "sport number": 12,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Daniel Medina": {
+          "sport number": 23,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Emiliano García": {
+          "sport number": 15,
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "Abdoulaye Barry": {
+          "sport number": 20,
+          "member of sports team": "Mali men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Boubakar Kouyaté": {
+          "sport number": 4,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Mohamed Fofana": {
+          "sport number": 21,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Idrissa Sangaré": {
+          "sport number": 17,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Kamory Doumbia": {
+          "sport number": 10,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Nene Dorgeles": {
+          "sport number": 7,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Souleymane Keita": {
+          "sport number": 15,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Falaye Sacko": {
+          "sport number": 2,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Amadou Haidara": {
+          "sport number": 8,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Ibrahima Koné": {
+          "sport number": 11,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "El Bilal Touré": {
+          "sport number": 9,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Moussa Tounkara": {
+          "sport number": 24,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Moussa Diarra": {
+          "sport number": 5,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Ismaël Sow": {
+          "sport number": 26,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Boubacar Diouf": {
+          "sport number": 22,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Youssouf Diallo": {
+          "sport number": 14,
+          "member of sports team": "Mali men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Carlos López": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

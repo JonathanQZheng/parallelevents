@@ -1,0 +1,414 @@
+{
+  "Filipe Lacerda": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2018-06-19T00:00:00Z",
+    "given name": [
+      {
+        "Filipe": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Alexandre": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country of citizenship": "Portugal",
+    "family name": [
+      {
+        "Lacerda": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Mendes": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "fullback"
+    ],
+    "member of sports team": [
+      {
+        "Sporting CP": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "acquisition transaction": "loan",
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 118,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Portugal national under-16 football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-17 football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-18 football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-19 football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-21 football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 139,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "place of birth": "Sintra",
+    "residence": [
+      {
+        "Sintra": {
+          "start time": "+2018-06-19T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2048–33 Saudi Pro League": {
+          "member of sports team": "Al Hilal SFC",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2048–33 AFC Champions League": {
+          "member of sports team": "Al Hilal SFC",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Wouter Quinstrom": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Silvan Brenville": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Emeric Wendberg": {
+          "start time": "+2041-06-30T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Dorian Larini": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Wouter Quinstrom": {
+          "start time": "+2044-12-31T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Nando Quinberg": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Samsung",
+      "Pepsi",
+      "STC"
+    ],
+    "languages spoken, written or signed": "Portuguese",
+    "native language": "Portuguese",
+    "Instagram username": "filipelacerda_5",
+    "height": "1.83 metre",
+    "image": "FC Salzburg gegen Paris Saint-Germain UEFA Champions League 85 (cropped).jpg",
+    "personal pronoun": "L485",
+    "country for sport": "Portugal",
+    "sport number": [
+      {
+        "25": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "member of sports team": "Newcastle United F.C.",
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "13": {
+          "member of sports team": "Al Hilal SFC",
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": [
+            "+2040-00-00T00:00:00Z",
+            "+2041-00-00T00:00:00Z",
+            "+2042-00-00T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2037-00-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Premier League Team of the Year": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "PFA"
+        }
+      },
+      {
+        "Saudi Pro League Team of the Season": {
+          "point in time": "+2048-00-00T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "16": {
+          "date of the first one": "+2036-07-01T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2041-03-29T00:00:00Z",
+          "date of the latest one": "+2050-11-30T00:00:00Z",
+          "league or competition": "international (Portugal men's national football team)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "3100000": {
+          "Instagram username": "filipelacerda_5",
+          "point in time": "+2041-12-31T00:00:00Z"
+        }
+      },
+      {
+        "5201600": {
+          "Instagram username": "filipelacerda_5",
+          "point in time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "7000000": {
+          "Instagram username": "filipelacerda_5",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Ana Martins",
+    "child": [
+      "Tiago Lacerda Martins"
+    ],
+    "number of children": 1,
+    "religion or worldview": "Catholicism",
+    "footedness": "left-footedness"
+  }
+}

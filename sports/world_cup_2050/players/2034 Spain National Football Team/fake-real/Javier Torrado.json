@@ -1,0 +1,454 @@
+{
+  "Javier Torrado": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "place of birth": "Don Benito",
+    "country of citizenship": [
+      {
+        "Spain": {
+          "start time": "+2015-09-13T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Javier",
+    "date of birth": "+2015-09-13T00:00:00Z",
+    "occupation": "association football player",
+    "mass": "71 kilogram",
+    "height": "1.76 metre",
+    "position played on team / speciality": [
+      "right back",
+      "wing half",
+      "right wing-back"
+    ],
+    "sport": "association football",
+    "work period (start)": "+2033-00-00T00:00:00Z",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "family name": "Torrado",
+    "country for sport": "Spain",
+    "name in native language": {
+      "text": "Javier Antonio Torrado Sauceda",
+      "language": "es"
+    },
+    "image": {
+      "Javier Torrado 2037.png": {
+        "point in time": "+2037-04-02T00:00:00Z"
+      },
+      "Javier_Torrado_Tottenham_2048.jpg": {
+        "point in time": "+2048-05-24T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Javier Torrado with Tottenham Hotspur in 2048",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "FC Barcelona": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Girona FC": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Real Valladolid": {
+          "acquisition transaction": "loan",
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Sporting CP": {
+          "acquisition transaction": "loan",
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Sporting CP": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "acquisition transaction": "loan",
+          "start time": "+2039-01-00T00:00:00Z",
+          "end time": "+2039-06-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 185,
+          "number of points/goals/set scored": 19,
+          "sport number": "23"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 13,
+          "sport number": "2"
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 7,
+          "sport number": "22"
+        }
+      },
+      {
+        "Spain men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2039-01-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "La Liga": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2039-01-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2041–26 UEFA Champions League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2043–28 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2044–29 La Liga": {
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "2048–33 Serie A": {
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "2049–34 UEFA Europa League": {
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Spain men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Spain men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Spain men's national association football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "44": {
+          "date of the first one": "+2033-12-01T00:00:00Z",
+          "date of the latest one": "+2050-11-30T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "527": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "23": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Spain men's national football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Tiago Larstrom": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Silvan Brenville": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Umberto Quinado": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Piet Larez": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Ilario Wendovic": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2036-01-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Wouter Quinstrom": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Wouter Quinstrom": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Lior Ardmann": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2039-06-01T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Lior Ardmann": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Kasimir Ruvard": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Juventus FC"
+        }
+      }
+    ],
+    "spouse": "Sara Gutiérrez",
+    "child": [
+      "Leo Torrado Gutiérrez"
+    ],
+    "social media followers": [
+      {
+        "1810000": {
+          "Instagram username": "javiertorrado29",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3201600": {
+          "Instagram username": "javiertorrado29",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4700000": {
+          "Instagram username": "javiertorrado29",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "La Liga Team of the Season": {
+          "point in time": "+2045-06-01T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": "+2049-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Tottenham Hotspur Player of the Season": {
+          "point in time": "+2042-05-25T00:00:00Z",
+          "conferred by": "Tottenham Hotspur F.C."
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "EA Sports",
+      "Samsung"
+    ],
+    "religion or worldview": "Catholicism",
+    "signature": "Javier_Torrado_signature.svg",
+    "field of work": "association football",
+    "native language": "Spanish",
+    "footedness": "right-footedness",
+    "ethnic group": "Spanish people",
+    "number of children": 1,
+    "pseudonym": [
+      "Torradito",
+      "El Tren de Don Benito"
+    ],
+    "short name": {
+      "text": "Javier Torrado",
+      "language": "es"
+    }
+  }
+}

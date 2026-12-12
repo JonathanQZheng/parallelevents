@@ -1,0 +1,372 @@
+{
+  "Jalen Neal": {
+    "instance of": "human",
+    "date of birth": "+2003-08-24T00:00:00Z",
+    "occupation": "association football player",
+    "league or competition": [
+      {
+        "USL Championship": {
+          "start time": "+2020-07-00T00:00:00Z",
+          "end time": "+2023-10-22T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2023-03-00T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "sex or gender": "male",
+    "country for sport": "United States",
+    "country of citizenship": "United States",
+    "member of sports team": [
+      {
+        "LA Galaxy II": {
+          "start time": "+2020-07-00T00:00:00Z",
+          "end time": "+2023-10-22T00:00:00Z",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 2,
+          "point in time": "+2023-10-22T00:00:00Z"
+        }
+      },
+      {
+        "LA Galaxy": {
+          "start time": "+2023-03-00T00:00:00Z",
+          "number of matches played/races/starts": 346,
+          "number of points/goals/set scored": 17,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "United States men's national under-20 soccer team": {
+          "start time": "+2021-11-00T00:00:00Z",
+          "end time": "+2024-12-31T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 1,
+          "point in time": "+2024-12-31T00:00:00Z"
+        }
+      },
+      {
+        "United States men's national soccer team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 5,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "LA Galaxy": {
+          "start time": "+2023-03-00T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": "defender",
+    "sport number": [
+      {
+        "44": {
+          "member of sports team": "LA Galaxy II",
+          "start time": "+2020-07-00T00:00:00Z",
+          "end time": "+2023-10-22T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "member of sports team": "LA Galaxy",
+          "start time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "United States of America men's national football team"
+        }
+      }
+    ],
+    "given name": "Jalen",
+    "family name": "Neal",
+    "place of birth": "Lakewood",
+    "height": "185 centimetre",
+    "residence": [
+      {
+        "Los Angeles": {
+          "start time": "+2020-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "United States men's national soccer team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "United States men's national soccer team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "United States of America men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025 CONCACAF Gold Cup": {
+          "member of sports team": "United States men's national soccer team"
+        }
+      },
+      {
+        "2027 CONCACAF Gold Cup": {
+          "member of sports team": "United States men's national soccer team"
+        }
+      },
+      {
+        "2029 CONCACAF Gold Cup": {
+          "member of sports team": "United States men's national soccer team"
+        }
+      },
+      {
+        "2031 CONCACAF Gold Cup": {
+          "member of sports team": "United States men's national soccer team"
+        }
+      },
+      {
+        "2033 CONCACAF Gold Cup": {
+          "member of sports team": "United States men's national soccer team"
+        }
+      },
+      {
+        "2024 Major League Soccer": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "2025 Major League Soccer": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "2026 Major League Soccer": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "2027 Major League Soccer": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "2028 Major League Soccer": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "2029 Major League Soccer": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "2030 Major League Soccer": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "2031 Major League Soccer": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "2032 Major League Soccer": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "2033 Major League Soccer": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "2034 Major League Soccer": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "member of sports team": "LA Galaxy"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Radu Nerado": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2022-12-31T00:00:00Z",
+          "member of sports team": "LA Galaxy II"
+        }
+      },
+      {
+        "Yorick Ardani": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2023-10-22T00:00:00Z",
+          "member of sports team": "LA Galaxy II"
+        }
+      },
+      {
+        "Omar Larell": {
+          "start time": "+2023-03-01T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "Umberto Mendssen": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2027-03-01T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "Piet Ostsma": {
+          "start time": "+2027-03-01T00:00:00Z",
+          "end time": "+2029-08-14T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "Radu Mendeiro": {
+          "start time": "+2029-08-14T00:00:00Z",
+          "end time": "+2031-07-15T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "Mattis Morola": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "Akira Mendens": {
+          "start time": "+2033-12-31T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "17": {
+          "date of the first one": "+2023-03-11T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "5": {
+          "date of the first one": "+2027-06-15T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "United States men's national soccer team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "346": {
+          "date of the first one": "+2023-03-11T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "89": {
+          "date of the first one": "+2023-03-24T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "United States men's national soccer team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "English",
+      "Spanish"
+    ],
+    "relative": [],
+    "spouse": "Jordan Lee",
+    "child": [
+      "Aiden Neal",
+      "Harper Neal"
+    ],
+    "number of children": 2,
+    "pseudonym": [
+      "J",
+      "J-Neal"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Beats by Dre"
+    ],
+    "social media followers": [
+      {
+        "95000": {
+          "Instagram username": "jalenneal",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "145000": {
+          "Instagram username": "jalenneal",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "380000": {
+          "Instagram username": "jalenneal",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "560000": {
+          "Instagram username": "jalenneal",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "800000": {
+          "Instagram username": "jalenneal",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Defender of the Year": {
+          "point in time": [
+            "+2029-11-00T00:00:00Z",
+            "+2032-11-00T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "MLS Best XI": {
+          "point in time": [
+            "+2028-11-00T00:00:00Z",
+            "+2029-11-00T00:00:00Z",
+            "+2032-11-00T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "field of work": "association football",
+    "native language": "English",
+    "name in native language": "{'text': 'Jalen Neal', 'language': 'en'}",
+    "birth name": "{'text': 'Jalen Neal', 'language': 'en'}"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "2034 FIFA World Cup Match 93, Spain v Nigeria": {
+    "participating team": [
+      {
+        "Spain men's national football team": {
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Nigeria men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "Prince Faisal bin Fahd Sports City",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "93"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Spain men's national football team",
+    "part of": "2034 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 69571,
+    "referee": [
+      {
+        "Rami Khedouri": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Mitchell Crawford": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Rachid Ouahbi": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Arlette Buanakai": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Gavin Truscott": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-12-06T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-12-06T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Lamine Yamal": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "first half",
+          "match time of event": "9 minute",
+          "score method": "left footed shot"
+        }
+      },
+      {
+        "Abel Ruiz": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "first half",
+          "match time of event": "27 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Abdul Musa": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "second half",
+          "match time of event": "52 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Sergio Diop": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "second half",
+          "match time of event": "56 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Pedri": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "second half",
+          "match time of event": "71 minute",
+          "score method": "long-range shot"
+        }
+      }
+    ],
+    "schematic": "ESP-NGA 2034-12-06.svg",
+    "image": "Spain vs Nigeria WC2034 match.jpg",
+    "participant": [
+      {
+        "Hugo Morales": {
+          "sport number": 24,
+          "member of sports team": "Spain men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Alejandro Balde": {
+          "sport number": 3,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Pedro Porro": {
+          "sport number": 2,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "David Boufalá": {
+          "sport number": 18,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Mohamed Cámara": {
+          "sport number": 12,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Lamine Yamal": {
+          "sport number": 10,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Rubén Costa": {
+          "sport number": 21,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Sergio Diop": {
+          "sport number": 26,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Héctor Moreno Lafuente": {
+          "sport number": 19,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Abel Ruiz": {
+          "sport number": 9,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Nico Williams": {
+          "sport number": 11,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Iván Calderón Martín": {
+          "sport number": 15,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Pedri": {
+          "sport number": 6,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Adama Onu": {
+          "sport number": 22,
+          "member of sports team": "Nigeria men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Zaidu Sanusi": {
+          "sport number": 2,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Calvin Bassey": {
+          "sport number": 3,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Abdul Musa": {
+          "sport number": 16,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Raphael Onyedika": {
+          "sport number": 8,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Victor Osimhen": {
+          "sport number": 9,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Khalil Akintoye": {
+          "sport number": 15,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Tunde Kamara": {
+          "sport number": 13,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Gift Orban": {
+          "sport number": 10,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Chukwudi Obisesan": {
+          "sport number": 19,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Ibrahim Said": {
+          "sport number": 7,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Patrick Ezeh": {
+          "sport number": 25,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Femi Adebayo": {
+          "sport number": 5,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "David Nwachukwu": {
+          "sport number": 18,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Fisayo Dele-Bashiru": {
+          "sport number": 6,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Samuel Obisesan": {
+          "sport number": 26,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Lamine Yamal": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

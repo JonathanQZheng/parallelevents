@@ -1,0 +1,461 @@
+{
+  "Yang Haoyu": {
+    "instance of": "human",
+    "date of birth": "+2000-07-31T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "People's Republic of China": {
+          "start time": "+2000-07-31T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2028-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Mandarin Chinese",
+    "languages spoken, written or signed": [
+      "Mandarin Chinese",
+      "English",
+      "Spanish"
+    ],
+    "place of birth": "Wuhan",
+    "field of work": "association football",
+    "position played on team / speciality": [
+      "defender",
+      "left-back"
+    ],
+    "footedness": "left-footedness",
+    "height": "178 centimetre",
+    "mass": "72 kilogram",
+    "religion or worldview": "None",
+    "employer": [
+      {
+        "Shanghai Port F.C.": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-07-14T00:00:00Z"
+        }
+      },
+      {
+        "Beijing Guoan F.C.": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Shandong Taishan F.C.": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Guangzhou F.C.": {
+          "start time": "+2033-07-10T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Wuhan": {
+          "start time": "+2000-07-31T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Shanghai": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-07-14T00:00:00Z"
+        }
+      },
+      {
+        "Beijing": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Jinan": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Guangzhou": {
+          "start time": "+2033-07-10T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Shanghai Port F.C.": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-07-14T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Beijing Guoan F.C.": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 106,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Shandong Taishan F.C.": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Guangzhou F.C.": {
+          "start time": "+2033-07-10T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "China U23": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "China men's national association football team": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2025 Chinese Super League": {
+          "member of sports team": "Shanghai Port F.C.",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "China men's national association football team"
+        }
+      },
+      {
+        "2026 AFC Asian Cup": {
+          "member of sports team": "China men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2027 Chinese Super League": {
+          "member of sports team": "Beijing Guoan F.C.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2028 Chinese FA Cup": {
+          "member of sports team": "Beijing Guoan F.C.",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029 AFC Champions League": {
+          "member of sports team": "Beijing Guoan F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2031 Chinese Super League": {
+          "member of sports team": "Shandong Taishan F.C.",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032 Chinese Super League": {
+          "member of sports team": "Shandong Taishan F.C.",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2033 Chinese Super League": {
+          "member of sports team": "Guangzhou F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 Chinese FA Cup": {
+          "member of sports team": "Guangzhou F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "China men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chinese Super League": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-07-14T00:00:00Z"
+        }
+      },
+      {
+        "Chinese Super League": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Chinese Super League": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Chinese Super League": {
+          "start time": "+2033-07-10T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Zeno Morenko": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "Goran Kastard": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-07-14T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "Akira Stromstrom": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "member of sports team": "Beijing Guoan F.C."
+        }
+      },
+      {
+        "Idris Selberg": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Beijing Guoan F.C."
+        }
+      },
+      {
+        "Idris Selberg": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Beijing Guoan F.C."
+        }
+      },
+      {
+        "Anselm Stromurek": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Shandong Taishan F.C."
+        }
+      },
+      {
+        "Kenji Lundeiro": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Shandong Taishan F.C."
+        }
+      },
+      {
+        "Radu Larov": {
+          "start time": "+2033-07-10T00:00:00Z",
+          "member of sports team": "Guangzhou F.C."
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-07-14T00:00:00Z",
+          "member of sports team": "Shanghai Port F.C."
+        }
+      },
+      {
+        "22": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Beijing Guoan F.C."
+        }
+      },
+      {
+        "5": {
+          "start time": "+2031-07-15T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Shandong Taishan F.C."
+        }
+      },
+      {
+        "17": {
+          "start time": "+2033-07-10T00:00:00Z",
+          "member of sports team": "Guangzhou F.C."
+        }
+      },
+      {
+        "3": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "China men's national association football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "19": {
+          "date of the first one": "+2024-03-14T00:00:00Z",
+          "date of the latest one": "+2034-11-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions (clubs and national team)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "352": {
+          "date of the first one": "+2024-03-14T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions (clubs and national team)"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Yang",
+      "Haoyu",
+      "Haoyu Yang"
+    ],
+    "award received": [
+      {
+        "Chinese Super League Team of the Year": {
+          "point in time": [
+            "+2025-12-01T00:00:00Z",
+            "+2026-12-01T00:00:00Z"
+          ],
+          "conferred by": "Chinese Super League"
+        }
+      },
+      {
+        "Chinese Super League Asian Player of the Year": {
+          "point in time": "+2029-06-01T00:00:00Z",
+          "conferred by": "Chinese Super League"
+        }
+      },
+      {
+        "AFC International Footballer of the Year": {
+          "point in time": [
+            "+2029-12-01T00:00:00Z",
+            "+2030-12-01T00:00:00Z"
+          ],
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "Chinese Footballer of the Year": {
+          "point in time": [
+            "+2028-12-01T00:00:00Z",
+            "+2029-12-01T00:00:00Z",
+            "+2032-12-01T00:00:00Z"
+          ],
+          "conferred by": "Chinese Football Association"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Yang Lina"
+    ],
+    "spouse": "Liu Wen",
+    "sponsor": [
+      "Nike",
+      "Huawei",
+      "Alipay"
+    ],
+    "social media followers": [
+      {
+        "30000": {
+          "Instagram username": "yanghaoyu",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "yanghaoyu",
+          "point in time": "+2028-07-15T00:00:00Z"
+        }
+      },
+      {
+        "870000": {
+          "Instagram username": "yanghaoyu",
+          "point in time": "+2031-07-15T00:00:00Z"
+        }
+      },
+      {
+        "1400000": {
+          "Instagram username": "yanghaoyu",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "significant event": [
+      "First Chinese player to play for Beijing Guoan F.C.",
+      "First Chinese player to play for Shandong Taishan F.C.",
+      "First Chinese player to play for Guangzhou F.C.",
+      "Participation in 2034 FIFA World Cup"
+    ],
+    "Instagram username": "yanghaoyu",
+    "X (Twitter) username": {
+      "yanghaoyu_official": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-07-15T00:00:00Z"
+      }
+    },
+    "image": {
+      "Yang-Haoyu-BeijingGuoan-2029.jpg": {
+        "point in time": "+2029-05-12T00:00:00Z",
+        "media legend": [
+          "{'text': 'Yang Haoyu playing for Beijing Guoan F.C.', 'language': 'en'}"
+        ]
+      }
+    },
+    "family name": "Yang",
+    "given name": [
+      {
+        "Haoyu": {
+          "series ordinal": "1"
+        }
+      }
+    ]
+  }
+}

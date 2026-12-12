@@ -1,0 +1,452 @@
+{
+  "Romario Sinclair": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2010-05-05T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      "United Kingdom",
+      {
+        "Jamaica": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Burton upon Trent",
+    "position played on team / speciality": [
+      "defender",
+      "left back"
+    ],
+    "sport": "association football",
+    "given name": [
+      {
+        "Romario": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Kyren": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Sinclair",
+    "birth name": "{'text': \"Romario Kyren Sinclair\", 'language': 'en'}",
+    "name in native language": "{'text': \"Romario Sinclair\", 'language': 'en'}",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "languages spoken, written or signed": "English",
+    "height": "180 centimetre",
+    "educated at": "Four Dwellings High School",
+    "country for sport": "Jamaica",
+    "spouse": "Samantha Sinclair",
+    "child": [
+      "Kai Sinclair",
+      "Ava Sinclair"
+    ],
+    "sponsor": [
+      "Nike",
+      "Lucozade"
+    ],
+    "member of sports team": [
+      {
+        "Birmingham City F.C.": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Nuneaton Town F.C.": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Kidderminster Harriers F.C.": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Swindon Town F.C.": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Mansfield Town F.C.": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Gillingham F.C.": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Fleetwood Town F.C.": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 340,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Bristol City F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Orlando City SC": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 99,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Jamaica men's national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Fleetwood Town F.C.": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bristol City F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Orlando City SC": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Burton upon Trent": {
+          "start time": "+2010-05-05T00:00:00Z",
+          "end time": "+2028-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Fleetwood": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bristol": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Orlando": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "English Football League One": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national association football team"
+        }
+      },
+      {
+        "2039 CONCACAF Gold Cup": {
+          "member of sports team": "Jamaica men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2042 FIFA World Cup qualifiers": {
+          "member of sports team": "Jamaica men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national association football team"
+        }
+      },
+      {
+        "2044 CONCACAF Gold Cup": {
+          "member of sports team": "Jamaica men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualifiers": {
+          "member of sports team": "Jamaica men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national association football team"
+        }
+      },
+      {
+        "2048 CONCACAF Gold Cup": {
+          "member of sports team": "Jamaica men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042–27 EFL Championship": {
+          "member of sports team": "Bristol City F.C."
+        }
+      },
+      {
+        "2043–28 EFL Championship": {
+          "member of sports team": "Bristol City F.C."
+        }
+      },
+      {
+        "2046 Major League Soccer season": {
+          "member of sports team": "Orlando City SC"
+        }
+      },
+      {
+        "2047 Major League Soccer season": {
+          "member of sports team": "Orlando City SC"
+        }
+      },
+      {
+        "2048 Major League Soccer season": {
+          "member of sports team": "Orlando City SC"
+        }
+      },
+      {
+        "2049 Major League Soccer season": {
+          "member of sports team": "Orlando City SC"
+        }
+      },
+      {
+        "2050 Major League Soccer season": {
+          "member of sports team": "Orlando City SC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Fleetwood Town Player of the Season": {
+          "point in time": "+2034-00-00T00:00:00Z",
+          "conferred by": "Fleetwood Town F.C."
+        }
+      },
+      {
+        "EFL League One Team of the Season": {
+          "point in time": "+2039-00-00T00:00:00Z",
+          "conferred by": "English Football League"
+        }
+      },
+      {
+        "Bristol City F.C. Player of the Year": {
+          "point in time": "+2043-00-00T00:00:00Z",
+          "conferred by": "Bristol City F.C."
+        }
+      },
+      {
+        "Jamaica National Footballer of the Year": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": "Jamaica Football Federation"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2047-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "40": {
+          "date of the first one": "+2030-01-01T00:00:00Z",
+          "date of the latest one": "+2050-10-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2038-01-01T00:00:00Z",
+          "date of the latest one": "+2050-06-10T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "658": {
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "124": {
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "social media followers": [
+      {
+        "80000": {
+          "Instagram username": "romariosinclair",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "150000": {
+          "Instagram username": "romariosinclair",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "250000": {
+          "Instagram username": "romariosinclair",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "head coach": [
+      {
+        "Benedek Rondville": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z",
+          "member of sports team": "Fleetwood Town F.C."
+        }
+      },
+      {
+        "Simon Fairbrook": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Fleetwood Town F.C."
+        }
+      },
+      {
+        "Wilmer Rondstrom": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-12-31T00:00:00Z",
+          "member of sports team": "Bristol City F.C."
+        }
+      },
+      {
+        "Anselm Quinetti": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Bristol City F.C."
+        }
+      },
+      {
+        "Osric Ruvhoff": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Orlando City SC"
+        }
+      },
+      {
+        "Nuno Nerani": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Orlando City SC"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Sinco",
+      "R.S.",
+      "Romario"
+    ],
+    "field of work": "association football",
+    "signature": "Signature Romario Sinclair.svg",
+    "image": {
+      "Romario-Sinclair-Orlando-2049.jpg": {
+        "point in time": "+2049-08-12T00:00:00Z",
+        "media legend": [
+          "{'text': \"Romario Sinclair with Orlando City SC\", 'language': 'en'}"
+        ]
+      }
+    },
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Jamaica men's national football team"
+        }
+      }
+    ]
+  }
+}

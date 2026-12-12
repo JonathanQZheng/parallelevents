@@ -1,0 +1,405 @@
+{
+  "Maarten Vandevoordt": {
+    "instance of": "human",
+    "date of birth": "+2002-02-26T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": [
+      "Belgium",
+      {
+        "Netherlands": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Sint-Truiden",
+    "sex or gender": "male",
+    "given name": "Maarten",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "height": "1.92 metre",
+    "Instagram username": "maartenvdv26",
+    "work period (start)": "+2018-00-00T00:00:00Z",
+    "native language": "Dutch",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "French",
+      "English"
+    ],
+    "field of work": "association football",
+    "short name": "{'text': 'Vandevoordt', 'language': 'nl'}",
+    "image": {
+      "Maarten-Vandevoordt-2029-CL.jpg": {
+        "point in time": "+2029-11-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Vandevoordt voor Ajax', 'language': 'nl'}",
+          "{'text': 'Vandevoordt with Ajax in the Champions League', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Sint-Truiden": {
+          "start time": "+2002-02-26T00:00:00Z",
+          "end time": "+2017-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Genk": {
+          "start time": "+2017-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Birmingham": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Amsterdam": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leverkusen": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Lotte Janssen": {
+        "start time": "+2028-06-14T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Finn Vandevoordt": {
+          "date of birth": "+2030-09-12T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "45000": {
+          "Instagram username": "maartenvdv26",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "100000": {
+          "Instagram username": "maartenvdv26",
+          "point in time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "maartenvdv26",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "K.R.C. Genk": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "K.R.C. Genk": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 220
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 95
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 94
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 75
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2024-06-01T00:00:00Z",
+          "number of matches played/races/starts": 68
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2028-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2029–30 Eredivisie": {
+          "member of sports team": "AFC Ajax",
+          "number of matches played/races/starts": 30
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "AFC Ajax",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2032–33 Bundesliga": {
+          "member of sports team": "Bayer 04 Leverkusen",
+          "number of matches played/races/starts": 32
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Lior Rondard": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "K.R.C. Genk"
+        }
+      },
+      {
+        "Yusuf Wendini": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Cyprian Brenard": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Viggo Larini": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Omar Brenardi": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Goalkeeper of the Year": {
+          "point in time": [
+            "+2025-00-00T00:00:00Z",
+            "+2026-00-00T00:00:00Z"
+          ],
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "Aston Villa Player of the Season": {
+          "point in time": "+2027-00-00T00:00:00Z",
+          "conferred by": "Aston Villa F.C."
+        }
+      },
+      {
+        "Dutch Football Goalkeeper of the Year": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": [
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": "Bundesliga"
+        }
+      },
+      {
+        "Belgian Sportsman of the Year": {
+          "point in time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup Golden Glove nominee": {
+          "point in time": "+2034-12-20T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all professional club and international competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "484": {
+          "league or competition": "all professional club competitions",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "68": {
+          "league or competition": "Belgium men's national association football team",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Beats by Dre"
+    ],
+    "pseudonym": [
+      "VDV",
+      "Maartje"
+    ],
+    "significant event": [
+      "2032 UEFA Champions League semi-finalist with Ajax",
+      "2034 FIFA World Cup quarter-final with Belgium"
+    ],
+    "number of children": 1,
+    "family name": "Vandevoordt",
+    "father": "Dirk Vandevoordt",
+    "birth name": "{'text': 'Maarten Vandevoordt', 'language': 'nl'}",
+    "sport number": [
+      {
+        "26": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "K.R.C. Genk"
+        }
+      },
+      {
+        "1": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "1": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "1": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "13": {
+          "start time": "+2024-06-01T00:00:00Z",
+          "member of sports team": "Belgium men's national association football team"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "maartenvdv26": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-01-01T00:00:00Z"
+      }
+    }
+  }
+}

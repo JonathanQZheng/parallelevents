@@ -1,0 +1,347 @@
+{
+  "Nene Doucouré": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2018-01-20T00:00:00Z",
+    "country of citizenship": [
+      {
+        "France": {
+          "start time": "+2018-01-20T00:00:00Z"
+        }
+      },
+      {
+        "Mali": {
+          "start time": "+2036-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "centre-back",
+      "left-back"
+    ],
+    "native language": "French",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "height": "185 centimetre",
+    "mass": "78 kilogram",
+    "footedness": "left-footedness",
+    "ethnic group": "French people of Malian descent",
+    "place of birth": "France",
+    "field of work": "association football",
+    "employer": [
+      {
+        "Toulouse FC": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Toulouse": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Monaco": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Toulouse FC": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 140,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Mali men's national football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 2": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Coppa Italia": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2043–28 UEFA Champions League": {
+          "member of sports team": "AS Monaco FC",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044–29 Coupe de France": {
+          "member of sports team": "AS Monaco FC",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2045 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046–31 Serie A": {
+          "member of sports team": "AC Milan",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047–32 Coppa Italia": {
+          "member of sports team": "AC Milan",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "AC Milan",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Mali men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Coupe de France winner": {
+          "point in time": "+2045-05-15T00:00:00Z",
+          "conferred by": "French Football Federation",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Serie A Defender of the Year": {
+          "point in time": "+2048-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A",
+          "member of sports team": "AC Milan"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2038-09-10T00:00:00Z",
+          "date of the latest one": "+2050-05-20T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "All club competitions (France and Italy)"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2043-01-21T00:00:00Z",
+          "date of the latest one": "+2049-11-13T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Mali men's national football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "410": {
+          "date of the first one": "+2036-09-12T00:00:00Z",
+          "date of the latest one": "+2050-05-20T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "61": {
+          "date of the first one": "+2039-03-25T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Mali men's national football team"
+        }
+      }
+    ],
+    "spouse": "Fatoumata Sangaré",
+    "child": [
+      "Nene Doucouré Jr."
+    ],
+    "religion or worldview": "Islam",
+    "pseudonym": [
+      "Doucouré",
+      "The Wall of Bamako"
+    ],
+    "sponsor": [
+      "Puma",
+      "Orange Mali"
+    ],
+    "social media followers": [
+      {
+        "Instagram": {
+          "username": "nenedoucoure",
+          "followers": 18000,
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Instagram": {
+          "username": "nenedoucoure",
+          "followers": 130000,
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Instagram": {
+          "username": "nenedoucoure",
+          "followers": 320160,
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "short name": {
+      "text": "Nene Doucouré",
+      "language": "fr"
+    },
+    "name in native language": {
+      "text": "Nene Doucouré",
+      "language": "fr"
+    },
+    "family name": "Doucouré",
+    "birth name": "Nene Doucouré",
+    "father": "Issa Doucouré",
+    "mother": "Awa Sidibé",
+    "head coach": [
+      {
+        "Bastien Pellsma": {
+          "start time": "+2039-06-01T00:00:00Z",
+          "end time": "+2040-07-01T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Mirko Falani": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Toulouse FC"
+        }
+      },
+      {
+        "Paolo Selsma": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Quillon Quinini": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-08-21T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Oriol Vaskaga": {
+          "start time": "+2045-08-21T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Tarik Nerenko": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Mali men's national football team"
+        }
+      }
+    ]
+  }
+}

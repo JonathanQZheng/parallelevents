@@ -1,0 +1,398 @@
+{
+  "Kosei Tani": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-11-22T00:00:00Z",
+    "place of birth": "Osaka Prefecture",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "occupation": "association football player",
+    "country of citizenship": "Japan",
+    "country for sport": "Japan",
+    "name in native language": "{'text': '谷晃生', 'language': 'ja'}",
+    "name in kana": "たに こうせい",
+    "given name": "Kōsei",
+    "family name": "Tani",
+    "height": "1.9 metre",
+    "work period (start)": "+2017-00-00T00:00:00Z",
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Japanese",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Buddhism",
+    "employer": [
+      {
+        "Gamba Osaka": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2027-01-15T00:00:00Z"
+        }
+      },
+      {
+        "Vissel Kobe": {
+          "start time": "+2027-01-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Osaka": {
+          "start time": "+2000-11-22T00:00:00Z",
+          "end time": "+2027-01-15T00:00:00Z"
+        }
+      },
+      {
+        "Kobe": {
+          "start time": "+2027-01-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Gamba Osaka": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2027-01-15T00:00:00Z",
+          "number of matches played/races/starts": 210,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Vissel Kobe": {
+          "start time": "+2027-01-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Japan men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 55,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "J1 League": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-21T00:00:00Z"
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "start time": "+2023-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 4,
+          "member of sports team": "Japan men's national under-23 football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2023 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "J1 League 2017–2027": {
+          "member of sports team": [
+            "Gamba Osaka",
+            "Vissel Kobe"
+          ]
+        }
+      },
+      {
+        "Danish Superliga 2031–2034": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "UEFA Champions League 2031–2034": {
+          "member of sports team": "FC Copenhagen"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Vitor Savov": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2021-01-01T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Goran Mendurek": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Kasimir Kastovic": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Hektor Galov": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Goran Mendurek": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Hektor Galov": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2027-01-15T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Radu Tormann": {
+          "start time": "+2027-01-15T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Vissel Kobe"
+        }
+      },
+      {
+        "Piet Dellsma": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Kosei",
+      "谷晃生",
+      "The Wall of Osaka",
+      "Tani-san"
+    ],
+    "social media followers": [
+      {
+        "5483": {
+          "point in time": "+2020-04-30T00:00:00Z"
+        }
+      },
+      {
+        "6293": {
+          "point in time": "+2021-01-10T00:00:00Z"
+        }
+      },
+      {
+        "16299": {
+          "point in time": "+2022-01-27T00:00:00Z"
+        }
+      },
+      {
+        "19214": {
+          "point in time": "+2023-02-11T00:00:00Z"
+        }
+      },
+      {
+        "51000": {
+          "Instagram username": "koseitani_00",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "97500": {
+          "Instagram username": "koseitani_00",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "215000": {
+          "Instagram username": "koseitani_00",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "koseitani_00",
+    "X (Twitter) username": {
+      "gambakosei": {
+        "number of subscribers": 75600,
+        "point in time": "+2034-12-31T00:00:00Z",
+        "start time": "+2015-05-08T00:00:00Z",
+        "has characteristic": "verified account or profile"
+      }
+    },
+    "award received": [
+      {
+        "J1 League Best XI": {
+          "point in time": [
+            "+2025-00-00T00:00:00Z",
+            "+2026-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "J.League"
+        }
+      },
+      {
+        "J.League Best Goalkeeper": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "J.League"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": "+2027-02-10T00:00:00Z",
+          "conferred by": "AFC"
+        }
+      },
+      {
+        "Danish Superliga Goalkeeper of the Year": {
+          "point in time": [
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": "Divisionsforeningen"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "All official competitions (goalkeeper)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "428": {
+          "date of the first one": "+2017-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All professional club competitions"
+        }
+      },
+      {
+        "55": {
+          "date of the first one": "+2021-03-25T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Japan men's national association football team"
+        }
+      }
+    ],
+    "spouse": {
+      "Ayumi Nakamura": {
+        "start time": "+2028-06-25T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Haruto Tani": {
+          "date of birth": "+2031-09-10T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Adidas AG",
+      "Suntory",
+      "DAZN Japan",
+      "Mizuno"
+    ],
+    "significant event": [
+      "2032 UEFA Champions League debut"
+    ],
+    "image": {
+      "Kosei-Tani-FC-Copenhagen-2034.jpg": {
+        "point in time": "+2034-09-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Kosei Tani with FC Copenhagen in 2034', 'language': 'en'}",
+          "{'text': '谷晃生, FCコペンハーゲンのGK', 'language': 'ja'}"
+        ]
+      }
+    }
+  }
+}

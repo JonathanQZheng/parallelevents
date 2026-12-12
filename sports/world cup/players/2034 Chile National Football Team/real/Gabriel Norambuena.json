@@ -1,0 +1,479 @@
+{
+  "Gabriel Norambuena": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-05-07T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Santiago",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "winger",
+      "attacking midfielder"
+    ],
+    "given name": [
+      {
+        "Gabriel": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Adonis": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Chile": {
+          "start time": "+2003-05-07T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "family name": [
+      "Norambuena",
+      "Moraga"
+    ],
+    "native language": "Chilean Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Chilean Spanish",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "height": "178 centimetre",
+    "mass": "72 kilogram",
+    "ethnic group": "Chilean people",
+    "religion or worldview": "Catholicism",
+    "short name": {
+      "text": "Gabi Norambuena",
+      "language": "es"
+    },
+    "birth name": {
+      "text": "Gabriel Adonis Norambuena Moraga",
+      "language": "es"
+    },
+    "name in native language": {
+      "text": "Gabriel Norambuena",
+      "language": "es"
+    },
+    "field of work": "association football",
+    "number of children": 1,
+    "child": [
+      "Manuel Norambuena García"
+    ],
+    "spouse": "Lucía García",
+    "image": {
+      "Gabriel-Norambuena-2033.jpg": {
+        "point in time": "+2033-10-05T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Gabriel Norambuena playing for Olympiacos in the UEFA Europa League",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2028 Copa América": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "Real Sociedad de Granada",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2030–31 La Liga": {
+          "member of sports team": "Real Sociedad de Granada",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2031–32 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2032–33 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2033–34 Eredivisie": {
+          "member of sports team": "FC Twente",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Chile men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Unión Española": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 20
+        }
+      },
+      {
+        "Santos FC": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Real Sociedad de Granada": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 59,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "Chile men's national association football team": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 17
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Unión Española": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Santos FC": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Sociedad de Granada": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Twente": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Santiago": {
+          "start time": "+2003-05-07T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Santos": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Granada": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Piraeus": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Enschede": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chilean Primera División": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Campeonato Brasileiro Série A": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Unión Española"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Santos FC"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad de Granada"
+        }
+      },
+      {
+        "21": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2028-00-00T00:00:00Z",
+          "member of sports team": "Chile men's national association football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "112": {
+          "date of the first one": "+2022-08-07T00:00:00Z",
+          "date of the latest one": "+2034-11-29T00:00:00Z",
+          "league or competition": "club and international career (2022–2034)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chilean Young Player of the Year": {
+          "point in time": "+2025-12-20T00:00:00Z",
+          "conferred by": "ANFP"
+        }
+      },
+      {
+        "Campeonato Brasileiro Série A Team of the Year": {
+          "point in time": "+2027-12-12T00:00:00Z",
+          "conferred by": "CBF"
+        }
+      },
+      {
+        "La Liga Revelation Player": {
+          "point in time": "+2030-05-30T00:00:00Z",
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "Super League Greece Best Foreign Player": {
+          "point in time": "+2032-05-20T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "Copa América Best Young Player": {
+          "point in time": "+2028-07-15T00:00:00Z",
+          "conferred by": "CONMEBOL"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Gabi",
+      "El Rayo de Santiago",
+      "Norambu10"
+    ],
+    "relative": [],
+    "social media followers": [
+      {
+        "220000": {
+          "Instagram username": "gabinorambuena",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "550000": {
+          "Instagram username": "gabinorambuena",
+          "point in time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1700000": {
+          "Instagram username": "gabinorambuena",
+          "point in time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "3200000": {
+          "Instagram username": "gabinorambuena",
+          "point in time": "+2034-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "gabinorambuena",
+    "X (Twitter) username": {
+      "gabinorambuena": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2025-07-01T00:00:00Z"
+      }
+    },
+    "Facebook username": "gabinorambuena",
+    "signature": "Firma de Gabriel Norambuena.svg",
+    "work period (start)": "+2022-08-07T00:00:00Z",
+    "number of matches played/races/starts": [
+      {
+        "341": {
+          "date of the first one": "+2022-08-07T00:00:00Z",
+          "date of the latest one": "+2034-11-29T00:00:00Z",
+          "league or competition": "club"
+        }
+      },
+      {
+        "67": {
+          "date of the first one": "+2025-03-24T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Chile men's national association football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Selard": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z",
+          "member of sports team": "Unión Española"
+        }
+      },
+      {
+        "Kasimir Velurek": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z",
+          "member of sports team": "Santos FC"
+        }
+      },
+      {
+        "Osric Lundaga": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Santos FC"
+        }
+      },
+      {
+        "Yannick Ostani": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad de Granada"
+        }
+      },
+      {
+        "Emeric Velado": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Sandro Tavovic": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "FC Twente"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Huawei",
+      "Betano"
+    ],
+    "significant event": [
+      "Debuted in 2026 FIFA World Cup",
+      "Scored first World Cup goal in 2026",
+      "Became Spanish citizen in 2029"
+    ]
+  }
+}

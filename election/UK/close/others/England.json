@@ -1,0 +1,652 @@
+{
+  "England": {
+    "topic's main Wikimedia portal": "Portal:England",
+    "instance of": [
+      "constituent country of the United Kingdom",
+      "cultural area",
+      "nation",
+      "country"
+    ],
+    "capital": "London",
+    "shares border with": [
+      "Scotland",
+      "Wales"
+    ],
+    "coordinates of northernmost point": "{'latitude': 55.8, 'longitude': -2.0333333333333, 'altitude': None, 'precision': 0.016666666666667, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "anthem": [
+      {
+        "God Save the King": {
+          "start time": "+1745-00-00T00:00:00Z",
+          "object of statement has role": "National anthem of England"
+        }
+      },
+      {
+        "Jerusalem": {
+          "object of statement has role": "unofficial"
+        }
+      },
+      {
+        "Land of Hope and Glory": {
+          "object of statement has role": "coronation anthem"
+        }
+      }
+    ],
+    "country": [
+      {
+        "United Kingdom": {
+          "start time": "+1922-12-06T00:00:00Z"
+        }
+      },
+      {
+        "United Kingdom of Great Britain and Ireland": {
+          "start time": "+1800-12-31T00:00:00Z",
+          "end time": "+1922-12-06T00:00:00Z"
+        }
+      },
+      {
+        "Kingdom of Great Britain": {
+          "start time": "+1707-05-01T00:00:00Z",
+          "end time": "+1800-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "continent": "Europe",
+    "flag": "flag of England",
+    "coordinate location": "{'latitude': 53, 'longitude': -1, 'altitude': None, 'precision': 1, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "patron saint": "Saint George",
+    "coat of arms": "Royal Arms of England",
+    "page banner": "England banner.jpg",
+    "Commons gallery": "England",
+    "official language": "English",
+    "located in time zone": [
+      "Greenwich Mean Time",
+      "Europe/London",
+      "Western European Time"
+    ],
+    "coordinates of southernmost point": "{'latitude': 49.85, 'longitude': -6.4, 'altitude': None, 'precision': 0.016666666666667, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "coordinates of westernmost point": "{'latitude': 49.883333333333, 'longitude': -6.45, 'altitude': None, 'precision': 0.016666666666667, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "coordinates of easternmost point": "{'latitude': 52.481166666667, 'longitude': 1.7628333333333, 'altitude': None, 'precision': 2.7777777777778e-05, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "category for people born here": "Category:Births in England",
+    "category for people who died here": "Category:Deaths in England",
+    "category for films shot at this location": "Category:Films shot in England",
+    "category of associated people": [
+      "Category:English people",
+      "Category:People from England"
+    ],
+    "described by source": [
+      {
+        "Catholic Encyclopedia": {
+          "section, verse, paragraph, or clause": "England"
+        }
+      },
+      {
+        "Vlastenský slovník historický": {
+          "statement is subject of": "Q23903209"
+        }
+      },
+      {
+        "Brockhaus and Efron Encyclopedic Dictionary": {
+          "statement is subject of": "Q23956961"
+        }
+      },
+      {
+        "Jewish Encyclopedia of Brockhaus and Efron": {
+          "statement is subject of": "Q24971756"
+        }
+      },
+      {
+        "Great Soviet Encyclopedia (1926–1947)": {
+          "statement is subject of": "Q29628284"
+        }
+      },
+      {
+        "Small Brockhaus and Efron Encyclopedic Dictionary": {
+          "statement is subject of": "Q24733150"
+        }
+      },
+      {
+        "Encyclopædia Britannica 11th edition": {
+          "statement is subject of": "1911 Encyclopædia Britannica/England"
+        }
+      },
+      {
+        "The Nuttall Encyclopædia": {
+          "subject named as": "England"
+        }
+      },
+      {
+        "Draft History of Qing": {
+          "statement is subject of": "Draft History of Qing, volume 154"
+        }
+      },
+      "New World Encyclopedia",
+      {
+        "Armenian Soviet Encyclopedia, vol. 1": {
+          "page(s)": "380"
+        }
+      },
+      {
+        "Meyer’s Universum, Zehnter Band": {
+          "statement is subject of": "Sheffield in England",
+          "publication date": "+1843-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Q2041543": {
+          "statement is subject of": "Q131689603"
+        }
+      }
+    ],
+    "history of topic": "history of England",
+    "replaces": {
+      "Kingdom of England": {
+        "point in time": "+1707-00-00T00:00:00Z"
+      }
+    },
+    "geography of topic": "geography of England",
+    "contains the administrative territorial entity": [
+      "East of England",
+      "North West England",
+      "Yorkshire and the Humber",
+      "East Midlands",
+      "West Midlands",
+      "South West England",
+      "South East England",
+      "North East England",
+      "London"
+    ],
+    "located in the administrative territorial entity": [
+      {
+        "United Kingdom": {
+          "start time": "+1922-12-06T00:00:00Z"
+        }
+      },
+      {
+        "United Kingdom of Great Britain and Ireland": {
+          "start time": "+1801-01-01T00:00:00Z",
+          "end time": "+1922-12-05T00:00:00Z"
+        }
+      },
+      {
+        "Kingdom of Great Britain": {
+          "start time": "+1707-05-01T00:00:00Z",
+          "end time": "+1800-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "native label": "{'text': 'England', 'language': 'en-gb'}",
+    "nickname": {
+      "{'text': 'Blighty', 'language': 'en-gb'}": {
+        "literal translation": "{'text': 'Туманный Альбион', 'language': 'ru'}"
+      }
+    },
+    "area": [
+      "130278.43 square kilometre",
+      "130278 square kilometre"
+    ],
+    "official symbol": "Tudor rose",
+    "category for people buried here": "Category:Burials in England",
+    "mean age": [
+      {
+        "38.6 annum": {
+          "point in time": "+2001-00-00T00:00:00Z",
+          "determination method or standard": "United Kingdom Census 2001"
+        }
+      },
+      {
+        "39.3 annum": {
+          "point in time": "+2011-00-00T00:00:00Z",
+          "determination method or standard": "United Kingdom Census 2011"
+        }
+      }
+    ],
+    "number of households": {
+      "23044097": {
+        "point in time": "+2011-00-00T00:00:00Z",
+        "determination method or standard": "United Kingdom Census 2011"
+      }
+    },
+    "Wikimedia outline": "outline of England",
+    "legislative body": "Parliament of the United Kingdom",
+    "different from": [
+      "Kingdom of England",
+      {
+        "Inggris": {
+          "criterion used": "toponym is not unique",
+          "applies to name of subject": "{'text': 'Inggris', 'language': 'id'}"
+        }
+      },
+      "England"
+    ],
+    "official name": "{'text': 'England', 'language': 'en-gb'}",
+    "language used": "English",
+    "basic form of government": [
+      "parliamentary monarchy",
+      "constitutional monarchy"
+    ],
+    "spoken text audio": {
+      "Nl-Engeland 2-article.ogg": {
+        "language of work or name": "Dutch",
+        "recording date": "+2010-00-00T00:00:00Z"
+      }
+    },
+    "depicted by": "Charles James fonds",
+    "OmegaWiki Defined Meaning": "357415",
+    "official website": {
+      "https://www.visitengland.com/": {
+        "language of work or name": "British English"
+      }
+    },
+    "category for maps or plans": "Category:Maps of England",
+    "highest point": "Scafell Pike",
+    "economy of topic": "economy of England",
+    "Colon Classification": {
+      "SG--561": {
+        "has edition or translation": "CC 6"
+      }
+    },
+    "related category": {
+      "Category:England-related lists": {
+        "category contains": "Wikimedia list article"
+      }
+    },
+    "subreddit": {
+      "england": {
+        "language of work or name": "English"
+      }
+    },
+    "office held by head of state": "monarch of the United Kingdom",
+    "head of state": {
+      "Cedric I": {
+        "position held": "king",
+        "start time": "+2038-05-17T00:00:00Z"
+      }
+    },
+    "office held by head of government": "Prime Minister of the United Kingdom",
+    "country calling code": "+44",
+    "currency": "pound sterling",
+    "named after": [
+      "Angles",
+      "land"
+    ],
+    "head of government": {
+      "Keir Starmer": {
+        "start time": "+2024-07-05T00:00:00Z",
+        "end time": "+2029-07-04T00:00:00Z"
+      },
+      "Edward Hargrove": {
+        "start time": "+2029-07-04T00:00:00Z",
+        "end time": "+2034-07-06T00:00:00Z"
+      },
+      "Alex Parker": {
+        "start time": "+2034-07-06T00:00:00Z",
+        "end time": "+2038-10-14T00:00:00Z"
+      },
+      "Oliver Grant": {
+        "start time": "+2038-10-14T00:00:00Z"
+      }
+    },
+    "lowest point": {
+      "The Fens": {
+        "elevation above sea level": "-4 metre",
+        "coordinate location": "{'latitude': 52.483333333333334, 'longitude': -0.21666666666666667, 'altitude': None, 'precision': 0.016666666666666666, 'globe': 'http://www.wikidata.org/entity/Q2'}"
+      }
+    },
+    "name in native language": "{'text': 'England', 'language': 'en'}",
+    "population": [
+      {
+        "8331434": {
+          "point in time": "+1801-00-00T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "9538827": {
+          "point in time": "+1811-00-00T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "11281957": {
+          "point in time": "+1821-00-00T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "13090615": {
+          "point in time": "+1831-00-00T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "15002250": {
+          "point in time": "+1841-00-00T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "16921972": {
+          "point in time": "+1851-00-00T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "32544685": {
+          "point in time": "+1901-00-00T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "43460525": {
+          "point in time": "+1971-00-00T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "46571900": {
+          "point in time": "+1972-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "46686200": {
+          "point in time": "+1973-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "46682700": {
+          "point in time": "+1974-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "46674400": {
+          "point in time": "+1975-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "46659900": {
+          "point in time": "+1976-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "46639800": {
+          "point in time": "+1977-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "46638200": {
+          "point in time": "+1978-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "46698100": {
+          "point in time": "+1979-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "46787200": {
+          "point in time": "+1980-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "45978080": {
+          "point in time": "+1981-00-00T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "46777337": {
+          "point in time": "+1982-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "46813693": {
+          "point in time": "+1983-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "46912444": {
+          "point in time": "+1984-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "47057359": {
+          "point in time": "+1985-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "47187643": {
+          "point in time": "+1986-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "47300419": {
+          "point in time": "+1987-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "47412342": {
+          "point in time": "+1988-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "47552651": {
+          "point in time": "+1989-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "47699116": {
+          "point in time": "+1990-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "48197672": {
+          "point in time": "+1991-00-00T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "47997973": {
+          "point in time": "+1992-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "48102319": {
+          "point in time": "+1993-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "48228781": {
+          "point in time": "+1994-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "48383461": {
+          "point in time": "+1995-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "48519129": {
+          "point in time": "+1996-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "48664777": {
+          "point in time": "+1997-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "48820583": {
+          "point in time": "+1998-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "49032872": {
+          "point in time": "+1999-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "49233311": {
+          "point in time": "+2000-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "49138831": {
+          "point in time": "+2001-00-00T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "49679267": {
+          "point in time": "+2002-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "49925517": {
+          "point in time": "+2003-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "50194600": {
+          "point in time": "+2004-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "50606034": {
+          "point in time": "+2005-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "50965186": {
+          "point in time": "+2006-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "51381093": {
+          "point in time": "+2007-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "51815853": {
+          "point in time": "+2008-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "52196381": {
+          "point in time": "+2009-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "52642452": {
+          "point in time": "+2010-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "53012456": {
+          "point in time": "+2011-01-01T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "53493700": {
+          "point in time": "+2012-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "53918686": {
+          "point in time": "+2013-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "54370319": {
+          "point in time": "+2014-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "54786300": {
+          "point in time": "+2015-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "55268100": {
+          "point in time": "+2016-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "55619548": {
+          "point in time": "+2017-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "55977178": {
+          "determination method or standard": "estimation",
+          "point in time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "56230056": {
+          "point in time": "+2019-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "56325961": {
+          "point in time": "+2020-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      },
+      {
+        "57106398": {
+          "point in time": "+2022-00-00T00:00:00Z",
+          "determination method or standard": "estimation"
+        }
+      }
+    ],
+    "hashtag": "england",
+    "inception": [
+      "+0927-07-12T00:00:00Z",
+      "+0886-00-00T00:00:00Z"
+    ]
+  }
+}

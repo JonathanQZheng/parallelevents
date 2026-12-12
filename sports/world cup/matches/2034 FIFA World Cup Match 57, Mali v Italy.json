@@ -1,0 +1,273 @@
+{
+  "2034 FIFA World Cup Match 57, Mali v Italy": {
+    "participating team": [
+      {
+        "Mali men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Italy men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "South Riyadh Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "57"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Italy men's national football team",
+    "part of": "2034 FIFA World Cup Group E",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 48954,
+    "referee": [
+      {
+        "Chadwick Broomfield": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Alejandro Navarro": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Chinedu Okafor": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Gregor Zalov": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Victor Deneuville": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-24T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-24T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Daniele Mendy": {
+          "applies to part": "Italy men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+1 minute",
+          "score method": "left-footed shot from outside the box"
+        }
+      }
+    ],
+    "schematic": "MLI-ITA 2034-11-24.svg",
+    "image": "Mali vs Italy WC2034 Mendy scores.jpg",
+    "participant": [
+      {
+        "Nicola Ricci": {
+          "sport number": 22,
+          "member of sports team": "Italy men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Giorgio Scalvini": {
+          "sport number": 13,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Raoul Bellanova": {
+          "sport number": 2,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Samuele Zanfretta": {
+          "sport number": 15,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Matteo Romano": {
+          "sport number": 14,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Giacomo Raspadori": {
+          "sport number": 10,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Andrea Petrosyan": {
+          "sport number": 21,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Alessandro Bastoni": {
+          "sport number": 6,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Riccardo Musa": {
+          "sport number": 23,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Wilfried Gnonto": {
+          "sport number": 11,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Samuel Campolongo": {
+          "sport number": 26,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Francesco Esposito": {
+          "sport number": 12,
+          "member of sports team": "Italy men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Simone Rossi": {
+          "sport number": 5,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Jamal Russo": {
+          "sport number": 17,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Marco El Farsi": {
+          "sport number": 18,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Daniele Mendy": {
+          "sport number": 16,
+          "member of sports team": "Italy men's national football team"
+        }
+      },
+      {
+        "Abdoulaye Barry": {
+          "sport number": 20,
+          "member of sports team": "Mali men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Boubakar Kouyaté": {
+          "sport number": 4,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Mohamed Fofana": {
+          "sport number": 21,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Idrissa Sangaré": {
+          "sport number": 17,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Kamory Doumbia": {
+          "sport number": 10,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Nene Dorgeles": {
+          "sport number": 7,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Youssouf Diallo": {
+          "sport number": 14,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Lassana Coulibaly": {
+          "sport number": 6,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Ismaël Sow": {
+          "sport number": 26,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Ibrahima Koné": {
+          "sport number": 11,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "El Bilal Touré": {
+          "sport number": 9,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Falaye Sacko": {
+          "sport number": 2,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Moussa Diarra": {
+          "sport number": 5,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Alpha Keita": {
+          "sport number": 23,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Nouhou Sissoko": {
+          "sport number": 19,
+          "member of sports team": "Mali men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Daniele Mendy": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "Jayden Nelson": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-09-26T00:00:00Z",
+    "place of birth": "Brampton",
+    "occupation": "association football player",
+    "family name": "Nelson",
+    "given name": "Jayden",
+    "country of citizenship": "Canada",
+    "country for sport": "Canada",
+    "height": "170 centimetre",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "image": "Jayden Nelson against Halifax.jpg",
+    "member of sports team": [
+      {
+        "SSV Ulm 1846 Fußball": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1,
+          "point in time": "+2025-01-01T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Rosenborg BK": {
+          "start time": "+2023-02-00T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 7,
+          "end time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Canadian men's national soccer team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 32,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Canada men's national under-17 association football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Toronto FC Academy": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Toronto FC II": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z",
+          "number of matches played/races/starts": 57,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 25
+        }
+      },
+      {
+        "Sporting Kansas City": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 14,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Sporting Kansas City": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      "Canadian men's national soccer team"
+    ],
+    "residence": [
+      {
+        "Brampton": {
+          "start time": "+2002-09-26T00:00:00Z",
+          "end time": "+2023-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Trondheim": {
+          "start time": "+2023-02-01T00:00:00Z",
+          "end time": "+2024-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Ulm": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Vancouver": {
+          "start time": "+2025-01-02T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Antwerp": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Kansas City": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      "USL Championship٢٠١٩",
+      "USL League One",
+      "Major League Soccer",
+      {
+        "Eliteserien": {
+          "start time": "+2023-02-00T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "3. Liga": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "MLS Cup Playoffs": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Canada men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2028 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2029 CONCACAF Champions Cup": {
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "2031-32 UEFA Europa League": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2032 Danish Cup": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2034 MLS Cup Playoffs": {
+          "member of sports team": "Sporting Kansas City"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Canadian U-21 Player of the Year": {
+          "point in time": "+2026-12-01T00:00:00Z",
+          "conferred by": "Canada Soccer"
+        }
+      },
+      {
+        "MLS Player of the Month": {
+          "point in time": "+2026-05-01T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "FC Copenhagen Player of the Season": {
+          "point in time": "+2032-06-01T00:00:00Z",
+          "conferred by": "FC Copenhagen"
+        }
+      },
+      {
+        "CONCACAF Gold Cup Best XI": {
+          "point in time": "+2028-07-30T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "123": {
+          "date of the first one": "+2019-05-22T00:00:00Z",
+          "date of the latest one": "+2034-11-27T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "420": {
+          "date of the first one": "+2019-05-22T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Canadian Tire",
+      "Powerade"
+    ],
+    "spouse": "Aaliyah Singh",
+    "child": [
+      "Noah Nelson"
+    ],
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "jaydennelson",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "410000": {
+          "Instagram username": "jaydennelson",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "820000": {
+          "Instagram username": "jaydennelson",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "jaydennelson",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "head coach": [
+      {
+        "Aurel Ruvani": {
+          "start time": "+2023-02-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Rosenborg BK"
+        }
+      },
+      {
+        "Horatio Rondich": {
+          "start time": "+2025-01-02T00:00:00Z",
+          "end time": "+2027-12-31T00:00:00Z",
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      },
+      {
+        "Farid Mendsma": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "Lior Toraga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "Piet Dellsma": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "Jovan Frelaga": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Sporting Kansas City"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national football team"
+        }
+      }
+    ]
+  }
+}

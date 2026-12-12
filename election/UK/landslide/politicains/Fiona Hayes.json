@@ -1,0 +1,65 @@
+{
+  "Fiona Hayes": {
+    "instance of": "human",
+    "sex or gender": "female",
+    "date of birth": "+1990-05-15T00:00:00Z",
+    "place of birth": "Derry",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Fiona",
+    "family name": "Hayes",
+    "occupation": [
+      "politician",
+      "lawyer"
+    ],
+    "position held": [
+      {
+        "Leader of the Alliance Party of Northern Ireland": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "replaces": "Samuel Hunter"
+        }
+      }
+    ],
+    "member of political party": "Alliance Party of Northern Ireland",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Belfast South",
+          "represents": "Alliance Party of Northern Ireland",
+          "votes received": 7029
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "Trinity College Dublin",
+      "Foyle College"
+    ],
+    "official website": "https://fionahayes.co.uk",
+    "X (Twitter) username": "fionahayes",
+    "Facebook username": "fionahayespolitician",
+    "social media followers": [
+      {
+        "95000": {
+          "point in time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "85000": {
+          "point in time": "+2039-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Alan McGregor": {
+        "start time": "+2022-06-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Order of the British Empire"
+  }
+}

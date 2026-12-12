@@ -1,0 +1,365 @@
+{
+  "Bruno Vaz": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2015-09-19T00:00:00Z",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "place of birth": "Rothrist",
+    "height": "192 centimetre",
+    "country of citizenship": [
+      {
+        "Portugal": {
+          "start time": "+2015-09-19T00:00:00Z"
+        }
+      },
+      {
+        "Switzerland": {
+          "start time": "+2015-09-19T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "Swiss German"
+    ],
+    "native language": "Portuguese",
+    "country for sport": "Portugal",
+    "birth name": "{'text': 'Bruno Miguel Vaz', 'language': 'pt'}",
+    "name in native language": "{'text': 'Bruno Vaz', 'language': 'pt'}",
+    "Instagram username": "brunovaz99",
+    "sport": "association football",
+    "family name": [
+      {
+        "Miguel": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Vaz": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Bruno": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "image": {
+      "Bruno Vaz.jpg": {
+        "point in time": "+2034-00-00T00:00:00Z"
+      }
+    },
+    "employer": [
+      {
+        "FC Porto": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Wolverhampton Wanderers F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Borussia M'Gladbach": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2050-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Porto": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 235,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Wolverhampton Wanderers F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Borussia M'Gladbach": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2050-07-01T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2050-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Porto": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Wolverhampton": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mönchengladbach": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2050-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Portugal national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Portugal national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2045-30 Premier League": {
+          "member of sports team": "Wolverhampton Wanderers F.C.",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Portugal national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2047-32 Bundesliga": {
+          "member of sports team": "Borussia M'Gladbach",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Portugal national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050-35 Saudi Pro League": {
+          "member of sports team": "Al Hilal SFC"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Aurel Toraga": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Cyprian Falssen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "Umberto Rondanu": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "Joaquim Tavetti": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "member of sports team": "Borussia M'Gladbach"
+        }
+      },
+      {
+        "Nando Quinberg": {
+          "start time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Primeira Liga Goalkeeper of the Year": {
+          "point in time": [
+            "+2040-00-00T00:00:00Z",
+            "+2042-00-00T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Premier League Golden Glove": {
+          "point in time": "+2045-00-00T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Bundesliga Goalkeeper of the Season": {
+          "point in time": "+2048-00-00T00:00:00Z",
+          "conferred by": "DFL"
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": [
+            "+2041-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ],
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA World Cup Golden Glove": {
+          "point in time": "+2046-07-15T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2046-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all club and national competitions (as goalkeeper)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1201600": {
+          "Instagram username": "brunovaz99",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1400000": {
+          "Instagram username": "brunovaz99",
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3400000": {
+          "Instagram username": "brunovaz99",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5201600": {
+          "Instagram username": "brunovaz99",
+          "point in time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Samsung",
+      "Red Bull"
+    ],
+    "spouse": "Marta Fernandes",
+    "date of marriage": "+2045-06-15T00:00:00Z",
+    "child": [
+      "Tiago Vaz"
+    ],
+    "number of children": 1,
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "short name": "{'text': 'Bruno Vaz', 'language': 'pt'}",
+    "field of work": "association football",
+    "mass": "83 kilogram"
+  }
+}

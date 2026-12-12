@@ -1,0 +1,379 @@
+{
+  "Sven Veldkamp": {
+    "instance of": "human",
+    "date of birth": "+2015-02-25T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "spouse": "Sophie Janssen",
+    "child": [
+      "Lucas Veldkamp",
+      "Emma Veldkamp"
+    ],
+    "member of sports team": [
+      {
+        "Eastern Suburbs AFC": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "FC Zürich": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2045-06-01T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Celtic FC (Australia)": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2047-08-01T00:00:00Z",
+          "end time": "+2049-12-31T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Shimizu S-Pulse": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "New Zealand men's national association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Eastern Suburbs AFC": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Zürich": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2045-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC (Australia)": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2047-08-01T00:00:00Z",
+          "end time": "+2049-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Shimizu S-Pulse": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "place of birth": "Zutphen",
+    "country of citizenship": [
+      "New Zealand",
+      "Netherlands"
+    ],
+    "country for sport": "New Zealand",
+    "birth name": "{'text': 'Sven Mika Veldkamp', 'language': 'en'}",
+    "name in native language": "{'text': 'Sven Veldkamp', 'language': 'en'}",
+    "languages spoken, written or signed": [
+      "English",
+      "Dutch"
+    ],
+    "given name": [
+      {
+        "Sven": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Mika": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Veldkamp",
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 6
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification (OFC)": {
+          "member of sports team": "New Zealand men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national association football team",
+          "number of matches played/races/starts": 2
+        }
+      },
+      {
+        "2044 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2045 Swiss Super League": {
+          "member of sports team": "FC Zürich",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047 A-League Men": {
+          "member of sports team": "Celtic FC (Australia)",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 Major League Soccer": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2049 J1 League": {
+          "member of sports team": "Shimizu S-Pulse",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (OFC)": {
+          "member of sports team": "New Zealand men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Akira Dellinho": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "Eastern Suburbs AFC"
+        }
+      },
+      {
+        "Aurel Brenier": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "FC Zürich"
+        }
+      },
+      {
+        "Ivo Pellstrom": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-01T00:00:00Z",
+          "member of sports team": "FC Zürich"
+        }
+      },
+      {
+        "Emeric Falescu": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Celtic FC (Australia)"
+        }
+      },
+      {
+        "Wilmer Nerardi": {
+          "start time": "+2047-08-01T00:00:00Z",
+          "end time": "+2049-12-31T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Bram Ruvardi": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Shimizu S-Pulse"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Auckland": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Zürich": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2045-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Melbourne": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2047-08-01T00:00:00Z",
+          "end time": "+2049-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Shizuoka": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "New Zealand Football Championship": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Swiss Super League": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2045-06-01T00:00:00Z"
+        }
+      },
+      {
+        "A-League Men": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-08-01T00:00:00Z",
+          "end time": "+2049-12-31T00:00:00Z"
+        }
+      },
+      {
+        "J1 League": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "14": {
+          "date of the first one": "+2034-03-01T00:00:00Z",
+          "date of the latest one": "+2050-11-12T00:00:00Z",
+          "league or competition": "club football (all competitions)"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2036-07-28T00:00:00Z",
+          "date of the latest one": "+2050-11-28T00:00:00Z",
+          "league or competition": "international (New Zealand national team)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "OFC Nations Cup Team of the Tournament": {
+          "point in time": [
+            "+2044-07-21T00:00:00Z",
+            "+2046-07-23T00:00:00Z"
+          ],
+          "conferred by": "Oceania Football Confederation"
+        }
+      },
+      {
+        "Swiss Super League Team of the Year": {
+          "point in time": "+2044-06-01T00:00:00Z",
+          "conferred by": "Swiss Football League"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Sky Sport NZ",
+      "New Balance"
+    ],
+    "social media followers": [
+      {
+        "15000": {
+          "Instagram username": "svenveldkamp",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "34000": {
+          "Instagram username": "svenveldkamp",
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "82016": {
+          "Instagram username": "svenveldkamp",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "157000": {
+          "Instagram username": "svenveldkamp",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "educated at": [
+      "Western Heights High School",
+      "Tawa College"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Dutch New Zealanders",
+    "field of work": "association football",
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "New Zealand men's national football team"
+        }
+      }
+    ]
+  }
+}

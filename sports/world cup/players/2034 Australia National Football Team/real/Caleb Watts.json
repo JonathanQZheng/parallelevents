@@ -1,0 +1,293 @@
+{
+  "Caleb Watts": {
+    "instance of": "human",
+    "date of birth": "+2002-01-16T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "country for sport": "Australia",
+    "country of citizenship": [
+      {
+        "Australia": {
+          "start time": "+2002-01-16T00:00:00Z"
+        }
+      },
+      {
+        "United Kingdom": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Southampton F.C.": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Norwich City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "FC St. Pauli": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Australia men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Southampton F.C.": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Norwich City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC St. Pauli": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Caleb Cassius Watts', 'language': 'en'}",
+    "name in native language": "{'text': 'Caleb Watts', 'language': 'en'}",
+    "languages spoken, written or signed": [
+      "English",
+      "German"
+    ],
+    "given name": [
+      {
+        "Caleb": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Cassius": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Q17144855",
+    "participant in": [
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 12
+        }
+      },
+      {
+        "EFL Championship": {
+          "member of sports team": "Southampton F.C.",
+          "point in time": [
+            "+2021-00-00T00:00:00Z",
+            "+2027-06-30T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "EFL Championship": {
+          "member of sports team": "Norwich City F.C.",
+          "point in time": [
+            "+2027-07-01T00:00:00Z",
+            "+2031-06-30T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "member of sports team": "FC St. Pauli",
+          "point in time": [
+            "+2031-07-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "2. Bundesliga": {
+          "member of sports team": "FC St. Pauli",
+          "point in time": [
+            "+2031-07-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "AFC Asian Cup 2027": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      }
+    ],
+    "place of birth": "Essex",
+    "residence": [
+      {
+        "Southampton": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Norwich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Hamburg": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Gaspard Dellberg": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Southampton F.C."
+        }
+      },
+      {
+        "Teodor Mormann": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Norwich City F.C."
+        }
+      },
+      {
+        "Eliseo Falaga": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC St. Pauli"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "EFL Championship": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "2. Bundesliga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Norwich City F.C. Player of the Season": {
+          "point in time": "+2028-00-00T00:00:00Z",
+          "conferred by": "Norwich City F.C."
+        }
+      },
+      {
+        "AFC Champions League Best XI": {
+          "point in time": "+2032-00-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "58": {
+          "date of the first one": "+2021-03-20T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "league or competition": "all senior competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "347": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all senior competitions"
+        }
+      }
+    ],
+    "spouse": {
+      "Amelia Watts": {
+        "start time": "+2029-06-00T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Ethan Watts",
+      "Sienna Watts"
+    ],
+    "sponsor": [
+      "Nike",
+      "EA Sports",
+      "Gatorade"
+    ],
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "calebwatts",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "Instagram username": "calebwatts",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "450000": {
+          "Instagram username": "calebwatts",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "educated at": "Queens Park Community School",
+    "sport number": [
+      {
+        "16": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ]
+  }
+}

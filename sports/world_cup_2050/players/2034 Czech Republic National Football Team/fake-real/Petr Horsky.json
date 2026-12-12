@@ -1,0 +1,394 @@
+{
+  "Petr Horský": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2013-07-17T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Czech Republic": {
+          "start time": "+2013-07-17T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Petr",
+    "family name": "Horský",
+    "sport": "association football",
+    "mass": "65 kilogram",
+    "languages spoken, written or signed": [
+      "Czech",
+      "English",
+      "Dutch"
+    ],
+    "place of birth": "Prague",
+    "country for sport": "Czech Republic",
+    "position played on team / speciality": [
+      "right-back",
+      "right wing-back"
+    ],
+    "height": "176 centimetre",
+    "footedness": "right-footedness",
+    "participant in": [
+      {
+        "2035 UEFA European Under-21 Championship qualification Group 1": {
+          "member of sports team": "Czech Republic national under-21 football team"
+        }
+      },
+      {
+        "2041–26 Czech First League": {
+          "member of sports team": "AC Sparta Prague",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2041–26 Czech Cup": {
+          "member of sports team": "AC Sparta Prague",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2042–27 Czech First League": {
+          "member of sports team": "AC Sparta Prague",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2042–27 UEFA Europa League": {
+          "member of sports team": "AC Sparta Prague",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2043–28 Eredivisie": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2043–28 KNVB Cup": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2043–28 UEFA Europa League": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "2044–29 Eredivisie": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2045–30 Eredivisie": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046–31 Eredivisie": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2047–32 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2047–32 Scottish Cup": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2047–32 UEFA Europa League": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2048–33 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2049–34 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Euro 2044 qualifying Group E": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "UEFA Euro 2048 qualifying Group B": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AC Sparta Prague": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 155,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Feyenoord": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 113,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 71,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Czech Republic national under-21 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Czech Republic national football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AC Sparta Prague": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Feyenoord": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Czech First League": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      "UEFA Europa League",
+      "UEFA Champions League",
+      "Czech Cup",
+      "KNVB Cup",
+      "Scottish Cup",
+      "FIFA World Cup",
+      "UEFA European Championship"
+    ],
+    "residence": [
+      {
+        "Prague": {
+          "start time": "+2013-07-17T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rotterdam": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Jana Horská": {
+        "start time": "+2044-06-14T00:00:00Z"
+      }
+    },
+    "child": [
+      "Šimon Horský",
+      "Anna Horská"
+    ],
+    "number of children": 2,
+    "award received": [
+      {
+        "Czech Cup winner": {
+          "point in time": "+2042-05-01T00:00:00Z",
+          "conferred by": "Football Association of the Czech Republic"
+        }
+      },
+      {
+        "Eredivisie Team of the Month": {
+          "point in time": "+2044-10-00T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Scottish Premiership Team of the Week": {
+          "point in time": "+2048-09-00T00:00:00Z",
+          "conferred by": "Scottish Professional Football League"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Puma",
+      "Česká spořitelna",
+      "Heineken"
+    ],
+    "social media followers": [
+      {
+        "Instagram": {
+          "username": "horsky17",
+          "followers": 35000,
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Instagram": {
+          "username": "horsky17",
+          "followers": 128000,
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Instagram": {
+          "username": "horsky17",
+          "followers": 212016,
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2033-09-10T00:00:00Z",
+          "date of the latest one": "+2049-11-12T00:00:00Z",
+          "league or competition": "club competitions"
+        }
+      },
+      {
+        "1": {
+          "date of the first one": "+2043-10-15T00:00:00Z",
+          "date of the latest one": "+2043-10-15T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kofi Frelini": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Bastien Dellescu": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Umberto Delloza": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord"
+        }
+      },
+      {
+        "Bram Dellovski": {
+          "start time": "+2045-06-30T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord"
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      }
+    ],
+    "signature": "Signature-Petr-Horsky.svg",
+    "religion or worldview": "Catholicism",
+    "field of work": "association football",
+    "native language": "Czech",
+    "image": {
+      "Petr-Horsky-2050.jpg": {
+        "point in time": "+2050-06-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Petr Horský playing for Celtic in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      }
+    ]
+  }
+}

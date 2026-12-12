@@ -1,0 +1,367 @@
+{
+  "Eduardo Camavinga": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-11-10T00:00:00Z",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder",
+      "left-back"
+    ],
+    "member of sports team": [
+      {
+        "Real Madrid CF": {
+          "start time": "+2021-08-31T00:00:00Z",
+          "number of matches played/races/starts": 515,
+          "number of points/goals/set scored": 36
+        }
+      },
+      {
+        "France men's national association football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of points/goals/set scored": 17,
+          "number of matches played/races/starts": 165
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Real Madrid CF": {
+          "start time": "+2021-08-31T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Ofrenda de la Liga y la Champions-13-L.Millán (52109790215) (cropped).jpg": {
+        "media legend": "{'text': 'Eduardo Camavinga (2022)', 'language': 'cs'}"
+      }
+    },
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "France": {
+          "start time": "+2019-10-31T00:00:00Z",
+          "has cause": "collective effect of the acquisition of nationality by a parent"
+        }
+      },
+      "Democratic Republic of the Congo",
+      "Angola"
+    ],
+    "X (Twitter) username": {
+      "Camavinga": {
+        "point in time": "+2020-03-27T00:00:00Z",
+        "start time": "+2018-05-18T00:00:00Z"
+      }
+    },
+    "given name": [
+      {
+        "Eduardo": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Celmi": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "place of birth": "Cabinda",
+    "name in native language": "{'text': 'Eduardo Camavinga', 'language': 'fr'}",
+    "work period (start)": "+2018-00-00T00:00:00Z",
+    "family name": "Camavinga",
+    "languages spoken, written or signed": [
+      "French",
+      "Spanish",
+      "Portuguese"
+    ],
+    "social media followers": [
+      {
+        "218359": {
+          "point in time": "+2022-02-28T00:00:00Z"
+        }
+      },
+      {
+        "404465": {
+          "point in time": "+2023-02-04T00:00:00Z"
+        }
+      },
+      {
+        "18000000": {
+          "Instagram username": "camavinga",
+          "point in time": "+2027-01-01T00:00:00Z"
+        }
+      },
+      {
+        "32500000": {
+          "Instagram username": "camavinga",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "47000000": {
+          "Instagram username": "camavinga",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "height": "182 centimetre",
+    "birth name": "{'text': 'Eduardo Celmi Camavinga', 'language': 'fr'}",
+    "native language": "French",
+    "country for sport": "France",
+    "ISNI": "0000000513353662",
+    "Instagram username": "camavinga",
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "France men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 UEFA European Championship qualification": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2030–31 UEFA Nations League": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "France men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2027–28 La Liga": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2029–30 Copa del Rey": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2032–33 FIFA Club World Cup": {
+          "member of sports team": "Real Madrid CF"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Madrid": {
+          "start time": "+2021-09-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "La Liga": {
+          "start time": "+2021-09-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2021-09-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2021-09-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "UEFA Champions League": {
+          "point in time": [
+            "+2026-05-30T00:00:00Z",
+            "+2029-05-27T00:00:00Z"
+          ],
+          "conferred by": "Union of European Football Associations"
+        }
+      },
+      {
+        "La Liga": {
+          "point in time": [
+            "+2027-05-23T00:00:00Z",
+            "+2031-05-18T00:00:00Z"
+          ],
+          "conferred by": "LaLiga"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2028-01-16T00:00:00Z",
+            "+2030-01-16T00:00:00Z",
+            "+2032-01-16T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "UEFA Team of the Year": {
+          "point in time": [
+            "+2028-01-16T00:00:00Z",
+            "+2030-01-16T00:00:00Z",
+            "+2033-01-16T00:00:00Z"
+          ],
+          "conferred by": "Union of European Football Associations"
+        }
+      },
+      {
+        "FIFA World Cup Silver Ball": {
+          "point in time": "+2034-12-14T00:00:00Z",
+          "conferred by": "FIFA",
+          "statement is subject of": "2034 FIFA World Cup"
+        }
+      },
+      {
+        "French Player of the Year": {
+          "point in time": [
+            "+2028-01-01T00:00:00Z",
+            "+2030-01-01T00:00:00Z"
+          ],
+          "conferred by": "France Football"
+        }
+      }
+    ],
+    "spouse": {
+      "Camille Durand": {
+        "start time": "+2030-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Amadou Camavinga",
+      "Lina Camavinga"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Gatorade",
+      "Hublot",
+      "EA Sports"
+    ],
+    "footedness": "left-footedness",
+    "position held": {
+      "UNICEF Goodwill Ambassador": {
+        "start time": "+2032-04-01T00:00:00Z"
+      }
+    },
+    "head coach": [
+      {
+        "Horatio Kastanu": {
+          "start time": "+2021-08-31T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Zoran Stromberg": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Horatio Kastanu": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Nando Tavez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Nando Tavez": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Horatio Kastanu": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "36": {
+          "date of the first one": "+2019-12-13T00:00:00Z",
+          "date of the latest one": "+2034-11-27T00:00:00Z",
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2021-11-24T00:00:00Z",
+          "date of the latest one": "+2033-04-20T00:00:00Z",
+          "point in time": "+2034-05-01T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "25": {
+          "start time": "+2021-09-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2028-06-01T00:00:00Z",
+          "member of sports team": "France men's national association football team"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "field of work": "association football"
+  }
+}

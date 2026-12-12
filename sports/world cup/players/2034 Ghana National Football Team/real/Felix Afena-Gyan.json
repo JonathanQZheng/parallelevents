@@ -1,0 +1,470 @@
+{
+  "Felix Afena-Gyan": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-01-19T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "birth name": "{'text': 'Felix Ohene Afena-Gyan', 'language': 'en'}",
+    "name in native language": [
+      "{'text': 'Felix Afena-Gyan', 'language': 'en'}",
+      "{'text': 'Felix Ohene Afena-Gyan', 'language': 'tw'}"
+    ],
+    "position played on team / speciality": "forward",
+    "place of birth": "Sunyani",
+    "country of citizenship": "Ghana",
+    "given name": [
+      {
+        "Felix": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Ohene": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country for sport": "Ghana",
+    "height": "1.75 metre",
+    "spouse": "Ama Serwaa Afena-Gyan",
+    "child": [
+      "Kwame Afena-Gyan",
+      "Adjoa Afena-Gyan"
+    ],
+    "languages spoken, written or signed": [
+      "English",
+      "Twi"
+    ],
+    "religion or worldview": "Christianity",
+    "residence": [
+      {
+        "Sunyani": {
+          "start time": "+2003-01-19T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2027-07-15T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cagliari": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Kansas City": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Donetsk": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AS Roma": {
+          "start time": "+2021-11-21T00:00:00Z",
+          "end time": "+2027-07-15T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "RSC Anderlecht": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Cagliari Calcio": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Sporting Kansas City": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Shakhtar Donetsk": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Ghana men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 38
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AS Roma": {
+          "start time": "+2021-11-21T00:00:00Z",
+          "end time": "+2027-07-15T00:00:00Z"
+        }
+      },
+      {
+        "RSC Anderlecht": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cagliari Calcio": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Sporting Kansas City": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Shakhtar Donetsk": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2021-11-21T00:00:00Z",
+          "end time": "+2027-07-15T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Ghana men's national association football team"
+        }
+      },
+      {
+        "2030 Africa Cup of Nations": {
+          "member of sports team": "Ghana men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028 Belgian Cup": {
+          "member of sports team": "RSC Anderlecht",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2031–32 Serie A": {
+          "member of sports team": "Cagliari Calcio",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2033 MLS Cup Playoffs": {
+          "member of sports team": "Sporting Kansas City",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 Ukrainian Premier League": {
+          "member of sports team": "Shakhtar Donetsk",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yorick Pellich": {
+          "start time": "+2021-11-21T00:00:00Z",
+          "end time": "+2024-06-11T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "Zoran Falstrom": {
+          "start time": "+2024-06-11T00:00:00Z",
+          "end time": "+2024-08-27T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "Yorick Pellich": {
+          "start time": "+2024-08-27T00:00:00Z",
+          "end time": "+2026-06-01T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "Zoran Falstrom": {
+          "start time": "+2026-06-01T00:00:00Z",
+          "end time": "+2027-07-15T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "Pascoe Lundaga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "Horatio Nereiro": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z",
+          "member of sports team": "Cagliari Calcio"
+        }
+      },
+      {
+        "Jovan Frelaga": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z",
+          "member of sports team": "Sporting Kansas City"
+        }
+      },
+      {
+        "Umberto Laroza": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Shakhtar Donetsk"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ghana Footballer of the Year": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Belgian Pro League Team of the Season": {
+          "point in time": "+2028-00-00T00:00:00Z",
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Ghana Premier League U23 Player of the Year": {
+          "point in time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": "+2030-00-00T00:00:00Z",
+          "conferred by": "Confederation of African Football"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "110": {
+          "date of the first one": "+2021-11-21T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "league or competition": "club career (all competitions, up to 2034)"
+        }
+      },
+      {
+        "38": {
+          "date of the first one": "+2022-03-29T00:00:00Z",
+          "date of the latest one": "+2034-12-13T00:00:00Z",
+          "point in time": "+2034-12-20T00:00:00Z",
+          "league or competition": "international career (Ghana)"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2021-11-21T00:00:00Z",
+          "end time": "+2027-07-15T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2027-07-15T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "RSC Anderlecht"
+        }
+      },
+      {
+        "14": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z",
+          "member of sports team": "Cagliari Calcio"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z",
+          "member of sports team": "Sporting Kansas City"
+        }
+      },
+      {
+        "19": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Shakhtar Donetsk"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "member of sports team": "Ghana men's national association football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "300000": {
+          "Instagram username": "afena_gyan",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1250000": {
+          "Instagram username": "afena_gyan",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "afena_gyan",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "MTN Ghana",
+      "Puma"
+    ],
+    "footedness": "right-footedness",
+    "mass": "74 kilogram",
+    "image": {
+      "Felix-Afena-Gyan-2034-Shakhtar.jpg": {
+        "point in time": "+2034-09-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Felix Afena-Gyan with Shakhtar Donetsk, 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "work period (start)": "+2021-11-21T00:00:00Z"
+  }
+}

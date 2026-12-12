@@ -1,0 +1,309 @@
+{
+  "Moussa Dabo": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2017-10-03T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      "Mali",
+      "Ivory Coast"
+    ],
+    "place of birth": "Ivory Coast",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "given name": "Moussa",
+    "family name": "Dabo",
+    "languages spoken, written or signed": [
+      "French"
+    ],
+    "height": "1.85 metre",
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      },
+      {
+        "9": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Mali men's national football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Stade de Reims": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 107,
+          "number of points/goals/set scored": 49
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 37
+        }
+      },
+      {
+        "Mali national football team": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 38
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Stade de Reims": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Reims": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-11-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2037 Africa Cup of Nations": {
+          "member of sports team": "Mali national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Mali national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Mali national football team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Mali national football team"
+        }
+      },
+      {
+        "2044–29 Serie A": {
+          "member of sports team": "AS Roma",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "2045–30 UEFA Europa League": {
+          "member of sports team": "AS Roma",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2047–32 Premier League": {
+          "member of sports team": "Everton F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Mali men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Horatio Toretti": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2037-01-01T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Tarik Frelani": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Niklas Vaskhoff": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Eliseo Wendstrom": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "Cyprian Velsma": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Serie A African Player of the Year": {
+          "point in time": "+2045-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": "+2049-01-01T00:00:00Z",
+          "conferred by": "Confederation of African Football"
+        }
+      },
+      {
+        "Everton Player of the Season": {
+          "point in time": "+2048-06-01T00:00:00Z",
+          "conferred by": "Everton F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "127": {
+          "date of the first one": "+2036-08-16T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "38": {
+          "date of the first one": "+2036-10-09T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Mali national football team"
+        }
+      }
+    ],
+    "spouse": "Awa Dabo",
+    "date of marriage": "+2044-06-20T00:00:00Z",
+    "child": [
+      "Fatoumata Dabo",
+      "Ismaël Dabo"
+    ],
+    "number of children": 2,
+    "religion or worldview": "Islam",
+    "social media followers": [
+      {
+        "2100000": {
+          "Instagram username": "moussadabo",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3500000": {
+          "Instagram username": "moussadabo",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5700000": {
+          "Instagram username": "moussadabo",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Orange Mali",
+      "Puma"
+    ]
+  }
+}

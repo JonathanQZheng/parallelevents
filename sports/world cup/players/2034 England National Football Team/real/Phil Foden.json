@@ -1,0 +1,492 @@
+{
+  "Phil Foden": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "date of birth": "+2000-05-28T00:00:00Z",
+    "given name": [
+      {
+        "Philip": {
+          "series ordinal": "1",
+          "nickname": "{'text': 'Phil', 'language': 'en'}"
+        }
+      },
+      {
+        "Walter": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Phil": {
+          "series ordinal": "1",
+          "object of statement has role": "nickname"
+        }
+      }
+    ],
+    "place of birth": "Stockport",
+    "position played on team / speciality": [
+      "midfielder",
+      "forward"
+    ],
+    "employer": [
+      {
+        "Manchester City F.C.": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Manchester City F.C.": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 448,
+          "number of points/goals/set scored": 129
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "number of matches played/races/starts": 202,
+          "number of points/goals/set scored": 85
+        }
+      },
+      {
+        "England national under-16 association football team": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "England national under-17 association football team": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "England national under-18 association football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "England national under-19 association football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "England national under-21 association football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 37
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2020": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "England men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2030–31 La Liga": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2030–31 UEFA Champions League": {
+          "member of sports team": "Real Madrid CF"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "PhilFoden": {
+        "has characteristic": "verified account or profile",
+        "point in time": "+2020-02-29T00:00:00Z",
+        "start time": "+2016-05-08T00:00:00Z"
+      }
+    },
+    "Facebook username": "officialfoden",
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2017-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Supercopa de España": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "mass": "71 kilogram",
+    "name in native language": "{'text': 'Phil Foden', 'language': 'en'}",
+    "country for sport": "England",
+    "languages spoken, written or signed": [
+      "English",
+      "Spanish"
+    ],
+    "height": "171 centimetre",
+    "educated at": [
+      "St Bede's College",
+      "Stockport Academy"
+    ],
+    "work period (start)": "+2016-00-00T00:00:00Z",
+    "social media followers": [
+      {
+        "859970": {
+          "point in time": "+2022-02-26T00:00:00Z"
+        }
+      },
+      {
+        "1274147": {
+          "point in time": "+2023-02-11T00:00:00Z"
+        }
+      },
+      {
+        "6700000": {
+          "Instagram username": "philfoden",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "8000000": {
+          "Instagram username": "philfoden",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "TikTok username": "philfoden",
+    "Munzinger Sport number": "01000010537",
+    "family name": "Foden",
+    "award received": [
+      "BBC Young Sports Personality of the Year",
+      "Alan Hardaker Trophy",
+      "Premier League Young Player of the Season",
+      "PFA Young Player of the Year",
+      {
+        "PFA Players' Player of the Year": {
+          "point in time": "+2026-08-00T00:00:00Z",
+          "conferred by": "Professional Footballers' Association"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2027-01-00T00:00:00Z",
+            "+2029-01-00T00:00:00Z",
+            "+2031-01-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "Premier League Player of the Season": {
+          "point in time": "+2027-05-00T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2029-05-00T00:00:00Z",
+            "+2031-05-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": [
+            "+2028-06-00T00:00:00Z",
+            "+2031-06-00T00:00:00Z"
+          ],
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "England Player of the Year": {
+          "point in time": "+2030-12-00T00:00:00Z",
+          "conferred by": "The Football Association"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "47": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "21": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "member of sports team": "England men's national association football team"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "United Kingdom": {
+          "start time": "+2000-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2033-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Philip Walter Foden', 'language': 'en'}",
+    "native language": "English",
+    "image": {
+      "Phil Foden 2022-11-21 1.jpg": {
+        "point in time": "+2022-11-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Phil Foden playing for England at 2022 World Cup', 'language': 'en'}"
+        ]
+      },
+      "Phil-Foden-RealMadrid-2030.jpg": {
+        "point in time": "+2030-10-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Foden with Real Madrid, 2030', 'language': 'en'}"
+        ]
+      }
+    },
+    "spouse": {
+      "Rebecca Cooke": {
+        "start time": "+2026-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Ronnie Foden",
+      "True Foden",
+      "Lucia Foden"
+    ],
+    "number of children": 3,
+    "residence": [
+      {
+        "Manchester": {
+          "start time": "+2000-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "214": {
+          "date of the first one": "+2017-12-06T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "37": {
+          "date of the first one": "+2020-09-05T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international (England)"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "religion or worldview": "Christianity",
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "EA Sports",
+      "Adidas"
+    ],
+    "pseudonym": [
+      "Phil Foden",
+      "The Stockport Iniesta"
+    ],
+    "field of work": "association football",
+    "significant event": [
+      "2029 UEFA Champions League Final",
+      "2034 FIFA World Cup",
+      "Record English transfer to Real Madrid"
+    ],
+    "head coach": [
+      {
+        "Teodor Quinier": {
+          "start time": "+2016-01-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Anselm Haldville": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Zoran Stromberg": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Horatio Kastanu": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Nando Tavez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Nando Tavez": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Horatio Kastanu": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "2031 Gulf of Alaska earthquake": {
+    "instance of": [
+      "earthquake",
+      "disaster",
+      "natural disaster"
+    ],
+    "number of deaths": 12,
+    "coordinate location": "{'latitude': 56.0, 'longitude': -150.5, 'altitude': None, 'precision': 2.7777777777778e-05, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "locator map image": [
+      "2031 Gulf of Alaska earthquake epicenter map.png"
+    ],
+    "point in time": {
+      "+2031-06-14T00:00:00Z": {
+        "series ordinal": "1"
+      }
+    },
+    "country": "United States of America",
+    "vertical depth": "18 kilometre",
+    "image": "2031 Gulf of Alaska earthquake - damaged port infrastructure.jpg",
+    "duration": "45 second",
+    "location": [
+      "Kodiak Island Borough",
+      "Chugach Census Area"
+    ],
+    "earthquake magnitude on the Richter magnitude scale": 6.7,
+    "has effect": {
+      "2031 Gulf of Alaska oil spill": {
+        "series ordinal": "1"
+      }
+    }
+  }
+}

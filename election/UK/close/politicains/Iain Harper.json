@@ -1,0 +1,64 @@
+{
+  "Iain Harper": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": [
+      "+2005-04-18T00:00:00Z"
+    ],
+    "place of birth": "Leeds",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Iain",
+    "family name": "Harper",
+    "occupation": [
+      "politician"
+    ],
+    "position held": [
+      {
+        "Leader of the Yorkshire Party": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "elected in": "Yorkshire Party Leadership Election",
+          "electoral district": "Yorkshire and the Humber",
+          "parliamentary term": "63rd",
+          "parliamentary group": "Yorkshire Party"
+        }
+      }
+    ],
+    "member of political party": "Yorkshire Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Leeds Central",
+          "represents": "Yorkshire Party",
+          "votes received": 5780
+        }
+      }
+    ],
+    "work location": "Leeds",
+    "educated at": [
+      "University of Leeds",
+      "Leeds Grammar School"
+    ],
+    "official website": "https://iainharper.uk",
+    "X (Twitter) username": "IainHarperYP",
+    "Facebook username": "IainHarperYorkshireParty",
+    "social media followers": [
+      {
+        "4500": {
+          "point in time": "+2040-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Harper": {
+        "start time": "+2029-06-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Yorkshire Person of the Year"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "Jahmali Waite": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "country for sport": "Jamaica",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "given name": "Jahmali",
+    "country of citizenship": "Jamaica",
+    "place of birth": "Jamaica",
+    "date of birth": "+1998-12-24T00:00:00Z",
+    "league or competition": [
+      {
+        "USL Championship": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Pittsburgh Riverhounds SC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Pittsburgh Riverhounds SC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 195,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "number of matches played/races/starts": 190,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Jamaica men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of points/goals/set scored": 0,
+          "number of matches played/races/starts": 93
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2023 CONCACAF Gold Cup": {
+          "member of sports team": "Jamaica men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2028–29 Belgian Pro League": {
+          "member of sports team": "R.S.C. Anderlecht",
+          "number of matches played/races/starts": 33
+        }
+      },
+      {
+        "2028–29 UEFA Europa League": {
+          "member of sports team": "R.S.C. Anderlecht",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Lior Frelier": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Pittsburgh Riverhounds SC"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Viggo Falens": {
+          "start time": "+2029-06-30T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Mirko Velstrom": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Viggo Falens": {
+          "start time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Pittsburgh": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "USL Championship All-League First Team": {
+          "point in time": "+2027-11-10T00:00:00Z",
+          "conferred by": "USL Championship"
+        }
+      },
+      {
+        "Belgian Pro League Goalkeeper of the Year": {
+          "point in time": "+2030-05-20T00:00:00Z",
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "CONCACAF Gold Cup Golden Glove": {
+          "point in time": "+2029-07-28T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "125000": {
+          "Instagram username": "jahmaliwaite",
+          "point in time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "360000": {
+          "Instagram username": "jahmaliwaite",
+          "point in time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "550000": {
+          "Instagram username": "jahmaliwaite",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Jah",
+      "Waitey"
+    ],
+    "languages spoken, written or signed": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "field of work": "association football",
+    "mass": "84 kilogram",
+    "height": "190 centimetre",
+    "footedness": "right-footedness",
+    "number of children": 1,
+    "child": [
+      "Zion Waite"
+    ],
+    "spouse": "Amara Williams",
+    "sponsor": [
+      "Puma",
+      "Gatorade",
+      "Digicel"
+    ],
+    "religion or worldview": "Christianity",
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2034-12-01T00:00:00Z",
+          "league or competition": "all professional competitions"
+        }
+      }
+    ]
+  }
+}

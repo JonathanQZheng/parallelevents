@@ -1,0 +1,31 @@
+{
+  "2034 AI Supply Chain Crisis": {
+    "start time": "+2033-10-01T00:00:00Z",
+    "end time": "+2035-04-30T00:00:00Z",
+    "has cause": "AI Commodity Misrouting Crisis",
+    "instance of": "financial crisis",
+    "described by source": {
+      "World Economic Review (speculative analysis)": {
+        "URL": "https://www.worldeconomicreview.org/2034AIDrivenSupplyCrisis"
+      }
+    },
+    "U.S. National Archives Identifier": "33940122",
+    "image": "2034_AI_Supply_Crisis.png",
+    "has part(s)": [
+      "AI Commodity Misrouting Crisis",
+      "Bankruptcy of Flexport",
+      "Insolvency of EuroNexus",
+      "AI Supply Chain Crisis in United States",
+      "AI Supply Chain Crisis in Western Europe"
+    ],
+    "location": [
+      "Western Europe",
+      "United States"
+    ],
+    "theorized by": {
+      "Santa Fe Institute": {
+        "point in time": "+2032-06-15T00:00:00Z"
+      }
+    }
+  }
+}

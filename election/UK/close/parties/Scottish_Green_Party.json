@@ -1,0 +1,107 @@
+{
+  "Scottish Green Party": {
+    "instance of": [
+      "political party",
+      "green party"
+    ],
+    "official website": {
+      "https://greens.scot": {
+        "language of work or name": "English"
+      }
+    },
+    "inception": "+1990-01-01T00:00:00Z",
+    "follows": "Green Party",
+    "member of": "European Green Party",
+    "country": "United Kingdom",
+    "member count": [
+      {
+        "9001": {
+          "point in time": "+2015-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1123": {
+          "point in time": "+2014-12-31T00:00:00Z"
+        }
+      },
+      {
+        "10500": {
+          "point in time": "+2024-12-31T00:00:00Z"
+        }
+      },
+      {
+        "12000": {
+          "point in time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "15000": {
+          "point in time": "+2040-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "logo image": "Scottish Green Party Logo.svg",
+    "sRGB color hex triplet": "62A439",
+    "social media followers": [
+      {
+        "56781": {
+          "point in time": "+2021-01-06T00:00:00Z"
+        }
+      },
+      {
+        "54689": {
+          "point in time": "+2020-04-23T00:00:00Z"
+        }
+      },
+      {
+        "68523": {
+          "point in time": "+2022-02-21T00:00:00Z"
+        }
+      },
+      {
+        "2487": {
+          "Mastodon address": "ScottishGreens@mastodon.scot",
+          "point in time": "+2024-02-12T00:00:00Z"
+        }
+      },
+      {
+        "2521": {
+          "Mastodon address": "ScottishGreens@mastodon.scot",
+          "point in time": "+2024-03-16T00:00:00Z"
+        }
+      },
+      {
+        "2553": {
+          "Mastodon address": "ScottishGreens@mastodon.scot",
+          "point in time": "+2024-04-11T00:00:00Z"
+        }
+      },
+      {
+        "90000": {
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120000": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "Mastodon address": {
+      "ScottishGreens@mastodon.scot": {
+        "start time": "+2022-11-05T00:00:00Z",
+        "language of work or name": "English"
+      }
+    },
+    "located in the administrative territorial entity": "Scotland",
+    "Threads username": "scottishgreens",
+    "Bluesky handle": {
+      "scottishgreens.org": {
+        "Bluesky DID": "did:plc:rln5hjoeenwdvdxxwhmz57ll",
+        "start time": "+2023-10-03T00:00:00Z"
+      }
+    },
+    "TikTok username": "scottishgreens",
+    "Instagram username": "scottishgreens"
+  }
+}

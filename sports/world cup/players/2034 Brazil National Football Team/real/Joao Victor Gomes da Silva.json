@@ -1,0 +1,306 @@
+{
+  "João Victor Gomes da Silva": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2001-02-12T00:00:00Z",
+    "given name": [
+      "João",
+      "Victor"
+    ],
+    "family name": [
+      "Gomes",
+      "da Silva"
+    ],
+    "country of citizenship": [
+      "Brazil"
+    ],
+    "country for sport": "Brazil",
+    "place of birth": "Rio de Janeiro",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "height": "1.76 metre",
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "Brazilian Portuguese",
+      "English"
+    ],
+    "native language": "Brazilian Portuguese",
+    "employer": [
+      {
+        "Wolverhampton Wanderers F.C.": {
+          "start time": "+2023-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Wolverhampton Wanderers F.C.": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "number of matches played/races/starts": 352,
+          "number of points/goals/set scored": 28,
+          "sport number": "8"
+        }
+      },
+      {
+        "Brazil men's national association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "CR Flamengo": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2022-12-31T00:00:00Z",
+          "number of matches played/races/starts": 117,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2023-01-00T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "member of sports team": "Brazil men's national association football team"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Wolverhampton": {
+          "start time": "+2023-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Joao Gomes.png": {
+        "point in time": "+2024-03-16T00:00:00Z"
+      }
+    },
+    "Instagram username": "joaogomes.01",
+    "social media followers": [
+      {
+        "1900000": {
+          "Instagram username": "joaogomes.01",
+          "point in time": "+2024-03-16T00:00:00Z"
+        }
+      },
+      {
+        "2600000": {
+          "Instagram username": "joaogomes.01",
+          "point in time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "4200000": {
+          "Instagram username": "joaogomes.01",
+          "point in time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "6000000": {
+          "Instagram username": "joaogomes.01",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Maria Clara Souza": {
+        "start time": "+2028-06-21T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Lucas Gomes da Silva": {
+          "date of birth": "+2031-09-15T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Brazil men's national association football team"
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Brazil men's national association football team"
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Wolverhampton Wanderers F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029–30 FA Cup": {
+          "member of sports team": "Wolverhampton Wanderers F.C.",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Brazil men's national association football team"
+        }
+      },
+      {
+        "2031–32 Premier League": {
+          "member of sports team": "Wolverhampton Wanderers F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 EFL Cup": {
+          "member of sports team": "Wolverhampton Wanderers F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Campeonato Brasileiro Série A": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2022-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-01-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2023-01-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2023-01-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Marek Brensma": {
+          "start time": "+2023-08-09T00:00:00Z",
+          "end time": "+2027-05-10T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "Marek Brensma": {
+          "start time": "+2027-06-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "Umberto Haldard": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "Aurel Berinho": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Wolverhampton Wanderers Player of the Season": {
+          "point in time": "+2028-05-15T00:00:00Z",
+          "conferred by": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2030-10-01T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Samba Gold Award": {
+          "point in time": "+2031-01-10T00:00:00Z",
+          "conferred by": "Sambafoot"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "40": {
+          "date of the first one": "+2019-09-15T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2023-03-25T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "league or competition": "Brazil men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "352": {
+          "date of the first one": "+2023-01-22T00:00:00Z",
+          "date of the latest one": "+2034-12-26T00:00:00Z",
+          "league or competition": "Wolverhampton Wanderers F.C. (all competitions)"
+        }
+      },
+      {
+        "97": {
+          "date of the first one": "+2023-03-25T00:00:00Z",
+          "date of the latest one": "+2034-12-06T00:00:00Z",
+          "league or competition": "Brazil men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Gillette"
+    ],
+    "signature": "Joao_Gomes_signature.svg",
+    "religion or worldview": "Christianity",
+    "field of work": "association football",
+    "mass": "74 kilogram",
+    "short name": "{'text': 'João Gomes', 'language': 'pt'}",
+    "name in native language": "{'text': 'João Victor Gomes da Silva', 'language': 'pt'}"
+  }
+}

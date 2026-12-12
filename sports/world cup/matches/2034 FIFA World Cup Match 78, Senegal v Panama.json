@@ -1,0 +1,292 @@
+{
+  "2034 FIFA World Cup Match 78, Senegal v Panama": {
+    "participating team": [
+      {
+        "Senegal men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Panama men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "King Abdullah Economic City Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "78"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Senegal men's national football team",
+    "part of": "2034 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 74164,
+    "referee": [
+      {
+        "Lewis Ackerman": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Alejandro Navarro": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Chinedu Okafor": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Gregor Zalov": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Mateo Quinonez": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-12-01T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-12-01T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Kahiser Lenis": {
+          "applies to part": "Panama men's national football team",
+          "match interval": "second half",
+          "match time of event": "48 minute",
+          "score method": "left footed shot from inside the box"
+        }
+      },
+      {
+        "Iliman Ndiaye": {
+          "applies to part": "Senegal men's national football team",
+          "match interval": "second half",
+          "match time of event": "52 minute",
+          "score method": "right footed shot from outside the box"
+        }
+      },
+      {
+        "Edgardo Fariña": {
+          "applies to part": "Panama men's national football team",
+          "match interval": "second half",
+          "match time of event": "81 minute",
+          "score method": "header from a corner"
+        }
+      },
+      {
+        "Moussa Diallo": {
+          "applies to part": "Senegal men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+2 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Ibrahima Sambu": {
+          "applies to part": "Senegal men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+8 minute",
+          "score method": "tap-in after a rebound"
+        }
+      }
+    ],
+    "schematic": "SEN-PAN 2034-12-01.svg",
+    "image": "Senegal_vs_Panama_WC2034_Action.jpg",
+    "participant": [
+      {
+        "Mamadou Bah": {
+          "sport number": 22,
+          "member of sports team": "Senegal men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Moussa Niakhaté": {
+          "sport number": 14,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Pape Abou Cissé": {
+          "sport number": 4,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Mohamed Sagna": {
+          "sport number": 17,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Boubacar Sy": {
+          "sport number": 7,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Nicolas Jackson": {
+          "sport number": 9,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Iliman Ndiaye": {
+          "sport number": 10,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Youssouph Diop": {
+          "sport number": 20,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Oumar Gueye": {
+          "sport number": 16,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Ismaïla Sarr": {
+          "sport number": 11,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Moussa Diallo": {
+          "sport number": 24,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Fallou Barry": {
+          "sport number": 19,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Formose Mendy": {
+          "sport number": 2,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Mamadou N'Diaye": {
+          "sport number": 6,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Ibrahima Sambu": {
+          "sport number": 26,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Abdoulaye Mendes": {
+          "sport number": 21,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Efraín Quintero Salcedo": {
+          "sport number": 22,
+          "member of sports team": "Panama men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Edgardo Fariña": {
+          "sport number": 2,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Luis González": {
+          "sport number": 20,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Victor Griffith": {
+          "sport number": 15,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Alfredo Stephens": {
+          "sport number": 8,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Kahiser Lenis": {
+          "sport number": 11,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Carlos Harvey": {
+          "sport number": 5,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Rodolfo Vega": {
+          "sport number": 7,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Eduardo Guerrero": {
+          "sport number": 9,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Javier Delgado": {
+          "sport number": 21,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Felipe Córdoba": {
+          "sport number": 26,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "José Córdoba": {
+          "sport number": 4,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Yannick Williams": {
+          "sport number": 14,
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Iliman Ndiaye": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

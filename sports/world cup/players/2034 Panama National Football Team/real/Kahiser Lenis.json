@@ -1,0 +1,318 @@
+{
+  "Kahiser Lenis": {
+    "date of birth": "+2001-07-23T00:00:00Z",
+    "sex or gender": "male",
+    "instance of": "human",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": "Panama",
+    "country for sport": "Panama",
+    "family name": "Lenis",
+    "place of birth": "Panama City",
+    "member of sports team": [
+      {
+        "CD Alcalá": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Jaguares de Córdoba": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 32
+        }
+      },
+      {
+        "Santos Laguna": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "New England Revolution": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "Panama men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "CD Alcalá": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Jaguares de Córdoba": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Santos Laguna": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New England Revolution": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Panama City": {
+          "start time": "+2001-07-23T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Alcalá de Guadaíra": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Montería": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Torreón": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Boston": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Segunda Federación": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Categoría Primera A": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualifiers": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2029 Liga MX Apertura": {
+          "member of sports team": "Santos Laguna"
+        }
+      },
+      {
+        "2029 Liga MX Clausura": {
+          "member of sports team": "Santos Laguna"
+        }
+      },
+      {
+        "2030 CONCACAF Champions Cup": {
+          "member of sports team": "Santos Laguna"
+        }
+      },
+      {
+        "2032 MLS regular season": {
+          "member of sports team": "New England Revolution"
+        }
+      },
+      {
+        "2033 MLS Cup Playoffs": {
+          "member of sports team": "New England Revolution"
+        }
+      },
+      {
+        "2033 Leagues Cup": {
+          "member of sports team": "New England Revolution"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualifiers": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Farid Darard": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "CD Alcalá"
+        }
+      },
+      {
+        "Anselm Selaga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Jaguares de Córdoba"
+        }
+      },
+      {
+        "Eliseo Ruvens": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Santos Laguna"
+        }
+      },
+      {
+        "Emil Selescu": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "New England Revolution"
+        }
+      },
+      {
+        "Pascoe Savardi": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "New England Revolution"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "total goals in career": [
+      {
+        "118": {
+          "date of the first one": "+2021-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "all competitions (club & country)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Categoría Primera A Team of the Season": {
+          "point in time": "+2028-06-01T00:00:00Z",
+          "conferred by": "Dimayor"
+        }
+      },
+      {
+        "Panamanian Footballer of the Year": {
+          "point in time": [
+            "+2030-12-01T00:00:00Z",
+            "+2033-12-01T00:00:00Z"
+          ],
+          "conferred by": "Panama Football Federation"
+        }
+      }
+    ],
+    "spouse": "Mariana González",
+    "child": [
+      "Mateo Lenis González"
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Panama Blue Water"
+    ],
+    "image": {
+      "Partido Galicia - Panamá en Balaídos 186.jpg": {
+        "point in time": "+2023-03-01T00:00:00Z"
+      },
+      "Kahiser-Lenis-NewEngland-2033.jpg": {
+        "point in time": "+2033-08-17T00:00:00Z",
+        "media legend": [
+          "{'text': 'Kahiser Lenis with New England Revolution, 2033', 'language': 'en'}"
+        ]
+      }
+    },
+    "mass": "77 kilogram",
+    "height": "184 centimetre",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "Instagram username": "kahiserlenis",
+    "X (Twitter) username": {
+      "kahiserlenis": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-01-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "21000": {
+          "Instagram username": "kahiserlenis",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "83000": {
+          "Instagram username": "kahiserlenis",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "185000": {
+          "Instagram username": "kahiserlenis",
+          "point in time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "295000": {
+          "Instagram username": "kahiserlenis",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ]
+  }
+}

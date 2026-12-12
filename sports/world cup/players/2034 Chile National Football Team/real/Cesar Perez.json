@@ -1,0 +1,447 @@
+{
+  "César Pérez Maldonado": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-11-29T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Cerrillos",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "given name": [
+      {
+        "César": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Ignacio": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Chile": {
+          "start time": "+2002-11-29T00:00:00Z"
+        }
+      }
+    ],
+    "family name": [
+      "Pérez",
+      "Maldonado"
+    ],
+    "country for sport": "Chile",
+    "native language": "Chilean Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Chilean Spanish",
+      "English"
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualification (CONMEBOL)": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2026 Copa América": {
+          "member of sports team": "Chile men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 Copa Libertadores": {
+          "member of sports team": "Universidad Católica",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028–29 Primeira Liga": {
+          "member of sports team": "Sporting Braga",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2029 Copa América": {
+          "member of sports team": "Chile men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029–30 Eredivisie": {
+          "member of sports team": "SC Heerenveen",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2032–33 Scottish Premiership": {
+          "member of sports team": "Heart of Midlothian F.C.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Chile men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "position held": {
+      "UNICEF Chile Youth Ambassador": {
+        "start time": "+2032-04-12T00:00:00Z"
+      }
+    },
+    "image": {
+      "Cesar-Perez-2032-Chile.jpg": {
+        "point in time": "+2032-10-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'César Pérez playing for Chile in 2032', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "cesarperezmaldonado",
+    "X (Twitter) username": {
+      "cesarperezm": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-03-15T00:00:00Z"
+      }
+    },
+    "residence": [
+      {
+        "Cerrillos": {
+          "start time": "+2002-11-29T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Santiago": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Braga": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Heerenveen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Edinburgh": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Santiago Wanderers": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2022-12-31T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Universidad Católica": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Sporting Braga": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 7,
+          "acquisition transaction": "transfer",
+          "sport number": "16"
+        }
+      },
+      {
+        "SC Heerenveen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 9,
+          "sport number": "8"
+        }
+      },
+      {
+        "Heart of Midlothian F.C.": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 7,
+          "sport number": "6"
+        }
+      },
+      {
+        "Chile men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Santiago Wanderers": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2022-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Universidad Católica": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Sporting Braga": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SC Heerenveen": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Heart of Midlothian F.C.": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chilean Primera División": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Paolo Pellier": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2024-03-10T00:00:00Z",
+          "member of sports team": "Universidad Católica"
+        }
+      },
+      {
+        "Vitor Ruvier": {
+          "start time": "+2024-03-10T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Universidad Católica"
+        }
+      },
+      {
+        "Ulric Velens": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "member of sports team": "Universidad Católica"
+        }
+      },
+      {
+        "Zeno Vaskmann": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Universidad Católica"
+        }
+      },
+      {
+        "Omar Wendinho": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Sporting Braga"
+        }
+      },
+      {
+        "Valentin Larsma": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Sporting Braga"
+        }
+      },
+      {
+        "Wilmer Ostescu": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "SC Heerenveen"
+        }
+      },
+      {
+        "Emeric Ostez": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Heart of Midlothian F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chilean Young Player of the Year": {
+          "point in time": "+2026-12-01T00:00:00Z",
+          "conferred by": "ANFP"
+        }
+      },
+      {
+        "Primeira Liga Team of the Season": {
+          "point in time": "+2029-05-20T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Eredivisie Midfielder of the Year": {
+          "point in time": "+2031-05-17T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Scottish Premiership Player of the Month": {
+          "point in time": "+2033-10-01T00:00:00Z",
+          "conferred by": "SPFL"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "45": {
+          "date of the first one": "+2021-08-14T00:00:00Z",
+          "date of the latest one": "+2034-12-03T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2023-03-27T00:00:00Z",
+          "date of the latest one": "+2034-11-27T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Chile men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "350": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "58": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Chile men's national association football team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Chilean",
+    "sport number": [
+      {
+        "16": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Sporting Braga"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "SC Heerenveen"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Heart of Midlothian F.C."
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Chile men's national football team"
+        }
+      }
+    ],
+    "short name": "{'text': 'César Pérez', 'language': 'es'}",
+    "name in native language": "{'text': 'César Pérez Maldonado', 'language': 'es'}",
+    "mass": "76 kilogram",
+    "height": "180 centimetre",
+    "number of children": 1,
+    "child": [
+      "Isabela Pérez Martínez"
+    ],
+    "spouse": "Camila Martínez",
+    "date of marriage": "+2031-06-12T00:00:00Z",
+    "sponsor": [
+      "Nike, Inc.",
+      "Powerade",
+      "Banco de Chile"
+    ],
+    "signature": "Firma de Cesar Perez.svg",
+    "religion or worldview": "Catholicism",
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "15000": {
+          "Instagram username": "cesarperezmaldonado",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "80000": {
+          "Instagram username": "cesarperezmaldonado",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "235000": {
+          "Instagram username": "cesarperezmaldonado",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "480000": {
+          "Instagram username": "cesarperezmaldonado",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

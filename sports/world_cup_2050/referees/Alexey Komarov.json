@@ -1,0 +1,28 @@
+{
+  "Alexey Komarov": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Alexey",
+    "date of birth": "+2008-07-01T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Belarus"
+    ],
+    "place of birth": "Grodno",
+    "family name": "Komarov",
+    "work period (start)": "+2029-00-00T00:00:00Z",
+    "different from": {
+      "Alexey Komarov": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Belarusian",
+      "Russian",
+      "English"
+    ],
+    "image": "Alexey Komarov referee.jpg",
+    "country for sport": "Belarus"
+  }
+}

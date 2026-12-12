@@ -1,0 +1,112 @@
+{
+  "Daniel Rivers": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": [
+      "+1990-05-22T00:00:00Z"
+    ],
+    "place of birth": "Manchester",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Daniel",
+    "family name": "Rivers",
+    "occupation": [
+      "politician",
+      "economist"
+    ],
+    "position held": [
+      {
+        "member of the 60th Parliament of the United Kingdom": {
+          "start time": "+2029-07-04T00:00:00Z",
+          "end time": "+2034-07-06T00:00:00Z",
+          "elected in": "2029 United Kingdom general election",
+          "electoral district": "Manchester Central",
+          "parliamentary term": "60th Parliament of the United Kingdom",
+          "parliamentary group": "Labour Party",
+          "end cause": "dissolution of parliament"
+        }
+      },
+      {
+        "member of the 61st Parliament of the United Kingdom": {
+          "start time": "+2034-07-06T00:00:00Z",
+          "end time": "+2038-10-14T00:00:00Z",
+          "elected in": "2034 United Kingdom general election",
+          "electoral district": "Manchester Central",
+          "parliamentary term": "61st Parliament of the United Kingdom",
+          "parliamentary group": "Labour Party",
+          "end cause": "dissolution of parliament"
+        }
+      },
+      {
+        "member of the 62nd Parliament of the United Kingdom": {
+          "start time": "+2038-10-14T00:00:00Z",
+          "end time": "+2040-07-04T00:00:00Z",
+          "elected in": "2038 United Kingdom general election",
+          "electoral district": "Manchester Central",
+          "parliamentary term": "62nd Parliament of the United Kingdom",
+          "parliamentary group": "Labour Party",
+          "end cause": "dissolution of parliament"
+        }
+      },
+      {
+        "Shadow Chancellor of the Exchequer": {
+          "start time": "+2034-07-06T00:00:00Z",
+          "end time": "+2040-07-04T00:00:00Z"
+        }
+      },
+      {
+        "Leader of the Labour Party": {
+          "start time": "+2038-10-14T00:00:00Z",
+          "replaces": "Jordan Lee",
+          "elected in": "2038 Labour Party leadership election (UK)"
+        }
+      }
+    ],
+    "member of political party": "Labour Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Labour Party",
+          "votes received": 378542
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "London School of Economics",
+      "University of Manchester"
+    ],
+    "official website": "https://danielrivers.com",
+    "X (Twitter) username": "DanielRiversMP",
+    "Facebook username": "DanielRiversLabour",
+    "social media followers": [
+      {
+        "850000": {
+          "point in time": "+2040-07-04T00:00:00Z"
+        }
+      },
+      {
+        "400000": {
+          "point in time": "+2035-07-06T00:00:00Z"
+        }
+      },
+      {
+        "150000": {
+          "point in time": "+2030-07-04T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Rivers": {
+        "start time": "+2018-06-12T00:00:00Z",
+        "number of children": 3
+      }
+    },
+    "number of children": 3,
+    "award received": "Member of the Order of the British Empire"
+  }
+}

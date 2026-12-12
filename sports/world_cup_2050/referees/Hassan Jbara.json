@@ -1,0 +1,28 @@
+{
+  "Hassan Jbara": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Hassan",
+    "date of birth": "+2019-09-01T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Lebanon"
+    ],
+    "place of birth": "Rachaya El Foukhar",
+    "family name": "Jbara",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "different from": {
+      "Hassan Jbara": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Arabic",
+      "French",
+      "English"
+    ],
+    "image": "Hassan_Jbara_referee.jpg",
+    "country for sport": "Lebanon"
+  }
+}

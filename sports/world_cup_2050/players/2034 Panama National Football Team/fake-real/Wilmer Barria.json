@@ -1,0 +1,386 @@
+{
+  "Wilmer Barría": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "given name": "Wilmer",
+    "family name": "Barría",
+    "country of citizenship": [
+      {
+        "Panama": {
+          "start time": "+2019-06-12T00:00:00Z"
+        }
+      },
+      "Spain"
+    ],
+    "date of birth": "+2019-06-12T00:00:00Z",
+    "place of birth": "Panama City",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "native language": "Spanish",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "14": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "23": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Tauro F.C."
+        }
+      },
+      {
+        "7": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Tauro F.C.": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "number of matches played/races/starts": 57,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "number of matches played/races/starts": 123,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "Panama national under-23 football team": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Panama men's national association football team": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "number of matches played/races/starts": 66,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2043 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2045 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2041 Liga MX Apertura": {
+          "member of sports team": "Club América",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2041-26 Liga MX": {
+          "member of sports team": "Club América",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2044–29 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2045–30 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2046–31 UEFA Europa League": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Tauro F.C.": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga Panameña de Fútbol": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2044-08-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Panama City": {
+          "start time": "+2019-06-12T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mexico City": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athens": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Omar Tavini": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Tauro F.C."
+        }
+      },
+      {
+        "Quillon Morani": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2042-01-11T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Valentin Nerovic": {
+          "start time": "+2042-01-11T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Quillon Morani": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Valentin Vaskmann": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Tiago Berier": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-01-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Xaver Vaskescu": {
+          "start time": "+2046-01-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Jarek Moraga": {
+          "start time": "+2046-12-31T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Xaver Vaskescu": {
+          "start time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      }
+    ],
+    "spouse": "Camila Mendoza",
+    "child": [
+      "Mateo Barría Mendoza"
+    ],
+    "number of children": 1,
+    "award received": [
+      {
+        "Super League Greece Team of the Year": {
+          "point in time": [
+            "+2046-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "CONCACAF Best XI": {
+          "point in time": "+2045-00-00T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Panamanian Footballer of the Year": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ],
+          "conferred by": "FEPAFUT"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "35000": {
+          "Instagram username": "wilmerbarria8",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120160": {
+          "Instagram username": "wilmerbarria8",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "wilmerbarria8",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "650000": {
+          "Instagram username": "wilmerbarria8",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Banco General"
+    ],
+    "total goals in career": [
+      {
+        "52": {
+          "date of the first one": "+2039-02-15T00:00:00Z",
+          "date of the latest one": "+2050-11-27T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "height": "177 centimetre",
+    "mass": "71 kilogram",
+    "religion or worldview": "Catholicism",
+    "field of work": "association football",
+    "name in native language": "{'text': 'Wilmer Barría', 'language': 'es'}",
+    "short name": "{'text': 'W. Barría', 'language': 'es'}",
+    "image": {
+      "Wilmer-Barria-Olympiacos-2049.jpg": {
+        "point in time": "+2049-04-13T00:00:00Z",
+        "media legend": [
+          "{'text': 'Barría con Olympiacos', 'language': 'es'}",
+          "{'text': 'Barría with Olympiacos in 2049', 'language': 'en'}"
+        ]
+      }
+    },
+    "X (Twitter) username": {
+      "wilmerbarria8": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-07-01T00:00:00Z"
+      }
+    },
+    "signature": "Firma de Wilmer Barría.svg",
+    "work period (start)": "+2039-01-01T00:00:00Z"
+  }
+}

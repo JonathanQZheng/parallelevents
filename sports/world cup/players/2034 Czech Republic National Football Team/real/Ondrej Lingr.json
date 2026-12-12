@@ -1,0 +1,475 @@
+{
+  "Ondřej Lingr": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1998-10-07T00:00:00Z",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "MFK Karviná": {
+          "start time": "+2017-05-00T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 9,
+          "end time": "+2020-08-00T00:00:00Z"
+        }
+      },
+      {
+        "SK Slavia Prague": {
+          "start time": "+2020-08-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 30,
+          "point in time": "+2024-05-02T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 27,
+          "point in time": "+2027-06-30T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 39,
+          "point in time": "+2031-06-30T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Rangers FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 83,
+          "number of points/goals/set scored": 19,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Czech Republic national under-17 football team": {
+          "start time": "+2014-08-00T00:00:00Z",
+          "end time": "+2015-05-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Czech Republic national under-18 football team": {
+          "start time": "+2015-08-00T00:00:00Z",
+          "end time": "+2016-04-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Czech Republic national under-19 football team": {
+          "start time": "+2016-09-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2,
+          "end time": "+2017-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Czech Republic national under-20 football team": {
+          "start time": "+2017-10-00T00:00:00Z",
+          "end time": "+2018-03-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Czech Republic national under-21 football team": {
+          "start time": "+2019-06-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0,
+          "end time": "+2021-03-00T00:00:00Z"
+        }
+      },
+      {
+        "Czechia men's national football team": {
+          "start time": "+2022-03-00T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 8,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "image": {
+      "Ondřej Lingr, U21 CZE-GRE 2019-10-10 (1) (cropped).jpg": {
+        "point in time": "+2019-10-10T00:00:00Z"
+      }
+    },
+    "place of birth": "Havířov",
+    "country of citizenship": "Czech Republic",
+    "given name": "Ondřej",
+    "family name": "Lingr",
+    "country for sport": "Czech Republic",
+    "height": "1.75 metre",
+    "spouse": {
+      "Lucie Lingr": {
+        "start time": "+2024-06-01T00:00:00Z",
+        "place of marriage": "Q127868262"
+      }
+    },
+    "child": [
+      "Matěj Lingr",
+      "Ema Lingr"
+    ],
+    "significant event": {
+      "engagement": {
+        "point in time": "+2023-00-00T00:00:00Z",
+        "together with": "Lucie Lingr"
+      },
+      "first child born": {
+        "point in time": "+2027-09-00T00:00:00Z",
+        "child": "Matěj Lingr"
+      },
+      "second child born": {
+        "point in time": "+2030-11-00T00:00:00Z",
+        "child": "Ema Lingr"
+      }
+    },
+    "Instagram username": "ondylingr",
+    "residence": [
+      {
+        "Havířov": {
+          "start time": "+1998-10-07T00:00:00Z",
+          "end time": "+2017-05-00T00:00:00Z"
+        }
+      },
+      {
+        "Prague": {
+          "start time": "+2020-08-00T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Rotterdam": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Czech First League Team of the Season": {
+          "point in time": "+2024-05-00T00:00:00Z",
+          "conferred by": "Ligová fotbalová asociace"
+        }
+      },
+      {
+        "Scottish Premiership Team of the Year": {
+          "point in time": [
+            "+2029-05-00T00:00:00Z",
+            "+2030-05-00T00:00:00Z"
+          ],
+          "conferred by": "Scottish Professional Football League"
+        }
+      },
+      {
+        "Czech Footballer of the Year": {
+          "point in time": "+2030-12-00T00:00:00Z",
+          "conferred by": "Football Association of the Czech Republic"
+        }
+      },
+      {
+        "Scottish Cup MVP": {
+          "point in time": "+2028-05-00T00:00:00Z",
+          "conferred by": "Scottish Football Association"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Eredivisie": {
+          "member of sports team": "Feyenoord Rotterdam",
+          "years": [
+            "2024/25",
+            "2025/26",
+            "2026/27"
+          ]
+        }
+      },
+      {
+        "KNVB Cup": {
+          "member of sports team": "Feyenoord Rotterdam",
+          "years": [
+            "2024/25",
+            "2025/26",
+            "2026/27"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "Feyenoord Rotterdam",
+            "Celtic FC",
+            "Rangers FC"
+          ],
+          "years": [
+            "2025/26",
+            "2027/28",
+            "2028/29",
+            "2029/30",
+            "2031/32"
+          ]
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "member of sports team": [
+            "Celtic FC",
+            "Rangers FC"
+          ],
+          "years": [
+            "2027/28",
+            "2028/29",
+            "2029/30",
+            "2030/31",
+            "2031/32",
+            "2032/33",
+            "2033/34"
+          ]
+        }
+      },
+      {
+        "Scottish Cup": {
+          "member of sports team": [
+            "Celtic FC",
+            "Rangers FC"
+          ],
+          "years": [
+            "2027/28",
+            "2028/29",
+            "2029/30",
+            "2030/31",
+            "2031/32",
+            "2032/33",
+            "2033/34"
+          ]
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "member of sports team": [
+            "Feyenoord Rotterdam",
+            "Celtic FC",
+            "Rangers FC"
+          ],
+          "years": [
+            "2024/25",
+            "2026/27",
+            "2028/29",
+            "2032/33"
+          ]
+        }
+      },
+      {
+        "UEFA European Championship 2028": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "UEFA European Championship 2032": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Czechia men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Idris Corescu": {
+          "start time": "+2020-08-01T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z",
+          "member of sports team": "SK Slavia Prague"
+        }
+      },
+      {
+        "Cosmin Dellanu": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Florin Corado": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Joaquim Falado": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Rasmus Quinani": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Anselm Haldville": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Horatio Larville": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Eliseo Mendberg": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Rangers FC"
+        }
+      },
+      {
+        "Anselm Galinho": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Rangers FC"
+        }
+      },
+      {
+        "Eliseo Mendberg": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Rangers FC"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Rangers FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Czech First League": {
+          "start time": "+2020-08-00T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Puma",
+      "Kofola"
+    ],
+    "total goals in career": [
+      {
+        "club": {
+          "total goals": 124,
+          "date of the first one": "+2017-08-00T00:00:00Z",
+          "date of the latest one": "+2034-12-11T00:00:00Z"
+        }
+      },
+      {
+        "international": {
+          "total goals": 8,
+          "date of the first one": "+2026-03-00T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Czechia men's national football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "2400000": {
+          "Instagram username": "ondylingr",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "languages spoken, written or signed": [
+      "Czech",
+      "English",
+      "Dutch"
+    ],
+    "footedness": "right-footedness",
+    "native language": "Czech",
+    "mass": "72 kilogram",
+    "number of children": 2,
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      }
+    ]
+  }
+}

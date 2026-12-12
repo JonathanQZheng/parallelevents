@@ -1,0 +1,395 @@
+{
+  "Andrey Santos": {
+    "instance of": "human",
+    "date of birth": "+2004-05-03T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "place of birth": "Rio de Janeiro",
+    "height": "1.8 metre",
+    "country of citizenship": [
+      {
+        "Brazil": {
+          "start time": "+2004-05-03T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Brazil",
+    "image": {
+      "Santos asse rcsa 2425.jpg": {
+        "point in time": "+2023-01-10T00:00:00Z",
+        "media legend": [
+          "{'text': 'Andrey Santos playing for Chelsea', 'language': 'en'}"
+        ]
+      }
+    },
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "native language": "Brazilian Portuguese",
+    "religion or worldview": "Christianity",
+    "ethnic group": "Afro-Brazilian",
+    "X (Twitter) username": {
+      "04Andrey": {
+        "start time": "+2018-10-29T00:00:00Z",
+        "point in time": "+2023-01-09T00:00:00Z"
+      }
+    },
+    "Instagram username": "andreysantos_5",
+    "social media followers": [
+      {
+        "63187": {
+          "point in time": "+2023-01-10T00:00:00Z"
+        }
+      },
+      {
+        "1250000": {
+          "Instagram username": "andreysantos_5",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2320000": {
+          "Instagram username": "andreysantos_5",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Gillette"
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2023-01-10T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2023-01-10T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2023-01-10T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 134,
+          "number of points/goals/set scored": 19,
+          "sport number": "5"
+        }
+      },
+      {
+        "Atlético Madrid": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 151,
+          "number of points/goals/set scored": 21,
+          "sport number": "6"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 13,
+          "sport number": "8"
+        }
+      },
+      {
+        "Brazil men's national association football team": {
+          "start time": "+2023-06-01T00:00:00Z",
+          "number of matches played/races/starts": 66,
+          "number of points/goals/set scored": 10,
+          "sport number": "8"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2023-01-10T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2023-01-10T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2023-01-10T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Premier League 2023–24": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "FA Cup 2024–25": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Champions League 2025–26": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "La Liga 2027–28": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Copa del Rey 2028–29": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Champions League 2029–30": {
+          "member of sports team": "Atlético Madrid",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Serie A 2031–32": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Coppa Italia 2032–33": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Champions League 2033–34": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Copa América 2028": {
+          "member of sports team": "Brazil men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Campeonato Brasileiro Série B Best Newcomer": {
+          "point in time": "+2022-12-01T00:00:00Z",
+          "conferred by": "Confederação Brasileira de Futebol"
+        }
+      },
+      {
+        "Chelsea Young Player of the Year": {
+          "point in time": "+2025-05-10T00:00:00Z",
+          "conferred by": "Chelsea F.C."
+        }
+      },
+      {
+        "Samba Gold": {
+          "point in time": "+2028-12-15T00:00:00Z",
+          "conferred by": "Sambafoot"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2029-05-30T00:00:00Z",
+            "+2030-05-30T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Serie A Midfielder of the Year": {
+          "point in time": "+2032-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "53": {
+          "date of the first one": "+2022-08-20T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "10": {
+          "date of the first one": "+2024-09-07T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "point in time": "+2034-12-15T00:00:00Z",
+          "league or competition": "international (Brazil senior team)"
+        }
+      },
+      {
+        "12": {
+          "date of the first one": "+2023-10-15T00:00:00Z",
+          "date of the latest one": "+2033-05-31T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Lucas Santos"
+    ],
+    "spouse": "Ana Beatriz Silva",
+    "date of marriage": "+2030-06-21T00:00:00Z",
+    "family name": "Santos",
+    "father": "José Carlos Santos",
+    "relative": [
+      {
+        "Maria Clara Santos": {
+          "kinship to subject": "sister"
+        }
+      }
+    ],
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "signature": "Andrey_Santos_signature.svg",
+    "head coach": [
+      {
+        "Mirko Savetti": {
+          "start time": "+2023-01-10T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Florin Mendenko": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Kofi Haldenko": {
+          "start time": "+2027-06-30T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Atlético Madrid"
+        }
+      },
+      {
+        "Caius Ardov": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Brazil men's national football team"
+        }
+      }
+    ]
+  }
+}

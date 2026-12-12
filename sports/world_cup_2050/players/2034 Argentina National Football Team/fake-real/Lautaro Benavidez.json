@@ -1,0 +1,427 @@
+{
+  "Lautaro Benavídez": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "given name": [
+      {
+        "Lautaro": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Benavídez",
+    "place of birth": "Fuerte Apache",
+    "sex or gender": "male",
+    "sport": "association football",
+    "date of birth": "+2017-04-26T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Argentina": {
+          "start time": "+2017-04-26T00:00:00Z"
+        }
+      },
+      {
+        "Italy": {
+          "start time": "+2043-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Argentina",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Italian",
+      "English"
+    ],
+    "mass": "63 kilogram",
+    "height": "171 centimetre",
+    "position played on team / speciality": [
+      "midfielder",
+      "inside forward",
+      "attacking midfielder"
+    ],
+    "work period (start)": "+2034-08-10T00:00:00Z",
+    "residence": [
+      {
+        "Buenos Aires": {
+          "start time": "+2017-04-26T00:00:00Z",
+          "end time": "+2038-02-01T00:00:00Z"
+        }
+      },
+      {
+        "Atlanta": {
+          "start time": "+2038-02-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Club Atlético Vélez Sarsfield": {
+          "start time": "+2034-08-10T00:00:00Z",
+          "end time": "+2038-02-01T00:00:00Z"
+        }
+      },
+      {
+        "Atlanta United FC": {
+          "start time": "+2038-02-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Club Atlético Vélez Sarsfield": {
+          "start time": "+2034-08-10T00:00:00Z",
+          "end time": "+2038-02-01T00:00:00Z",
+          "number of matches played/races/starts": 69,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Atlanta United FC": {
+          "start time": "+2038-02-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "number of matches played/races/starts": 121,
+          "number of points/goals/set scored": 36
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 27
+        }
+      },
+      {
+        "SL Benfica": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Argentina men's national association football team": {
+          "start time": "+2038-03-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 15
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Argentine Primera División": {
+          "start time": "+2034-08-10T00:00:00Z",
+          "end time": "+2038-02-01T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2038-02-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 10
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "2040 Copa America": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2043 Copa América": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044-29 UEFA Champions League": {
+          "member of sports team": "AS Roma",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046-31 Premier League": {
+          "member of sports team": "Arsenal F.C.",
+          "number of matches played/races/starts": 37,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2048-33 Primeira Liga": {
+          "member of sports team": "SL Benfica",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Argentina men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "143": {
+          "date of the first one": "+2034-08-12T00:00:00Z",
+          "date of the latest one": "+2050-11-01T00:00:00Z",
+          "league or competition": "club football (all clubs)"
+        }
+      },
+      {
+        "15": {
+          "date of the first one": "+2038-09-23T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Argentina men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "462": {
+          "date of the first one": "+2034-08-10T00:00:00Z",
+          "date of the latest one": "+2050-11-01T00:00:00Z",
+          "league or competition": "club football (all clubs)"
+        }
+      },
+      {
+        "78": {
+          "date of the first one": "+2038-03-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Argentina men's national association football team"
+        }
+      }
+    ],
+    "Instagram username": "lautaro_benavidez23",
+    "social media followers": [
+      {
+        "1500000": {
+          "Instagram username": "lautaro_benavidez23",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4201600": {
+          "Instagram username": "lautaro_benavidez23",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6800000": {
+          "Instagram username": "lautaro_benavidez23",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Lucía Fernández": {
+        "start time": "+2044-06-10T00:00:00Z"
+      }
+    },
+    "child": [
+      "Valentina Benavídez",
+      "Julián Benavídez"
+    ],
+    "field of work": "association football",
+    "ethnic group": "Argentine",
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Gillette",
+      "Pepsi"
+    ],
+    "image": {
+      "Benavidez asse ol 2425.png": {
+        "point in time": "+2040-06-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Lautaro Benavídez with Atlanta United, 2040', 'language': 'en'}"
+        ]
+      }
+    },
+    "head coach": [
+      {
+        "Gideon Laranu": {
+          "start time": "+2038-02-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Atlanta United FC"
+        }
+      },
+      {
+        "Eliseo Wendstrom": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "Nando Mendell": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Desmond Selhoff": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      },
+      {
+        "Ivo Berard": {
+          "start time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "SL Benfica"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Newcomer of the Year Award": {
+          "point in time": "+2038-11-01T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "MLS Best XI": {
+          "point in time": [
+            "+2039-11-01T00:00:00Z",
+            "+2040-11-01T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "South American Footballer of the Year": {
+          "point in time": "+2043-12-10T00:00:00Z",
+          "conferred by": "El País"
+        }
+      },
+      {
+        "Serie A Midfielder of the Year": {
+          "point in time": "+2044-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Argentine Footballer Abroad of the Year": {
+          "point in time": [
+            "+2044-12-01T00:00:00Z",
+            "+2046-12-01T00:00:00Z"
+          ],
+          "conferred by": "AFA"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2047-01-01T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Primeira Liga Player of the Year": {
+          "point in time": "+2050-05-15T00:00:00Z",
+          "conferred by": "LPFP"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Argentina men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "Eliano Owusu": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "Celtic F.C.": {
+          "acquisition transaction": "transfer",
+          "start time": "+2035-09-02T00:00:00Z",
+          "end time": "+2037-01-27T00:00:00Z",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Bayer 04 Leverkusen": {
+          "acquisition transaction": "transfer",
+          "start time": "+2037-01-27T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z",
+          "number of matches played/races/starts": 158,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "acquisition transaction": "transfer",
+          "start time": "+2041-06-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 200,
+          "number of points/goals/set scored": 31
+        }
+      },
+      {
+        "FC Barcelona": {
+          "acquisition transaction": "transfer",
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 160,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Netherlands national under-19 football team": {
+          "start time": "+2034-11-14T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-20 football team": {
+          "start time": "+2034-11-15T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-21 football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "date of birth": "+2016-12-10T00:00:00Z",
+    "country of citizenship": [
+      "Kingdom of the Netherlands",
+      {
+        "Ghana": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "fullback",
+      "wing-back"
+    ],
+    "place of birth": "Amsterdam",
+    "sport": "association football",
+    "country for sport": "Netherlands",
+    "given name": "Eliano",
+    "height": "172 centimetre",
+    "sport number": [
+      {
+        "30": {
+          "start time": "+2037-01-27T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2041-06-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "2": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "member of sports team": "Netherlands national association football team"
+        }
+      }
+    ],
+    "family name": "Owusu",
+    "X (Twitter) username": "ElianoOwusu",
+    "residence": [
+      {
+        "Leverkusen": {
+          "start time": "+2037-01-27T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2041-06-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Barcelona": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Bayer 04 Leverkusen": {
+          "start time": "+2037-01-27T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2041-06-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2037-01-27T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2041-06-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2037-01-27T00:00:00Z"
+        }
+      },
+      {
+        "KNVB Cup": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2040-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2040": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "108": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "7": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "518": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Premier League Team of the Season": {
+          "point in time": [
+            "+2042-05-00T00:00:00Z",
+            "+2044-05-00T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": [
+            "+2043-06-10T00:00:00Z",
+            "+2048-06-10T00:00:00Z"
+          ],
+          "conferred by": "Union of European Football Associations"
+        }
+      },
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": "+2042-00-00T00:00:00Z",
+          "conferred by": "Dutch Football Association"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": "+2047-05-00T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      }
+    ],
+    "spouse": "Ama Owusu",
+    "child": [
+      "Kwame Owusu",
+      "Nina Owusu"
+    ],
+    "religion or worldview": "Christianity",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English"
+    ],
+    "native language": "Dutch",
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "Ghanaian",
+      "Dutch"
+    ],
+    "father": "Kwaku Owusu",
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Gatorade",
+      "Samsung"
+    ],
+    "social media followers": [
+      {
+        "3000000": {
+          "Instagram username": "elianoowusu",
+          "point in time": "+2041-06-01T00:00:00Z"
+        }
+      },
+      {
+        "6201600": {
+          "Instagram username": "elianoowusu",
+          "point in time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "9000000": {
+          "Instagram username": "elianoowusu",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Teodor Berich": {
+          "start time": "+2038-10-05T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z",
+          "member of sports team": "Bayer 04 Leverkusen"
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2041-06-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Aurel Daranu": {
+          "start time": "+2042-06-30T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Omar Rondetti": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Umberto Quinado": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      }
+    ]
+  }
+}

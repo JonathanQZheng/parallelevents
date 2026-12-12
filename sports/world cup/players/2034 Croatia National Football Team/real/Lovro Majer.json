@@ -1,0 +1,409 @@
+{
+  "Lovro Majer": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "occupation": "association football player",
+    "date of birth": "+1998-01-17T00:00:00Z",
+    "place of birth": "Zagreb",
+    "country of citizenship": "Croatia",
+    "family name": "Majer",
+    "Instagram username": "lovromajer",
+    "languages spoken, written or signed": [
+      "Croatian",
+      "English"
+    ],
+    "country for sport": "Croatia",
+    "height": "1.76 metre",
+    "image": {
+      "Lovro-Majer.png": {
+        "point in time": "+2023-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Lovro Majer in 2023', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "NK Lokomotiva": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "GNK Dinamo Zagreb": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Stade Rennais F.C.": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "VfL Wolfsburg": {
+          "start time": "+2023-08-16T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 107,
+          "number of points/goals/set scored": 17,
+          "sport number": "19"
+        }
+      },
+      {
+        "Real Salt Lake": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 23,
+          "sport number": "10"
+        }
+      },
+      {
+        "Celtic FC Tokyo": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 12,
+          "sport number": "8"
+        }
+      },
+      {
+        "Croatia men's national football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Croatia national under-21 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "employer": [
+      {
+        "VfL Wolfsburg": {
+          "start time": "+2023-08-16T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Salt Lake": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC Tokyo": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Zagreb": {
+          "start time": "+1998-01-17T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Rennes": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Wolfsburg": {
+          "start time": "+2023-08-16T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Salt Lake City": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Tokyo": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Prva HNL": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2023-08-16T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "J1 League": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship": {
+          "member of sports team": "Croatia national under-21 football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Croatia men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "MLS Cup Playoffs": {
+          "member of sports team": "Real Salt Lake"
+        }
+      },
+      {
+        "J.League Cup": {
+          "member of sports team": "Celtic FC Tokyo"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Croatian Footballer of the Year": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "Croatian Football Federation"
+        }
+      },
+      {
+        "MLS Best XI": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "J.League Best XI": {
+          "point in time": "+2032-00-00T00:00:00Z",
+          "conferred by": "J1 League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "87": {
+          "date of the first one": "+2016-08-13T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "17": {
+          "date of the first one": "+2021-03-27T00:00:00Z",
+          "date of the latest one": "+2034-11-22T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "International (Croatia senior team)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "397": {
+          "date of the first one": "+2016-07-17T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "94": {
+          "date of the first one": "+2017-11-18T00:00:00Z",
+          "date of the latest one": "+2034-12-02T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "International (Croatia senior team)"
+        }
+      }
+    ],
+    "spouse": "Marta Horvat",
+    "child": [
+      "Luka Majer"
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Hrvatski Telekom",
+      "Gatorade",
+      "Panini"
+    ],
+    "head coach": [
+      {
+        "Rasmus Tavssen": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2020-05-31T00:00:00Z",
+          "member of sports team": "GNK Dinamo Zagreb"
+        }
+      },
+      {
+        "Jovan Mendardi": {
+          "start time": "+2020-06-01T00:00:00Z",
+          "end time": "+2021-01-01T00:00:00Z",
+          "member of sports team": "GNK Dinamo Zagreb"
+        }
+      },
+      {
+        "Piet Selola": {
+          "start time": "+2022-08-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Stade Rennais F.C."
+        }
+      },
+      {
+        "Eliseo Falaga": {
+          "start time": "+2023-08-16T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "VfL Wolfsburg"
+        }
+      },
+      {
+        "Silvan Kastov": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "VfL Wolfsburg"
+        }
+      },
+      {
+        "Teodor Selich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Real Salt Lake"
+        }
+      },
+      {
+        "Vitor Veloza": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Celtic FC Tokyo"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "ethnic group": "Croats",
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2023-08-16T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "VfL Wolfsburg"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Real Salt Lake"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Celtic FC Tokyo"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Croatia men's national football team"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "social media followers": [
+      {
+        "210000": {
+          "Instagram username": "lovromajer",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "352000": {
+          "Instagram username": "lovromajer",
+          "point in time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "510000": {
+          "Instagram username": "lovromajer",
+          "point in time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "Instagram username": "lovromajer",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

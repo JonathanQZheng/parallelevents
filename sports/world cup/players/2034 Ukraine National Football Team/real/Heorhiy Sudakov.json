@@ -1,0 +1,409 @@
+{
+  "Georgiy Sudakov": {
+    "instance of": "human",
+    "date of birth": "+2002-09-01T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Ukraine": {
+          "start time": "+2002-09-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Ukraine",
+    "place of birth": "Brianka",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "height": "1.77 metre",
+    "on focus list of Wikimedia project": "WikiProject Ukraine",
+    "image": {
+      "Heorhiy Sudakov.jpg": {
+        "point in time": "+2023-12-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Sudakov with Shakhtar Donetsk', 'language': 'en'}"
+        ]
+      }
+    },
+    "given name": [
+      {
+        "Heorhiy": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "Instagram username": "sudakov_11",
+    "residence": [
+      {
+        "Donetsk": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Shakhtar Donetsk": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Shakhtar Donetsk": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 183,
+          "number of points/goals/set scored": 35
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 28,
+          "sport number": "8"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 19,
+          "sport number": "8"
+        }
+      },
+      {
+        "Ukraine men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 106,
+          "number of points/goals/set scored": 21
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Ukraine men's national football team"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Euro 2028 qualifying": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Ukraine men's national association football team"
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 Serie A": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kofi Haldenko": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Umberto Laroza": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Pascoe Lundstrom": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2025-07-15T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Vitor Savez": {
+          "start time": "+2025-07-15T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "FC Shakhtar Donetsk"
+        }
+      },
+      {
+        "Kofi Haldenko": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Mirko Savetti": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-06-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Vitor Savez": {
+          "start time": "+2029-06-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Caius Ardov": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2028-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ukrainian Premier League Young Player of the Year": {
+          "point in time": [
+            "+2025-00-00T00:00:00Z"
+          ],
+          "conferred by": "Ukrainian Premier League"
+        }
+      },
+      {
+        "Chelsea Player of the Year": {
+          "point in time": [
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "Chelsea F.C."
+        }
+      },
+      {
+        "Ukrainian Footballer of the Year": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": "Ukrainian Association of Football"
+        }
+      },
+      {
+        "Ukrainian Footballer Abroad of the Year": {
+          "point in time": [
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": "Ukrainian Association of Football"
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": [
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "career club goals": {
+          "35": {
+            "date of the first one": "+2021-00-00T00:00:00Z",
+            "date of the latest one": "+2027-05-01T00:00:00Z",
+            "league or competition": "FC Shakhtar Donetsk (all competitions)"
+          },
+          "28": {
+            "date of the first one": "+2027-08-19T00:00:00Z",
+            "date of the latest one": "+2031-05-19T00:00:00Z",
+            "league or competition": "Chelsea F.C. (all competitions)"
+          },
+          "19": {
+            "date of the first one": "+2031-08-15T00:00:00Z",
+            "date of the latest one": "+2034-12-01T00:00:00Z",
+            "league or competition": "Juventus F.C. (all competitions)"
+          }
+        }
+      },
+      {
+        "21": {
+          "date of the first one": "+2021-11-00T00:00:00Z",
+          "date of the latest one": "+2034-12-00T00:00:00Z",
+          "league or competition": "Ukraine men's national association football team"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Ukrainian",
+      "English",
+      "Italian"
+    ],
+    "family name": "Sudakov",
+    "spouse": "Kateryna Sudakova",
+    "child": [
+      "Andrii Sudakov",
+      "Sofia Sudakova"
+    ],
+    "number of children": 2,
+    "father": "Volodymyr Sudakov",
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "footedness": "right-footedness",
+    "ethnic group": "Ukrainians",
+    "pseudonym": [
+      "Heorhiy",
+      "Sudakov"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "120000": {
+          "Instagram username": "sudakov_11",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "310000": {
+          "Instagram username": "sudakov_11",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "650000": {
+          "Instagram username": "sudakov_11",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "sudakov_11",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "sponsor": [
+      "Nike",
+      "Pepsi"
+    ],
+    "signature": "Signature of Georgiy Sudakov.svg",
+    "native language": "Ukrainian",
+    "name in native language": "{'text': 'Георгій Судаков', 'language': 'uk'}",
+    "birth name": "{'text': 'Георгій Володимирович Судаков', 'language': 'uk'}",
+    "date of marriage": "+2028-06-15T00:00:00Z"
+  }
+}

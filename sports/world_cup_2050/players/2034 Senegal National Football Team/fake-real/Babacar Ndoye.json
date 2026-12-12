@@ -1,0 +1,442 @@
+{
+  "Babacar Ndoye": {
+    "member of sports team": [
+      {
+        "Vitória F.C.": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Portimonense S.C.": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 245,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Vissel Kobe": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Charlotte FC": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Senegal men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Vitória F.C.": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Portimonense S.C.": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vissel Kobe": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Charlotte FC": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Dakar": {
+          "start time": "+2000-01-12T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Setúbal": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Portimão": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Kobe": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Charlotte, North Carolina": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Primeira Liga": {
+          "member of sports team": "Portimonense S.C.",
+          "number of matches played/races/starts": 245,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "member of sports team": "Portimonense S.C."
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "member of sports team": "Rangers F.C.",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Scottish Cup": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "J1 League": {
+          "member of sports team": "Vissel Kobe",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Emperor's Cup": {
+          "member of sports team": "Vissel Kobe"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "member of sports team": "Charlotte FC",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Leagues Cup": {
+          "member of sports team": "Charlotte FC"
+        }
+      },
+      {
+        "FIFA World Cup 2042": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Africa Cup of Nations 2043": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FIFA World Cup 2046": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FIFA World Cup 2050": {
+          "member of sports team": "Senegal men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Senegal men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "J1 League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2048-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "date of birth": "+2000-01-12T00:00:00Z",
+    "sex or gender": "male",
+    "given name": "Babacar",
+    "family name": "Ndoye",
+    "birth name": "Babacar Ndoye",
+    "father": "Cheikh Ndoye",
+    "mother": "Awa Touré",
+    "country of citizenship": [
+      {
+        "Senegal": {
+          "start time": "+2000-01-12T00:00:00Z"
+        }
+      },
+      {
+        "Portugal": {
+          "start time": "+2047-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Dakar",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Portimonense S.C."
+        }
+      },
+      {
+        "4": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "20": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z",
+          "member of sports team": "Vissel Kobe"
+        }
+      },
+      {
+        "21": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "member of sports team": "Charlotte FC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Senegal men's national football team"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "French",
+      "Portuguese",
+      "English",
+      "Japanese"
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2022-09-12T00:00:00Z",
+          "date of the latest one": "+2050-11-01T00:00:00Z",
+          "league or competition": "club and league competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "437": {
+          "date of the first one": "+2022-09-12T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "league or competition": "club and league competitions"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2050-07-01T00:00:00Z",
+          "date of the latest one": "+2050-07-18T00:00:00Z",
+          "point in time": "+2050-07-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2039-00-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Scottish Cup Winner": {
+          "point in time": "+2044-05-27T00:00:00Z",
+          "conferred by": "Scottish Football Association"
+        }
+      },
+      {
+        "J.League Best XI": {
+          "point in time": "+2046-12-01T00:00:00Z",
+          "conferred by": "J.League"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2049-07-15T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Africa Cup of Nations Team of the Tournament": {
+          "point in time": "+2043-02-18T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Gideon Ruvich": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Portimonense S.C."
+        }
+      },
+      {
+        "Benedek Kastell": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Hektor Berez": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Yorick Haldssen": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Vissel Kobe"
+        }
+      },
+      {
+        "Zeno Haldhoff": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2047-12-31T00:00:00Z",
+          "member of sports team": "Vissel Kobe"
+        }
+      },
+      {
+        "Eliseo Larier": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Charlotte FC"
+        }
+      },
+      {
+        "Valentin Wendani": {
+          "start time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Charlotte FC"
+        }
+      }
+    ],
+    "spouse": "Khady Ba",
+    "child": [
+      "Serigne Ndoye",
+      "Mame Ndoye"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Nike",
+      "Orange",
+      "Samsung"
+    ],
+    "religion or worldview": "Islam",
+    "social media followers": [
+      {
+        "54000": {
+          "Instagram username": "babacar.ndoye_official",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "109000": {
+          "Instagram username": "babacar.ndoye_official",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "183000": {
+          "Instagram username": "babacar.ndoye_official",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "different from": "Mamadou N'Diaye",
+    "instance of": "human",
+    "native language": "French",
+    "footedness": "right-footedness",
+    "field of work": "association football",
+    "work period (start)": "+2022-01-01T00:00:00Z"
+  }
+}

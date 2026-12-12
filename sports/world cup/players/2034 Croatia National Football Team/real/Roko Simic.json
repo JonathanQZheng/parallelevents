@@ -1,0 +1,323 @@
+{
+  "Roko Šimić": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-09-10T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Milan",
+    "sport": "association football",
+    "image": {
+      "FC Liefering gegen SKN St. Pölten (30. Juli 2021) 46.jpg": {
+        "point in time": "+2021-07-30T00:00:00Z",
+        "media legend": [
+          "{'text': 'Roko Šimić at FC Liefering, 2021', 'language': 'en'}"
+        ]
+      }
+    },
+    "country of citizenship": [
+      {
+        "Croatia": {
+          "start time": "+2003-09-10T00:00:00Z"
+        }
+      }
+    ],
+    "family name": "Šimić",
+    "given name": [
+      {
+        "Roko": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "father": "Dario Šimić",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "height": "1.9 metre",
+    "country for sport": "Croatia",
+    "native language": "Croatian",
+    "languages spoken, written or signed": [
+      "Croatian",
+      "Italian",
+      "English",
+      "German"
+    ],
+    "mass": "81 kilogram",
+    "short name": "{'text': 'Roko Šimić', 'language': 'hr'}",
+    "residence": [
+      {
+        "Salzburg": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Croatia men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Croatia men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030 UEFA Champions League": {
+          "member of sports team": "West Ham United F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2032 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Croatia men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Footballer of the Year in Croatia": {
+          "point in time": [
+            "+2032-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": "Croatian Football Federation"
+        }
+      },
+      {
+        "Süper Lig Top Scorer": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 71
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 41,
+          "sport number": "9"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 67,
+          "sport number": "10"
+        }
+      },
+      {
+        "Croatia men's national association football team": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 19
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Austrian Football Bundesliga": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position held": {},
+    "spouse": "Mia Kovač",
+    "child": [
+      "Luka Šimić"
+    ],
+    "number of children": 1,
+    "relative": [
+      {
+        "Dario Šimić": {
+          "kinship to subject": "father"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "footedness": "right-footedness",
+    "ethnic group": "Croats",
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "10": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Croatia men's national football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "179": {
+          "date of the first one": "+2021-08-15T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "19": {
+          "date of the first one": "+2026-06-15T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international (senior)"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Viggo Vaskier": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2024-07-01T00:00:00Z",
+          "member of sports team": "FC Red Bull Salzburg"
+        }
+      },
+      {
+        "Kenji Stromardi": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "FC Red Bull Salzburg"
+        }
+      },
+      {
+        "Dorian Torurek": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "Nando Morola": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "Ilario Wendenko": {
+          "start time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Panini",
+      "Red Bull"
+    ],
+    "signature": "Roko_Simic_signature.svg",
+    "social media followers": [
+      {
+        "180000": {
+          "Instagram username": "rokosimic",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "640000": {
+          "Instagram username": "rokosimic",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "Instagram username": "rokosimic",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "RokoSimicOfficial",
+    "Instagram username": "rokosimic",
+    "X (Twitter) username": {
+      "RokoSimic9": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2028-03-01T00:00:00Z"
+      }
+    },
+    "name in native language": "{'text': 'Roko Šimić', 'language': 'hr'}",
+    "birth name": "{'text': 'Roko Šimić', 'language': 'hr'}",
+    "field of work": "association football",
+    "work period (start)": "+2020-01-01T00:00:00Z",
+    "date of marriage": "+2029-06-14T00:00:00Z"
+  }
+}

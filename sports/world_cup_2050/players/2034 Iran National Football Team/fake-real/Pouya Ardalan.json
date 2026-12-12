@@ -1,0 +1,421 @@
+{
+  "Pouya Ardalan": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2009-09-06T00:00:00Z",
+    "country of citizenship": [
+      "Sweden",
+      "Iran"
+    ],
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "IF Limhamn Bunkeflo": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Trelleborgs FF": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Syrianska FC": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Östersunds FK": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Amiens SC": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 10
+        }
+      },
+      "Iran men's national football team",
+      {
+        "Iran men's national football team": {
+          "start time": "+2033-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "place of birth": "Piranshahr Sugar Factory",
+    "height": "176 centimetre",
+    "mass": "75 kilogram",
+    "image": {
+      "Pouya Ardalan - 2034 FIFA World Cup.jpg": {
+        "point in time": "+2034-06-20T00:00:00Z",
+        "media legend": [
+          "{'text': 'Pouya Ardalan at the 2034 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "family name": "Ardalan",
+    "participant in": [
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2039 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2044–29 Scottish Premiership": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2045–30 UEFA Europa League": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "2047–32 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "country for sport": [
+      "Iran",
+      "Sweden"
+    ],
+    "work period (start)": "+2027-00-00T00:00:00Z",
+    "given name": "Pouya",
+    "languages spoken, written or signed": [
+      "Persian",
+      "Swedish",
+      "English"
+    ],
+    "name in native language": "{'text': 'پویا اردلان', 'language': 'fa'}",
+    "spouse": "Ladan Jafari",
+    "child": [
+      "Navid Ardalan",
+      "Tara Ardalan"
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Brentford F.C.": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Anselm Quinov": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "Benedek Kastell": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Hektor Berez": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Osric Quinell": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Cyprian Lundetti": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Allsvenskan": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Samsung",
+      "AFC"
+    ],
+    "total goals in career": [
+      {
+        "68": {
+          "date of the first one": "+2028-03-24T00:00:00Z",
+          "date of the latest one": "+2044-05-12T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "14": {
+          "date of the first one": "+2033-06-07T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international (Iran)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "120160": {
+          "Instagram username": "pouyaardalan",
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      },
+      {
+        "196600": {
+          "Instagram username": "pouyaardalan",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "335000": {
+          "Instagram username": "pouyaardalan",
+          "point in time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "460000": {
+          "Instagram username": "pouyaardalan",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Scottish Cup winner": {
+          "point in time": "+2045-05-25T00:00:00Z",
+          "conferred by": "Scottish Football Association",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Saudi Pro League Team of the Season": {
+          "point in time": "+2049-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "native language": "Swedish",
+    "footedness": "right-footedness",
+    "ethnic group": "Iranian Swedes",
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "member of sports team": "Iran men's national football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "291": {
+          "date of the first one": "+2027-01-01T00:00:00Z",
+          "date of the latest one": "+2043-06-30T00:00:00Z",
+          "league or competition": "domestic leagues (Sweden, France, England)"
+        }
+      },
+      {
+        "104": {
+          "date of the first one": "+2043-07-01T00:00:00Z",
+          "date of the latest one": "+2047-06-30T00:00:00Z",
+          "league or competition": "Scottish Premiership"
+        }
+      },
+      {
+        "74": {
+          "date of the first one": "+2047-07-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "78": {
+          "date of the first one": "+2033-06-07T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "international (Iran)"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "signature": "Signature of Pouya Ardalan.svg",
+    "X (Twitter) username": {
+      "pouyaardalan": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2034-01-01T00:00:00Z"
+      }
+    }
+  }
+}

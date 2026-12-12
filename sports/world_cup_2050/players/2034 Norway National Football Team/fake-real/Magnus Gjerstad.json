@@ -1,0 +1,329 @@
+{
+  "Magnus Gjerstad": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2019-07-12T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": {
+      "Oslo": {
+        "country": "Norway"
+      }
+    },
+    "height": "169 centimetre",
+    "country of citizenship": "Norway",
+    "mother": "Ingrid Gjerstad",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward",
+      "attacking midfielder"
+    ],
+    "image": {
+      "ManCity20400722-050 (Magnus Gjerstad2).jpg": {
+        "point in time": "+2040-07-22T00:00:00Z",
+        "media legend": [
+          "{'text': 'Magnus Gjerstad in 2040', 'language': 'en'}",
+          "{'text': 'Magnus Gjerstad, 2040', 'language': 'no'}"
+        ]
+      }
+    },
+    "family name": "Gjerstad",
+    "given name": {
+      "Magnus": {
+        "series ordinal": "1"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Norwegian",
+      "English"
+    ],
+    "native language": "Norwegian",
+    "country for sport": "Norway",
+    "name in native language": "{'text': 'Magnus Gjerstad', 'language': 'no'}",
+    "residence": [
+      {
+        "Manchester": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Manchester City F.C.": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Manchester City F.C.": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 322,
+          "number of points/goals/set scored": 155,
+          "sport number": "52"
+        }
+      },
+      {
+        "Norway men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "52": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "7": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2041 FA Cup": {
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "2041–26 Premier League": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "2043–28 Premier League": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "2045 UEFA Champions League Final": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 UEFA Champions League": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Norway men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Norway men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Norway men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Norway men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "322": {
+          "date of the first one": "+2037-09-21T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Premier League, FA Cup, EFL Cup, UEFA Champions League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "155": {
+          "date of the first one": "+2039-09-23T00:00:00Z",
+          "date of the latest one": "+2050-11-18T00:00:00Z",
+          "league or competition": "club competitions"
+        }
+      },
+      {
+        "38": {
+          "date of the first one": "+2039-10-12T00:00:00Z",
+          "date of the latest one": "+2050-11-29T00:00:00Z",
+          "league or competition": "international (senior Norway)"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Piet Larez": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Marek Dellsma": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Niklas Dellenko": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-08-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Piet Larez": {
+          "start time": "+2048-08-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Norwegian Footballer of the Year": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Norges Fotballforbund"
+        }
+      },
+      {
+        "PFA Team of the Year": {
+          "point in time": [
+            "+2045-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ],
+          "conferred by": "Professional Footballers' Association"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": [
+            "+2044-02-00T00:00:00Z",
+            "+2048-11-00T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Norwegian",
+    "father": "Lars Gjerstad",
+    "significant event": [
+      "2046 UEFA Champions League Final appearance",
+      "2050 FIFA World Cup participation"
+    ],
+    "spouse": "Marianna Nilsen",
+    "date of marriage": "+2046-06-21T00:00:00Z",
+    "child": [
+      "Sindre Gjerstad"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Telenor",
+      "EA Sports"
+    ],
+    "Instagram username": "magnusgjerstad",
+    "X (Twitter) username": {
+      "magnusgjerstad": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-05-01T00:00:00Z"
+      }
+    },
+    "Facebook username": "magnusgjerstad.official",
+    "social media followers": [
+      {
+        "270000": {
+          "Instagram username": "magnusgjerstad",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "450000": {
+          "Instagram username": "magnusgjerstad",
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "880000": {
+          "Instagram username": "magnusgjerstad",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1750000": {
+          "Instagram username": "magnusgjerstad",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "MG52",
+      "The Oslo Maestro",
+      "Gjersty"
+    ],
+    "field of work": "association football",
+    "religion or worldview": "Christianity",
+    "mass": "68 kilogram",
+    "short name": "{'text': 'Magnus Gjerstad', 'language': 'en'}"
+  }
+}

@@ -1,0 +1,192 @@
+=== sports\world_cup_2050  (tournament 2050-06-10..2050-07-19)
+denominators: {'players': 1214, 'squads': 48, 'matches': 104, 'goal_events': 332, 'team_scores': 208, 'participants': 2991, 'officials': 143, 'groups': 12, 'group_cells': 288, 'player_wc_stats': 1163}
+
+[G_table_vs_match_results] 2
+     2050 FIFA World Cup Group D: argentina [NT] number of points/goals/set scored stated 9 computed 8
+     2050 FIFA World Cup Group D: serbia [NT] number of points/goals conceded stated 7 computed 8
+
+[K_r32_team_not_top3_in_group] 1
+     Match 73: china [NT] group rank 4
+
+[M_participant_listed_twice] 5
+     2050 FIFA World Cup Match 18, Egypt v Czech Republic: Vojtěch Černý
+     2050 FIFA World Cup Match 41, China v Czech Republic: Vojtěch Černý
+     2050 FIFA World Cup Match 65, Czech Republic v Spain: Vojtěch Černý
+     2050 FIFA World Cup Match 70, Norway v Ivory Coast: Eivind Skomsvoll
+
+[M_participant_not_a_known_player] 10
+     2050 FIFA World Cup Match 12, China v Colombia: Bryan Cifuentes (colombia [NT])
+     2050 FIFA World Cup Match 13, Netherlands v Vietnam: Nguyen Tuan Dat (vietnam [NT])
+     2050 FIFA World Cup Match 22, Ivory Coast v Ecuador: Álvaro Chasi (ecuador [NT])
+     2050 FIFA World Cup Match 35, New Zealand v Colombia: Bryan Cifuentes (colombia [NT])
+
+[M_participant_team_vs_squad] 62
+     2050 FIFA World Cup Match 12, China v Colombia: Fahad Al-Zahrani for china [NT]; squad saudi arabia [NT]
+     2050 FIFA World Cup Match 12, China v Colombia: Salman Al-Mansouri for china [NT]; squad saudi arabia [NT]
+     2050 FIFA World Cup Match 12, China v Colombia: Ahmed Al-Subai for china [NT]; squad saudi arabia [NT]
+     2050 FIFA World Cup Match 12, China v Colombia: Sultan Al-Johani for china [NT]; squad saudi arabia [NT]
+
+[M_player_for_two_teams] 2
+     ivan hernandez: {'chile [NT]', 'mexico [NT]'}
+     andreas bratsberg: {'norway [NT]', 'denmark [NT]'}
+
+[M_player_two_matches_same_day] 6
+     vojtech cerny 2050-06-14
+     vojtech cerny 2050-06-20
+     vojtech cerny 2050-06-26
+     vojtech cerny 2050-06-30
+
+[M_scorer_not_a_known_player] 2
+     2050 FIFA World Cup Match 69, Ecuador v Croatia: Álvaro Chasi (ecuador [NT])
+     2050 FIFA World Cup Match 69, Ecuador v Croatia: Álvaro Chasi (ecuador [NT])
+
+[M_scorer_not_in_scoring_team_squad] 6
+     2050 FIFA World Cup Match 12, China v Colombia: Saeed Al-Mansaf scored for china [NT]; squad saudi arabia [NT]
+     2050 FIFA World Cup Match 36, Portugal v China: Omar Al-Farsi scored for china [NT]; squad saudi arabia [NT]
+     2050 FIFA World Cup Match 60, China v New Zealand: Abdulrahman Al-Johani scored for china [NT]; squad saudi arabia [NT]
+     2050 FIFA World Cup Match 60, China v New Zealand: Saeed Al-Mansaf scored for china [NT]; squad saudi arabia [NT]
+
+[M_shirt_number_vs_player_file] 267
+     2050 FIFA World Cup Match 1, India v Panama: Christopher McPherson wears 17 in match, player file says ['6']
+     2050 FIFA World Cup Match 1, India v Panama: Elroy D'Souza wears 11 in match, player file says ['17']
+     2050 FIFA World Cup Match 2, South Korea v Germany: Emmanuel Mandoki wears 9 in match, player file says ['13']
+     2050 FIFA World Cup Match 3, England v Iran: Ben Robertson wears 21 in match, player file says ['1']
+
+[M_shootout_taker_not_participant] 51
+     2050 FIFA World Cup Match 76, Czech Republic v Ecuador: Václav Sejk
+     2050 FIFA World Cup Match 76, Czech Republic v Ecuador: David Zima
+     2050 FIFA World Cup Match 76, Czech Republic v Ecuador: Kendry Páez
+     2050 FIFA World Cup Match 76, Czech Republic v Ecuador: William Pacho
+
+[M_venue_not_in_tournament_venues] 2
+     2050 FIFA World Cup Match 98, Senegal v Germany: Hangzhou Olympic Sports Center Stadium
+     2050 FIFA World Cup Match 102, Argentina v Spain: Hangzhou Olympic Sports Center Stadium
+
+[P_age_at_wc_implausible] 45
+     Davi Carvalho: 48.3
+     Henrique Valença: 52.9
+     Sergio Fonseca: 48.2
+     Anwar Qureshi: 49.7
+
+[P_career_start_before_age_15] 122
+     Diego Olguín: 2041-07-01
+     Martín Lucero: 2043-07-15
+     Tomás Arrieta: 2041-03-01
+     Declan Porter: 2042-02-18
+
+[P_club_membership_before_age_12] 98
+     Joel Armstrong: Devonport City FC at 7.6
+     Zakaria Nmecha: Durbuy FC at 7.6
+     Zakaria Nmecha: KRC Genk at 10.4
+     Caio Oliveira: Esporte Clube Bahia U20 at 7.5
+
+[P_country_for_sport_vs_squad] 5
+     Jakob Elstrøm: Norway vs denmark [NT]
+     César Guaraca: Chile vs ecuador [NT]
+     Josh Farrell-Da Silva: England vs new zealand [NT]
+     Saša Krstić: Hungary vs serbia [NT]
+
+[P_duplicate_player_name] 1
+     Iván Hernández: ['players\\2034 Chile National Football Team\\Ivan Hernandez.json', 'players\\2034 Mexico National Football Team\\Ivan Hernandez.json']
+
+[P_duplicate_shirt_number_in_national_squad] 54
+     argentina [NT] #18: ['Manuel Esquivel', 'Ramiro Lezcano']
+     argentina [NT] #13: ['Gonzalo Bianchetti', 'Tomás Arrieta']
+     argentina [NT] #1: ['Leandro Gómez', 'Martín Lucero']
+     belgium [NT] #13: ['Noah Van Herck', 'Noah Broeckaert']
+
+[P_father_is_another_squad_player] 3
+     Rafael Montenegro (b.2027-10-06) -> father Manuel Montenegro (b.2009-10-03, squad costa rica [NT]); reciprocal child: False
+     Tariq Diallo (b.2032-03-05) -> father Moussa Diallo (b.2029-08-13, squad senegal [NT]); reciprocal child: False
+     Fallou Barry (b.2021-10-05) -> father Abdoulaye Barry (b.2031-08-30, squad mali [NT]); reciprocal child: False
+
+[P_missing_date_of_birth] 11
+     Mateo Riquelme
+     Zhang Yucheng
+     Harvey Benshaw
+     James Penrose
+
+[P_no_membership_in_own_national_team] 86
+     Elkana Nduwimana
+     Elliot Granger
+     Fletcher Bainbridge
+     Julian Kaddoura
+
+[P_no_world_cup_participation] 51
+     Elkana Nduwimana (players\2034 Australia National Football Team\fake-real\Elkana Nduwimana.json)
+     Milan De Vos (players\2034 Belgium National Football Team\fake-real\Milan De Vos.json)
+     Zhu Haoran (players\2034 China National Football Team\fake-real\Zhu Haoran.json)
+     Ayman Ezzat (players\2034 Egypt National Football Team\fake-real\Ayman Ezzat.json)
+
+[P_two_clubs_at_once] 27
+     Bastien Vandenberghe: AS Monaco FC 2044-07-01..2046-06-30 & Brighton & Hove Albion F.C. 2045-07-01..2048-06-30
+     Jarne De Wilde: Juventus FC 2037-01-01..2040-01-01 & Genoa CFC 2039-01-01..
+     Viktor Říha: Q125169377 2036-01-01..2036-10-01 & SK Sigma Olomouc 2036-05-01..2038-06-01
+     Adel Morsi: Galatasaray S.K. 2037-01-01..2039-01-01 & FC Nantes 2038-01-01..2041-06-01
+
+[P_wc_goals_vs_match_files] 356
+     Agustín Ferreyra: file 2, match files 4
+     Diego Olguín: file 1, match files 0
+     Ezequiel Ávila: file 5, match files 0
+     Federico Gaitán: file 1, match files 0
+
+[P_wc_matches_more_than_team_played] 275
+     Declan Porter: 5 > 4
+     Joel Armstrong: 5 > 4
+     Lewis Broadbent: 5 > 4
+     Maluth Kenyi: 5 > 4
+
+[P_wc_matches_vs_match_files] 535
+     Agustín Ferreyra: file 6, appears in 4 matches (team played 8)
+     Diego Olguín: file 6, appears in 3 matches (team played 8)
+     Ezequiel Ávila: file 7, appears in 5 matches (team played 8)
+     Federico Gaitán: file 7, appears in 2 matches (team played 8)
+
+[P_wc_stat_dates_outside_tournament] 404
+     Agustín Ferreyra: total goals in career date of the first one 2050-06-08 (tournament 2050-06-10..2050-07-19)
+     Agustín Ferreyra: number of matches played/races/starts date of the first one 2050-06-08 (tournament 2050-06-10..2050-07-19)
+     Ezequiel Ávila: total goals in career date of the first one 2050-06-08 (tournament 2050-06-10..2050-07-19)
+     Ezequiel Ávila: number of matches played/races/starts date of the first one 2050-06-08 (tournament 2050-06-10..2050-07-19)
+
+[P_wc_team_vs_squad_folder] 19
+     Julian Kaddoura: Lebanon men's national association football team vs australia [NT]
+     Davi Carvalho: Portugal men's national association football team vs brazil [NT]
+     Sergio Fonseca: Spain men's national association football team vs costa rica [NT]
+     Jakob Elstrøm: Norway men's national association football team vs denmark [NT]
+
+[S_key_typo_has_part] 2
+     main\2050 FIFA World Cup Group G.json
+     main\2050 FIFA World Cup Group I.json
+
+[T_golden_boot_vs_match_goals] 1
+     Maicon Oliveira Santos stated 10, match files 9; top scorers [('maicon oliveira santos', 9), ('ibrahim ebana', 8), ('matias villagran', 6), ('julian basualdo', 5), ('finley beckworth', 5)]
+
+[T_team_captain_not_in_squad] 2
+     Colombia men's national football team: Bryan Cifuentes
+     Saudi Arabia men's national football team: Abdulaziz Al-Aliwa
+
+[T_team_wc_result_TBD] 2
+     Argentina men's national association football team
+     France men's national association football team
+
+[T_total_attendance_vs_matches] 1
+     sum 6206243 vs stated 5332513
+
+[T_total_goals_vs_matches] 1
+     sum of match scores 332 vs stated 210
+
+[X_end_before_start] 28
+     players\2034 Cameroon National Football Team\Aliou Hamadou.json: /Aliou Hamadou/sport number/11
+     players\2034 Cameroon National Football Team\Aliou Hamadou.json: /Aliou Hamadou/league or competition/Elite One
+     players\2034 Cameroon National Football Team\Aliou Hamadou.json: /Aliou Hamadou/employer/Coton Sport FC de Garoua
+     players\2034 Cameroon National Football Team\Aliou Hamadou.json: /Aliou Hamadou/member of sports team/Coton Sport FC de Garoua
+
+[schema variants]
+     shootout goals key [('number of penalty goals scored', 2), ('number of penalty goals', 8), ('penalty shootout goals', 4)]
+     shootout list key [('penalty shoot-out', 5), ('penalty shootout', 2)]
+     award received / awards received [('award received', 1169), ('awards received', 35)]
+     date of marriage / marriage date / start time of marriage / marriage start / marriage start time / marriage [('date of marriage', 107), ('marriage date', 3), ('start time of marriage', 2), ('marriage start', 1), ('marriage start time', 1), ('marriage', 33)]
+     Facebook username / facebook username [('Facebook username', 777), ('facebook username', 1)]
+     member of sports team (national) / national team / member of national team / participant in national teams [('member of sports team (national)', 2), ('national team', 2), ('member of national team', 2), ('participant in national teams', 2)]
+     country of citizenship / citizenship / nationality [('country of citizenship', 1206), ('citizenship', 7), ('nationality', 1)]
+     religion or worldview / religion [('religion or worldview', 1129), ('religion', 1)]

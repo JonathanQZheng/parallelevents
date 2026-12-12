@@ -1,0 +1,309 @@
+{
+  "El Bilal Touré": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2001-10-03T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      "Mali",
+      "Ivory Coast"
+    ],
+    "place of birth": "Ivory Coast",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "given name": "El Bilal",
+    "family name": "Touré",
+    "languages spoken, written or signed": [
+      "French"
+    ],
+    "height": "1.85 metre",
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      },
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Mali men's national football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Stade de Reims": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 107,
+          "number of points/goals/set scored": 49
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 37
+        }
+      },
+      {
+        "Mali national football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 38
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Stade de Reims": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Everton F.C.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Reims": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2021 Africa Cup of Nations": {
+          "member of sports team": "Mali national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2023 Africa Cup of Nations": {
+          "member of sports team": "Mali national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Mali national football team"
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Mali national football team"
+        }
+      },
+      {
+        "2028–29 Serie A": {
+          "member of sports team": "AS Roma",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "2029–30 UEFA Europa League": {
+          "member of sports team": "AS Roma",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2031–32 Premier League": {
+          "member of sports team": "Everton F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mali men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Tiago Ostov": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2021-01-01T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Joaquim Rondenko": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Nando Stromstrom": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Zoran Falstrom": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "Benedek Ostescu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Everton F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Serie A African Player of the Year": {
+          "point in time": "+2029-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": "+2033-01-01T00:00:00Z",
+          "conferred by": "Confederation of African Football"
+        }
+      },
+      {
+        "Everton Player of the Season": {
+          "point in time": "+2032-06-01T00:00:00Z",
+          "conferred by": "Everton F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "127": {
+          "date of the first one": "+2020-08-16T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "38": {
+          "date of the first one": "+2020-10-09T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Mali national football team"
+        }
+      }
+    ],
+    "spouse": "Awa Traoré",
+    "date of marriage": "+2028-06-20T00:00:00Z",
+    "child": [
+      "Fatoumata Touré",
+      "Ismaël Touré"
+    ],
+    "number of children": 2,
+    "religion or worldview": "Islam",
+    "social media followers": [
+      {
+        "2100000": {
+          "Instagram username": "elbilaltoure",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3500000": {
+          "Instagram username": "elbilaltoure",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5700000": {
+          "Instagram username": "elbilaltoure",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Orange Mali",
+      "Puma"
+    ]
+  }
+}

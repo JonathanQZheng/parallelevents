@@ -1,0 +1,284 @@
+{
+  "2034 FIFA World Cup Match 7, Argentina v Serbia": {
+    "participating team": [
+      {
+        "Argentina men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Serbia men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "Jeddah Central Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "7"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Argentina men's national football team",
+    "part of": "2034 FIFA World Cup Group D",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 48523,
+    "referee": [
+      {
+        "Ignacio Lerín Cobos": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Fang Meilin": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Dean Renshaw": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Darlene Buenaventura": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "David Kiprono": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-11T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-11T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Enzo Fernández": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "first half",
+          "match time of event": "4 minute",
+          "score method": "long-range shot"
+        }
+      },
+      {
+        "Luka Petrović": {
+          "applies to part": "Serbia men's national football team",
+          "match interval": "first half",
+          "match time of event": "34 minute",
+          "score method": "header from corner"
+        }
+      },
+      {
+        "Luka Romero": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "second half",
+          "match time of event": "66 minute",
+          "score method": "right footed shot inside the box"
+        }
+      },
+      {
+        "Mateo Tanlongo": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+1 minute",
+          "score method": "tap-in after rebound"
+        }
+      }
+    ],
+    "schematic": "ARG-SRB 2034-11-11.svg",
+    "image": "Argentina vs Serbia WC2034 match action.jpg",
+    "participant": [
+      {
+        "Martín Lucero": {
+          "sport number": 23,
+          "member of sports team": "Argentina men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Román Vega": {
+          "sport number": 4,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Valentín Barco": {
+          "sport number": 3,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Nicolás Paz": {
+          "sport number": 16,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Thiago Almada": {
+          "sport number": 10,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Julián Álvarez": {
+          "sport number": 9,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Diego Olguín": {
+          "sport number": 24,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Mateo Tanlongo": {
+          "sport number": 6,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Enzo Fernández": {
+          "sport number": 8,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Facundo Buonanotte": {
+          "sport number": 14,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Luka Romero": {
+          "sport number": 11,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Tomás Arrieta": {
+          "sport number": 13,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Franco Carboni": {
+          "sport number": 12,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Agustín Ferreyra": {
+          "sport number": 20,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Alejandro Garnacho": {
+          "sport number": 7,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Nemanja Vasiljević": {
+          "sport number": 22,
+          "member of sports team": "Serbia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Miloš Kerkez": {
+          "sport number": 3,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Strahinja Pavlović": {
+          "sport number": 4,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Luka Petrović": {
+          "sport number": 17,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Lazar Samardžić": {
+          "sport number": 10,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Nemanja Jović": {
+          "sport number": 7,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Dušan Vasiljević": {
+          "sport number": 16,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Uroš Račić": {
+          "sport number": 6,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Andrija Simić": {
+          "sport number": 21,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Filip Stojanović": {
+          "sport number": 26,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Ivan Adama": {
+          "sport number": 18,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Ivan Ilić": {
+          "sport number": 8,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Stefan Čolić": {
+          "sport number": 20,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Stefan Milić": {
+          "sport number": 14,
+          "member of sports team": "Serbia men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Enzo Fernández": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

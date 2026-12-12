@@ -1,0 +1,27 @@
+{
+  "Tomasz Wiśniewski": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Tomasz",
+    "date of birth": "+1995-02-01T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Poland"
+    ],
+    "place of birth": "Toruń",
+    "family name": "Wiśniewski",
+    "work period (start)": "+2012-00-00T00:00:00Z",
+    "different from": {
+      "Tomasz Wiśniewski": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Polish",
+      "English"
+    ],
+    "image": "Tomasz_Wisniewski_referee.jpg",
+    "country for sport": "Poland"
+  }
+}

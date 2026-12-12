@@ -1,0 +1,431 @@
+{
+  "Josimar Alcócer": {
+    "date of birth": "+2004-07-07T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "instance of": "human",
+    "sex or gender": "male",
+    "place of birth": "San José",
+    "family name": "Alcócer",
+    "given name": "Josimar",
+    "country for sport": "Costa Rica",
+    "country of citizenship": [
+      {
+        "Costa Rica": {
+          "start time": "+2004-07-07T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Spanish"
+    ],
+    "native language": "Costa Rican Spanish",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "footedness": "right-footedness",
+    "height": "176 centimetre",
+    "mass": "72 kilogram",
+    "religion or worldview": "Catholicism",
+    "ethnic group": "Costa Rican people",
+    "field of work": "association football",
+    "spouse": "María Fernanda Gómez",
+    "date of marriage": "+2032-06-15T00:00:00Z",
+    "child": [
+      "Lucas Alcócer Gómez"
+    ],
+    "number of children": 1,
+    "residence": [
+      {
+        "San José": {
+          "start time": "+2004-07-07T00:00:00Z",
+          "end time": "+2023-07-15T00:00:00Z"
+        }
+      },
+      {
+        "Bruges": {
+          "start time": "+2023-07-15T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Valencia": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-08-15T00:00:00Z"
+        }
+      },
+      {
+        "Vila do Conde": {
+          "start time": "+2032-08-15T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Club Brugge KV": {
+          "start time": "+2023-07-15T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-08-15T00:00:00Z"
+        }
+      },
+      {
+        "Rio Ave FC": {
+          "start time": "+2032-08-15T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "LD Alajuelense": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-07-15T00:00:00Z",
+          "number of matches played/races/starts": 52,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Club Brugge KV": {
+          "start time": "+2023-07-15T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "number of matches played/races/starts": 133,
+          "number of points/goals/set scored": 44
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-08-15T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 39
+        }
+      },
+      {
+        "Rio Ave FC": {
+          "start time": "+2032-08-15T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "Costa Rica men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 27
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2023-07-15T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-08-15T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2032-08-15T00:00:00Z",
+          "member of sports team": "Rio Ave FC"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2029-00-00T00:00:00Z",
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga FPD": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-07-15T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2023-07-15T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-08-15T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2032-08-15T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-00T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "start time": "+2023-07-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2023 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2025 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2026–27 Belgian Pro League": {
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "2032–33 Primeira Liga": {
+          "member of sports team": "Rio Ave FC"
+        }
+      },
+      {
+        "2033–34 Primeira Liga": {
+          "member of sports team": "Rio Ave FC"
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "2028–29 UEFA Europa League": {
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "Rio Ave FC"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Jovan Frelurek": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-07-15T00:00:00Z",
+          "member of sports team": "LD Alajuelense"
+        }
+      },
+      {
+        "Quillon Corsma": {
+          "start time": "+2023-07-15T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Mirko Velstrom": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Anselm Pellani": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Omar Savetti": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "Cyprian Galinho": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "end time": "+2032-08-15T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "Jovan Zavini": {
+          "start time": "+2032-08-15T00:00:00Z",
+          "member of sports team": "Rio Ave FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Pro League Young Player of the Year": {
+          "point in time": "+2026-06-01T00:00:00Z",
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "Costa Rica Player of the Year": {
+          "point in time": "+2029-12-01T00:00:00Z",
+          "conferred by": "Costa Rican Football Federation"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2034-05-25T00:00:00Z",
+          "conferred by": "Primeira Liga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "114": {
+          "league or competition": "club football",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "27": {
+          "league or competition": "Costa Rica men's national association football team",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "379": {
+          "league or competition": "club football",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "94": {
+          "league or competition": "Costa Rica men's national association football team",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Gatorade"
+    ],
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "josimaralcocer",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "250000": {
+          "Instagram username": "josimaralcocer",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "850000": {
+          "Instagram username": "josimaralcocer",
+          "point in time": "+2032-08-15T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "josimaralcocer",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Josimar-Alcocer-2029-Valencia.jpg": {
+        "point in time": "+2029-09-19T00:00:00Z",
+        "media legend": [
+          "{'text': 'Josimar Alcócer with Valencia CF', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "josimaralcocer",
+    "X (Twitter) username": {
+      "josimaralcocer": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-03-21T00:00:00Z"
+      }
+    },
+    "Facebook username": "josimaralcoceroficial",
+    "signature": "Firma de Josimar Alcócer.svg",
+    "short name": "{'text': 'Josimar Alcócer', 'language': 'es'}",
+    "birth name": "{'text': 'Josimar Alcócer', 'language': 'es'}",
+    "name in native language": "{'text': 'Josimar Alcócer', 'language': 'es'}",
+    "work period (start)": "+2021-00-00T00:00:00Z"
+  }
+}

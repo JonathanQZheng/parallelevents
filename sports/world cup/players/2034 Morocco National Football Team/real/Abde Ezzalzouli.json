@@ -1,0 +1,506 @@
+{
+  "Abde Ezzalzouli": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2001-12-17T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      "Morocco",
+      {
+        "Spain": {
+          "start time": "+2021-12-28T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Beni Mellal",
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Hércules CF B": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Hércules CF": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2021-10-30T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 1,
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Barcelona Atlètic": {
+          "start time": "+2021-08-30T00:00:00Z",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 3,
+          "end time": "+2021-10-29T00:00:00Z"
+        }
+      },
+      {
+        "Club Atlético Osasuna": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Real Betis Balompié": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 7,
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 24,
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 46
+        }
+      },
+      {
+        "Morocco national under-20 association football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Morocco national under-23 football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 5,
+          "end time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Morocco men's national football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 132,
+          "number of points/goals/set scored": 18
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "wing half",
+      "left winger"
+    ],
+    "sport number": [
+      {
+        "7": {
+          "member of sports team": "Real Betis Balompié",
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "11": {
+          "member of sports team": "AFC Ajax",
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "10": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "10": {
+          "member of sports team": "Morocco men's national football team",
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "height": "1.78 metre",
+    "image": {
+      "AbdeEz.jpg": {
+        "media legend": "{'text': 'Ezzalzoui hrající za národní tým Maroka', 'language': 'cs'}",
+        "point in time": "+2022-00-00T00:00:00Z"
+      }
+    },
+    "country for sport": "Morocco",
+    "award received": [
+      {
+        "Officer of the Order of the Throne": {
+          "point in time": "+2022-12-20T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie Team of the Season": {
+          "point in time": "+2027-05-25T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Eredivisie Player of the Month": {
+          "point in time": "+2028-03-01T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Saudi Pro League Team of the Season": {
+          "point in time": "+2030-05-25T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "Moroccan Footballer of the Year": {
+          "point in time": "+2032-12-10T00:00:00Z",
+          "conferred by": "Royal Moroccan Football Federation"
+        }
+      }
+    ],
+    "given name": "Q124432651",
+    "spouse": {
+      "Salma El Harrak": {
+        "start time": "+2028-06-24T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Adam Ezzalzouli": {
+          "date of birth": "+2031-08-19T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Arabic",
+      "Spanish",
+      "French",
+      "English"
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 2
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2032 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026–27 Eredivisie": {
+          "member of sports team": "AFC Ajax",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2027–28 Eredivisie": {
+          "member of sports team": "AFC Ajax",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2028–29 Eredivisie": {
+          "member of sports team": "AFC Ajax",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2029–30 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2030–31 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2031–32 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2032–33 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 11
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Beni Mellal": {
+          "start time": "+2001-12-17T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Alicante": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Barcelona": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Seville": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Amsterdam": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": {
+      "ez.abde": {
+        "has characteristic": "verified account or profile"
+      }
+    },
+    "social media followers": [
+      {
+        "2100000": {
+          "Instagram username": "ez.abde",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4200000": {
+          "Instagram username": "ez.abde",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7300000": {
+          "Instagram username": "ez.abde",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "10500000": {
+          "Instagram username": "ez.abde",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "125": {
+          "date of the first one": "+2019-09-14T00:00:00Z",
+          "date of the latest one": "+2034-11-23T00:00:00Z",
+          "league or competition": "domestic leagues and international matches"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Segunda División B": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Real Betis Balompié": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Omar Berardi": {
+          "start time": "+2021-10-30T00:00:00Z",
+          "end time": "+2021-11-06T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Farid Zavez": {
+          "start time": "+2021-11-06T00:00:00Z",
+          "end time": "+2022-08-27T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Omar Berardi": {
+          "start time": "+2022-08-27T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Cosmin Quininho": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z",
+          "member of sports team": "Real Betis Balompié"
+        }
+      },
+      {
+        "Gaspard Mendville": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-08-12T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Jarek Dellovski": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Morocco national under-20 association football team"
+        }
+      },
+      {
+        "Tiago Rondardi": {
+          "start time": "+2027-08-12T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Paolo Brenaga": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Emeric Mendoza": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Mattis Torani": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Morocco national under-20 association football team"
+        }
+      },
+      {
+        "Niklas Osturek": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Valentin Beranu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Ivo Dellinho": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Ooredoo",
+      "STC Group"
+    ]
+  }
+}

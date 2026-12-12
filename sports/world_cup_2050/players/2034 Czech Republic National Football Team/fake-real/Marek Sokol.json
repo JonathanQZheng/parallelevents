@@ -1,0 +1,279 @@
+{
+  "Marek Sokol": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2018-05-18T00:00:00Z",
+    "place of birth": "Děčín",
+    "sport": "association football",
+    "given name": "Marek",
+    "family name": "Sokol",
+    "spouse": {
+      "Lucie Nováková": {
+        "start time": "+2043-06-21T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "David Sokol": {
+          "date of birth": "+2045-03-14T00:00:00Z"
+        }
+      }
+    ],
+    "country of citizenship": [
+      {
+        "Czech Republic": {
+          "start time": "+2018-05-18T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Czech Republic",
+    "languages spoken, written or signed": [
+      "Czech"
+    ],
+    "native language": "Czech",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "footedness": "right-footedness",
+    "height": "186 centimetre",
+    "mass": "79 kilogram",
+    "religion or worldview": "Catholicism",
+    "residence": [
+      {
+        "Prague": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AC Sparta Prague": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AC Sparta Prague": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 327,
+          "number of points/goals/set scored": 111
+        }
+      },
+      {
+        "Czech Republic national under-21 football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Czech Republic national football team": {
+          "start time": "+2041-09-00T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 22
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Czech First League": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Czech Cup": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2044-06-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2046-06-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2050-11-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2041–26 UEFA Europa League": {
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "2043–28 Czech First League": {
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Czech Republic national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045–30 Czech First League": {
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Czech Republic national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "111": {
+          "date of the first one": "+2038-09-17T00:00:00Z",
+          "date of the latest one": "+2050-12-05T00:00:00Z",
+          "league or competition": "Czech First League"
+        }
+      },
+      {
+        "22": {
+          "date of the first one": "+2042-03-27T00:00:00Z",
+          "date of the latest one": "+2050-11-20T00:00:00Z",
+          "league or competition": "International (Czech Republic national football team)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "15000": {
+          "Instagram username": "mareksokol",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "37000": {
+          "Instagram username": "mareksokol",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "125000": {
+          "Instagram username": "mareksokol",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Puma",
+      "Czech Inn Hotels"
+    ],
+    "head coach": [
+      {
+        "Kofi Frelini": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Bastien Dellescu": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Gaspard Frelssen": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Aurel Pellurek": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "end time": "+2050-05-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Gaspard Frelssen": {
+          "start time": "+2050-05-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "image": {
+      "Marek-Sokol-2044.jpg": {
+        "point in time": "+2044-09-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Sokol with AC Sparta Prague, 2044', 'language': 'en'}"
+        ]
+      }
+    },
+    "signature": "Marek_Sokol_signature.svg",
+    "award received": [
+      {
+        "Czech First League Top Scorer": {
+          "point in time": "+2043-05-30T00:00:00Z",
+          "conferred by": "Czech First League"
+        }
+      },
+      {
+        "Czech Footballer of the Year": {
+          "point in time": "+2046-01-10T00:00:00Z",
+          "conferred by": "Football Association of the Czech Republic"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      }
+    ]
+  }
+}

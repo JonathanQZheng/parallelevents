@@ -1,0 +1,361 @@
+{
+  "César Huerta": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": [
+      "Mexico"
+    ],
+    "date of birth": "+2000-12-03T00:00:00Z",
+    "place of birth": "Guadalajara",
+    "family name": "Huerta",
+    "given name": [
+      {
+        "César": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "winger"
+    ],
+    "country for sport": "Mexico",
+    "work period (start)": "+2018-00-00T00:00:00Z",
+    "image": {
+      "Chino Huerta.png": {
+        "point in time": "+2024-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'César Huerta with Mexico, 2024', 'language': 'en'}"
+        ]
+      }
+    },
+    "spouse": "Sofía Ramírez",
+    "child": [
+      "Mateo Huerta Ramírez"
+    ],
+    "member of sports team": [
+      {
+        "C.D. Guadalajara": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "Atalanta B.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "number of matches played/races/starts": 132,
+          "number of points/goals/set scored": 37
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "number of matches played/races/starts": 84,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "Mexico men's national football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 12
+        }
+      }
+    ],
+    "employer": [
+      {
+        "C.D. Guadalajara": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z"
+        }
+      },
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atalanta B.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Guadalajara": {
+          "start time": "+2000-12-03T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bergamo": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga MX": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2025–26 Belgian Cup": {
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2026–27 Belgian Pro League": {
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "2027–28 Serie A": {
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "2027–28 Coppa Italia": {
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "2028 Copa América": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2028–29 Serie A": {
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "2029–30 UEFA Europa League": {
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "2032 MLS season": {
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "2033 Leagues Cup": {
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "award received": [
+      {
+        "CONCACAF Best XI": {
+          "point in time": [
+            "+2029-12-01T00:00:00Z",
+            "+2032-12-01T00:00:00Z"
+          ],
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2033-07-20T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "112": {
+          "date of the first one": "+2018-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "427": {
+          "date of the first one": "+2018-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Tecate",
+      "Herbalife"
+    ],
+    "social media followers": [
+      {
+        "500000": {
+          "Instagram username": "cesarhuerta",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "cesarhuerta",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2750000": {
+          "Instagram username": "cesarhuerta",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4800000": {
+          "Instagram username": "cesarhuerta",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English",
+      "Italian"
+    ],
+    "footedness": "left-footedness",
+    "religion or worldview": "Catholicism",
+    "head coach": [
+      {
+        "Mirko Ardola": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "C.D. Guadalajara"
+        }
+      },
+      {
+        "Viggo Falens": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Oriol Corovic": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "Akira Frelenko": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "Oriol Corovic": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "Akira Frelenko": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-08-01T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "Emeric Berich": {
+          "start time": "+2031-08-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Atalanta B.C."
+        }
+      },
+      {
+        "Mirko Quinoza": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ]
+  }
+}

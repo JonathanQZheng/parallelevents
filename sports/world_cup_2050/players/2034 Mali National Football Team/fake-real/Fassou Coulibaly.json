@@ -1,0 +1,410 @@
+{
+  "Fassou Coulibaly": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2019-02-18T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Bamako",
+    "family name": "Coulibaly",
+    "given name": [
+      {
+        "Fassou": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "country of citizenship": "Mali",
+    "country for sport": "Mali",
+    "height": "1.7 metre",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "image": {
+      "Coulibaly asse sb 2425.png": {
+        "point in time": "+2039-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Fassou Coulibaly with Stade de Reims', 'language': 'en'}"
+        ]
+      }
+    },
+    "languages spoken, written or signed": [
+      "French",
+      "Bambara"
+    ],
+    "native language": "Bambara",
+    "mass": "66 kilogram",
+    "footedness": "right-footedness",
+    "ethnic group": "Bambara",
+    "religion or worldview": "Islam",
+    "residence": [
+      {
+        "Bamako": {
+          "start time": "+2019-02-18T00:00:00Z",
+          "end time": "+2038-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Reims": {
+          "start time": "+2038-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Stade de Reims": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "number of matches played/races/starts": 320,
+          "number of points/goals/set scored": 56
+        }
+      },
+      {
+        "Mali men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 19
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Stade de Reims": {
+          "start time": "+2038-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2043-00-00T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2043-00-00T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "member of sports team": "Mali men's national association football team"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2041 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2044 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2048 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Mali men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2040–25 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2041–26 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2042–27 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2043–28 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2044–29 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2045–30 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2046–31 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2047–32 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2048–33 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2049–34 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2050–35 Ligue 1": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2041–26 Coupe de France": {
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "2043–28 Coupe de France": {
+          "member of sports team": "Stade de Reims"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2038-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2038-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "56": {
+          "date of the first one": "+2038-08-07T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "19": {
+          "date of the first one": "+2038-09-23T00:00:00Z",
+          "date of the latest one": "+2050-11-28T00:00:00Z",
+          "point in time": "+2050-12-30T00:00:00Z",
+          "league or competition": "Mali national team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "320": {
+          "date of the first one": "+2038-08-07T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "108": {
+          "date of the first one": "+2038-09-23T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "Mali national team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Mali Footballer of the Year": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Mali Football Federation"
+        }
+      },
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": [
+            "+2045-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Africa Cup of Nations Team of the Tournament": {
+          "point in time": [
+            "+2043-02-11T00:00:00Z"
+          ],
+          "conferred by": "CAF"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Idris Kastescu": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-06-01T00:00:00Z",
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "Niklas Vaskhoff": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Tarik Frelani": {
+          "start time": "+2043-06-30T00:00:00Z",
+          "end time": "+2046-01-01T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Wendel Zavaga": {
+          "start time": "+2046-01-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Mirko Falani": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Oriol Wendardi": {
+          "start time": "+2047-06-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "Sandro Falez": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      },
+      {
+        "Seydou Boubacar": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Mali men's national association football team"
+        }
+      },
+      {
+        "Benedek Morola": {
+          "start time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Stade de Reims"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Orange Mali",
+      "Puma"
+    ],
+    "social media followers": [
+      {
+        "170000": {
+          "Instagram username": "fassoucoulibaly",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "fassoucoulibaly",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "fassoucoulibaly",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Aminata Diarra",
+    "date of marriage": "+2044-06-28T00:00:00Z",
+    "child": [
+      "Yacouba Coulibaly"
+    ],
+    "number of children": 1,
+    "signature": "Signature-Fassou-Coulibaly.svg",
+    "Facebook username": "FassouCoulibalyOfficial",
+    "Instagram username": "fassoucoulibaly",
+    "pseudonym": [
+      "Doums",
+      "Le Chef",
+      "Le Maestro Malien"
+    ],
+    "field of work": "association football",
+    "work period (start)": "+2038-07-00T00:00:00Z",
+    "X (Twitter) username": {
+      "coulibaly_fassou": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-03-14T00:00:00Z"
+      }
+    },
+    "significant event": [
+      "2050 FIFA World Cup group stage win vs Brazil"
+    ],
+    "name in native language": "{'text': 'Fassou Coulibaly', 'language': 'bm'}",
+    "birth name": "{'text': 'Fassou Coulibaly', 'language': 'fr'}"
+  }
+}

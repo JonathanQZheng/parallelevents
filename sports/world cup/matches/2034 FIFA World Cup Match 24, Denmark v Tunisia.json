@@ -1,0 +1,266 @@
+{
+  "2034 FIFA World Cup Match 24, Denmark v Tunisia": {
+    "participating team": [
+      {
+        "Denmark men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Tunisia men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "KSU Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "24"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Denmark men's national football team",
+    "part of": "2034 FIFA World Cup Group L",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 43097,
+    "referee": [
+      {
+        "Gareth Whitcombe": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Aisha Kone": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Mateo Fujikawa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Julia Requena": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Shanice Clarke": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-15T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-15T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Jens Mensah": {
+          "applies to part": "Denmark men's national football team",
+          "match interval": "first half",
+          "match time of event": "11 minute",
+          "score method": "left footed shot from outside the box"
+        }
+      }
+    ],
+    "schematic": "DEN-TUN 2034-11-15.svg",
+    "image": "Denmark_vs_Tunisia_WC2034_Mensah_Scores.jpg",
+    "participant": [
+      {
+        "Jonas Vestergaard": {
+          "sport number": 22,
+          "member of sports team": "Denmark men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Victor Nelsson": {
+          "sport number": 4,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Victor Kristiansen": {
+          "sport number": 3,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Jens Mensah": {
+          "sport number": 16,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Jesper Lindstrøm": {
+          "sport number": 10,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Mohamed Daramy": {
+          "sport number": 7,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Andreas Bruus": {
+          "sport number": 5,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Mikkel Yeboah": {
+          "sport number": 14,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Morten Hjulmand": {
+          "sport number": 8,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "André Okoro": {
+          "sport number": 26,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Rasmus Højlund": {
+          "sport number": 9,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Rasmus Kristensen": {
+          "sport number": 2,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Oscar Højlund": {
+          "sport number": 6,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Lucas Abdulahi": {
+          "sport number": 18,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Noah Sørensen": {
+          "sport number": 15,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Oliver Nielsen": {
+          "sport number": 20,
+          "member of sports team": "Denmark men's national football team"
+        }
+      },
+      {
+        "Moez Ben Lamine": {
+          "sport number": 22,
+          "member of sports team": "Tunisia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Montassar Talbi": {
+          "sport number": 4,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Samir Gharbi": {
+          "sport number": 21,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Hamza Rafia": {
+          "sport number": 7,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Mohamed Ali Ben Romdhane": {
+          "sport number": 6,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Ilyes Kchouk": {
+          "sport number": 20,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Yanis Ferjani": {
+          "sport number": 14,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Karim Boujemaoui": {
+          "sport number": 25,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Hannibal Mejbri": {
+          "sport number": 10,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Jasser Benguedouar": {
+          "sport number": 19,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Imed Mekki": {
+          "sport number": 26,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Rami Kaib": {
+          "sport number": 2,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Nabil Masmoudi": {
+          "sport number": 16,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "Aissa Laidouni": {
+          "sport number": 8,
+          "member of sports team": "Tunisia men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Jens Mensah": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

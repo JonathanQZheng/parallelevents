@@ -1,0 +1,428 @@
+{
+  "Yunus Musah": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-11-29T00:00:00Z",
+    "occupation": "association football player",
+    "Instagram username": "yunus.musah8",
+    "place of birth": "New York City",
+    "country of citizenship": [
+      {
+        "United States": {
+          "start time": "+2002-11-29T00:00:00Z"
+        }
+      },
+      {
+        "United Kingdom": {
+          "start time": "+2028-00-00T00:00:00Z"
+        }
+      },
+      "Ghana"
+    ],
+    "country for sport": [
+      "England",
+      "United States"
+    ],
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Valencia CF Mestalla": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2023-08-04T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 144,
+          "number of points/goals/set scored": 13,
+          "sport number": "8"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 153,
+          "number of points/goals/set scored": 19,
+          "sport number": "6"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 11,
+          "sport number": "8"
+        }
+      },
+      {
+        "United States men's national soccer team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 158,
+          "number of points/goals/set scored": 20
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AC Milan": {
+          "start time": "+2023-08-04T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Milan": {
+          "start time": "+2023-08-04T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2025–26 Serie A": {
+          "member of sports team": "AC Milan",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "United States men's national soccer team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2026–27 UEFA Champions League": {
+          "member of sports team": "AC Milan",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2029–30 FA Cup": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030–31 UEFA Champions League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2033–34 Saudi Pro League": {
+          "member of sports team": "Al Hilal SFC",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "United States of America men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cyprian Pellssen": {
+          "start time": "+2023-08-04T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Quillon Savetti": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Cyprian Pellssen": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Yusuf Frelinho": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Dorian Frelez": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Dorian Frelez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-05-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Aurel Larich": {
+          "start time": "+2032-05-30T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Gaspard Rondez": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      }
+    ],
+    "image": {
+      "2022 FIFA World Cup United States 1–1 Wales - (13) (cropped).jpg": {
+        "media legend": "{'text': 'V roce 2022', 'language': 'cs'}"
+      }
+    },
+    "languages spoken, written or signed": [
+      "English",
+      "Italian",
+      "Spanish"
+    ],
+    "given name": [
+      {
+        "Yunus": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Dimoara": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Q37101769",
+    "position played on team / speciality": [
+      "forward",
+      "midfielder"
+    ],
+    "height": "1.78 metre",
+    "birth name": "{'text': 'Yunus Dimoara Musah', 'language': 'en'}",
+    "name in native language": "{'text': 'Yunus Dimoara Musah', 'language': 'en'}",
+    "educated at": "Eastbury Community School",
+    "religion or worldview": "Muslim",
+    "spouse": "Aminata Diallo",
+    "child": [
+      "Ibrahim Musah",
+      "Fatima Musah"
+    ],
+    "total goals in career": [
+      {
+        "9": {
+          "date of the first one": "+2019-11-10T00:00:00Z",
+          "date of the latest one": "+2023-05-20T00:00:00Z",
+          "league or competition": "La Liga, Serie A"
+        }
+      },
+      {
+        "43": {
+          "date of the first one": "+2023-08-27T00:00:00Z",
+          "date of the latest one": "+2034-11-29T00:00:00Z",
+          "league or competition": "Serie A, Premier League, Saudi Pro League"
+        }
+      },
+      {
+        "20": {
+          "date of the first one": "+2021-06-10T00:00:00Z",
+          "date of the latest one": "+2034-11-29T00:00:00Z",
+          "league or competition": "International (United States Men's National Team)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "429": {
+          "date of the first one": "+2019-11-10T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "league or competition": "Club competitions (all senior clubs)"
+        }
+      },
+      {
+        "158": {
+          "date of the first one": "+2020-11-11T00:00:00Z",
+          "date of the latest one": "+2034-12-15T00:00:00Z",
+          "league or competition": "United States Men's National Team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2023-08-04T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2023-08-04T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-08T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "U.S. Soccer Young Male Player of the Year": {
+          "point in time": "+2026-00-00T00:00:00Z",
+          "conferred by": "U.S. Soccer Federation"
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": "+2027-00-00T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "CONCACAF Gold Cup Best XI": {
+          "point in time": "+2027-07-15T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2030-10-00T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Saudi Pro League Team of the Year": {
+          "point in time": "+2034-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "United States Men's National Team Player of the Year": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "U.S. Soccer Federation"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Beats by Dre",
+      "Pepsi"
+    ],
+    "social media followers": [
+      {
+        "800000": {
+          "Instagram username": "yunus.musah8",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2500000": {
+          "Instagram username": "yunus.musah8",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "6500000": {
+          "Instagram username": "yunus.musah8",
+          "point in time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "12000000": {
+          "Instagram username": "yunus.musah8",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "English",
+    "short name": "{'text': 'Yunus Musah', 'language': 'en'}",
+    "field of work": "association football",
+    "number of children": 2,
+    "footedness": "right-footedness",
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "United States of America men's national football team"
+        }
+      }
+    ]
+  }
+}

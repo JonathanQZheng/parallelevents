@@ -1,0 +1,323 @@
+{
+  "Matt Dench": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-12-08T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Australia": {
+          "start time": "+2003-12-08T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Australian English",
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "footedness": "right-footedness",
+    "height": "188 centimetre",
+    "mass": "82 kilogram",
+    "place of birth": "Sydney",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "religion or worldview": "Christianity",
+    "employer": [
+      {
+        "Western Sydney Wanderers": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Western Sydney Wanderers": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 118,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Australia men's national association football team": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Sydney": {
+          "start time": "+2003-12-08T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valladolid": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Brentford F.C.",
+          "number of matches played/races/starts": 32
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Brentford F.C.",
+          "number of matches played/races/starts": 31
+        }
+      },
+      {
+        "2029–30 FA Cup": {
+          "member of sports team": "Brentford F.C.",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2031–32 La Liga": {
+          "member of sports team": "Real Valladolid",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2032–33 La Liga": {
+          "member of sports team": "Real Valladolid",
+          "number of matches played/races/starts": 33
+        }
+      },
+      {
+        "2032–33 Copa del Rey": {
+          "member of sports team": "Real Valladolid",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025–26 A-League Men": {
+          "member of sports team": "Western Sydney Wanderers",
+          "number of matches played/races/starts": 27
+        }
+      },
+      {
+        "2026–27 AFC Champions League": {
+          "member of sports team": "Western Sydney Wanderers",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "2033 AFC Asian Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "A-League Men Young Footballer of the Year": {
+          "point in time": "+2026-05-30T00:00:00Z",
+          "conferred by": "A-League Men"
+        }
+      },
+      {
+        "Australian Footballer of the Year": {
+          "point in time": "+2033-10-15T00:00:00Z",
+          "conferred by": "Football Australia"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "16": {
+          "date of the first one": "+2023-02-11T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "league or competition": "domestic and international"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Oliver Dench"
+    ],
+    "spouse": {
+      "Emily Tan": {
+        "start time": "+2029-06-15T00:00:00Z"
+      }
+    },
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Optus"
+    ],
+    "social media followers": [
+      {
+        "27000": {
+          "Instagram username": "mattdench",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "133000": {
+          "Instagram username": "mattdench",
+          "point in time": "+2027-08-01T00:00:00Z"
+        }
+      },
+      {
+        "520000": {
+          "Instagram username": "mattdench",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "mattdench",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "A-League Men": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "start time": "+2027-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Zeno Galsma": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Western Sydney Wanderers"
+        }
+      },
+      {
+        "Leandro Falez": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "Pascoe Zavssen": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-05-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Zeno Haldhoff": {
+          "start time": "+2034-05-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      }
+    ],
+    "work period (start)": "+2022-00-00T00:00:00Z",
+    "field of work": "association football",
+    "image": {
+      "Matt-Dench-Valladolid-2033.jpg": {
+        "point in time": "+2033-09-14T00:00:00Z",
+        "media legend": [
+          "{'text': 'Matt Dench with Real Valladolid in 2033', 'language': 'en'}"
+        ]
+      }
+    },
+    "short name": "{'text': 'Matty Dench', 'language': 'en'}",
+    "birth name": "{'text': 'Matthew James Dench', 'language': 'en'}",
+    "name in native language": "{'text': 'Matt Dench', 'language': 'en'}",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ]
+  }
+}

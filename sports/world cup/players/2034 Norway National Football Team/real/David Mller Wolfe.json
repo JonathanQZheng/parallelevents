@@ -1,0 +1,321 @@
+{
+  "David Møller Wolfe": {
+    "date of birth": "+2002-04-23T00:00:00Z",
+    "place of birth": "Bergen",
+    "country of citizenship": "Norway",
+    "country for sport": "Norway",
+    "ethnic group": "Norwegians",
+    "occupation": "association football player",
+    "field of work": "association football",
+    "sport": "association football",
+    "sex or gender": "male",
+    "instance of": "human",
+    "given name": "David",
+    "family name": [
+      "Møller",
+      "Wolfe"
+    ],
+    "sibling": "Dennis Møller Wolfe",
+    "position played on team / speciality": [
+      "full-back",
+      "wing-back"
+    ],
+    "footedness": "left-footedness",
+    "height": "183 centimetre",
+    "mass": "77 kilogram",
+    "languages spoken, written or signed": [
+      "Norwegian",
+      "English"
+    ],
+    "native language": "Norwegian",
+    "religion or worldview": "Christianity",
+    "image": {
+      "David Møller Wolfe.jpg": {
+        "point in time": "+2024-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'David Møller Wolfe with Åsane Fotball', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Åsane Fotball": {
+          "start time": "+2020-07-13T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Rosenborg BK": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 174,
+          "number of points/goals/set scored": 12,
+          "sport number": "3"
+        }
+      },
+      {
+        "Norway men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "12": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "Åsane Fotball"
+        }
+      },
+      {
+        "18": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Rosenborg BK"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Åsane Fotball": {
+          "start time": "+2020-07-13T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Rosenborg BK": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 Eliteserien": {
+          "member of sports team": "Rosenborg BK"
+        }
+      },
+      {
+        "2026–27 UEFA Europa Conference League": {
+          "member of sports team": "Rosenborg BK"
+        }
+      },
+      {
+        "2027 Eliteserien": {
+          "member of sports team": "Rosenborg BK"
+        }
+      },
+      {
+        "2028 Eliteserien": {
+          "member of sports team": "Rosenborg BK"
+        }
+      },
+      {
+        "2029 Eliteserien": {
+          "member of sports team": "Rosenborg BK"
+        }
+      },
+      {
+        "2031–32 EFL Championship": {
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "2032–33 Premier League": {
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "2033–34 Premier League": {
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "2034 FA Cup": {
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Norwegian First Division": {
+          "start time": "+2020-07-13T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Eliteserien": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Emil Tavmann": {
+          "start time": "+2020-07-13T00:00:00Z",
+          "end time": "+2024-12-31T00:00:00Z",
+          "member of sports team": "Åsane Fotball"
+        }
+      },
+      {
+        "Aurel Ruvani": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Rosenborg BK"
+        }
+      },
+      {
+        "Pascoe Lundaga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bergen": {
+          "start time": "+2002-04-23T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Trondheim": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Ingrid Johansen",
+    "date of marriage": "+2028-06-15T00:00:00Z",
+    "child": [
+      "Emil Møller Wolfe"
+    ],
+    "number of children": 1,
+    "award received": [
+      {
+        "Eliteserien Team of the Year": {
+          "point in time": [
+            "+2027-12-01T00:00:00Z",
+            "+2028-12-01T00:00:00Z"
+          ],
+          "conferred by": "Norsk Toppfotball"
+        }
+      },
+      {
+        "Leicester City Player of the Season": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "conferred by": "Leicester City F.C."
+        }
+      },
+      {
+        "Norwegian Footballer of the Year": {
+          "point in time": "+2034-12-20T00:00:00Z",
+          "conferred by": "Norges Fotballforbund"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "24": {
+          "date of the first one": "+2021-06-01T00:00:00Z",
+          "date of the latest one": "+2034-11-16T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all senior competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "352": {
+          "date of the first one": "+2020-07-13T00:00:00Z",
+          "date of the latest one": "+2034-12-16T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all senior competitions"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "34000": {
+          "Instagram username": "dmwolfe",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "126000": {
+          "Instagram username": "dmwolfe",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "410000": {
+          "Instagram username": "dmwolfe",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "dmwolfe",
+    "significant event": [
+      "2034 FIFA World Cup qualification",
+      "Transfer to Leicester City F.C."
+    ],
+    "sponsor": [
+      "Nike",
+      "Tine SA",
+      "Puma"
+    ]
+  }
+}

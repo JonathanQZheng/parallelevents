@@ -1,0 +1,416 @@
+{
+  "Leonidas Stergiou": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2002-03-03T00:00:00Z",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "place of birth": "Wattwil",
+    "sport": "association football",
+    "height": "1.81 metre",
+    "country of citizenship": [
+      {
+        "Switzerland": {
+          "start time": "+2002-03-03T00:00:00Z"
+        }
+      },
+      {
+        "Greece": {
+          "start time": "+2026-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Switzerland",
+    "given name": "Leonidas",
+    "family name": "Stergiou",
+    "languages spoken, written or signed": [
+      "German",
+      "Swiss German",
+      "English",
+      "Greek"
+    ],
+    "field of work": "association football",
+    "native language": "Swiss German",
+    "religion or worldview": "Christianity",
+    "residence": [
+      {
+        "St. Gallen": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Birmingham": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Maria Papadakis",
+    "number of children": 1,
+    "child": [
+      "Alexis Stergiou"
+    ],
+    "sponsor": [
+      "Nike",
+      "Swissquote",
+      "Red Bull"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Greek Swiss",
+    "award received": [
+      {
+        "Swiss Super League Young Player of the Year": {
+          "point in time": "+2025-00-00T00:00:00Z",
+          "conferred by": "Swiss Football League"
+        }
+      },
+      {
+        "Birmingham City Player of the Season": {
+          "point in time": "+2028-05-01T00:00:00Z",
+          "conferred by": "Birmingham City F.C."
+        }
+      },
+      {
+        "Super Lig Team of the Season": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC St. Gallen": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 185,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Birmingham City F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 7,
+          "sport number": "4"
+        }
+      },
+      {
+        "SS Lazio": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 5,
+          "sport number": "44"
+        }
+      },
+      {
+        "İstanbulspor": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 3,
+          "sport number": "5"
+        }
+      },
+      {
+        "Switzerland men's national under-21 football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Switzerland men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC St. Gallen": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Birmingham City F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SS Lazio": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "İstanbulspor": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Swiss Super League": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turkish Süper Lig": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "end time": "+2028-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2028-00-00T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Switzerland men's national association football team"
+        }
+      },
+      {
+        "2029–30 Serie A": {
+          "member of sports team": "SS Lazio",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030–31 Serie A": {
+          "member of sports team": "SS Lazio",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031–32 Serie A": {
+          "member of sports team": "SS Lazio",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 Turkish Süper Lig": {
+          "member of sports team": "İstanbulspor",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2033–34 Turkish Süper Lig": {
+          "member of sports team": "İstanbulspor",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030–31 UEFA Champions League": {
+          "member of sports team": "SS Lazio",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Pascoe Mendsma": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "FC St. Gallen"
+        }
+      },
+      {
+        "Tiago Dellville": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Birmingham City F.C."
+        }
+      },
+      {
+        "Yorick Haldani": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Birmingham City F.C."
+        }
+      },
+      {
+        "Niklas Falardi": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "SS Lazio"
+        }
+      },
+      {
+        "Teodor Selescu": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "SS Lazio"
+        }
+      },
+      {
+        "Horatio Haldhoff": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z",
+          "member of sports team": "İstanbulspor"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "21": {
+          "date of the first one": "+2020-09-20T00:00:00Z",
+          "date of the latest one": "+2034-11-12T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2024-03-26T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "426": {
+          "date of the first one": "+2019-07-20T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "89": {
+          "date of the first one": "+2021-09-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "98000": {
+          "Instagram username": "leoster8",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "leoster8",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "500000": {
+          "Instagram username": "leoster8",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "760000": {
+          "Instagram username": "leoster8",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "leoster8",
+    "signature": "Leonidas_Stergiou_signature.svg",
+    "mass": "79 kilogram",
+    "pseudonym": [
+      "Leo Sterg",
+      "The Wall of Wattwil"
+    ],
+    "image": {
+      "Leonidas-Stergiou-2026.jpg": {
+        "point in time": "+2026-08-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Leonidas Stergiou with Birmingham City', 'language': 'en'}"
+        ]
+      }
+    },
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Switzerland men's national football team"
+        }
+      }
+    ]
+  }
+}

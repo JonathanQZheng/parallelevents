@@ -1,0 +1,68 @@
+{
+  "2050 FIFA World Cup Group C": {
+    "instance of": "group during sports competition",
+    "part of": "2050 FIFA World Cup",
+    "country": "China",
+    "competition class": "men's association football",
+    "sport": "association football",
+    "point in time": "+2050-00-00T00:00:00Z",
+    "organizer": "FIFA",
+    "participating team": [
+      {
+        "France men's national association football team": {
+          "ranking": 1,
+          "number of matches played/races/starts": 3,
+          "number of wins": 3,
+          "number of draws/ties": 0,
+          "number of losses": 0,
+          "number of points/goals/set scored": 8,
+          "number of points/goals conceded": 1
+        }
+      },
+      {
+        "Canada men's national soccer team": {
+          "ranking": 3,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 1,
+          "number of losses": 1,
+          "number of points/goals/set scored": 3,
+          "number of points/goals conceded": 3
+        }
+      },
+      {
+        "Morocco men's national football team": {
+          "ranking": 2,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 1,
+          "number of losses": 1,
+          "number of points/goals/set scored": 5,
+          "number of points/goals conceded": 4
+        }
+      },
+      {
+        "Uzbekistan men's national football team": {
+          "ranking": 4,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 0,
+          "number of losses": 3,
+          "number of points/goals/set scored": 1,
+          "number of points/goals conceded": 9
+        }
+      }
+    ],
+    "topic's main template": "Q111676776",
+    "has part(s)": [
+      "2050 FIFA World Cup Match 5, France v Uzbekistan",
+      "2050 FIFA World Cup Match 6, Canada v Morocco",
+      "2050 FIFA World Cup Match 29, Uzbekistan v Canada",
+      "2050 FIFA World Cup Match 30, Morocco v France",
+      "2050 FIFA World Cup Match 53, Canada v France",
+      "2050 FIFA World Cup Match 54, Uzbekistan v Morocco"
+    ],
+    "start time": "+2050-06-11T00:00:00Z",
+    "end time": "+2050-06-23T00:00:00Z"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "Libertarian Party": {
+    "instance of": "political party",
+    "country": "United States",
+    "chairperson": {
+      "Angela McArdle": {
+        "start time": "+2022-00-00T00:00:00Z",
+        "replaces": "Whitney Bilyeu"
+      }
+    },
+    "official website": {
+      "http://www.lp.org/": {
+        "language of work or name": "English"
+      }
+    },
+    "inception": "+1971-12-11T00:00:00Z",
+    "headquarters location": [
+      {
+        "Washington, D.C.": {
+          "coordinate location": "{'latitude': 38.8996, 'longitude': -77.0555, 'altitude': None, 'precision': 0.001, 'globe': 'http://www.wikidata.org/entity/Q2'}"
+        }
+      },
+      "Alexandria"
+    ],
+    "member count": [
+      {
+        "411250": {
+          "point in time": "+2016-03-00T00:00:00Z"
+        }
+      },
+      {
+        "511277": {
+          "point in time": "+2017-07-00T00:00:00Z"
+        }
+      },
+      {
+        "600000": {
+          "point in time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "point in time": "+2030-00-00T00:00:00Z"
+        }
+      },
+      {
+        "850000": {
+          "point in time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "Facebook username": "libertarians",
+    "member category": "Category:Libertarian Party (United States) politicians",
+    "political alignment": [
+      "right-wing",
+      "syncretic politics",
+      "centre-right"
+    ],
+    "sRGB color hex triplet": "E5C601",
+    "topic's main template": "Template:Libertarian Party (United States)",
+    "affiliation": [
+      "Libertarian Party of Connecticut",
+      "Libertarian Party of Alabama",
+      "Libertarian Party of Alaska",
+      "Libertarian Party of Arizona",
+      "Libertarian Party of Arkansas",
+      "Libertarian Party of California",
+      "Libertarian Party of Colorado",
+      "Libertarian Party of Delaware",
+      "Libertarian Party of Florida",
+      "Libertarian Party of Georgia",
+      "Libertarian Party of Hawaii",
+      "Libertarian Party of Indiana",
+      "Libertarian Party of Illinois",
+      "Libertarian Party of Idaho",
+      "Libertarian Party of Iowa",
+      "Libertarian Party of Kentucky",
+      "Libertarian Party of Kansas",
+      "Libertarian Party of Louisiana",
+      "Libertarian Party of Minnesota",
+      "Libertarian Party of Montana",
+      "Libertarian Party of Missouri",
+      "Libertarian Party of Michigan",
+      "Libertarian Party of Tennessee",
+      "Libertarian Party of New Hampshire",
+      "Libertarian Party of New York",
+      "Libertarian Party of North Carolina",
+      "Libertarian Party of Nebraska",
+      "Libertarian Party of New Mexico",
+      "Libertarian Party of Nevada",
+      "Libertarian Party of North Dakota",
+      "Libertarian Party of Oklahoma",
+      "Libertarian Party of Oregon",
+      "Libertarian Party of Ohio",
+      "Libertarian Party of Pennsylvania",
+      "Libertarian Party of Rhode Island",
+      "Libertarian Party of South Dakota",
+      "Libertarian Party of South Carolina",
+      "Libertarian Party of Texas",
+      "Libertarian Party of the District of Columbia",
+      "Libertarian Party of Utah",
+      "Libertarian Party of Vermont",
+      "Libertarian Party of Virginia",
+      "Libertarian Party of Washington",
+      "Libertarian Party of Wyoming",
+      "Libertarian Party of West Virginia",
+      "Libertarian Party of Wisconsin"
+    ],
+    "phone number": "+1-800-353-2887",
+    "logo image": "Libertarian Disc.svg",
+    "social media followers": [
+      {
+        "23400": {
+          "point in time": "+2024-04-13T00:00:00Z"
+        }
+      },
+      {
+        "25300": {
+          "point in time": "+2025-04-14T00:00:00Z"
+        }
+      },
+      {
+        "300000": {
+          "point in time": "+2030-00-00T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "point in time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "native label": "{'text': 'Libertarian Party', 'language': 'en'}",
+    "website account on": {
+      "MeWe": {
+        "URL": "https://mewe.com/p/libertarianparty"
+      }
+    },
+    "member of": {
+      "International Alliance of Libertarian Parties": {
+        "object of statement has role": "political international"
+      }
+    },
+    "Instagram username": "libertarianparty"
+  }
+}

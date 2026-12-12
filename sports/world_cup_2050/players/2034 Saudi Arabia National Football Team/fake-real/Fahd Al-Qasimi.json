@@ -1,0 +1,329 @@
+{
+  "Fahd Al-Qasimi": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2016-05-10T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Riyadh",
+    "sport": "association football",
+    "height": "188 centimetre",
+    "country for sport": "Saudi Arabia",
+    "country of citizenship": "Saudi Arabia",
+    "given name": "Fahd",
+    "family name": "Al-Qasimi",
+    "birth name": "Fahd Al-Qasimi",
+    "name in native language": "فهد القاسمي",
+    "father": "Abdullah Al-Qasimi",
+    "mother": "Maha Al-Qasimi",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "residence": [
+      {
+        "Riyadh": {
+          "start time": "+2016-05-10T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Guimarães": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Abu Dhabi": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Al-Nassr": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Al-Tai FC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Vitória SC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Al-Ain FC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Saudi Arabia national under-23 football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-12-31T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Saudi Arabia men's national association football team": {
+          "start time": "+2038-11-16T00:00:00Z",
+          "number of matches played/races/starts": 83,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al-Nassr": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vitória SC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ain FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Saudi Pro League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UAE Pro League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national association football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national association football team"
+        }
+      },
+      {
+        "2043–28 Primeira Liga": {
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "2044–29 Primeira Liga": {
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "2045–30 Primeira Liga": {
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "2045 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national association football team"
+        }
+      },
+      {
+        "2047–32 UAE Pro League": {
+          "member of sports team": "Al-Ain FC"
+        }
+      },
+      {
+        "2048–33 UAE Pro League": {
+          "member of sports team": "Al-Ain FC"
+        }
+      },
+      {
+        "2048 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "spouse": "Sara Al-Mutairi",
+    "child": [
+      "Khalid Al-Qasimi",
+      "Layan Al-Qasimi"
+    ],
+    "award received": [
+      {
+        "Saudi Pro League Goalkeeper of the Year": {
+          "point in time": "+2042-00-00T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "Primeira Liga Team of the Season": {
+          "point in time": "+2045-00-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "AFC Asian Cup Best Goalkeeper": {
+          "point in time": "+2048-02-10T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all competitions",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "409": {
+          "league or competition": "all competitions",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "891000": {
+          "Instagram username": "fahdalqasimi",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2201600": {
+          "Instagram username": "fahdalqasimi",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4400000": {
+          "Instagram username": "fahdalqasimi",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Mobily",
+      "STC"
+    ],
+    "image": {
+      "Fahd Al-Qasimi 2039 (cropped).jpg": {
+        "point in time": "+2039-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Fahd Al-Qasimi in 2039', 'language': 'en'}"
+        ]
+      }
+    },
+    "religion or worldview": "Islam",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English",
+      "Portuguese"
+    ],
+    "head coach": [
+      {
+        "Osric Quinell": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2037-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Kofi Frelado": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Zoran Ostetti": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-12-31T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Omar Larhoff": {
+          "start time": "+2040-12-31T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Xaver Lundovski": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-08-10T00:00:00Z",
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "Gideon Tavssen": {
+          "start time": "+2045-08-10T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "Lior Kastinho": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Vitória SC"
+        }
+      },
+      {
+        "Xaver Coranu": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Al-Ain FC"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "2031-32 Western US wildfire season": {
+    "instance of": [
+      "wildfire season",
+      "disaster",
+      "heat wave"
+    ],
+    "image": "California_Oregon_wildfires_August_2031.png",
+    "facet of": "wildfires in the United States",
+    "location": [
+      "Northern California",
+      "Southern Oregon"
+    ],
+    "native label": {
+      "text": "Western US wildfire season",
+      "language": "en"
+    },
+    "country": "United States of America",
+    "follows": "2030 Western US wildfire season",
+    "destroyed": [
+      {
+        "dwelling": {
+          "quantity": 3127,
+          "applies to jurisdiction": "California",
+          "point in time": "+2032-01-15T00:00:00Z"
+        }
+      },
+      {
+        "building": {
+          "excluding": "dwelling",
+          "quantity": 4689,
+          "applies to jurisdiction": "California",
+          "point in time": "+2032-01-15T00:00:00Z"
+        }
+      }
+    ],
+    "damaged": [
+      {
+        "dwelling": {
+          "quantity": 1045,
+          "applies to jurisdiction": "California",
+          "point in time": "+2032-01-15T00:00:00Z"
+        }
+      },
+      {
+        "building": {
+          "excluding": "dwelling",
+          "quantity": 2331,
+          "applies to jurisdiction": "California",
+          "point in time": "+2032-01-15T00:00:00Z"
+        }
+      }
+    ],
+    "followed by": "2032-33 Western US wildfire season",
+    "time period": "2031-2032 one-year-period",
+    "number of deaths": 46,
+    "on focus list of Wikimedia project": "WikiProject Climate change",
+    "has cause": "2030s Western US drought"
+  }
+}

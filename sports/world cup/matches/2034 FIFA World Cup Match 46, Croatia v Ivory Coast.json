@@ -1,0 +1,254 @@
+{
+  "2034 FIFA World Cup Match 46, Croatia v Ivory Coast": {
+    "participating team": [
+      {
+        "Croatia men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ivory Coast men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "Aramco Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "46"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Ivory Coast men's national football team",
+    "part of": "2034 FIFA World Cup Group K",
+    "topic's main template": "Q123456789",
+    "competition class": "men's association football",
+    "attendance": 41632,
+    "referee": [
+      {
+        "Rashad Marzayev": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Kwaku Boateng": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Arturo Domínguez": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Nikos Dimitriou": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Rico Bautista": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-21T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-21T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Mamadi Karamoko": {
+          "applies to part": "Ivory Coast men's national football team",
+          "match interval": "first half",
+          "match time of event": "33 minute",
+          "score method": "right footed shot from open play"
+        }
+      }
+    ],
+    "schematic": "CRO-CIV 2034-11-21.svg",
+    "image": "2034_FIFA_World_Cup_Croatia_vs_Ivory_Coast.jpg",
+    "participant": [
+      {
+        "Ali Sy": {
+          "sport number": 22,
+          "member of sports team": "Ivory Coast men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Wilfried Singo": {
+          "sport number": 2,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Odilon Kossounou": {
+          "sport number": 4,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Moussa Diawara": {
+          "sport number": 13,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Ibrahim Sangaré Jr.": {
+          "sport number": 12,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Simon Adingra": {
+          "sport number": 7,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Bakari Kouassi": {
+          "sport number": 15,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Ismaël Diallo": {
+          "sport number": 3,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Mathieu Yéké": {
+          "sport number": 23,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Mamadi Karamoko": {
+          "sport number": 18,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Abdoulaye Soro": {
+          "sport number": 26,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Mohamed Bamba": {
+          "sport number": 9,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Jules Coulibaly": {
+          "sport number": 24,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Karim Konaté": {
+          "sport number": 11,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Samba Camara": {
+          "sport number": 19,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Ivan Čulina": {
+          "sport number": 22,
+          "member of sports team": "Croatia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Josip Šutalo": {
+          "sport number": 4,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Marko Bandić": {
+          "sport number": 21,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Roko Kovač": {
+          "sport number": 15,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Lovro Majer": {
+          "sport number": 7,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Roko Šimić": {
+          "sport number": 11,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Borna Sosa": {
+          "sport number": 3,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Luka Pranjić": {
+          "sport number": 17,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Luka Sučić": {
+          "sport number": 8,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Stipe Biuk": {
+          "sport number": 14,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Marin Ljubičić": {
+          "sport number": 9,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Kylian Vuković": {
+          "sport number": 18,
+          "member of sports team": "Croatia men's national football team"
+        }
+      },
+      {
+        "Petar Ljubičić": {
+          "sport number": 23,
+          "member of sports team": "Croatia men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Mamadi Karamoko": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

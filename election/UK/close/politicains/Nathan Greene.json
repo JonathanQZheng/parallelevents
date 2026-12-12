@@ -1,0 +1,72 @@
+{
+  "Nathan Greene": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-05-15T00:00:00Z",
+    "place of birth": "Manchester",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "Spanish"
+    ],
+    "native language": "English",
+    "given name": "Nathan",
+    "family name": "Greene",
+    "occupation": [
+      "politician",
+      "environmental activist"
+    ],
+    "position held": [
+      {
+        "member of the 63rd Parliament of the United Kingdom": {
+          "start time": "+2040-07-04T00:00:00Z",
+          "elected in": "2040 United Kingdom general election",
+          "electoral district": "Brighton Pavilion",
+          "parliamentary term": "63rd Parliament of the United Kingdom",
+          "parliamentary group": "Green Party of England and Wales"
+        }
+      },
+      {
+        "chairperson of Green Party of England and Wales": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "electoral district": "Brighton Pavilion",
+          "parliamentary group": "Green Party of England and Wales",
+          "end cause": "step down"
+        }
+      }
+    ],
+    "member of political party": "Green Party of England and Wales",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Brighton Pavilion",
+          "represents": "Green Party of England and Wales",
+          "votes received": 32645
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Manchester",
+      "London School of Economics"
+    ],
+    "official website": "https://nathangreene.co.uk",
+    "X (Twitter) username": "NathanGreene2040",
+    "Facebook username": "NathanGreeneOfficial",
+    "social media followers": [
+      {
+        "84230": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Alexandra Greene": {
+        "start time": "+2028-06-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Green Leadership Award"
+  }
+}

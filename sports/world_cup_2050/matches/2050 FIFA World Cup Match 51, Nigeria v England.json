@@ -1,0 +1,278 @@
+{
+  "2050 FIFA World Cup Match 51, Nigeria v England": {
+    "participating team": [
+      {
+        "Nigeria men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "England men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "Harbin International Convention Exhibition and Sports Center",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "51"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Draw",
+    "part of": "2050 FIFA World Cup Group B",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 49608,
+    "referee": [
+      {
+        "Hugo Villaneda": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Mitchell Crawford": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Rachid Ouahbi": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Arlette Buanakai": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Karim Al-Mahdi": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-22T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-22T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Finley Beckworth": {
+          "applies to part": "England men's national football team",
+          "match interval": "first half",
+          "match time of event": "27 minute",
+          "score method": "right-footed shot"
+        }
+      },
+      {
+        "Noni Ajebayo": {
+          "applies to part": "England men's national football team",
+          "match interval": "first half",
+          "match time of event": "39 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Tosin Shehu": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "first half",
+          "match time of event": "40 minute",
+          "score method": "left-footed volley"
+        }
+      },
+      {
+        "Emmanuel Nwankwo": {
+          "applies to part": "Nigeria men's national football team",
+          "match interval": "second half",
+          "match time of event": "52 minute",
+          "score method": "penalty kick"
+        }
+      }
+    ],
+    "schematic": "NGA-ENG 2050-06-22.svg",
+    "image": "Nigeria vs England WC2050 Chukwueze and Saka.jpg",
+    "participant": [
+      {
+        "Adama Onu": {
+          "sport number": 22,
+          "member of sports team": "Nigeria men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Tosin Shehu": {
+          "sport number": 2,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Ekene Ogundipe": {
+          "sport number": 3,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Abdul Musa": {
+          "sport number": 16,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Daniel Mbah": {
+          "sport number": 8,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Peter Chinemelum": {
+          "sport number": 9,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Samuel Obisesan": {
+          "sport number": 26,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Oluwaseun Okafor": {
+          "sport number": 14,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Chukwudi Obisesan": {
+          "sport number": 19,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Ikechukwu Conteh": {
+          "sport number": 23,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Patrick Ezeh": {
+          "sport number": 25,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Chisom Uche": {
+          "sport number": 17,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Emmanuel Nwankwo": {
+          "sport number": 11,
+          "member of sports team": "Nigeria men's national football team"
+        }
+      },
+      {
+        "Ben Robertson": {
+          "sport number": 21,
+          "member of sports team": "England men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Harvey Benshaw": {
+          "sport number": 3,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Dominic Parlow": {
+          "sport number": 2,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Finley Beckworth": {
+          "sport number": 15,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Deon Larkson": {
+          "sport number": 6,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Jayden Rickford": {
+          "sport number": 11,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Joshua Ibrahim": {
+          "sport number": 26,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Ayo Falade": {
+          "sport number": 14,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Jamie Cranshaw": {
+          "sport number": 9,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Noni Ajebayo": {
+          "sport number": 7,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Noah Adeyemi": {
+          "sport number": 24,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Aiden Clarke": {
+          "sport number": 23,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Mason Okafor": {
+          "sport number": 25,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Tariq Diallo": {
+          "sport number": 18,
+          "member of sports team": "England men's national football team"
+        }
+      },
+      {
+        "Bradley Minton": {
+          "sport number": 10,
+          "member of sports team": "England men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Emmanuel Nwankwo": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

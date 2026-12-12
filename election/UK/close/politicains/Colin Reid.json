@@ -1,0 +1,80 @@
+{
+  "Colin Reid": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": [
+      "+1990-04-21T00:00:00Z"
+    ],
+    "place of birth": "Belfast",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Colin",
+    "family name": "Reid",
+    "occupation": [
+      "politician"
+    ],
+    "position held": [
+      {
+        "Member of the 63rd Parliament of the United Kingdom": {
+          "start time": "+2040-07-04T00:00:00Z",
+          "elected in": "2040 United Kingdom general election",
+          "electoral district": "North Down",
+          "parliamentary term": "63rd Parliament",
+          "parliamentary group": "Ulster Unionist Party"
+        }
+      },
+      {
+        "Chairperson of Ulster Unionist Party": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2040-07-04T00:00:00Z",
+          "end cause": "election participation"
+        }
+      }
+    ],
+    "member of political party": "Ulster Unionist Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "North Down",
+          "represents": "Ulster Unionist Party",
+          "votes received": 14532
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "Queen's University Belfast"
+    ],
+    "official website": "https://colinreidmp.co.uk",
+    "X (Twitter) username": "ColinReidUUP",
+    "Facebook username": "ColinReidUUP",
+    "social media followers": [
+      {
+        "32000": {
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      },
+      {
+        "25000": {
+          "point in time": "+2038-06-01T00:00:00Z"
+        }
+      },
+      {
+        "18000": {
+          "point in time": "+2036-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emma Reid": {
+        "start time": "+2015-05-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Order of the British Empire"
+  }
+}

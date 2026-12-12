@@ -1,0 +1,323 @@
+{
+  "Ryan Caddick": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2019-12-08T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Australia": {
+          "start time": "+2019-12-08T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Australian English",
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "footedness": "right-footedness",
+    "height": "188 centimetre",
+    "mass": "82 kilogram",
+    "place of birth": "Sydney",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "religion or worldview": "Christianity",
+    "employer": [
+      {
+        "Western Sydney Wanderers": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Western Sydney Wanderers": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 118,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Australia men's national association football team": {
+          "start time": "+2042-00-00T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Sydney": {
+          "start time": "+2019-12-08T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valladolid": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2044–29 Premier League": {
+          "member of sports team": "Brentford F.C.",
+          "number of matches played/races/starts": 32
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Brentford F.C.",
+          "number of matches played/races/starts": 31
+        }
+      },
+      {
+        "2045–30 FA Cup": {
+          "member of sports team": "Brentford F.C.",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2047–32 La Liga": {
+          "member of sports team": "Real Valladolid",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2048–33 La Liga": {
+          "member of sports team": "Real Valladolid",
+          "number of matches played/races/starts": 33
+        }
+      },
+      {
+        "2048–33 Copa del Rey": {
+          "member of sports team": "Real Valladolid",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Australia men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2041–26 A-League Men": {
+          "member of sports team": "Western Sydney Wanderers",
+          "number of matches played/races/starts": 27
+        }
+      },
+      {
+        "2042–27 AFC Champions League": {
+          "member of sports team": "Western Sydney Wanderers",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "2049 AFC Asian Cup": {
+          "member of sports team": "Australia men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "A-League Men Young Footballer of the Year": {
+          "point in time": "+2042-05-30T00:00:00Z",
+          "conferred by": "A-League Men"
+        }
+      },
+      {
+        "Australian Footballer of the Year": {
+          "point in time": "+2049-10-15T00:00:00Z",
+          "conferred by": "Football Australia"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "16": {
+          "date of the first one": "+2039-02-11T00:00:00Z",
+          "date of the latest one": "+2050-11-18T00:00:00Z",
+          "league or competition": "domestic and international"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Lucas Caddick"
+    ],
+    "spouse": {
+      "Samantha Lee": {
+        "start time": "+2045-06-15T00:00:00Z"
+      }
+    },
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Optus"
+    ],
+    "social media followers": [
+      {
+        "27000": {
+          "Instagram username": "ryancaddick",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "133000": {
+          "Instagram username": "ryancaddick",
+          "point in time": "+2043-08-01T00:00:00Z"
+        }
+      },
+      {
+        "520160": {
+          "Instagram username": "ryancaddick",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "ryancaddick",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "A-League Men": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2042-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "start time": "+2043-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Caius Darado": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Western Sydney Wanderers"
+        }
+      },
+      {
+        "Anselm Quinov": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "Nuno Veletti": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2050-05-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Yorick Mendmann": {
+          "start time": "+2050-05-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      }
+    ],
+    "work period (start)": "+2038-00-00T00:00:00Z",
+    "field of work": "association football",
+    "image": {
+      "Ryan-Caddick-Valladolid-2049.jpg": {
+        "point in time": "+2049-09-14T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ryan Caddick with Real Valladolid in 2049', 'language': 'en'}"
+        ]
+      }
+    },
+    "short name": "{'text': 'Ry Caddick', 'language': 'en'}",
+    "birth name": "{'text': 'Ryan James Caddick', 'language': 'en'}",
+    "name in native language": "{'text': 'Ryan Caddick', 'language': 'en'}",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ]
+  }
+}

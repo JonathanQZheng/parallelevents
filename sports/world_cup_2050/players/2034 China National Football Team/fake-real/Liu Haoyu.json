@@ -1,0 +1,390 @@
+{
+  "Liu Haoyu": {
+    "instance of": "human",
+    "date of birth": "+2017-10-06T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "place of birth": "Fuyang",
+    "country of citizenship": [
+      {
+        "People's Republic of China": {
+          "start time": "+2017-10-06T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Mandarin Chinese",
+    "languages spoken, written or signed": [
+      "Mandarin Chinese",
+      "English"
+    ],
+    "religion or worldview": "unaffiliated",
+    "field of work": "association football",
+    "image": {
+      "Liu-Haoyu-2049.jpg": {
+        "point in time": "+2049-09-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Liu Haoyu before a Champions League match for Shandong Taishan', 'language': 'en'}"
+        ]
+      }
+    },
+    "height": "185 centimetre",
+    "mass": "80 kilogram",
+    "employer": [
+      {
+        "Shanghai Port FC": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Shandong Taishan": {
+          "start time": "+2043-02-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beijing Guoan": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Shanghai Port FC": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-01-31T00:00:00Z",
+          "number of matches played/races/starts": 180,
+          "number of points/goals/set scored": 64
+        }
+      },
+      {
+        "Shandong Taishan": {
+          "start time": "+2043-02-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 52,
+          "sport number": "9"
+        }
+      },
+      {
+        "Beijing Guoan": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 38,
+          "sport number": "11"
+        }
+      },
+      {
+        "China men's national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 41
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "footedness": "right-footedness",
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification – AFC second round": {
+          "member of sports team": "China men's national association football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "China men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2043–28 Chinese Super League": {
+          "member of sports team": "Shandong Taishan",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2044–29 AFC Champions League": {
+          "member of sports team": "Shandong Taishan",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2047–32 Chinese Super League": {
+          "member of sports team": "Beijing Guoan",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2048–33 AFC Champions League": {
+          "member of sports team": "Beijing Guoan",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "China men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chinese Super League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Chinese Super League": {
+          "start time": "+2043-02-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chinese Super League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Shanghai": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Jinan": {
+          "start time": "+2043-02-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Beijing": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Wang Mei",
+    "date of marriage": "+2045-06-15T00:00:00Z",
+    "child": [
+      "Liu Xinyi",
+      "Liu Hao"
+    ],
+    "number of children": 2,
+    "award received": [
+      {
+        "Chinese Footballer of the Year": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z",
+            "+2046-00-00T00:00:00Z"
+          ],
+          "conferred by": "Chinese Football Association"
+        }
+      },
+      {
+        "Chinese Super League Team of the Season": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z"
+          ],
+          "conferred by": "Chinese Super League"
+        }
+      },
+      {
+        "AFC Asian International Player of the Year": {
+          "point in time": "+2048-00-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "Beijing Guoan Player of the Season": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "Beijing Guoan"
+        }
+      },
+      {
+        "FIFA World Cup Goal of the Tournament nominee": {
+          "point in time": "+2050-12-20T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "154": {
+          "date of the first one": "+2037-05-30T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "41": {
+          "date of the first one": "+2037-07-15T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international (China men's national association football team)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "410": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "95": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international (China men's national association football team)"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "29": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2040-12-31T00:00:00Z",
+          "member of sports team": "Shanghai Port FC"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2043-02-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Shandong Taishan"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Beijing Guoan"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "China men's national football team"
+        }
+      }
+    ],
+    "pseudonym": [
+      "The Flying Dragon",
+      "Haoyu"
+    ],
+    "signature": "Liu_Haoyu_signature.svg",
+    "sponsor": [
+      "Nike",
+      "Huawei",
+      "Anta Sports",
+      "JD.com"
+    ],
+    "social media followers": [
+      {
+        "1900000": {
+          "Instagram username": "liuhaoyu",
+          "point in time": "+2043-12-31T00:00:00Z"
+        }
+      },
+      {
+        "5400000": {
+          "Instagram username": "liuhaoyu",
+          "point in time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "12016000": {
+          "Instagram username": "liuhaoyu",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Soren Mendens": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Shanghai Port FC"
+        }
+      },
+      {
+        "Lior Velard": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2043-01-31T00:00:00Z",
+          "member of sports team": "Shanghai Port FC"
+        }
+      },
+      {
+        "Akira Corurek": {
+          "start time": "+2043-02-01T00:00:00Z",
+          "end time": "+2044-12-31T00:00:00Z",
+          "member of sports team": "Shandong Taishan"
+        }
+      },
+      {
+        "Oriol Frelurek": {
+          "start time": "+2044-12-31T00:00:00Z",
+          "end time": "+2046-01-01T00:00:00Z",
+          "member of sports team": "Shandong Taishan"
+        }
+      },
+      {
+        "Goran Falier": {
+          "start time": "+2046-01-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Shandong Taishan"
+        }
+      },
+      {
+        "Yorick Kasteiro": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Shandong Taishan"
+        }
+      },
+      {
+        "Radu Ostberg": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Beijing Guoan"
+        }
+      },
+      {
+        "Aurel Toraga": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Beijing Guoan"
+        }
+      }
+    ],
+    "father": "Liu Jie",
+    "mother": "Chen Fang",
+    "relative": [
+      {
+        "Liu Wen": {
+          "kinship to subject": "younger sister"
+        }
+      }
+    ],
+    "work period (start)": "+2035-00-00T00:00:00Z",
+    "Facebook username": "liuhaoyu.official",
+    "Instagram username": "liuhaoyu",
+    "name in native language": "{'text': '刘浩宇', 'language': 'zh'}",
+    "birth name": "{'text': '刘浩宇', 'language': 'zh'}",
+    "short name": "{'text': 'Liu Haoyu', 'language': 'en'}"
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "Justin Bijlow": {
+    "instance of": "human",
+    "height": "188 centimetre",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "date of birth": "+1998-01-22T00:00:00Z",
+    "given name": "Justin",
+    "place of birth": "Rotterdam",
+    "sport": "association football",
+    "country of citizenship": [
+      "Kingdom of the Netherlands"
+    ],
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "name in native language": "{'text': 'Justin Bijlow', 'language': 'nl'}",
+    "sibling": "Joël Bijlow",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English"
+    ],
+    "native language": "Dutch",
+    "sport number": [
+      {
+        "1": {
+          "member of sports team": "Feyenoord Rotterdam",
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "16": {
+          "member of sports team": "AS Monaco FC",
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Mallorca",
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "mass": "84 kilogram",
+    "work period (start)": "+2017-08-13T00:00:00Z",
+    "country for sport": "Netherlands",
+    "family name": "Bijlow",
+    "image": {
+      "Go Ahead Eagles - Feyenoord - 53679350950 (Justin Bijlow).jpg": {
+        "point in time": "+2024-04-25T00:00:00Z"
+      },
+      "Bijlow_RealSociedad_2033.jpg": {
+        "point in time": "+2033-10-04T00:00:00Z",
+        "media legend": [
+          "{'text': 'Justin Bijlow in action for Real Sociedad, 2033', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Rotterdam": {
+          "start time": "+1998-01-22T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Monaco": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Palma de Mallorca": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 234,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 145,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "Mallorca": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "Netherlands national under-16 association football team": {
+          "start time": "+2014-00-00T00:00:00Z",
+          "end time": "+2014-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-17 football team": {
+          "start time": "+2014-00-00T00:00:00Z",
+          "end time": "+2015-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-19 football team": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-20 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-21 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mallorca": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "KNVB Cup": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship qualification Group 4": {
+          "member of sports team": "Netherlands national under-21 football team"
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Netherlands national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028 Coupe de France Final": {
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "2033 Copa del Rey Final": {
+          "member of sports team": "Mallorca"
+        }
+      },
+      {
+        "2032-33 UEFA Champions League": {
+          "member of sports team": "Mallorca"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Ivo Morado": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Cosmin Dellanu": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Florin Corado": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Joaquim Falado": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Rasmus Quinani": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Anselm Vaskssen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Gideon Vaskardi": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Mallorca"
+        }
+      }
+    ],
+    "spouse": "Emma van Dijk",
+    "date of marriage": "+2028-06-15T00:00:00Z",
+    "child": [
+      "Lucas Bijlow",
+      "Fleur Bijlow"
+    ],
+    "number of children": 2,
+    "award received": [
+      {
+        "KNVB Cup": {
+          "point in time": "+2026-05-01T00:00:00Z",
+          "conferred by": "Royal Dutch Football Association"
+        }
+      },
+      {
+        "Ligue 1 Goalkeeper of the Year": {
+          "point in time": "+2029-05-20T00:00:00Z",
+          "conferred by": "Ligue de Football Professionnel"
+        }
+      },
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": "+2025-06-01T00:00:00Z",
+          "conferred by": "Voetbal International"
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "All senior competitions (as of 2034)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "420000": {
+          "Instagram username": "justinbijlow",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "justinbijlow",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "Instagram username": "justinbijlow",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Philips",
+      "Heineken"
+    ],
+    "religion or worldview": "Christianity",
+    "signature": "Signature-Justin-Bijlow.svg"
+  }
+}

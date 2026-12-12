@@ -1,0 +1,320 @@
+{
+  "Ayman Ezzat": {
+    "instance of": "human",
+    "date of birth": "+2013-02-08T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Egypt": {
+          "start time": "+2013-02-08T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Egyptian Arabic",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English"
+    ],
+    "place of birth": "Mansoura",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Smouha SC": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 125,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "Egypt men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Smouha SC": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Alexandria": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 8
+        }
+      },
+      {
+        "Egyptian Premier League 2037–22": {
+          "member of sports team": "Smouha SC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Egyptian Premier League 2038–23": {
+          "member of sports team": "Smouha SC"
+        }
+      },
+      {
+        "Egyptian Premier League 2039–24": {
+          "member of sports team": "Smouha SC"
+        }
+      },
+      {
+        "Turkish Süper Lig 2042–27": {
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "Turkish Cup": {
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "Saudi Pro League 2046–31": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "King Cup": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "CAF Champions League": {
+          "member of sports team": "Smouha SC"
+        }
+      },
+      {
+        "Egypt men's national football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 60,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Africa Cup of Nations 2043": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "FIFA World Cup 2050": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Egyptian Premier League": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2046-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Yannick Rondsma": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Smouha SC"
+        }
+      },
+      {
+        "Sandro Berich": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Smouha SC"
+        }
+      },
+      {
+        "Kasimir Mendado": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "Desmond Falescu": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2044-08-01T00:00:00Z",
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "Baran Demiryürek": {
+          "start time": "+2044-08-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Kasımpaşa S.K."
+        }
+      },
+      {
+        "Radu Cormann": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "Mattis Quinurek": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "62": {
+          "date of the first one": "+2031-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "all club and national team competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "330": {
+          "date of the first one": "+2031-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "all club and national team competitions"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Egyptian Premier League Team of the Season": {
+          "point in time": [
+            "+2040-07-01T00:00:00Z",
+            "+2041-07-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Kasımpaşa S.K. Player of the Year": {
+          "point in time": [
+            "+2043-07-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Saudi Pro League Team of the Month": {
+          "point in time": [
+            "+2048-02-01T00:00:00Z"
+          ]
+        }
+      }
+    ],
+    "spouse": "Mona Abdelrahman",
+    "date of marriage": "+2044-06-15T00:00:00Z",
+    "child": [
+      "Karim Ezzat"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Adidas",
+      "Pepsi",
+      "Etisalat"
+    ],
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "aymanezzat",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "aymanezzat",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "aymanezzat",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Egypt men's national football team"
+        }
+      }
+    ]
+  }
+}

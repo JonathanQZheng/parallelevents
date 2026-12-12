@@ -1,0 +1,321 @@
+{
+  "Firas Boughnim": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2019-01-21T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "member of sports team": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 332,
+          "number of points/goals/set scored": 41,
+          "sport number": "46"
+        }
+      },
+      {
+        "Birmingham City F.C.": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "France national under-16 association football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "France national under-17 association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Tunisia men's national football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 16,
+          "sport number": "8"
+        }
+      }
+    ],
+    "place of birth": "Ivry-sur-Seine",
+    "given name": "Firas",
+    "country of citizenship": [
+      {
+        "France": {
+          "start time": "+2023-12-18T00:00:00Z"
+        }
+      },
+      "Tunisia"
+    ],
+    "height": "177 centimetre",
+    "image": [
+      {
+        "Manchester United v Norwich City, 16 April 2038 (02).jpg": {
+          "point in time": "+2038-04-16T00:00:00Z"
+        }
+      },
+      {
+        "Firas Boughnim 26042041 (1).jpg": {
+          "point in time": "+2041-04-26T00:00:00Z"
+        }
+      },
+      {
+        "Firas Boughnim World Cup 2050.jpg": {
+          "point in time": "+2050-11-23T00:00:00Z",
+          "media legend": [
+            "{'text': 'Firas Boughnim playing for Tunisia at the 2050 FIFA World Cup', 'language': 'en'}"
+          ]
+        }
+      }
+    ],
+    "country for sport": [
+      "France",
+      "Tunisia"
+    ],
+    "Instagram username": "firas.bgm",
+    "languages spoken, written or signed": [
+      "French",
+      "Arabic",
+      "English"
+    ],
+    "name in native language": "{'text': 'Firas Boughnim', 'language': 'fr'}",
+    "native language": "French",
+    "family name": "Boughnim",
+    "residence": [
+      {
+        "Manchester": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "EFL Cup": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2044-29 Premier League": {
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "2044-29 UEFA Champions League": {
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "2046 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2049 Africa Cup of Nations": {
+          "member of sports team": "Tunisia men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Tunisia men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Lina Charfi",
+    "child": [
+      "Omar Boughnim",
+      "Nour Boughnim"
+    ],
+    "award received": [
+      {
+        "Tunisia Footballer of the Year": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z",
+            "+2047-00-00T00:00:00Z"
+          ],
+          "conferred by": "Tunisian Football Federation"
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": [
+            "+2044-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Confederation of African Football"
+        }
+      },
+      {
+        "Manchester United Players' Player of the Year": {
+          "point in time": "+2046-00-00T00:00:00Z",
+          "conferred by": "Manchester United F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "41": {
+          "date of the first one": "+2037-09-20T00:00:00Z",
+          "date of the latest one": "+2050-04-20T00:00:00Z",
+          "point in time": "+2050-12-20T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "16": {
+          "date of the first one": "+2037-10-06T00:00:00Z",
+          "date of the latest one": "+2050-11-29T00:00:00Z",
+          "point in time": "+2050-12-20T00:00:00Z",
+          "league or competition": "Tunisia men's national football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "332": {
+          "date of the first one": "+2037-05-23T00:00:00Z",
+          "date of the latest one": "+2050-05-18T00:00:00Z",
+          "point in time": "+2050-12-20T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "120": {
+          "date of the first one": "+2037-09-01T00:00:00Z",
+          "date of the latest one": "+2050-12-12T00:00:00Z",
+          "point in time": "+2050-12-20T00:00:00Z",
+          "league or competition": "Tunisia men's national football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Coca-Cola",
+      "Orange Tunisia"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Islam",
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "9201600": {
+          "Instagram username": "firas.bgm",
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "21500000": {
+          "Instagram username": "firas.bgm",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "38500000": {
+          "Instagram username": "firas.bgm",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Firas",
+      "El Maestro",
+      "The Lion of Carthage"
+    ],
+    "head coach": [
+      {
+        "Piet Saveiro": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Tunisia men's national football team"
+        }
+      }
+    ]
+  }
+}

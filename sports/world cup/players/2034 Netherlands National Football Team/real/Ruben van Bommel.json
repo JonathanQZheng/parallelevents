@@ -1,0 +1,390 @@
+{
+  "Ruben van Bommel": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2004-08-03T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2004-08-03T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "given name": "Ruben",
+    "family name": "Van Bommel",
+    "place of birth": "Meerssen",
+    "image": {
+      "Ruben van Bommel - Go Ahead Eagles - AZ - 53716563287 (2024).jpg": {
+        "point in time": "+2024-04-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ruben van Bommel playing for AZ Alkmaar in 2024', 'language': 'en'}"
+        ]
+      }
+    },
+    "father": "Mark van Bommel",
+    "country for sport": "Netherlands",
+    "native language": "Dutch",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English"
+    ],
+    "height": "183 centimetre",
+    "mass": "77 kilogram",
+    "footedness": "left-footedness",
+    "position played on team / speciality": [
+      "winger",
+      "forward"
+    ],
+    "residence": [
+      {
+        "Alkmaar": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leverkusen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AZ Alkmaar": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bayer Leverkusen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AZ Alkmaar": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "Bayer Leverkusen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 117,
+          "number of points/goals/set scored": 37
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "Netherlands men's national association football team": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 14
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2027-07-01T00:00:00Z"
+        },
+        "end time": null
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2028-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 UEFA European Football Championship": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032 UEFA European Football Championship": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2023–24 Eredivisie": {
+          "member of sports team": "AZ Alkmaar",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2027–28 Bundesliga": {
+          "member of sports team": "Bayer Leverkusen",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2031–32 Bundesliga": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "Bayer Leverkusen",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Niklas Quinescu": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "AZ Alkmaar"
+        }
+      },
+      {
+        "Goran Ardini": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "AZ Alkmaar"
+        }
+      },
+      {
+        "Wouter Rondini": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Bayer Leverkusen"
+        }
+      },
+      {
+        "Bastien Savard": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Bayer Leverkusen"
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Talent of the Month": {
+          "point in time": "+2025-04-00T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Bundesliga Player of the Month": {
+          "point in time": "+2029-10-00T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Netherlands Footballer of the Year": {
+          "point in time": "+2031-00-00T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Dutch Football Talent of the Year": {
+          "point in time": "+2026-00-00T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "94": {
+          "date of the first one": "+2023-08-13T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "14": {
+          "date of the first one": "+2027-10-10T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "Netherlands men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "321": {
+          "date of the first one": "+2023-08-13T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "58": {
+          "date of the first one": "+2024-06-10T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Netherlands men's national association football team"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "member of sports team": "AZ Alkmaar"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Bayer Leverkusen"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "18": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      }
+    ],
+    "spouse": {
+      "Sanne de Vries": {
+        "start time": "+2031-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Lucas van Bommel": {
+          "date of birth": "+2033-02-02T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Philips"
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "rubenvanbommel",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "rubenvanbommel",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3600000": {
+          "Instagram username": "rubenvanbommel",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "rubenvanbommel",
+    "X (Twitter) username": {
+      "rubenvb11": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2026-05-05T00:00:00Z"
+      }
+    },
+    "religion or worldview": "Catholicism",
+    "relative": [
+      {
+        "Mark van Bommel": {
+          "kinship to subject": "father"
+        }
+      }
+    ],
+    "significant event": [
+      "Debut for Netherlands national team"
+    ],
+    "work period (start)": "+2023-07-01T00:00:00Z",
+    "field of work": "association football"
+  }
+}

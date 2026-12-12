@@ -1,0 +1,353 @@
+{
+  "Ramesh Singh Haokip": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2016-08-07T00:00:00Z",
+    "place of birth": "Manipur",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "occupation": "association football player",
+    "sport": "association football",
+    "country for sport": "India",
+    "country of citizenship": [
+      {
+        "India": {
+          "start time": "+2016-08-07T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Meitei",
+      "Hindi",
+      "English"
+    ],
+    "native language": "Meitei",
+    "religion or worldview": "Hinduism",
+    "ethnic group": "Meitei people",
+    "residence": [
+      {
+        "Manipur": {
+          "start time": "+2016-08-07T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Bengaluru": {
+          "start time": "+2041-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AIFF Elite Academy": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Bengaluru FC": {
+          "start time": "+2041-06-01T00:00:00Z",
+          "number of matches played/races/starts": 320,
+          "number of points/goals/set scored": 26,
+          "sport number": "8"
+        }
+      },
+      {
+        "India men's national association football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 125,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Bengaluru FC": {
+          "start time": "+2041-06-01T00:00:00Z"
+        }
+      },
+      {
+        "AIFF Elite Academy": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Indian Super League": {
+          "start time": "+2041-06-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Cup": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2048-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 Indian Super League": {
+          "member of sports team": "Bengaluru FC",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "India men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2045 Indian Super League": {
+          "member of sports team": "Bengaluru FC",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2047 AFC Asian Cup": {
+          "member of sports team": "India men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "India men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "26": {
+          "date of the first one": "+2041-09-18T00:00:00Z",
+          "date of the latest one": "+2050-11-18T00:00:00Z",
+          "league or competition": "Indian Super League"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2042-01-12T00:00:00Z",
+          "date of the latest one": "+2050-12-12T00:00:00Z",
+          "league or competition": "India national team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "320": {
+          "league or competition": "Indian Super League",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "125": {
+          "league or competition": "India national team",
+          "point in time": "+2050-12-12T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2041-06-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "India men's national association football team"
+        }
+      }
+    ],
+    "height": "171 centimetre",
+    "mass": "68 kilogram",
+    "footedness": "right-footedness",
+    "family name": "Haokip",
+    "given name": [
+      {
+        "Ramesh": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Singh": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "short name": "{'text': 'Ramesh Haokip', 'language': 'en'}",
+    "name in native language": "{'text': 'Ramesh Singh Haokip', 'language': 'mni'}",
+    "birth name": "{'text': 'Ramesh Singh Haokip', 'language': 'en'}",
+    "spouse": {
+      "Sunita Devi Haokip": {
+        "start time": "+2044-06-20T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Rahul Haokip",
+      "Anita Haokip"
+    ],
+    "head coach": [
+      {
+        "Marek Torens": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-06-01T00:00:00Z",
+          "member of sports team": "AIFF Elite Academy"
+        }
+      },
+      {
+        "Goran Ostov": {
+          "start time": "+2038-06-01T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z",
+          "member of sports team": "AIFF Elite Academy"
+        }
+      },
+      {
+        "Lior Lundhoff": {
+          "start time": "+2041-06-01T00:00:00Z",
+          "end time": "+2044-01-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "Mattis Quinmann": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "Goran Ardberg": {
+          "start time": "+2044-06-30T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "Omar Ruvberg": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "Kenji Savoza": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-06-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      },
+      {
+        "Wouter Selanu": {
+          "start time": "+2047-06-01T00:00:00Z",
+          "member of sports team": "Bengaluru FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "AIFF Emerging Player of the Year": {
+          "point in time": "+2042-01-01T00:00:00Z",
+          "conferred by": "All India Football Federation"
+        }
+      },
+      {
+        "Indian Super League Hero of the League": {
+          "point in time": "+2045-05-15T00:00:00Z",
+          "conferred by": "Indian Super League"
+        }
+      },
+      {
+        "Indian Football Captain's Armband": {
+          "point in time": "+2045-09-10T00:00:00Z",
+          "conferred by": "All India Football Federation",
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Arjuna Award": {
+          "point in time": "+2046-08-29T00:00:00Z",
+          "conferred by": "Ministry of Youth Affairs and Sports, Government of India"
+        }
+      }
+    ],
+    "image": {
+      "Ramesh-Singh-Haokip-India-2045-Asian-Cup.jpg": {
+        "point in time": "+2045-01-12T00:00:00Z",
+        "media legend": [
+          "{'text': 'Haokip captaining India in the 2045 Asian Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "sponsor": [
+      "Nike",
+      "Hero MotoCorp",
+      "Byju's",
+      "Amul"
+    ],
+    "signature": "Signature of Ramesh Singh Haokip.svg",
+    "social media followers": [
+      {
+        "21000": {
+          "Instagram username": "rameshhaokip",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "80000": {
+          "Instagram username": "rameshhaokip",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "245000": {
+          "Instagram username": "rameshhaokip",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "476000": {
+          "Instagram username": "rameshhaokip",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "rameshhaokip": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2041-01-01T00:00:00Z"
+      }
+    },
+    "relative": [
+      {
+        "Denechandra Meitei": {
+          "kinship to subject": "cousin"
+        }
+      }
+    ],
+    "significant event": [
+      "2050 FIFA World Cup qualification",
+      "Captaincy of national team",
+      "AFC Champions League debut"
+    ],
+    "work period (start)": "+2032-01-01T00:00:00Z",
+    "father": "Amarjit Singh Haokip",
+    "mother": "Priyanka Devi Haokip"
+  }
+}

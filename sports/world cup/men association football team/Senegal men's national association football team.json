@@ -1,0 +1,84 @@
+{
+  "Senegal men's national association football team": {
+    "instance of": "national association football team",
+    "participant in": [
+      "2002 FIFA World Cup",
+      "2018 FIFA World Cup",
+      "2022 FIFA World Cup",
+      "Africa Cup of Nations",
+      "African Nations Championship",
+      "FIFA World Cup qualification",
+      "Olympic football tournament",
+      "FIFA Arab Cup",
+      "2034 FIFA World Cup"
+    ],
+    "sport": "association football",
+    "country for sport": "Senegal",
+    "country": "Senegal",
+    "FIFA country code": "SEN",
+    "ranking": [
+      {
+        "34": {
+          "review score by": "FIFA",
+          "point in time": "+2032-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "30": {
+          "review score by": "FIFA",
+          "point in time": "+2032-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "33": {
+          "review score by": "FIFA",
+          "point in time": "+2033-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "33": {
+          "review score by": "FIFA",
+          "point in time": "+2033-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "37": {
+          "review score by": "FIFA",
+          "point in time": "+2034-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "34": {
+          "review score by": "FIFA",
+          "point in time": "+2034-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Fédération Sénégalaise de Football",
+    "team captain": [
+      "Iliman Ndiaye"
+    ],
+    "head coach": [
+      {
+        "Moussa Fall": {
+          "start time": "+2032-02-01T00:00:00Z"
+        }
+      }
+    ],
+    "subclass of": "national association football team",
+    "flag image": "Flag of Senegal.svg",
+    "official website": "http://www.fsfoot.sn/",
+    "kit supplier": "Puma",
+    "short name": {
+      "text": "Сэнэгал",
+      "language": "be-tarask"
+    }
+  }
+}

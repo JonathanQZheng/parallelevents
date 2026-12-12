@@ -1,0 +1,385 @@
+{
+  "Julian Ryerson": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "sport": "association football",
+    "date of birth": "+1997-11-17T00:00:00Z",
+    "occupation": "association football player",
+    "position played on team / speciality": "defender",
+    "place of birth": "Lyngdal Municipality",
+    "given name": "Julian",
+    "family name": "Ryerson",
+    "height": "1.83 metre",
+    "country for sport": "Norway",
+    "country of citizenship": "Norway",
+    "native language": "Norwegian",
+    "languages spoken, written or signed": "Norwegian",
+    "sport number": [
+      {
+        "26": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Borussia Dortmund"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Everton de Viña del Mar"
+        }
+      },
+      {
+        "17": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "FC Kopenhagen"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Viking FK": {
+          "number of matches played/races/starts": 63,
+          "number of points/goals/set scored": 7,
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Norway national under-18 association football team": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2015-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Norway national under-19 association football team": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Norway national under-21 association football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "1. FC Union Berlin": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 2,
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Borussia Dortmund": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Everton de Viña del Mar": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "FC Kopenhagen": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Norway men's national association football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Borussia Dortmund": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Everton de Viña del Mar": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Kopenhagen": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship qualification Group 5": {
+          "member of sports team": "Norway national under-21 association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2026 Copa Libertadores": {
+          "member of sports team": "Everton de Viña del Mar"
+        }
+      },
+      {
+        "2027 Copa Sudamericana": {
+          "member of sports team": "Everton de Viña del Mar"
+        }
+      },
+      {
+        "2029–30 Danish Superliga": {
+          "member of sports team": "FC Kopenhagen"
+        }
+      },
+      {
+        "2030–31 UEFA Champions League": {
+          "member of sports team": "FC Kopenhagen"
+        }
+      },
+      {
+        "2032 MLS season": {
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "2033 MLS playoffs": {
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eliteserien": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "2. Bundesliga": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chilean Primera División": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Lyngdal": {
+          "start time": "+1997-11-17T00:00:00Z",
+          "end time": "+2015-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Stavanger": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Berlin": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Dortmund": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Viña del Mar": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Ingrid Johansen",
+    "child": [
+      "Erik Ryerson",
+      "Lina Ryerson"
+    ],
+    "award received": [
+      {
+        "Norwegian Defender of the Year": {
+          "point in time": "+2026-00-00T00:00:00Z",
+          "conferred by": "Norwegian Football Federation"
+        }
+      },
+      {
+        "Chilean Primera División Team of the Year": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "ANFP"
+        }
+      },
+      {
+        "Danish Superliga Team of the Season": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2031-00-00T00:00:00Z"
+          ],
+          "conferred by": "Danish Superliga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "39": {
+          "date of the first one": "+2015-04-25T00:00:00Z",
+          "date of the latest one": "+2034-11-21T00:00:00Z",
+          "league or competition": "all professional competitions"
+        }
+      }
+    ],
+    "image": {
+      "2023-08-12 TSV Schott Mainz gegen Borussia Dortmund (DFB-Pokal 2023-24) by Sandro Halank–102.jpg": {
+        "point in time": "+2023-08-12T00:00:00Z"
+      }
+    },
+    "name in native language": "{'text': 'Julian Ryerson', 'language': 'no'}",
+    "social media followers": [
+      {
+        "52000": {
+          "Instagram username": "julianryerson",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "113000": {
+          "Instagram username": "julianryerson",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "205000": {
+          "Instagram username": "julianryerson",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Tine",
+      "Norsk Tipping"
+    ],
+    "head coach": [
+      {
+        "Zeno Pellov": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Borussia Dortmund"
+        }
+      },
+      {
+        "Mirko Nerard": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Florin Darsma": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      }
+    ]
+  }
+}

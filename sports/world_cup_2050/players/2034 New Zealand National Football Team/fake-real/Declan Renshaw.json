@@ -1,0 +1,371 @@
+{
+  "Declan Renshaw": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2019-09-23T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Christchurch",
+    "country of citizenship": [
+      {
+        "New Zealand": {
+          "start time": "+2019-09-23T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "given name": "Declan",
+    "family name": "Renshaw",
+    "image": {
+      "Declan Renshaw.jpg": {
+        "point in time": "+2040-07-30T00:00:00Z",
+        "media legend": [
+          "{'text': 'Declan Renshaw in 2040', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Selwyn United FC": {
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0,
+          "start time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Wellington Phoenix FC Reserves": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Lower Hutt City AFC": {
+          "start time": "+2037-01-00T00:00:00Z",
+          "end time": "+2037-06-00T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Wellington Phoenix FC": {
+          "start time": "+2037-07-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of points/goals/set scored": 0,
+          "number of matches played/races/starts": 45
+        }
+      },
+      {
+        "Portland Timbers": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 323,
+          "number of points/goals/set scored": 15,
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 8,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "centre-back",
+      "defender"
+    ],
+    "height": "190 centimetre",
+    "league or competition": [
+      {
+        "Major League Soccer": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "New Zealand",
+    "employer": [
+      {
+        "Portland Timbers": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Portland": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2040 Major League Soccer season": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2041 Major League Soccer season": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2042 Major League Soccer season": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2043 CONCACAF Champions Cup": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2043 Major League Soccer season": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2044 Major League Soccer season": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2045 Major League Soccer season": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2046 Major League Soccer season": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2047 Major League Soccer season": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2048 Major League Soccer season": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2049 Major League Soccer season": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2050 Major League Soccer season": {
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification – OFC": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2044 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification – OFC": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2048 OFC Nations Cup": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification – OFC": {
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Leandro Stromez": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Wellington Phoenix FC"
+        }
+      },
+      {
+        "Cosmin Saveiro": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "Cyprian Dellurek": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "Kasimir Veloza": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2048-01-01T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "Ilario Galovski": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "MLS Best XI": {
+          "point in time": [
+            "+2044-12-01T00:00:00Z",
+            "+2047-12-01T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "MLS Defender of the Year Award": {
+          "point in time": "+2047-11-10T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "OFC Nations Cup Winner": {
+          "point in time": [
+            "+2044-07-01T00:00:00Z",
+            "+2048-07-01T00:00:00Z"
+          ],
+          "conferred by": "Oceania Football Confederation"
+        }
+      },
+      {
+        "Portland Timbers Player of the Year": {
+          "point in time": [
+            "+2045-11-01T00:00:00Z",
+            "+2048-11-01T00:00:00Z"
+          ],
+          "conferred by": "Portland Timbers"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "15": {
+          "date of the first one": "+2042-05-12T00:00:00Z",
+          "date of the latest one": "+2050-08-23T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2042-03-24T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "International (senior team)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "323": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "89": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "International (senior team)"
+        }
+      }
+    ],
+    "spouse": "Sophie Williams",
+    "child": [
+      "Lucas Renshaw"
+    ],
+    "number of children": 1,
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "No publicly stated religion",
+    "pseudonym": [
+      "Declan",
+      "The Tower of Christchurch"
+    ],
+    "social media followers": [
+      {
+        "58000": {
+          "Instagram username": "declanrenshaw",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "296000": {
+          "Instagram username": "declanrenshaw",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "Instagram username": "declanrenshaw",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "declanrenshaw",
+    "position held": {
+      "Portland Timbers Vice-Captain": {
+        "start time": "+2048-01-01T00:00:00Z"
+      }
+    },
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Allbirds"
+    ],
+    "signature": "Declan_Renshaw_signature.svg",
+    "field of work": "association football",
+    "native language": "New Zealand English",
+    "name in native language": "{'text': 'Declan Renshaw', 'language': 'en-nz'}",
+    "short name": "{'text': 'Declan Renshaw', 'language': 'en'}",
+    "birth name": "{'text': 'Declan Renshaw', 'language': 'en'}",
+    "ethnic group": "New Zealand European",
+    "work period (start)": "+2035-00-00T00:00:00Z",
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "New Zealand men's national football team"
+        }
+      }
+    ]
+  }
+}

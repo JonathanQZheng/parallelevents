@@ -1,0 +1,420 @@
+{
+  "Manuel Montenegro": {
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2034-01-02T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "15": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2047-08-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Portland Timbers": {
+          "start time": "+2034-01-02T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-07-31T00:00:00Z"
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2047-08-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "LDA": {
+          "start time": "+2027-07-31T00:00:00Z",
+          "end time": "+2028-04-23T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Club de Futbol Universidad de Costa Rica": {
+          "start time": "+2028-08-11T00:00:00Z",
+          "end time": "+2032-06-22T00:00:00Z",
+          "number of matches played/races/starts": 42,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Deportivo Saprissa": {
+          "start time": "+2032-06-22T00:00:00Z",
+          "end time": "+2033-12-19T00:00:00Z",
+          "number of matches played/races/starts": 59,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Costa Rica Olympic football team": {
+          "start time": "+2031-05-27T00:00:00Z",
+          "end time": "+2031-10-07T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "start time": "+2031-12-15T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Portland Timbers": {
+          "start time": "+2034-01-02T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 210,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-07-31T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2047-08-01T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "participant in": [
+      "2031 Toulon Tournament",
+      "2031 CONCACAF Men's Olympic Qualifying Championship",
+      {
+        "2042 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2043 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2045 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Liga MX 2042–27": {
+          "member of sports team": "Club América",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044–29 Liga MX season": {
+          "member of sports team": "Club América",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2047–32 Swiss Super League": {
+          "member of sports team": "FC Basel",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 UEFA Europa Conference League": {
+          "member of sports team": "FC Basel",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (CONCACAF)": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Costa Rica",
+      {
+        "Mexico": {
+          "start time": "+2045-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "date of birth": "+2009-10-03T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Limón Province",
+    "given name": "Manuel",
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "native language": "Spanish",
+    "height": "184 centimetre",
+    "mass": "80 kilogram",
+    "image": {
+      "Manuel Montenegro August 28 2032.jpg": {
+        "point in time": "+2032-08-28T00:00:00Z",
+        "media legend": [
+          "{'text': 'Manuel Montenegro with Saprissa', 'language': 'en'}"
+        ]
+      }
+    },
+    "nickname": "{'text': 'Kiko', 'language': 'es'}",
+    "family name": "Montenegro",
+    "league or competition": [
+      "Major League Soccer",
+      "USL Championship٢٠١٩",
+      {
+        "Liga MX": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-07-31T00:00:00Z"
+        }
+      },
+      {
+        "Swiss Super League": {
+          "start time": "+2047-08-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa Conference League": {
+          "start time": "+2048-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "work period (start)": "+2028-02-05T00:00:00Z",
+    "country for sport": "Costa Rica",
+    "spouse": "Mariana Vargas",
+    "child": [
+      "Gabriel Montenegro Vargas"
+    ],
+    "residence": [
+      {
+        "Portland": {
+          "start time": "+2034-01-02T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mexico City": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-07-31T00:00:00Z"
+        }
+      },
+      {
+        "Basel": {
+          "start time": "+2047-08-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Ulric Berani": {
+          "start time": "+2034-01-02T00:00:00Z",
+          "end time": "+2039-08-21T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "Cosmin Osturek": {
+          "start time": "+2039-08-21T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "Cosmin Saveiro": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Portland Timbers"
+        }
+      },
+      {
+        "Quillon Morani": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Valentin Vaskmann": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Quillon Morani": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-01-18T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Valentin Nerovic": {
+          "start time": "+2045-01-18T00:00:00Z",
+          "end time": "+2045-06-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Valentin Ostescu": {
+          "start time": "+2045-06-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Valentin Nerovic": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Yorick Ostez": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-07-31T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Osric Haldville": {
+          "start time": "+2047-08-01T00:00:00Z",
+          "end time": "+2048-01-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Lorcan Daranu": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Ivo Pellstrom": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Quillon Vaskich": {
+          "start time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Banco Nacional de Costa Rica"
+    ],
+    "total goals in career": [
+      {
+        "42": {
+          "date of the first one": "+2029-01-10T00:00:00Z",
+          "date of the latest one": "+2050-11-05T00:00:00Z",
+          "league or competition": "club and international matches"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "593": {
+          "date of the first one": "+2027-07-31T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "club and international matches"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "10000": {
+          "Instagram username": "manuelmontenegro",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "45000": {
+          "Instagram username": "manuelmontenegro",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "75000": {
+          "Instagram username": "manuelmontenegro",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120160": {
+          "Instagram username": "manuelmontenegro",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "CONCACAF Best XI": {
+          "point in time": "+2043-07-30T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Liga MX Team of the Season": {
+          "point in time": "+2043-05-30T00:00:00Z",
+          "conferred by": "Liga MX"
+        }
+      }
+    ]
+  }
+}

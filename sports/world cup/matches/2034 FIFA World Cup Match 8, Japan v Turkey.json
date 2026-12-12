@@ -1,0 +1,270 @@
+{
+  "2034 FIFA World Cup Match 8, Japan v Turkey": {
+    "participating team": [
+      {
+        "Japan men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Turkey men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "NEOM Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "8"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Turkey men's national football team",
+    "part of": "2034 FIFA World Cup Group D",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 43162,
+    "referee": [
+      {
+        "Álvaro Llamedo": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Mitchell Crawford": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Rachid Ouahbi": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Arlette Buanakai": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Youssef Mansouri": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-11T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-11T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Ali Akman": {
+          "applies to part": "Turkey men's national football team",
+          "match interval": "second half",
+          "match time of event": "61 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Yusuf Demir": {
+          "applies to part": "Turkey men's national football team",
+          "match interval": "second half",
+          "match time of event": "83 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Issei Nakamoto": {
+          "applies to part": "Japan men's national football team",
+          "match interval": "second half",
+          "match time of event": "84 minute",
+          "score method": "long-range shot"
+        }
+      }
+    ],
+    "schematic": "JPN-TUR 2034-11-11.svg",
+    "image": "Japan_vs_Turkey_WC2034_Melbourne.jpg",
+    "participant": [
+      {
+        "Mert Çelikkan": {
+          "sport number": 20,
+          "member of sports team": "Turkey men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Rıdvan Yılmaz": {
+          "sport number": 3,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Emirhan Öztürk": {
+          "sport number": 15,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Serhat Şahin": {
+          "sport number": 21,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Arda Güler": {
+          "sport number": 10,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Kenan Yıldız": {
+          "sport number": 17,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Ozan Kabak": {
+          "sport number": 4,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Kerem Bayraktar": {
+          "sport number": 16,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Onur Tunç": {
+          "sport number": 24,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Yusuf Demir": {
+          "sport number": 11,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Ali Akman": {
+          "sport number": 9,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Levent Göçerhan": {
+          "sport number": 26,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Mehmet Selim Demir": {
+          "sport number": 13,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Shunpei Lee": {
+          "sport number": 25,
+          "member of sports team": "Japan men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Koki Machida": {
+          "sport number": 3,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Yukinari Sugawara": {
+          "sport number": 2,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Kaito Nishimura": {
+          "sport number": 18,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Kaishu Sano": {
+          "sport number": 9,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Keito Nakamura": {
+          "sport number": 11,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Takehiro Tomiyasu": {
+          "sport number": 4,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Daisuke Fujikawa": {
+          "sport number": 21,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Yuta Matsumura": {
+          "sport number": 14,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Issei Nakamoto": {
+          "sport number": 23,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Kuryu Matsuki": {
+          "sport number": 7,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Shota Fujio": {
+          "sport number": 16,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Ao Tanaka": {
+          "sport number": 6,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Takumi Yamane": {
+          "sport number": 26,
+          "member of sports team": "Japan men's national football team"
+        }
+      },
+      {
+        "Daiki Hashioka": {
+          "sport number": 12,
+          "member of sports team": "Japan men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Ali Akman": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

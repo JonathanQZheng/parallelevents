@@ -1,0 +1,318 @@
+{
+  "Alidu Seidu": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2000-06-04T00:00:00Z",
+    "country of citizenship": "Ghana",
+    "place of birth": "Accra",
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "English",
+      "French"
+    ],
+    "position played on team / speciality": "defender",
+    "country for sport": "Ghana",
+    "height": "1.73 metre",
+    "Instagram username": "alidu32",
+    "residence": [
+      {
+        "Clermont-Ferrand": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Piraeus": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Toronto": {
+          "start time": "+2031-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Clermont Foot": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2031-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Clermont Foot": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 132,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "number of matches played/races/starts": 118,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Ghana men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "start time": "+2031-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Ghana men's national association football team"
+        }
+      },
+      {
+        "2023 Africa Cup of Nations": {
+          "member of sports team": "Ghana men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Ghana men's national association football team"
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Ghana men's national association football team"
+        }
+      },
+      {
+        "2028 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029 Greek Football Cup": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Ghana men's national association football team"
+        }
+      },
+      {
+        "2031 Major League Soccer": {
+          "member of sports team": "Toronto FC",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2032 Major League Soccer": {
+          "member of sports team": "Toronto FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2033 Major League Soccer": {
+          "member of sports team": "Toronto FC",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 Major League Soccer": {
+          "member of sports team": "Toronto FC",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cyprian Zavenko": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Clermont Foot"
+        }
+      },
+      {
+        "Wouter Berier": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Lior Berberg": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Valentin Vaskaga": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "Zoran Strominho": {
+          "start time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      }
+    ],
+    "spouse": "Ama Serwaa Seidu",
+    "date of marriage": "+2027-12-15T00:00:00Z",
+    "child": [
+      "Kwame Seidu",
+      "Akua Seidu"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Nike",
+      "MTN Ghana"
+    ],
+    "social media followers": [
+      {
+        "98000": {
+          "Instagram username": "alidu32",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "240000": {
+          "Instagram username": "alidu32",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "540000": {
+          "Instagram username": "alidu32",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "19": {
+          "date of the first one": "+2022-09-11T00:00:00Z",
+          "date of the latest one": "+2034-10-28T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions (club and country)"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Greek Football Cup winner": {
+          "point in time": "+2029-05-18T00:00:00Z",
+          "conferred by": "Hellenic Football Federation"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2032-07-25T00:00:00Z",
+            "+2033-07-27T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Toronto FC Defender of the Year": {
+          "point in time": "+2032-11-01T00:00:00Z",
+          "conferred by": "Toronto FC"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Islam",
+    "image": {
+      "Alidu-Seidu-Toronto-2034.jpg": {
+        "point in time": "+2034-08-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Alidu Seidu with Toronto FC in 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "field of work": "association football",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Ghana men's national football team"
+        }
+      }
+    ]
+  }
+}

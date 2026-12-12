@@ -1,0 +1,73 @@
+{
+  "Gareth Morgan": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-05-15T00:00:00Z",
+    "place of birth": "Cardiff",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "Welsh"
+    ],
+    "native language": "Welsh",
+    "given name": "Gareth",
+    "family name": "Morgan",
+    "occupation": [
+      "politician"
+    ],
+    "position held": [
+      {
+        "Member of the 63rd UK Parliament": {
+          "start time": "+2040-07-04T00:00:00Z",
+          "elected in": "2040 UK general election",
+          "electoral district": "Cardiff Central",
+          "parliamentary term": "63rd UK Parliament",
+          "parliamentary group": "Plaid Cymru"
+        }
+      },
+      {
+        "Chairperson of Plaid Cymru": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "elected in": "Internal party election"
+        }
+      }
+    ],
+    "member of political party": "Plaid Cymru",
+    "candidacy in election": [
+      {
+        "2040 UK general election": {
+          "electoral district": "Cardiff Central",
+          "represents": "Plaid Cymru",
+          "votes received": 5936
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "Cardiff University"
+    ],
+    "official website": "https://www.garethmorgan.co.uk",
+    "X (Twitter) username": "GarethMorgan2040",
+    "Facebook username": "gareth.morgan.plaid",
+    "social media followers": [
+      {
+        "15000": {
+          "point in time": "+2035-01-01T00:00:00Z"
+        }
+      },
+      {
+        "17000": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Morgan": {
+        "start time": "+2025-06-15T00:00:00Z",
+        "number of children": 1
+      }
+    },
+    "number of children": 1,
+    "award received": "Welsh Politician of the Year"
+  }
+}

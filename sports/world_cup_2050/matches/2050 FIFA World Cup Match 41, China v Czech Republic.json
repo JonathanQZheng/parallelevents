@@ -1,0 +1,310 @@
+{
+  "2050 FIFA World Cup Match 41, China v Czech Republic": {
+    "participating team": [
+      {
+        "China men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Czech Republic men's national football team": {
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "location": "Nanjing Olympic Sports Center Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "41"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Czech Republic men's national football team",
+    "part of": "2050 FIFA World Cup Group I",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 68493,
+    "referee": [
+      {
+        "Blake Cranston": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Nico De La Fuente": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Connor Hargreaves": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Hassan Jbara": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Wei Jianhao": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-20T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-20T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Luo Tenzin": {
+          "applies to part": "China men's national football team",
+          "match interval": "first half",
+          "match time of event": "10 minute",
+          "score method": "left footed shot from inside the box"
+        }
+      },
+      {
+        "Ondřej Konečný": {
+          "applies to part": "Czech Republic men's national football team",
+          "match interval": "first half",
+          "match time of event": "16 minute",
+          "score method": "header from a corner"
+        }
+      },
+      {
+        "Zhang Yucheng": {
+          "applies to part": "China men's national football team",
+          "match interval": "first half",
+          "match time of event": "23 minute",
+          "score method": "free kick"
+        }
+      },
+      {
+        "Jan Svoboda": {
+          "applies to part": "Czech Republic men's national football team",
+          "match interval": "first half",
+          "match time of event": "31 minute",
+          "score method": "right footed shot after solo run"
+        }
+      },
+      {
+        "Ondřej Konečný": {
+          "applies to part": "Czech Republic men's national football team",
+          "match interval": "first half",
+          "match time of event": "32 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Ondřej Konečný": {
+          "applies to part": "Czech Republic men's national football team",
+          "match interval": "second half",
+          "match time of event": "55 minute",
+          "score method": "long range shot"
+        }
+      },
+      {
+        "Jan Svoboda": {
+          "applies to part": "Czech Republic men's national football team",
+          "match interval": "second half",
+          "match time of event": "65 minute",
+          "score method": "tap-in after a low cross"
+        }
+      },
+      {
+        "Matěj Havel": {
+          "applies to part": "Czech Republic men's national football team",
+          "match interval": "second half",
+          "match time of event": "74 minute",
+          "score method": "header from a set piece"
+        }
+      }
+    ],
+    "schematic": "CHN-CZE 2050-06-20.svg",
+    "image": "China_vs_Czech_Republic_WC2050_goal_scene.jpg",
+    "participant": [
+      {
+        "Aleš Ibrahim": {
+          "sport number": 21,
+          "member of sports team": "Czech Republic men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Matěj Růžička": {
+          "sport number": 5,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Viktor Mensah": {
+          "sport number": 15,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Vojtěch Černý": {
+          "sport number": 16,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Viktor Říha": {
+          "sport number": 6,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Marek Sokol": {
+          "sport number": 11,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Daniel Bureš": {
+          "sport number": 25,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Matěj Havel": {
+          "sport number": 22,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Patrik Bakoš": {
+          "sport number": 12,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Radim Falta": {
+          "sport number": 19,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Vojtěch Malina": {
+          "sport number": 9,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Jan Svoboda": {
+          "sport number": 26,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Ondřej Konečný": {
+          "sport number": 8,
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      },
+      {
+        "Ren Minghao": {
+          "sport number": 22,
+          "member of sports team": "China men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Lai Shiming": {
+          "sport number": 15,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Zhu Haoran": {
+          "sport number": 4,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Ma Xiaoyun": {
+          "sport number": 5,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Gao Mingxuan": {
+          "sport number": 6,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Gao Wenjie": {
+          "sport number": 7,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Liang Boyuan": {
+          "sport number": 13,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Zhang Yilin": {
+          "sport number": 8,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Luo Tenzin": {
+          "sport number": 20,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Zhang Yucheng": {
+          "sport number": 10,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Chen Haoran": {
+          "sport number": 16,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Fan Haotian": {
+          "sport number": 23,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Li Jiaming": {
+          "sport number": 11,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Liu Haoyu": {
+          "sport number": 9,
+          "member of sports team": "China men's national football team"
+        }
+      },
+      {
+        "Tang Kaiwen": {
+          "sport number": 2,
+          "member of sports team": "China men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Ondřej Konečný": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

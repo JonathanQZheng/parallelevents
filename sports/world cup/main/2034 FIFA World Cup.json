@@ -1,0 +1,444 @@
+{
+  "2034 FIFA World Cup": {
+    "organizer": "FIFA",
+    "sport": "association football",
+    "competition class": "men's association football",
+    "country": "Saudi Arabia",
+    "official name": "{'text': 'كَأْسُ الْعَالَمِ لِكُرَةِ الْقَدَم 2034', 'language': 'ar'}",
+    "logo image": "FIFA World Cup wordmark.svg",
+    "instance of": [
+      "season",
+      "tournament",
+      "sports season",
+      "association football competition"
+    ],
+    "sports season of league or competition": {
+      "FIFA World Cup": {
+        "follows": "2030 FIFA World Cup",
+        "followed by": "2038 FIFA World Cup"
+      }
+    },
+    "point in time": "+2034-00-00T00:00:00Z",
+    "follows": "2030 FIFA World Cup",
+    "followed by": "2038 FIFA World Cup",
+    "edition number": "25",
+    "start time": "+2034-11-10T00:00:00Z",
+    "end time": "+2034-12-19T00:00:00Z",
+    "number of participants": "48",
+    "mascot": "Najm the Falcon",
+    "hashtag": "worldcup2034",
+    "location": [
+      "King Salman International Stadium",
+      "King Fahd Sports City",
+      "Prince Mohammed bin Salman Stadium",
+      "Prince Faisal bin Fahd Sports City",
+      "Al-Murabba Stadium",
+      "Roshn Stadium",
+      "South Riyadh Stadium",
+      "KSU Stadium",
+      "King Abdullah Economic City Stadium",
+      "Qiddiya Coast Stadium",
+      "Jeddah Central Stadium",
+      "Aramco Stadium",
+      "King Khalid University Stadium",
+      "NEOM Stadium",
+      "King Abdullah Sport City Stadium"
+    ],
+    "official website": [
+      "https://www.saudi2034.sa/",
+      "https://www.fifa.com/en/tournaments/mens/worldcup/saudiarabia2034"
+    ],
+    "number of matches played/races/starts": "104",
+    "number of points/goals/set scored": "332",
+    "attendance": "5712590",
+    "capital cost": "+180000000000 United States dollar",
+    "final event": "2034 FIFA World Cup final",
+    "winner": {
+      "Brazil men's national association football team": {
+        "series ordinal": 6
+      }
+    },
+    "statistical leader": [
+      {
+        "Endrick": {
+          "number of points/goals/set scored": 9,
+          "member of sports team": "Brazil men's national association football team",
+          "criterion used": "more goals scored"
+        }
+      },
+      {
+        "Lamine Yamal": {
+          "criterion used": "most valuable player award",
+          "member of sports team": "Spain men's national association football team"
+        }
+      },
+      {
+        "Adrián Faucher": {
+          "criterion used": "Best young player",
+          "member of sports team": "Spain men's national association football team"
+        }
+      },
+      {
+        "Mycael Pontes": {
+          "criterion used": "Best goalkeeper",
+          "member of sports team": "Brazil men's national association football team"
+        }
+      }
+    ],
+    "participant": [
+      "Argentina at the 2034 FIFA World Cup",
+      "Australia at the 2034 FIFA World Cup",
+      "Costa Rica at the 2034 FIFA World Cup",
+      "Belgium at the 2034 FIFA World Cup",
+      "Brazil at the 2034 FIFA World Cup",
+      "Cameroon at the 2034 FIFA World Cup",
+      "Canada at the 2034 FIFA World Cup",
+      "Chile at the 2034 FIFA World Cup",
+      "China at the 2034 FIFA World Cup",
+      "Colombia at the 2034 FIFA World Cup",
+      "Croatia at the 2034 FIFA World Cup",
+      "Czech Republic at the 2034 FIFA World Cup",
+      "Denmark at the 2034 FIFA World Cup",
+      "Ecuador at the 2034 FIFA World Cup",
+      "Egypt at the 2034 FIFA World Cup",
+      "England at the 2034 FIFA World Cup",
+      "France at the 2034 FIFA World Cup",
+      "Germany at the 2034 FIFA World Cup",
+      "Ghana at the 2034 FIFA World Cup",
+      "India at the 2034 FIFA World Cup",
+      "Iran at the 2034 FIFA World Cup",
+      "Italy at the 2034 FIFA World Cup",
+      "Ivory Coast at the 2034 FIFA World Cup",
+      "Japan at the 2034 FIFA World Cup",
+      "Mexico at the 2034 FIFA World Cup",
+      "Morocco at the 2034 FIFA World Cup",
+      "Netherlands at the 2034 FIFA World Cup",
+      "New Zealand at the 2034 FIFA World Cup",
+      "Nigeria at the 2034 FIFA World Cup",
+      "Norway at the 2034 FIFA World Cup",
+      "Panama at the 2034 FIFA World Cup",
+      "Portugal at the 2034 FIFA World Cup",
+      "Qatar at the 2034 FIFA World Cup",
+      "Jamaica at the 2034 FIFA World Cup",
+      "Saudi Arabia at the 2034 FIFA World Cup",
+      "Senegal at the 2034 FIFA World Cup",
+      "Serbia at the 2034 FIFA World Cup",
+      "South Korea at the 2034 FIFA World Cup",
+      "Spain at the 2034 FIFA World Cup",
+      "Mali at the 2034 FIFA World Cup",
+      "Switzerland at the 2034 FIFA World Cup",
+      "Tunisia at the 2034 FIFA World Cup",
+      "Turkey at the 2034 FIFA World Cup",
+      "Ukraine at the 2034 FIFA World Cup",
+      "United States of America at the 2034 FIFA World Cup",
+      "Uruguay at the 2034 FIFA World Cup",
+      "Uzbekistan at the 2034 FIFA World Cup",
+      "Vietnam at the 2034 FIFA World Cup"
+    ],
+    "participating team": [
+      {
+        "Brazil men's national association football team": {
+          "ranking": 1
+        }
+      },
+      {
+        "Spain men's national football team": {
+          "ranking": 2
+        }
+      },
+      {
+        "Argentina men's national association football team": {
+          "ranking": 3
+        }
+      },
+      {
+        "Senegal men's national football team": {
+          "ranking": 4
+        }
+      },
+      {
+        "France men's national association football team": {
+          "ranking": "5-8"
+        }
+      },
+      {
+        "Germany men's national football team": {
+          "ranking": "5-8"
+        }
+      },
+      {
+        "Netherlands men's national football team": {
+          "ranking": "5-8"
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "ranking": "5-8"
+        }
+      },
+      {
+        "Switzerland men's national football team": {
+          "ranking": "9-16"
+        }
+      },
+      {
+        "Czech Republic men's national football team": {
+          "ranking": "9-16"
+        }
+      },
+      {
+        "England men's national association football team": {
+          "ranking": "9-16"
+        }
+      },
+      {
+        "Turkey men's national football team": {
+          "ranking": "9-16"
+        }
+      },
+      {
+        "Nigeria men's national football team": {
+          "ranking": "9-16"
+        }
+      },
+      {
+        "Japan men's national football team": {
+          "ranking": "9-16"
+        }
+      },
+      {
+        "Ghana men's national football team": {
+          "ranking": "9-16"
+        }
+      },
+      {
+        "South Korea men's national football team": {
+          "ranking": "9-16"
+        }
+      },
+      {
+        "Saudi Arabia men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Egypt men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Colombia men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Ecuador men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Cameroon men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Panama men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Canada men's national soccer team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Qatar men's national soccer team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Denmark men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Australia men's national soccer team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Italy men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Morocco men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Mexico men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Chile men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "Ivory Coast men's national football team": {
+          "ranking": "17-32"
+        }
+      },
+      {
+        "China PR men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Croatia men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Norway men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Iran men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Belgium men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Ukraine men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "India men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Uzbekistan men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Vietnam men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Jamaica men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Mali men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Serbia men's national football team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "United States men's national soccer team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Uruguay States men's national soccer team": {
+          "ranking": "33-48"
+        }
+      },
+      {
+        "Tunisia men's national football team": {
+          "ranking": "33-48"
+        }
+      }
+    ],
+    "has part(s)": [
+      "2034 FIFA World Cup Group A",
+      "2034 FIFA World Cup Group B",
+      "2034 FIFA World Cup Group C",
+      "2034 FIFA World Cup Group D",
+      "2034 FIFA World Cup Group E",
+      "2034 FIFA World Cup Group F",
+      "2034 FIFA World Cup Group G",
+      "2034 FIFA World Cup Group H",
+      "2034 FIFA World Cup Group I",
+      "2034 FIFA World Cup Group J",
+      "2034 FIFA World Cup Group K",
+      "2034 FIFA World Cup Group L",
+      "2034 FIFA World Cup knockout stage",
+      "Argentina at the 2034 FIFA World Cup",
+      "Australia at the 2034 FIFA World Cup",
+      "Costa Rica at the 2034 FIFA World Cup",
+      "Belgium at the 2034 FIFA World Cup",
+      "Brazil at the 2034 FIFA World Cup",
+      "Cameroon at the 2034 FIFA World Cup",
+      "Canada at the 2034 FIFA World Cup",
+      "Chile at the 2034 FIFA World Cup",
+      "China at the 2034 FIFA World Cup",
+      "Colombia at the 2034 FIFA World Cup",
+      "Croatia at the 2034 FIFA World Cup",
+      "Czech Republic at the 2034 FIFA World Cup",
+      "Denmark at the 2034 FIFA World Cup",
+      "Ecuador at the 2034 FIFA World Cup",
+      "Egypt at the 2034 FIFA World Cup",
+      "England at the 2034 FIFA World Cup",
+      "France at the 2034 FIFA World Cup",
+      "Germany at the 2034 FIFA World Cup",
+      "Ghana at the 2034 FIFA World Cup",
+      "India at the 2034 FIFA World Cup",
+      "Iran at the 2034 FIFA World Cup",
+      "Italy at the 2034 FIFA World Cup",
+      "Ivory Coast at the 2034 FIFA World Cup",
+      "Japan at the 2034 FIFA World Cup",
+      "Mexico at the 2034 FIFA World Cup",
+      "Morocco at the 2034 FIFA World Cup",
+      "Netherlands at the 2034 FIFA World Cup",
+      "New Zealand at the 2034 FIFA World Cup",
+      "Nigeria at the 2034 FIFA World Cup",
+      "Norway at the 2034 FIFA World Cup",
+      "Panama at the 2034 FIFA World Cup",
+      "Portugal at the 2034 FIFA World Cup",
+      "Qatar at the 2034 FIFA World Cup",
+      "Jamaica at the 2034 FIFA World Cup",
+      "Saudi Arabia at the 2034 FIFA World Cup",
+      "Senegal at the 2034 FIFA World Cup",
+      "Serbia at the 2034 FIFA World Cup",
+      "South Korea at the 2034 FIFA World Cup",
+      "Spain at the 2034 FIFA World Cup",
+      "Mali at the 2034 FIFA World Cup",
+      "Switzerland at the 2034 FIFA World Cup",
+      "Tunisia at the 2034 FIFA World Cup",
+      "Turkey at the 2034 FIFA World Cup",
+      "Ukraine at the 2034 FIFA World Cup",
+      "United States of America at the 2034 FIFA World Cup",
+      "Uruguay at the 2034 FIFA World Cup",
+      "Uzbekistan at the 2034 FIFA World Cup",
+      "Vietnam at the 2034 FIFA World Cup"
+    ]
+  }
+}

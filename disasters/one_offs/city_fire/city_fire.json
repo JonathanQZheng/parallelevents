@@ -1,0 +1,26 @@
+{
+  "2035 Lyon industrial fire": {
+    "instance of": ["conflagration", "industrial disaster", "explosion"],
+    "country": "France",
+    "located in the administrative territorial entity": "Auvergne-Rhône-Alpes",
+    "coordinate location": "{'latitude': 45.7640, 'longitude': 4.8357, 'altitude': None, 'precision': 2.7777777777778e-05, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "point in time": "+2035-09-03T14:00:00Z",
+    "image": {
+      "Lyon industrial fire 2035 - La Mulatière district.jpg": {
+        "point in time": "+2035-09-03T14:00:00Z",
+        "media legend": [
+          "{'text': 'Industrial fire rages in the La Mulatière district of Lyon in September 2035', 'language': 'en'}",
+          "{'text': 'Incendie industriel fait rage dans le quartier de La Mulatière à Lyon en septembre 2035', 'language': 'fr'}"
+        ]
+      }
+    },
+    "number of deaths": 96,
+    "number of injuries": 410,
+    "has cause": ["explosion", "industrial fire"],
+    "location": [
+      "La Mulatière district",
+      "Confluence area",
+      "Gerland industrial park"
+    ]
+  }
+}

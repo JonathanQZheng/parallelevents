@@ -1,0 +1,83 @@
+{
+  "New Zealand men's national football team": {
+    "instance of": "national association football team",
+    "participant in": [
+      "1982 FIFA World Cup",
+      "2010 FIFA World Cup",
+      "OFC Nations Cup",
+      "FIFA Confederations Cup",
+      "Olympic Games",
+      "FIFA World Cup qualification",
+      "2034 FIFA World Cup"
+    ],
+    "sport": "association football",
+    "country for sport": "New Zealand",
+    "country": "New Zealand",
+    "FIFA country code": "NZL",
+    "team captain": [
+      "Noah Billingsley"
+    ],
+    "ranking": [
+      {
+        "71": {
+          "review score by": "FIFA",
+          "point in time": "+2032-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "68": {
+          "review score by": "FIFA",
+          "point in time": "+2032-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "65": {
+          "review score by": "FIFA",
+          "point in time": "+2033-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "64": {
+          "review score by": "FIFA",
+          "point in time": "+2033-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "60": {
+          "review score by": "FIFA",
+          "point in time": "+2034-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "58": {
+          "review score by": "FIFA",
+          "point in time": "+2034-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "New Zealand Football",
+    "subclass of": "national association football team",
+    "flag image": "Flag of New Zealand.svg",
+    "official website": "https://www.nzfootball.co.nz/",
+    "head coach": [
+      {
+        "Mason Rutherford": {
+          "start time": "+2026-06-16T00:00:00Z",
+          "end time": "+2029-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Mason Rutherford": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

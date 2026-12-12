@@ -1,0 +1,335 @@
+{
+  "Edrey Murillo": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": "Costa Rica",
+    "family name": "Murillo",
+    "second family name in Spanish name": "Gómez",
+    "date of birth": "+2012-06-17T00:00:00Z",
+    "place of birth": "Cariari",
+    "residence": [
+      {
+        "Cariari": {
+          "start time": "+2012-06-17T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "León": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Orlando": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "work period (start)": "+2030-04-23T00:00:00Z",
+    "mass": "66 kilogram",
+    "height": "168 centimetre",
+    "sport": "association football",
+    "employer": [
+      {
+        "Santos de Guápiles": {
+          "start time": "+2030-04-23T00:00:00Z",
+          "end time": "+2034-05-22T00:00:00Z"
+        }
+      },
+      {
+        "C.S. Herediano": {
+          "start time": "+2034-05-23T00:00:00Z",
+          "end time": "+2035-05-26T00:00:00Z"
+        }
+      },
+      {
+        "La U Universitarios": {
+          "start time": "+2035-05-27T00:00:00Z",
+          "end time": "+2035-12-12T00:00:00Z"
+        }
+      },
+      {
+        "Municipal Grecia / Heredia": {
+          "start time": "+2035-12-13T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Club León": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Orlando City SC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Santos de Guápiles": {
+          "start time": "+2030-04-23T00:00:00Z",
+          "end time": "+2034-05-22T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "C.S. Herediano": {
+          "start time": "+2034-05-23T00:00:00Z",
+          "end time": "+2035-05-26T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "La U Universitarios": {
+          "start time": "+2035-05-27T00:00:00Z",
+          "end time": "+2035-12-12T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Municipal Grecia / Heredia": {
+          "start time": "+2035-12-13T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 163,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Club León": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 143,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Orlando City SC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "start time": "+2037-11-12T00:00:00Z",
+          "national team appearances": 97,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2042–27 Liga MX": {
+          "member of sports team": "Club León"
+        }
+      },
+      {
+        "2048 MLS season": {
+          "member of sports team": "Orlando City SC"
+        }
+      },
+      {
+        "2049 MLS season": {
+          "member of sports team": "Orlando City SC"
+        }
+      },
+      {
+        "2050 MLS season": {
+          "member of sports team": "Orlando City SC"
+        }
+      },
+      {
+        "2048 CONCACAF Champions Cup": {
+          "member of sports team": "Orlando City SC"
+        }
+      }
+    ],
+    "country for sport": "Costa Rica",
+    "league or competition": [
+      {
+        "Liga FPD": {
+          "start time": "+2030-04-23T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-06-08T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "start time": "+2041-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Pascoe Pellberg": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Municipal Grecia / Heredia"
+        }
+      },
+      {
+        "Javier Montiel-Ramírez": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Club León"
+        }
+      },
+      {
+        "Valentin Cormann": {
+          "start time": "+2043-06-30T00:00:00Z",
+          "end time": "+2046-01-15T00:00:00Z",
+          "member of sports team": "Club León"
+        }
+      },
+      {
+        "Horatio Torardi": {
+          "start time": "+2046-01-15T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Club León"
+        }
+      },
+      {
+        "Nuno Nerani": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Orlando City SC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "39": {
+          "date of the first one": "+2031-03-14T00:00:00Z",
+          "date of the latest one": "+2050-10-20T00:00:00Z",
+          "league or competition": "Domestic leagues"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2041-07-08T00:00:00Z",
+          "date of the latest one": "+2049-07-18T00:00:00Z",
+          "league or competition": "CONCACAF Gold Cup"
+        }
+      }
+    ],
+    "spouse": {
+      "Daniela Castro": {
+        "start time": "+2043-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Isaac Murillo Castro",
+      "Valeria Murillo Castro"
+    ],
+    "image": {
+      "Edrey Murillo.jpg": {
+        "point in time": "+2038-11-11T00:00:00Z",
+        "media legend": [
+          "{'text': 'Edrey Murillo in 2038', 'language': 'en'}"
+        ]
+      }
+    },
+    "award received": [
+      {
+        "Costa Rican Footballer of the Year": {
+          "point in time": "+2044-12-10T00:00:00Z",
+          "conferred by": "FEDEFUTBOL"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Gatorade",
+      "Huawei"
+    ],
+    "social media followers": [
+      {
+        "37000": {
+          "Instagram username": "edreymurillo",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "95000": {
+          "Instagram username": "edreymurillo",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "edreymurillo",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "sport number": [
+      {
+        "15": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      }
+    ]
+  }
+}

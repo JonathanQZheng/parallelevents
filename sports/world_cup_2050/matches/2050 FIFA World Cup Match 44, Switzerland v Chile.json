@@ -1,0 +1,258 @@
+{
+  "2050 FIFA World Cup Match 44, Switzerland v Chile": {
+    "participating team": [
+      {
+        "Switzerland men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Chile men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "Tianjin Olympic Centre",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "44"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Switzerland men's national football team",
+    "part of": "2050 FIFA World Cup Group J",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 65534,
+    "referee": [
+      {
+        "Callum Reeds": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Xander Voskamp": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Marcus Ainsley": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Alexis Tournier": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Juma Mwangi": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-20T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-20T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Hugo Altamirano": {
+          "applies to part": "Chile men's national football team",
+          "match interval": "first half",
+          "match time of event": "8 minute",
+          "score method": "left foot shot from open play"
+        }
+      },
+      {
+        "Armand Kone": {
+          "applies to part": "Switzerland men's national football team",
+          "match interval": "first half",
+          "match time of event": "22 minute",
+          "score method": "header from corner"
+        }
+      },
+      {
+        "Armand Kone": {
+          "applies to part": "Switzerland men's national football team",
+          "match interval": "first half",
+          "match time of event": "28 minute",
+          "score method": "right foot shot from outside the box"
+        }
+      }
+    ],
+    "schematic": "SUI-CHI 2050-06-20.svg",
+    "image": "Switzerland vs Chile WC2050 match.jpg",
+    "participant": [
+      {
+        "Luca Fernandes": {
+          "sport number": 21,
+          "member of sports team": "Switzerland men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Michel Soares": {
+          "sport number": 3,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Christos Papadakis": {
+          "sport number": 5,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Ismael Hajjar": {
+          "sport number": 20,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Ardon Berisha": {
+          "sport number": 6,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Armand Kone": {
+          "sport number": 14,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Joaquim Santos": {
+          "sport number": 24,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Jonas Ayew": {
+          "sport number": 11,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Elvin Schmid": {
+          "sport number": 18,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Kwadwo Asare": {
+          "sport number": 19,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Ricardo Nascimento": {
+          "sport number": 23,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Edis Selmani": {
+          "sport number": 4,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Nicolas Bättig": {
+          "sport number": 7,
+          "member of sports team": "Switzerland men's national football team"
+        }
+      },
+      {
+        "Rafael Contreras": {
+          "sport number": 1,
+          "member of sports team": "Chile men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Benjamín Loyola": {
+          "sport number": 5,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Yasiel Fernández": {
+          "sport number": 22,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Tomás Villablanca": {
+          "sport number": 14,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Samir Bascuñán": {
+          "sport number": 10,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Sebastián Marangoni": {
+          "sport number": 11,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Ignacio Mella": {
+          "sport number": 16,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Cristian Torrealba": {
+          "sport number": 17,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Matías Albornoz": {
+          "sport number": 6,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Rodrigo Palma": {
+          "sport number": 24,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Ángel Mbaye": {
+          "sport number": 20,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Luis Zúñiga": {
+          "sport number": 13,
+          "member of sports team": "Chile men's national football team"
+        }
+      },
+      {
+        "Hugo Altamirano": {
+          "sport number": 7,
+          "member of sports team": "Chile men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Armand Kone": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

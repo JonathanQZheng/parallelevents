@@ -1,0 +1,123 @@
+{
+  "Echoes of Eden (2031 film)": {
+    "instance of": "film",
+    "title": {
+      "en": "Echoes of Eden",
+      "fr": "Échos d'Éden",
+      "es": "Ecos del Edén"
+    },
+    "genre": ["horror film", "science fiction film", "psychological thriller", "Afrofuturism"],
+    "country of origin": "United States",
+    "named after": "Garden of Eden",
+    "publication date": [
+      {
+        "+2031-03-14T00:00:00Z": {
+          "place of publication": ["United States"]
+        }
+      },
+      {
+        "+2031-03-20T00:00:00Z": {
+          "place of publication": ["France", "Germany", "United Kingdom"]
+        }
+      },
+      {
+        "+2031-06-01T00:00:00Z": {
+          "place of publication": ["China", "Indonesia"]
+        }
+      }
+    ],
+    "director": "Ava DuVernay",
+    "screenwriter": "Ava DuVernay",
+    "narrative location": "New Orleans",
+    "filming location": ["Louisiana", "New Orleans", "submerged sets"],
+    "cast member": [
+      {
+        "Lupita Nyong'o": {
+          "name of character role": "Zora Beaumont / Zuri Beaumont"
+        }
+      },
+      {
+        "Jonathan Majors": {
+          "name of character role": "Marcus Cole"
+        }
+      },
+      {
+        "Danielle Deadwyler": {
+          "name of character role": "Aunt Celeste Beaumont"
+        }
+      },
+      {
+        "Kiana Rousseau": {
+          "name of character role": "Maya Waters"
+        }
+      },
+      {
+        "Terrence Blake": {
+          "name of character role": "Reverend Isaiah Shaw"
+        }
+      }
+    ],
+    "director of photography": "Autumn Durald",
+    "film editor": "Joi McMillon",
+    "composer": ["Jon Batiste", "Flying Lotus"],
+    "producer": ["Charles D. King", "Dede Gardner"],
+    "duration": "158 minute",
+    "original language of film or TV show": "English",
+    "production company": ["Proximity Media", "Array"],
+    "distributed by": "Warner Bros. Pictures",
+    "soundtrack release": "Echoes of Eden",
+    "set in period": 2042,
+    "inspired by": ["Southern Gothic literature", "Afrofuturist movement", "climate change narratives"],
+    "color": "color",
+    "review score": [
+      {
+        "98%": {
+          "review score by": "Rotten Tomatoes",
+          "point in time": "+2031-03-20T00:00:00Z",
+          "determination method or standard": "Tomatometer score",
+          "number of reviews/ratings": "342 critic review"
+        }
+      },
+      {
+        "91": {
+          "review score by": "Metacritic",
+          "point in time": "+2031-03-20T00:00:00Z",
+          "determination method or standard": "Metascore",
+          "number of reviews/ratings": "58 critic review"
+        }
+      }
+    ],
+    "nominated for": ["Academy Award for Best Picture", "Academy Award for Best Director", "Academy Award for Best Actress", "Academy Award for Best Original Score"],
+    "award received": [
+      {
+        "Academy Award for Best Director": {
+          "point in time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Academy Award for Best Picture": {
+          "point in time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Academy Award for Best Actress": {
+          "point in time": "+2032-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "capital cost": "$85,000,000 United States dollar",
+    "IFCO rating": "16",
+    "CNC film rating (France)": "no minors under 12",
+    "CNC film rating (Romania)": "A.P.-12",
+    "EIRIN film rating": "R15+",
+    "FSK film rating": "FSK 16",
+    "ICAA rating": "Not recommended for minors under 16",
+    "Kijkwijzer rating": "16",
+    "MPA film rating": "R",
+    "NMHH film rating": "Category V",
+    "RARS rating": "18+",
+    "official website": "https://www.echoesofedenmovie.net",
+    "hashtag": "#EchoesOfEden",
+    "LSF rating": "17+"
+  }
+}

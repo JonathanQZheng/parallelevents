@@ -1,0 +1,403 @@
+{
+  "Mohamed Bamba": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Mohamed",
+    "family name": "Bamba",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2001-12-10T00:00:00Z",
+    "country of citizenship": [
+      "Ivory Coast",
+      "Guinea",
+      {
+        "France": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Bouaké",
+    "country for sport": "Ivory Coast",
+    "spouse": {
+      "Fatoumata Diarra": {
+        "start time": "+2029-06-15T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Idriss Bamba",
+      "Aminata Bamba"
+    ],
+    "residence": [
+      {
+        "Bouaké": {
+          "start time": "+2001-12-10T00:00:00Z",
+          "end time": "+2019-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lausanne": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Nantes": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Lausanne-Sport": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Nantes": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Lausanne-Sport": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 45
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 154,
+          "number of points/goals/set scored": 67
+        }
+      },
+      {
+        "Nantes": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 39
+        }
+      },
+      {
+        "Ivory Coast men's national association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 34
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Swiss Super League": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Coupe de France": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Trophée des Champions": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 Africa Cup of Nations": {
+          "member of sports team": "Ivory Coast men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029–30 Ligue 1 season": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "2030–31 Ligue 1 season": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2032–33 Ligue 1": {
+          "member of sports team": "Nantes",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ivory Coast men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2031–32 Ligue 1": {
+          "member of sports team": "Nantes",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2033–34 Ligue 1": {
+          "member of sports team": "Nantes",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2026–27 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2027–28 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2028–29 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 16
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Xaver Larberg": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2022-06-30T00:00:00Z",
+          "member of sports team": "Lausanne-Sport"
+        }
+      },
+      {
+        "Kenji Lundier": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Lausanne-Sport"
+        }
+      },
+      {
+        "Valentin Larville": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Vitor Lundier": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Soren Wendaga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Ivo Stromich": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Gaspard Mendinho": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Nantes"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "151": {
+          "date of the first one": "+2019-09-15T00:00:00Z",
+          "date of the latest one": "+2034-05-19T00:00:00Z",
+          "point in time": "+2034-12-01T00:00:00Z",
+          "league or competition": "all competitions (club level)"
+        }
+      },
+      {
+        "34": {
+          "date of the first one": "+2024-03-25T00:00:00Z",
+          "date of the latest one": "+2034-11-21T00:00:00Z",
+          "point in time": "+2034-11-21T00:00:00Z",
+          "league or competition": "Ivory Coast men's national association football team"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "footedness": "right-footedness",
+    "height": "185 centimetre",
+    "mass": "77 kilogram",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "native language": "French",
+    "pseudonym": [
+      "Mo Bamba"
+    ],
+    "award received": [
+      {
+        "Swiss Super League Young Player of the Year": {
+          "point in time": "+2025-05-20T00:00:00Z",
+          "conferred by": "Swiss Football League"
+        }
+      },
+      {
+        "Ivory Coast Footballer of the Year": {
+          "point in time": [
+            "+2028-12-15T00:00:00Z",
+            "+2029-12-15T00:00:00Z"
+          ],
+          "conferred by": "Fédération Ivoirienne de Football"
+        }
+      },
+      {
+        "Ligue 1 Player of the Month": {
+          "point in time": [
+            "+2028-10-01T00:00:00Z",
+            "+2030-03-01T00:00:00Z"
+          ],
+          "conferred by": "Ligue de Football Professionnel"
+        }
+      },
+      {
+        "Premier League Goal of the Month": {
+          "point in time": "+2032-02-01T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Africa Cup of Nations Golden Boot": {
+          "point in time": "+2028-02-11T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Orange",
+      "Pepsi",
+      "Puma"
+    ],
+    "social media followers": [
+      {
+        "950000": {
+          "Instagram username": "mohamedbamba",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2400000": {
+          "Instagram username": "mohamedbamba",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6700000": {
+          "Instagram username": "mohamedbamba",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "12500000": {
+          "Instagram username": "mohamedbamba",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "image": {
+      "Mohamed-Bamba-2029-Afcon.jpg": {
+        "point in time": "+2029-02-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Mohamed Bamba after scoring for Ivory Coast in 2029 AFCON', 'language': 'en'}"
+        ]
+      }
+    },
+    "signature": "Signature-Mohamed-Bamba.svg",
+    "sport number": [
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "2040 United Kingdom general election in the East Midlands": {
+    "instance of": "group of elections",
+    "part of": "2040 United Kingdom general election in England",
+    "country": "United Kingdom",
+    "applies to jurisdiction": "East Midlands",
+    "point in time": "+2040-07-04T00:00:00Z",
+    "office contested": {
+      "member of the 59th Parliament of the United Kingdom": {
+        "quantity": 47
+      }
+    },
+    "candidate": [
+      {
+        "Liberal Democrats": {
+          "quantity": 47
+        }
+      },
+      {
+        "Reform UK": {
+          "quantity": 46
+        }
+      },
+      {
+        "Conservative Party": {
+          "quantity": 44
+        }
+      },
+      {
+        "Labour Party": {
+          "quantity": 44
+        }
+      },
+      {
+        "Green Party of England and Wales": {
+          "quantity": 41
+        }
+      },
+      {
+        "independent politician": {
+          "quantity": 33
+        }
+      },
+      {
+        "Workers Party of Britain": {
+          "quantity": 3
+        }
+      },
+      {
+        "Social Democratic Party": {
+          "quantity": 1
+        }
+      },
+      {
+        "Alliance for Democracy and Freedom": {
+          "quantity": 1
+        }
+      },
+      {
+        "English Democrats": {
+          "quantity": 1
+        }
+      },
+      {
+        "Lincolnshire Independents": {
+          "quantity": 1
+        }
+      },
+      {
+        "One Leicester": {
+          "quantity": 1
+        }
+      },
+      {
+        "Rejoin EU": {
+          "quantity": 1
+        }
+      },
+      {
+        "Ashfield Independents": {
+          "quantity": 1
+        }
+      },
+      {
+        "Blue Revolution Party": {
+          "quantity": 1
+        }
+      },
+      {
+        "Chesterfield and North Derbyshire Independents": {
+          "quantity": 1
+        }
+      },
+      {
+        "Party of Women": {
+          "quantity": 1
+        }
+      }
+    ],
+    "successful candidate": [
+      {
+        "Conservative Party": {
+          "number of seats in assembly": 35
+        }
+      },
+      {
+        "Labour Party": {
+          "number of seats in assembly": 9
+        }
+      },
+      {
+        "Reform UK": {
+          "number of seats in assembly": 2
+        }
+      },
+      {
+        "independent politician": {
+          "number of seats in assembly": 1
+        }
+      }
+    ]
+  }
+}

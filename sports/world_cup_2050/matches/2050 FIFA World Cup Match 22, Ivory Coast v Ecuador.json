@@ -1,0 +1,278 @@
+{
+  "2050 FIFA World Cup Match 22, Ivory Coast v Ecuador": {
+    "participating team": [
+      {
+        "Ivory Coast men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Ecuador men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "Wuhan Sports Center",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "22"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Draw",
+    "part of": "2050 FIFA World Cup Group K",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 62428,
+    "referee": [
+      {
+        "Álvaro Cebrián Rivas": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Liliana Zurek": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Amari Okafor": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Jengo Kimani": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Karim Al-Mahdi": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-15T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-15T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Santiago Valarezo": {
+          "applies to part": "Ecuador men's national football team",
+          "match interval": "first half",
+          "match time of event": "22 minute",
+          "score method": "left footed shot"
+        }
+      },
+      {
+        "Abdoulaye Soro": {
+          "applies to part": "Ivory Coast men's national football team",
+          "match interval": "first half",
+          "match time of event": "29 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Lucas Caiza": {
+          "applies to part": "Ecuador men's national football team",
+          "match interval": "second half",
+          "match time of event": "71 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Abdoulaye Soro": {
+          "applies to part": "Ivory Coast men's national football team",
+          "match interval": "second half",
+          "match time of event": "90 minute",
+          "score method": "right footed shot"
+        }
+      }
+    ],
+    "schematic": "CIV-ECU 2050-06-15.svg",
+    "image": "IvoryCoast_vs_Ecuador_WC2050.jpg",
+    "participant": [
+      {
+        "Rafael Montenegro": {
+          "sport number": 18,
+          "member of sports team": "Ecuador men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Álvaro Chasi": {
+          "sport number": 4,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Diego Tipán": {
+          "sport number": 3,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Edison Bailón": {
+          "sport number": 15,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Enzo Quinteros": {
+          "sport number": 10,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Lucas Caiza": {
+          "sport number": 17,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Darwin Córdova": {
+          "sport number": 5,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Matías Endara": {
+          "sport number": 21,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Iván Lema": {
+          "sport number": 16,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Bryan Cevallos": {
+          "sport number": 23,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Mauricio Quishpe": {
+          "sport number": 11,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Fausto Cangá": {
+          "sport number": 8,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Santiago Valarezo": {
+          "sport number": 20,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Roberto Simbaña": {
+          "sport number": 2,
+          "member of sports team": "Ecuador men's national football team"
+        }
+      },
+      {
+        "Ali Sy": {
+          "sport number": 22,
+          "member of sports team": "Ivory Coast men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Achille Zohouri": {
+          "sport number": 2,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Aristide Koulibaly": {
+          "sport number": 4,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Moussa Diawara": {
+          "sport number": 13,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Ibrahim Sangaré Jr.": {
+          "sport number": 12,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Cyrille Gnahoré": {
+          "sport number": 7,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Jules Coulibaly": {
+          "sport number": 24,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Samba Camara": {
+          "sport number": 19,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Mathieu Yéké": {
+          "sport number": 23,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Lassina Bakayoko": {
+          "sport number": 9,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Amadou Coulibaly": {
+          "sport number": 6,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Abdoulaye Soro": {
+          "sport number": 26,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Youssouf Daramy": {
+          "sport number": 17,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Sekou Gbohouo": {
+          "sport number": 14,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Abdoulaye Soro": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

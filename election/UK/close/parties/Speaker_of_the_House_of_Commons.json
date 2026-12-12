@@ -1,0 +1,126 @@
+{
+  "Speaker of the House of Commons": {
+    "instance of": [
+      "elective office",
+      "position"
+    ],
+    "appointed by": [
+      "Elizabeth II",
+      "monarch of the United Kingdom"
+    ],
+    "official website": "http://www.parliament.uk/business/commons/the-speaker/",
+    "inception": "+1377-00-00T00:00:00Z",
+    "official residence": "Palace of Westminster",
+    "subclass of": "speaker",
+    "part of": "House of Commons",
+    "applies to jurisdiction": "United Kingdom",
+    "position holder": [
+      {
+        "John Bercow": {
+          "start time": "+2009-06-22T00:00:00Z",
+          "end time": "+2019-10-31T00:00:00Z",
+          "electoral district": "Buckingham"
+        }
+      },
+      {
+        "Lindsay Hoyle": {
+          "start time": "+2019-11-04T00:00:00Z",
+          "electoral district": "Chorley"
+        }
+      },
+      {
+        "Michael Martin": {
+          "start time": "+2000-10-23T00:00:00Z",
+          "end time": "+2009-06-22T00:00:00Z",
+          "electoral district": [
+            "Glasgow Springburn",
+            "Glasgow North East"
+          ]
+        }
+      },
+      {
+        "Betty Boothroyd": {
+          "start time": "+1992-04-28T00:00:00Z",
+          "end time": "+2000-10-23T00:00:00Z",
+          "electoral district": "West Bromwich West"
+        }
+      },
+      {
+        "Bernard Weatherill": {
+          "start time": "+1983-06-16T00:00:00Z",
+          "end time": "+1992-04-09T00:00:00Z",
+          "electoral district": "Croydon North East"
+        }
+      },
+      {
+        "George Thomas, 1st Viscount Tonypandy": {
+          "start time": "+1976-02-03T00:00:00Z",
+          "end time": "+1983-06-10T00:00:00Z",
+          "electoral district": "Cardiff West"
+        }
+      },
+      {
+        "Selwyn Lloyd": {
+          "start time": "+1971-01-12T00:00:00Z",
+          "end time": "+1976-02-03T00:00:00Z",
+          "electoral district": "Wirral"
+        }
+      },
+      {
+        "Horace King, Baron Maybray-King": {
+          "start time": "+1965-10-26T00:00:00Z",
+          "end time": "+1971-01-12T00:00:00Z",
+          "electoral district": "Southampton Itchen"
+        }
+      },
+      {
+        "Harry Hylton-Foster": {
+          "start time": "+1959-10-21T00:00:00Z",
+          "end time": "+1965-09-02T00:00:00Z",
+          "end cause": "death in office",
+          "electoral district": "Cities of London and Westminster"
+        }
+      },
+      {
+        "William Morrison, 1st Viscount Dunrossil": {
+          "start time": "+1951-11-01T00:00:00Z",
+          "end time": "+1959-09-19T00:00:00Z",
+          "electoral district": "Cirencester and Tewkesbury"
+        }
+      },
+      {
+        "Douglas Clifton Brown, 1st Viscount Ruffside": {
+          "start time": "+1943-03-09T00:00:00Z",
+          "end time": "+1951-10-31T00:00:00Z",
+          "electoral district": "Hexham"
+        }
+      },
+      {
+        "Edward FitzRoy": {
+          "start time": "+1928-06-20T00:00:00Z",
+          "end time": "+1943-03-03T00:00:00Z",
+          "end cause": "death in office",
+          "electoral district": [
+            "Daventry",
+            "Northamptonshire Southern"
+          ]
+        }
+      },
+      {
+        "Emma Fairbanks": {
+          "start time": "+2030-05-12T00:00:00Z",
+          "electoral district": "Sutton Coldfield"
+        }
+      }
+    ],
+    "has list": "list of Speakers of the British House of Commons",
+    "sRGB color hex triplet": "000000",
+    "country": "United Kingdom",
+    "organization directed by the office or position": "House of Commons",
+    "Bluesky handle": {
+      "commonsspeaker.parliament.uk": {
+        "Bluesky DID": "did:plc:mhxaajpfvj3hwl5xih4b75c5"
+      }
+    }
+  }
+}

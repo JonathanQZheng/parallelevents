@@ -1,0 +1,133 @@
+{
+  "2040 United Kingdom general election in North West England": {
+    "instance of": "group of elections",
+    "part of": "2040 United Kingdom general election in England",
+    "country": "United Kingdom",
+    "applies to jurisdiction": "North West England",
+    "point in time": "+2040-07-04T00:00:00Z",
+    "office contested": {
+      "member of the 63rd Parliament of the United Kingdom": {
+        "quantity": 73
+      }
+    },
+    "candidate": [
+      {
+        "Liberal Democrats": {
+          "quantity": 73
+        }
+      },
+      {
+        "Reform UK": {
+          "quantity": 70
+        }
+      },
+      {
+        "Labour Party": {
+          "quantity": 68
+        }
+      },
+      {
+        "Conservative Party": {
+          "quantity": 67
+        }
+      },
+      {
+        "Green Party of England and Wales": {
+          "quantity": 62
+        }
+      },
+      {
+        "independent politician": {
+          "quantity": 49
+        }
+      },
+      {
+        "Workers Party of Britain": {
+          "quantity": 7
+        }
+      },
+      {
+        "Social Democratic Party": {
+          "quantity": 3
+        }
+      },
+      {
+        "English Democrats": {
+          "quantity": 1
+        }
+      },
+      {
+        "Alliance for Democracy and Freedom": {
+          "quantity": 1
+        }
+      },
+      {
+        "Rejoin EU": {
+          "quantity": 1
+        }
+      },
+      {
+        "Communist Future": {
+          "quantity": 1
+        }
+      },
+      {
+        "Communist League": {
+          "quantity": 1
+        }
+      },
+      {
+        "Democracy for Chorley": {
+          "quantity": 1
+        }
+      },
+      {
+        "Liverpool Community Independents": {
+          "quantity": 1
+        }
+      },
+      {
+        "National Health Action Party": {
+          "quantity": 1
+        }
+      },
+      {
+        "Putting Crewe First, Independent Residents Group": {
+          "quantity": 1
+        }
+      },
+      {
+        "Speaker of the House of Commons": {
+          "quantity": 1
+        }
+      },
+      {
+        "Stockport Fights Austerity No to Cuts": {
+          "quantity": 1
+        }
+      }
+    ],
+    "successful candidate": [
+      {
+        "Conservative Party": {
+          "number of seats in assembly": 49
+        }
+      },
+      {
+        "Labour Party": {
+          "number of seats in assembly": 20
+        }
+      },
+      {
+        "Liberal Democrats": {
+          "number of seats in assembly": 3
+        }
+      },
+      {
+        "independent politician": {
+          "number of seats in assembly": 1
+        }
+      }
+    ]
+  }
+}

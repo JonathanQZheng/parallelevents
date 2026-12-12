@@ -1,0 +1,315 @@
+{
+  "Berkay Özcan": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+1998-02-15T00:00:00Z",
+    "country of citizenship": [
+      "Turkey",
+      "Germany"
+    ],
+    "place of birth": "Karlsruhe",
+    "image": {
+      "Berkay oezcan.jpg": {
+        "media legend": [
+          "{'text': 'Berkay Özcan, 2022', 'language': 'en'}",
+          "{'text': 'Berkay Özcan, 2022', 'language': 'tr'}"
+        ]
+      }
+    },
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "height": "174 centimetre",
+    "league or competition": [
+      "2. Bundesliga",
+      "Bundesliga",
+      {
+        "Süper Lig": {
+          "start time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Türkiye Kupası": {
+          "start time": "+2026-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Karlsruher SC": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2017-07-01T00:00:00Z",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "VfB Stuttgart": {
+          "start time": "+2017-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 153,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Turkey men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": [
+      "Germany",
+      "Turkey"
+    ],
+    "work period (start)": "+2016-00-00T00:00:00Z",
+    "languages spoken, written or signed": [
+      "Turkish",
+      "German",
+      "English"
+    ],
+    "native language": "Turkish",
+    "given name": {
+      "Berkay": {
+        "series ordinal": "1"
+      }
+    },
+    "family name": "Özcan",
+    "spouse": {
+      "Elif Yıldız": {
+        "start time": "+2028-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Deniz Özcan",
+      "Efe Özcan"
+    ],
+    "residence": [
+      {
+        "Istanbul": {
+          "start time": "+2026-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Türkiye Kupası MVP": {
+          "point in time": "+2029-05-26T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      },
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": [
+            "+2028-06-01T00:00:00Z",
+            "+2030-06-01T00:00:00Z"
+          ],
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Süper Lig 2026–27": {
+          "member of sports team": "Galatasaray S.K.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Türkiye Kupası 2028–29": {
+          "member of sports team": "Galatasaray S.K.",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Champions League 2027–28": {
+          "member of sports team": "Galatasaray S.K.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "UEFA Europa League 2029–30": {
+          "member of sports team": "Galatasaray S.K.",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Süper Lig 2031–32": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Türkiye Kupası 2033–34": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Turkey men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Turkey men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Turkey men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Turkey men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position held": {},
+    "footedness": "right-footedness",
+    "head coach": [
+      {
+        "Wilmer Rondard": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "VfB Stuttgart"
+        }
+      },
+      {
+        "Jarek Tavola": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "VfB Stuttgart"
+        }
+      },
+      {
+        "Wilmer Rondard": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "VfB Stuttgart"
+        }
+      },
+      {
+        "Goran Osturek": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Galatasaray S.K."
+        }
+      },
+      {
+        "Kasimir Corola": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "43": {
+          "league or competition": "senior club football",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "9": {
+          "league or competition": "Turkey men's national association football team",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "388": {
+          "league or competition": "senior club football",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "89": {
+          "league or competition": "Turkey men's national association football team",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Turkish Airlines",
+      "Türkiye İş Bankası"
+    ],
+    "social media followers": [
+      {
+        "1800000": {
+          "Instagram username": "berkayozcan10",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "number of children": 2,
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Turkey men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "2050 FIFA World Cup Match 88, South Korea v Ivory Coast": {
+    "participating team": [
+      {
+        "South Korea men's national football team": {
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Ivory Coast men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "location": "Shenzhen Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "88"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "South Korea men's national football team",
+    "part of": "2050 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 46783,
+    "referee": [
+      {
+        "Álvaro Llamedo": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Kwaku Boateng": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Arturo Domínguez": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Nikos Dimitriou": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Justine Gautney": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-07-03T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-07-03T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Abdoulaye Soro": {
+          "applies to part": "Ivory Coast men's national football team",
+          "match interval": "first half",
+          "match time of event": "31 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Han Jun-ho": {
+          "applies to part": "South Korea men's national football team",
+          "match interval": "first half",
+          "match time of event": "41 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Jung Hyun-woo": {
+          "applies to part": "South Korea men's national football team",
+          "match interval": "first half",
+          "match time of event": "45+1 minute",
+          "score method": "left foot shot"
+        }
+      },
+      {
+        "Mamadi Karamoko": {
+          "applies to part": "Ivory Coast men's national football team",
+          "match interval": "second half",
+          "match time of event": "49 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Mamadi Karamoko": {
+          "applies to part": "Ivory Coast men's national football team",
+          "match interval": "second half",
+          "match time of event": "54 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Yang Kyung-ho": {
+          "applies to part": "South Korea men's national football team",
+          "match interval": "second half",
+          "match time of event": "65 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Oh Min-seok": {
+          "applies to part": "South Korea men's national football team",
+          "match interval": "second half",
+          "match time of event": "86 minute",
+          "score method": "free kick"
+        }
+      }
+    ],
+    "schematic": "KOR-CIV 2050-07-03.svg",
+    "image": "South Korea vs Ivory Coast WC2050 Yokohama.jpg",
+    "participant": [
+      {
+        "Lee Ji-hoon": {
+          "sport number": 21,
+          "member of sports team": "South Korea men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Hong Sung-hoon": {
+          "sport number": 2,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Choi Hyun-ki": {
+          "sport number": 4,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Yoon Tae-jin": {
+          "sport number": 24,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Kwon Ji-suk": {
+          "sport number": 6,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Yang Kyung-ho": {
+          "sport number": 17,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Seol Jin-woo": {
+          "sport number": 5,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Han Seung-hyun": {
+          "sport number": 23,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Yoo Tae-young": {
+          "sport number": 7,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Song Dae-jun": {
+          "sport number": 25,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Han Jun-ho": {
+          "sport number": 19,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Cho Tae-jin": {
+          "sport number": 12,
+          "member of sports team": "South Korea men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Park Sang-min": {
+          "sport number": 18,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Jung Hyun-woo": {
+          "sport number": 14,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Oh Min-seok": {
+          "sport number": 26,
+          "member of sports team": "South Korea men's national football team"
+        }
+      },
+      {
+        "Ali Sy": {
+          "sport number": 22,
+          "member of sports team": "Ivory Coast men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Achille Zohouri": {
+          "sport number": 2,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Aristide Koulibaly": {
+          "sport number": 4,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Moussa Diawara": {
+          "sport number": 13,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Ibrahim Sangaré Jr.": {
+          "sport number": 12,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Cyrille Gnahoré": {
+          "sport number": 7,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Jean-Pierre Diaw": {
+          "sport number": 20,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Mamadi Karamoko": {
+          "sport number": 18,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Samuel Baffoué": {
+          "sport number": 21,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Abdoulaye Soro": {
+          "sport number": 26,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Adama Karamoko": {
+          "sport number": 11,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Sekou Gbohouo": {
+          "sport number": 14,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Jean N'Dri": {
+          "sport number": 10,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Samba Camara": {
+          "sport number": 19,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      },
+      {
+        "Bakari Kouassi": {
+          "sport number": 15,
+          "member of sports team": "Ivory Coast men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Yang Kyung-ho": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

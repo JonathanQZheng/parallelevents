@@ -1,0 +1,27 @@
+{
+  "Alexandros Kastelli": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Alexandros",
+    "date of birth": "+2009-02-15T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Greece"
+    ],
+    "place of birth": "Thessaloniki",
+    "family name": "Kastelli",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "different from": {
+      "Alexandros Kastelli": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Greek",
+      "English"
+    ],
+    "image": "Alexandros_Kastelli_referee.jpg",
+    "country for sport": "Greece"
+  }
+}

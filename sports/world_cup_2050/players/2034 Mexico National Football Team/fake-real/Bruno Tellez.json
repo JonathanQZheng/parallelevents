@@ -1,0 +1,430 @@
+{
+  "Bruno Téllez": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "country of citizenship": [
+      "Mexico",
+      "United States"
+    ],
+    "position played on team / speciality": [
+      "defender",
+      "right back"
+    ],
+    "date of birth": "+2017-08-13T00:00:00Z",
+    "place of birth": "Lompoc",
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "LA Galaxy II": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "LA Galaxy": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z",
+          "number of matches played/races/starts": 155,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Granada CF": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Mexico men's national football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "United States men's national under-18 soccer team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "United States men's national under-19 soccer team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "United States men's national under-20 soccer team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "United States men's national under-23 soccer team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      "USL Championship٢٠١٩",
+      "Major League Soccer",
+      {
+        "La Liga": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      "CONCACAF Champions Cup",
+      "Copa del Rey",
+      "FA Cup",
+      "Leagues Cup",
+      "CONCACAF Gold Cup",
+      "FIFA World Cup",
+      "Copa América",
+      "UEFA Europa League"
+    ],
+    "sport": "association football",
+    "given name": [
+      {
+        "Bruno": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Vicente": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2035 FIFA U-20 World Cup": {
+          "member of sports team": "United States men's national under-20 soccer team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2043 CONCACAF Gold Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2044 Copa América": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 CONCACAF Gold Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042–27 La Liga": {
+          "member of sports team": "Granada CF",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Liga MX": {
+          "member of sports team": "Club América",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "country for sport": [
+      "Mexico",
+      "United States"
+    ],
+    "sport number": [
+      {
+        "22": {
+          "member of sports team": "LA Galaxy II"
+        }
+      },
+      {
+        "2": {
+          "member of sports team": "Granada CF"
+        }
+      },
+      {
+        "24": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "3": {
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Bruno Vicente Téllez', 'language': 'en'}",
+    "name in native language": "{'text': 'Bruno Téllez', 'language': 'en'}",
+    "languages spoken, written or signed": [
+      "English",
+      "Spanish"
+    ],
+    "family name": "Téllez",
+    "educated at": "Lompoc High School",
+    "height": "1.75 metre",
+    "image": {
+      "Bruno Tellez.jpg": {
+        "point in time": "+2035-06-22T00:00:00Z"
+      }
+    },
+    "Instagram username": "bruno_tellez",
+    "spouse": "Valeria Martínez",
+    "date of marriage": "+2045-06-15T00:00:00Z",
+    "child": [
+      "Mateo Téllez Martínez"
+    ],
+    "number of children": 1,
+    "residence": [
+      {
+        "Los Angeles": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Granada": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Mexico City": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "LA Galaxy": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Granada CF": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Club América": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Bram Nerich": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2042-01-31T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "Wouter Laraga": {
+          "start time": "+2042-02-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Granada CF"
+        }
+      },
+      {
+        "Lior Ardmann": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Yorick Ostez": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      },
+      {
+        "Bram Mendard": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Club América"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "16": {
+          "date of the first one": "+2037-10-20T00:00:00Z",
+          "date of the latest one": "+2050-11-12T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Club career (all leagues)"
+        }
+      },
+      {
+        "5": {
+          "date of the first one": "+2043-07-10T00:00:00Z",
+          "date of the latest one": "+2050-11-27T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Mexico men's national football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "120160": {
+          "Instagram username": "bruno_tellez",
+          "point in time": "+2039-01-01T00:00:00Z"
+        }
+      },
+      {
+        "460000": {
+          "Instagram username": "bruno_tellez",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "bruno_tellez",
+          "point in time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "2300000": {
+          "Instagram username": "bruno_tellez",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Corona"
+    ],
+    "field of work": "association football",
+    "religion or worldview": "Catholicism",
+    "award received": [
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2039-00-00T00:00:00Z",
+            "+2040-00-00T00:00:00Z"
+          ],
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "La Liga Team of the Month": {
+          "point in time": [
+            "+2043-09-00T00:00:00Z",
+            "+2044-03-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "CONCACAF Best XI": {
+          "point in time": [
+            "+2043-07-00T00:00:00Z",
+            "+2048-07-00T00:00:00Z"
+          ],
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Liga MX Best XI": {
+          "point in time": "+2049-05-00T00:00:00Z",
+          "conferred by": "Liga MX"
+        }
+      }
+    ]
+  }
+}

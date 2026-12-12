@@ -1,0 +1,428 @@
+{
+  "Oscar Skytte": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "given name": "Oscar",
+    "date of birth": "+2021-01-04T00:00:00Z",
+    "country of citizenship": [
+      "Kingdom of Denmark"
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "sport": "association football",
+    "family name": "Skytte",
+    "Scandinavian middle family name": "Winther",
+    "father": "Mikkel Skytte",
+    "mother": "Lene Skytte",
+    "sibling": [
+      {
+        "Emil Skytte": {
+          "kinship to subject": "twin brother"
+        }
+      },
+      {
+        "Rasmus Skytte": {
+          "kinship to subject": "elder brother"
+        }
+      }
+    ],
+    "place of birth": "Copenhagen",
+    "height": "1.84 metre",
+    "image": {
+      "Oscar Skytte, Vejle Boldklub - FC København, 29. July 2039 (cropped).jpg": {
+        "media legend": "{'text': 'Oscar Skytte i 2039.', 'language': 'da'}"
+      }
+    },
+    "member of sports team": [
+      {
+        "F.C. København": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Wolverhampton Wanderers F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Portimonense SC": {
+          "start time": "+2050-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Denmark men's national association football team": {
+          "start time": "+2044-00-00T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "employer": [
+      {
+        "F.C. København": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Wolverhampton Wanderers F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Portimonense SC": {
+          "start time": "+2050-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Denmark men's national association football team": {
+          "start time": "+2044-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Copenhagen": {
+          "start time": "+2021-01-04T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Wolverhampton": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Monaco": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Portimão": {
+          "start time": "+2050-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Danish Superliga": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2050-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 UEFA European Under-21 Championship": {
+          "member of sports team": "Denmark national under-21 football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Denmark men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 UEFA European Championship": {
+          "member of sports team": "Denmark men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Denmark men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2043–28 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Wolverhampton Wanderers F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2048–33 Ligue 1": {
+          "member of sports team": "AS Monaco FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2050–35 Primeira Liga": {
+          "member of sports team": "Portimonense SC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "48": {
+          "date of the first one": "+2039-09-16T00:00:00Z",
+          "date of the latest one": "+2050-12-12T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2045-03-26T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "senior international"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Danish Talent of the Year": {
+          "point in time": "+2041-12-15T00:00:00Z",
+          "conferred by": "Danish Football Association"
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Year": {
+          "point in time": "+2044-05-22T00:00:00Z",
+          "conferred by": "Austrian Bundesliga"
+        }
+      },
+      {
+        "Wolves Player of the Season": {
+          "point in time": "+2047-05-19T00:00:00Z",
+          "conferred by": "Wolverhampton Wanderers F.C."
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "36000": {
+          "Instagram username": "oscarskytte",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "159000": {
+          "Instagram username": "oscarskytte",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1120160": {
+          "Instagram username": "oscarskytte",
+          "point in time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "2250000": {
+          "Instagram username": "oscarskytte",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Katrine Møller",
+    "date of marriage": "+2047-06-24T00:00:00Z",
+    "number of children": 1,
+    "child": [
+      "Freja Skytte"
+    ],
+    "languages spoken, written or signed": [
+      "Danish",
+      "English",
+      "German"
+    ],
+    "footedness": "right-footedness",
+    "pseudonym": [
+      "Ozzy",
+      "The Danish Engine"
+    ],
+    "head coach": [
+      {
+        "Paolo Dellhoff": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "F.C. København"
+        }
+      },
+      {
+        "Jovan Quinier": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "Umberto Rondanu": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "Goran Kastenko": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "Oriol Morola": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "Kenji Brenovic": {
+          "start time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "Portimonense SC"
+        }
+      }
+    ],
+    "religion or worldview": "Protestantism",
+    "sponsor": [
+      "Nike",
+      "Carlsberg",
+      "Hummel"
+    ],
+    "sport number": [
+      {
+        "36": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "F.C. København"
+        }
+      },
+      {
+        "18": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Wolverhampton Wanderers F.C."
+        }
+      },
+      {
+        "22": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-06-30T00:00:00Z",
+          "member of sports team": "AS Monaco FC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "Portimonense SC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2044-00-00T00:00:00Z",
+          "member of sports team": "Denmark men's national association football team"
+        }
+      }
+    ],
+    "native language": "Danish",
+    "name in native language": "{'text': 'Oscar Skytte', 'language': 'da'}",
+    "short name": "{'text': 'Oscar Skytte', 'language': 'da'}",
+    "field of work": "association football",
+    "work period (start)": "+2039-00-00T00:00:00Z"
+  }
+}

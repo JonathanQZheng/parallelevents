@@ -1,0 +1,161 @@
+{
+  "Mateo Ospina": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Deportivo Pasto": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2023-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 4,
+          "sport number": [
+            "16",
+            "6"
+          ],
+          "time played": "4790 minute",
+          "league or competition": "Categoría Primera A"
+        }
+      },
+      {
+        "CA Banfield": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 8,
+          "sport number": "8",
+          "time played": "8123 minute",
+          "league or competition": "Primera División"
+        }
+      },
+      {
+        "Club Brugge KV": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 3,
+          "sport number": [
+            "17"
+          ],
+          "time played": "3770 minute",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "Granada CF": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 2,
+          "time played": "5524 minute",
+          "league or competition": "La Liga",
+          "sport number": "22"
+        }
+      },
+      {
+        "Servette FC": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2035-06-30T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 1,
+          "time played": "3021 minute",
+          "league or competition": "Swiss Super League"
+        }
+      },
+      {
+        "Independiente Medellín": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2038-12-15T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 4,
+          "time played": "5190 minute",
+          "league or competition": "Categoría Primera A"
+        }
+      },
+      {
+        "Colombia men's national association football team": {
+          "start time": "+2027-10-12T00:00:00Z",
+          "end time": "+2033-11-15T00:00:00Z",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 1,
+          "time played": "1130 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2038-12-15T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2002-04-23T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Pereira",
+    "country of citizenship": "Colombia",
+    "image": "Mateo_Ospina_2048.jpg",
+    "given name": [
+      {
+        "Mateo": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Andrés": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2030 FIFA World Cup",
+      "2032 Copa América"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "mass": "77 kilogram",
+    "height": "179 centimetre",
+    "work period (start)": "+2020-00-00T00:00:00Z",
+    "work period (end)": "+2038-00-00T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Colombia men's national association football team": {
+          "start time": "+2044-08-01T00:00:00Z"
+        }
+      },
+      {
+        "Club Atlético Bucaramanga": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "C.D. Universidad Católica": {
+          "start time": "+2042-07-15T00:00:00Z",
+          "end time": "+2043-01-31T00:00:00Z"
+        }
+      },
+      {
+        "Colombia national under-20 football team": {
+          "start time": "+2043-02-01T00:00:00Z",
+          "end time": "+2044-07-30T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Colombia",
+    "family name": "Ospina",
+    "birth name": "{'text': 'Mateo Andrés Ospina', 'language': 'es'}",
+    "native language": "Spanish",
+    "name in native language": "{'text': 'Mateo Ospina', 'language': 'es'}",
+    "residence": "Medellín",
+    "Instagram username": "mateoospina86"
+  }
+}

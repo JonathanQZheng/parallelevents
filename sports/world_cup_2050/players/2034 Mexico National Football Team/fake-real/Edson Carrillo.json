@@ -1,0 +1,439 @@
+{
+  "Edson Carrillo": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2013-10-24T00:00:00Z",
+    "place of birth": "Tlalnepantla de Baz Municipality",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "employer": [
+      {
+        "Club América": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2035-07-19T00:00:00Z",
+          "end time": "+2039-08-10T00:00:00Z"
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2039-08-10T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Club América": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2035-07-19T00:00:00Z",
+          "end time": "+2039-08-10T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2039-08-10T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 121,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 84,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Mexico men's national football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 161,
+          "number of points/goals/set scored": 12
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2035 CONCACAF Gold Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2043 CONCACAF Gold Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2044–29 Serie A": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047–32 Major League Soccer": {
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "2048 CONCACAF Champions Cup": {
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "country of citizenship": "Mexico",
+    "sport": "association football",
+    "height": "185 centimetre",
+    "given name": "Edson",
+    "image": [
+      "GAE - Ajax - 52787520422 (cropped).jpg",
+      "Edson Carrillo 14092040.jpg",
+      "Edson Carrillo Juventus 2045.jpg"
+    ],
+    "name in native language": {
+      "text": "Edson Omar Carrillo Velázquez",
+      "language": "es"
+    },
+    "country for sport": "Mexico",
+    "work period (start)": "+2032-08-24T00:00:00Z",
+    "family name": "Carrillo",
+    "number of matches played/races/starts": [
+      {
+        "3": {
+          "date of the first one": "+2050-06-18T00:00:00Z",
+          "date of the latest one": "+2050-07-03T00:00:00Z",
+          "point in time": "+2050-07-19T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "12": {
+          "date of the first one": "+2043-09-14T00:00:00Z",
+          "date of the latest one": "+2046-03-12T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2047-03-02T00:00:00Z",
+          "date of the latest one": "+2050-08-20T00:00:00Z",
+          "league or competition": "CONCACAF Champions Cup"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "5": {
+          "date of the first one": "+2032-09-25T00:00:00Z",
+          "date of the latest one": "+2035-05-12T00:00:00Z",
+          "league or competition": "Liga MX"
+        }
+      },
+      {
+        "10": {
+          "date of the first one": "+2035-10-06T00:00:00Z",
+          "date of the latest one": "+2039-05-21T00:00:00Z",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "5": {
+          "date of the first one": "+2039-10-14T00:00:00Z",
+          "date of the latest one": "+2043-04-18T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2043-08-21T00:00:00Z",
+          "date of the latest one": "+2047-03-10T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2048-04-05T00:00:00Z",
+          "date of the latest one": "+2050-06-17T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "12": {
+          "date of the first one": "+2033-07-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "International matches"
+        }
+      }
+    ],
+    "spouse": "Mariana Ríos",
+    "child": [
+      "Santiago Carrillo Ríos",
+      "Victoria Carrillo Ríos"
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2039-08-10T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga MX": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2035-07-19T00:00:00Z",
+          "end time": "+2039-08-10T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2039-08-10T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Hektor Ostens": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Bastien Frelhoff": {
+          "start time": "+2038-07-01T00:00:00Z",
+          "end time": "+2039-05-31T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Caius Velberg": {
+          "start time": "+2039-06-01T00:00:00Z",
+          "end time": "+2039-08-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Idris Ostenko": {
+          "start time": "+2039-08-01T00:00:00Z",
+          "end time": "+2039-08-10T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Paolo Tavard": {
+          "start time": "+2039-08-10T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "Soren Galaga": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "Ulric Quinov": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Idris Dellini": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Ulric Quinov": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Pascoe Rondeiro": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Corona",
+      "Powerade",
+      "EA Sports"
+    ],
+    "award received": [
+      {
+        "CONCACAF Best XI": {
+          "point in time": [
+            "+2042-12-01T00:00:00Z",
+            "+2044-12-01T00:00:00Z",
+            "+2048-12-01T00:00:00Z"
+          ],
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Juventus Player of the Year": {
+          "point in time": "+2045-06-01T00:00:00Z",
+          "conferred by": "Juventus F.C."
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2048-08-01T00:00:00Z",
+          "conferred by": "MLS"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "2500000": {
+          "Instagram username": "edsoncarrillo",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4800000": {
+          "Instagram username": "edsoncarrillo",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7000000": {
+          "Instagram username": "edsoncarrillo",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "footedness": "right-footedness",
+    "ethnic group": "Mexican",
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2039-08-10T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "4": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "8": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "edsoncarrillo": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2034-04-01T00:00:00Z"
+      }
+    }
+  }
+}

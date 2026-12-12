@@ -1,0 +1,388 @@
+{
+  "Ernest Nuamah": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2003-11-01T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Ghana",
+    "sport": "association football",
+    "given name": "Ernest",
+    "family name": "Nuamah",
+    "country of citizenship": "Ghana",
+    "height": "1.78 metre",
+    "country for sport": "Ghana",
+    "image": {
+      "Nuamah vs FCSB.png": {
+        "point in time": "+2023-09-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Ernest Nuamah playing for FC Nordsjælland vs FCSB in 2023', 'language': 'en'}"
+        ]
+      }
+    },
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "footedness": "right-footedness",
+    "native language": "English",
+    "languages spoken, written or signed": [
+      "English",
+      "Akan"
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "religion or worldview": "Christianity",
+    "ethnic group": "Akan people",
+    "pseudonym": [
+      "Nuamah",
+      "Ernie"
+    ],
+    "birth name": "{'text': 'Ernest Nuamah', 'language': 'en'}",
+    "name in native language": "{'text': 'Ernest Nuamah', 'language': 'en'}",
+    "short name": "{'text': 'Nuamah', 'language': 'en'}",
+    "spouse": "Ama Asantewaa",
+    "number of children": 2,
+    "child": [
+      "Kwame Nuamah",
+      "Nana Nuamah"
+    ],
+    "residence": [
+      {
+        "Accra": {
+          "start time": "+2003-11-01T00:00:00Z",
+          "end time": "+2021-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Farum": {
+          "start time": "+2021-09-01T00:00:00Z",
+          "end time": "+2023-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Lyon": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lorient": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Nordsjælland": {
+          "start time": "+2021-09-01T00:00:00Z",
+          "end time": "+2023-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Olympique Lyonnais": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Lorient": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Nordsjælland": {
+          "start time": "+2021-09-01T00:00:00Z",
+          "end time": "+2023-08-31T00:00:00Z",
+          "number of matches played/races/starts": 49,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Olympique Lyonnais": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 123,
+          "number of points/goals/set scored": 49
+        }
+      },
+      {
+        "Brentford F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 44
+        }
+      },
+      {
+        "FC Lorient": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 36
+        }
+      },
+      {
+        "Ghana men's national under-23 football team": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "end time": "+2026-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Ghana men's national football team": {
+          "start time": "+2022-06-01T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 28
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Danish Superliga": {
+          "start time": "+2021-09-01T00:00:00Z",
+          "end time": "+2023-08-31T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CAF Africa Cup of Nations": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2023 CAF Africa Cup of Nations": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 Africa Cup of Nations": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2029 UEFA Europa League": {
+          "member of sports team": "Brentford F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2030 Africa Cup of Nations": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 Ligue 1": {
+          "member of sports team": "FC Lorient",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2032 UEFA Champions League": {
+          "member of sports team": "FC Lorient",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ghana men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Danish Superliga Player of the Month": {
+          "point in time": "+2023-04-00T00:00:00Z",
+          "conferred by": "Danish Superliga"
+        }
+      },
+      {
+        "Olympique Lyonnais Player of the Year": {
+          "point in time": [
+            "+2025-00-00T00:00:00Z",
+            "+2026-00-00T00:00:00Z"
+          ],
+          "conferred by": "Olympique Lyonnais"
+        }
+      },
+      {
+        "CAF Young Player of the Year": {
+          "point in time": "+2024-00-00T00:00:00Z",
+          "conferred by": "Confederation of African Football"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": [
+            "+2028-03-00T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "LFP"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "186": {
+          "date of the first one": "+2022-07-24T00:00:00Z",
+          "date of the latest one": "+2034-11-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "28": {
+          "date of the first one": "+2022-09-27T00:00:00Z",
+          "date of the latest one": "+2034-11-27T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international (Ghana)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "750000": {
+          "Instagram username": "ernestnuamah",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "ernestnuamah",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "ernestnuamah",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3400000": {
+          "Instagram username": "ernestnuamah",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Puma",
+      "Pepsi",
+      "Gatorade",
+      "MTN"
+    ],
+    "field of work": "association football",
+    "head coach": [
+      {
+        "Bastien Ostescu": {
+          "start time": "+2021-09-01T00:00:00Z",
+          "end time": "+2023-08-31T00:00:00Z",
+          "member of sports team": "FC Nordsjælland"
+        }
+      },
+      {
+        "Marek Moreiro": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Olympique Lyonnais"
+        }
+      },
+      {
+        "Leandro Falez": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Brentford F.C."
+        }
+      },
+      {
+        "Lior Tavell": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Lorient"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Ghana men's national football team"
+        }
+      }
+    ]
+  }
+}

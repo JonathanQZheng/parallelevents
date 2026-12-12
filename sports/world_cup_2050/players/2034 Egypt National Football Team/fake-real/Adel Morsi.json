@@ -1,0 +1,504 @@
+{
+  "Adel Morsi": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "country of citizenship": "Egypt",
+    "date of birth": "+2013-11-28T00:00:00Z",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "place of birth": "Giza",
+    "given name": [
+      {
+        "Adel": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Morsi": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Khaled": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "family name": "Fahmy",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "Egyptian Arabic",
+      "French",
+      "English"
+    ],
+    "native language": "Egyptian Arabic",
+    "image": {
+      "Adel Morsi - beIN-Sports-Reklam (2037) (cropped).png": {
+        "point in time": "+2037-12-31T00:00:00Z"
+      }
+    },
+    "name in native language": "{'text': 'عادل مرسي', 'language': 'ar'}",
+    "height": "185 centimetre",
+    "country for sport": "Egypt",
+    "religion or worldview": "Muslim",
+    "spouse": "Nourhan Hany",
+    "child": [
+      "Omar Morsi",
+      "Laila Morsi"
+    ],
+    "employer": [
+      {
+        "El Dakhleya": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Zamalek SC": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Tanta FC": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Tala'ea El-Gaish SC": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2037-12-31T00:00:00Z"
+        }
+      },
+      {
+        "FC Nantes": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2041-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "El Dakhleya": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Zamalek SC": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Tanta FC": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Tala'ea El-Gaish SC": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 12,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2037-12-31T00:00:00Z",
+          "number of matches played/races/starts": 43,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "FC Nantes": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2041-06-00T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 42
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 37
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 43
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "Egypt men's national football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 46
+        }
+      }
+    ],
+    "participant in": [
+      "2037 Africa Cup of Nations",
+      "2039 Africa Cup of Nations",
+      {
+        "2041 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2044–29 La Liga": {
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "2046–31 Premier League": {
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "2048 Saudi Professional League": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "2049–34 Major League Soccer": {
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Giza": {
+          "start time": "+2013-11-28T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Nantes": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2041-06-00T00:00:00Z"
+        }
+      },
+      {
+        "San Sebastián": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Egyptian Premier League": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2041-06-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Professional League": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Gideon Daretti": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "Teodor Savez": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2041-06-01T00:00:00Z",
+          "member of sports team": "FC Nantes"
+        }
+      },
+      {
+        "Radu Wendado": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "Paolo Tavard": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "Radu Cormann": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "Mattis Quinurek": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "Pascoe Rondeiro": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "231": {
+          "date of the first one": "+2032-12-00T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all professional competitions"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Egyptian Premier League Top Scorer": {
+          "point in time": "+2035-00-00T00:00:00Z",
+          "conferred by": "Egyptian Football Association"
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": [
+            "+2042-01-01T00:00:00Z",
+            "+2043-01-01T00:00:00Z"
+          ],
+          "conferred by": "Confederation of African Football"
+        }
+      },
+      {
+        "African Footballer of the Year nominee": {
+          "point in time": [
+            "+2043-12-00T00:00:00Z",
+            "+2045-12-00T00:00:00Z"
+          ],
+          "conferred by": "CAF"
+        }
+      },
+      {
+        "La Liga Player of the Month": {
+          "point in time": "+2042-10-01T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Premier League Player of the Month nominee": {
+          "point in time": "+2045-03-01T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Professional League Top Scorer": {
+          "point in time": "+2048-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2050-07-15T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Gatorade",
+      "OPPO",
+      "Uber Eats"
+    ],
+    "social media followers": [
+      {
+        "2201600": {
+          "Instagram username": "adelmorsi",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4300000": {
+          "Instagram username": "adelmorsi",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "8900000": {
+          "Instagram username": "adelmorsi",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "15000000": {
+          "Instagram username": "adelmorsi",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "16": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Egypt men's national football team"
+        }
+      }
+    ]
+  }
+}

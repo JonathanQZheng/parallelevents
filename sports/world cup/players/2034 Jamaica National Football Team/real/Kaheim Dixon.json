@@ -1,0 +1,381 @@
+{
+  "Kaheim Dixon": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2004-10-04T00:00:00Z",
+    "place of birth": "Trenchtown",
+    "country for sport": "Jamaica",
+    "native language": "Jamaican English",
+    "languages spoken, written or signed": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "field of work": "association football",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "height": "178 centimetre",
+    "mass": "72 kilogram",
+    "footedness": "right-footedness",
+    "ethnic group": "Afro-Jamaican",
+    "religion or worldview": "Christianity",
+    "short name": "{'text': 'Kaheim Dixon', 'language': 'en'}",
+    "birth name": "{'text': 'Kaheim Dixon', 'language': 'en'}",
+    "name in native language": "{'text': 'Kaheim Dixon', 'language': 'en'}",
+    "image": {
+      "Kaheim Dixon 03052025 (1).jpg": {
+        "point in time": "+2025-03-05T00:00:00Z",
+        "media legend": [
+          "{'text': 'Kaheim Dixon training in 2025', 'language': 'en'}"
+        ]
+      },
+      "Kaheim Dixon 03052025 (2).jpg": {
+        "point in time": "+2025-03-05T00:00:00Z",
+        "media legend": [
+          "{'text': 'Dixon playing for Arnett Gardens', 'language': 'en'}"
+        ]
+      }
+    },
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualification – CONCACAF": {
+          "member of sports team": "Jamaica men's national under-23 football team"
+        }
+      },
+      {
+        "2027–28 Scottish Premiership": {
+          "member of sports team": "Aberdeen F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2029–30 Eredivisie": {
+          "member of sports team": "SC Cambuur",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2031–32 Belgian Pro League": {
+          "member of sports team": "Union Saint-Gilloise",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2032–33 Major League Soccer": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification – CONCACAF": {
+          "member of sports team": "Jamaica men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Jarek Torado": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Arnett Gardens F.C."
+        }
+      },
+      {
+        "Teodor Brenini": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Aberdeen F.C."
+        }
+      },
+      {
+        "Bastien Rondaga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "SC Cambuur"
+        }
+      },
+      {
+        "Florin Tavola": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z",
+          "member of sports team": "Union Saint-Gilloise"
+        }
+      },
+      {
+        "Wouter Falmann": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Trenchtown": {
+          "start time": "+2004-10-04T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Aberdeen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leeuwarden": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2033-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Aberdeen F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SC Cambuur": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Union Saint-Gilloise": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2033-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Arnett Gardens F.C.": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 34
+        }
+      },
+      {
+        "Aberdeen F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 25
+        }
+      },
+      {
+        "SC Cambuur": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 25
+        }
+      },
+      {
+        "Union Saint-Gilloise": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "number of matches played/races/starts": 59,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "Jamaica men's national association football team": {
+          "start time": "+2026-03-01T00:00:00Z",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 17
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Jamaica Premier League": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2033-01-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "start time": "+2025-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2034-11-01T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Zuri Dixon"
+    ],
+    "spouse": "Imani Richards",
+    "date of marriage": "+2031-06-19T00:00:00Z",
+    "award received": [
+      {
+        "Jamaica Premier League Young Player of the Year": {
+          "point in time": "+2026-06-01T00:00:00Z",
+          "conferred by": "Jamaica Football Federation"
+        }
+      },
+      {
+        "Scottish Premiership Player of the Month": {
+          "point in time": [
+            "+2028-10-01T00:00:00Z"
+          ],
+          "conferred by": "Scottish Professional Football League"
+        }
+      },
+      {
+        "Eredivisie Team of the Season": {
+          "point in time": "+2030-05-15T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "CONCACAF Gold Cup Best Young Player": {
+          "point in time": "+2027-07-30T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2033-07-19T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "126": {
+          "date of the first one": "+2024-02-16T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "point in time": "+2034-12-18T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "17": {
+          "date of the first one": "+2026-06-10T00:00:00Z",
+          "date of the latest one": "+2034-12-04T00:00:00Z",
+          "point in time": "+2034-12-04T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "95000": {
+          "Instagram username": "kaheimdixon",
+          "point in time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "240000": {
+          "Instagram username": "kaheimdixon",
+          "point in time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "430000": {
+          "Instagram username": "kaheimdixon",
+          "point in time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "Instagram username": "kaheimdixon",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Red Stripe",
+      "Digicel",
+      "Gatorade"
+    ],
+    "country of citizenship": [
+      {
+        "Jamaica": {
+          "start time": "+2004-10-04T00:00:00Z"
+        }
+      },
+      {
+        "United Kingdom": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Jamaica men's national football team"
+        }
+      }
+    ]
+  }
+}

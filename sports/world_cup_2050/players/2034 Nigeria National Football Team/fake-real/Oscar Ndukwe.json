@@ -1,0 +1,365 @@
+{
+  "Oscar Ndukwe": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Nigeria": {
+          "start time": "+2018-07-17T00:00:00Z"
+        }
+      },
+      {
+        "Belgium": {
+          "start time": "+2044-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "family name": "Ndukwe",
+    "date of birth": "+2018-07-17T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "height": "1.78 metre",
+    "place of birth": "Benue State",
+    "Instagram username": "oscarndukwe",
+    "given name": [
+      {
+        "Oscar": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Emmanuel": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "spouse": "Adaeze Eze",
+    "child": [
+      "Chinonso Ndukwe",
+      "Amarachi Ndukwe"
+    ],
+    "employer": [
+      {
+        "K.A.A. Gent": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Gent": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "K.A.A. Gent": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "number of matches played/races/starts": 84,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 182,
+          "number of points/goals/set scored": 79,
+          "sport number": "9"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 69,
+          "number of points/goals/set scored": 28,
+          "sport number": "11"
+        }
+      },
+      {
+        "Nigeria men's national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 71,
+          "number of points/goals/set scored": 27
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Nigeria men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2044–29 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Serie A": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Nigeria men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Wouter Ardstrom": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "K.A.A. Gent"
+        }
+      },
+      {
+        "Jovan Galez": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "member of sports team": "K.A.A. Gent"
+        }
+      },
+      {
+        "Wouter Ardstrom": {
+          "start time": "+2040-06-30T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "K.A.A. Gent"
+        }
+      },
+      {
+        "Lior Ardmann": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Emeric Frelell": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2042-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2044-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Belgian Pro League Top Scorer": {
+          "point in time": "+2041-05-20T00:00:00Z",
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "African Young Player of the Year": {
+          "point in time": "+2041-12-01T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      },
+      {
+        "Tottenham Hotspur Player of the Season": {
+          "point in time": "+2044-05-20T00:00:00Z",
+          "conferred by": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Serie A Player of the Month": {
+          "point in time": "+2049-03-01T00:00:00Z",
+          "conferred by": "Serie A"
+        }
+      },
+      {
+        "Africa Cup of Nations Team of the Tournament": {
+          "point in time": "+2043-02-18T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "41": {
+          "date of the first one": "+2039-01-01T00:00:00Z",
+          "date of the latest one": "+2042-06-15T00:00:00Z",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "79": {
+          "date of the first one": "+2042-08-12T00:00:00Z",
+          "date of the latest one": "+2048-05-20T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "28": {
+          "date of the first one": "+2048-09-14T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup and Africa Cup of Nations"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "20": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "K.A.A. Gent"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "11": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "10": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Nigeria men's national football team"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "striker"
+    ],
+    "languages spoken, written or signed": [
+      "English",
+      "French"
+    ],
+    "sponsor": [
+      "Adidas",
+      "Pepsi"
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "oscarndukwe",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "625000": {
+          "Instagram username": "oscarndukwe",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1400000": {
+          "Instagram username": "oscarndukwe",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2400000": {
+          "Instagram username": "oscarndukwe",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "footedness": "right-footedness",
+    "ethnic group": "Idoma",
+    "number of children": 2,
+    "field of work": "association football",
+    "work period (start)": "+2037-01-01T00:00:00Z",
+    "native language": "Idoma",
+    "name in native language": {
+      "text": "Oscar Ndukwe",
+      "language": "en"
+    }
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "Yusuf Abdurisag": {
+    "instance of": "human",
+    "date of birth": "+1999-08-06T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "midfielder",
+      "winger"
+    ],
+    "member of sports team": [
+      {
+        "Al Sadd Sports Club": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 108,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "RUMA SPORTİNG SAİNT FC": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 23,
+          "number of points/goals/set scored": 0,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Qatar men's national football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 31,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Qatar national under-20 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Qatar national under-23 football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 28,
+          "acquisition transaction": "transfer",
+          "sport number": "19"
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 19,
+          "acquisition transaction": "transfer",
+          "sport number": "8"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 18,
+          "acquisition transaction": "free transfer",
+          "sport number": "17"
+        }
+      }
+    ],
+    "place of birth": "Qatar",
+    "sport": "association football",
+    "height": "1.77 metre",
+    "country for sport": "Qatar",
+    "country of citizenship": [
+      "Qatar",
+      {
+        "Portugal": {
+          "start time": "+2028-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Asian Nations Cup Iran - Qatar (22) (cropped1).jpg": {
+        "point in time": "+2024-02-07T00:00:00Z"
+      },
+      "Yusuf_Abdurisag-LAFC-2034.jpg": {
+        "point in time": "+2034-10-12T00:00:00Z",
+        "media legend": [
+          "{'text': 'Yusuf Abdurisag playing for LAFC', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Doha": {
+          "start time": "+1999-08-06T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Porto": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al Sadd Sports Club": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Qatar Stars League": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions Cup": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-20T00:00:00Z"
+        }
+      },
+      {
+        "AFC Asian Cup": {
+          "start time": "+2019-01-05T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2023 AFC Asian Cup": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "2026–27 Primeira Liga": {
+          "member of sports team": "FC Porto",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2027–28 Primeira Liga": {
+          "member of sports team": "FC Porto",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2027–28 UEFA Champions League": {
+          "member of sports team": "FC Porto",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029–30 Süper Lig": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2030–31 UEFA Europa League": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2032–33 Major League Soccer": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Qatar men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Farid Zavez": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2021-11-05T00:00:00Z",
+          "member of sports team": "Al Sadd Sports Club"
+        }
+      },
+      {
+        "Radu Nerovic": {
+          "start time": "+2021-11-06T00:00:00Z",
+          "end time": "+2023-07-01T00:00:00Z",
+          "member of sports team": "Al Sadd Sports Club"
+        }
+      },
+      {
+        "Oriol Wendhoff": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Al Sadd Sports Club"
+        }
+      },
+      {
+        "Anselm Kastini": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Kofi Ostov": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      },
+      {
+        "Gaspard Stromard": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      },
+      {
+        "Kasimir Corola": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      },
+      {
+        "Mirko Quinoza": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "spouse": "Layla Al-Harazi",
+    "date of marriage": "+2027-06-18T00:00:00Z",
+    "child": [
+      "Adam Abdurisag"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "QNB Group",
+      "Ooredoo",
+      "Red Bull"
+    ],
+    "total goals in career": [
+      {
+        "102": {
+          "date of the first one": "+2018-09-18T00:00:00Z",
+          "date of the latest one": "+2034-11-23T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      },
+      {
+        "31": {
+          "date of the first one": "+2019-09-05T00:00:00Z",
+          "date of the latest one": "+2034-11-23T00:00:00Z",
+          "league or competition": "Qatar men's national football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "115000": {
+          "Instagram username": "yusufabdurisag",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "295000": {
+          "Instagram username": "yusufabdurisag",
+          "point in time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "yusufabdurisag",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English",
+      "Portuguese"
+    ],
+    "religion or worldview": "Islam",
+    "native language": "Arabic",
+    "field of work": "association football",
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      },
+      {
+        "17": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Qatar men's national football team"
+        }
+      }
+    ],
+    "significant event": [
+      "2034 FIFA World Cup (hosted in Saudi Arabia, Qatar's participation)"
+    ],
+    "award received": [
+      {
+        "Qatar FA Young Player of the Year": {
+          "point in time": "+2025-05-27T00:00:00Z",
+          "conferred by": "Qatar Football Association"
+        }
+      },
+      {
+        "Primeira Liga Team of the Season": {
+          "point in time": "+2028-05-20T00:00:00Z",
+          "conferred by": "Primeira Liga"
+        }
+      },
+      {
+        "Qatar National Sports Day Ambassador": {
+          "point in time": "+2027-02-14T00:00:00Z",
+          "conferred by": "Qatar Olympic Committee"
+        }
+      }
+    ]
+  }
+}

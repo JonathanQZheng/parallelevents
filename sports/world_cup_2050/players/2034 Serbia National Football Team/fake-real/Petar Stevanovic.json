@@ -1,0 +1,421 @@
+{
+  "Petar Stevanović": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-08-08T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "given name": "Petar",
+    "family name": "Stevanović",
+    "country of citizenship": [
+      {
+        "Serbia": {
+          "start time": "+2018-08-08T00:00:00Z"
+        }
+      },
+      {
+        "Italy": {
+          "start time": "+2045-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Serbia",
+    "place of birth": "Zvornik",
+    "height": "1.78 metre",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "languages spoken, written or signed": [
+      "Serbian",
+      "English",
+      "Italian"
+    ],
+    "native language": "Serbian",
+    "footedness": "right-footedness",
+    "religion or worldview": "Eastern Orthodox Christianity",
+    "field of work": "association football",
+    "pseudonym": [
+      "Peca",
+      "Steva"
+    ],
+    "image": {
+      "Petar-Stevanovic-Serbia-2050-World-Cup.jpg": {
+        "point in time": "+2050-11-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Petar Stevanović at the 2050 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Serbia men's national association football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Serbia men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2045–30 Serie A": {
+          "member of sports team": "Lazio",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2045–30 Coppa Italia": {
+          "member of sports team": "Lazio",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047–32 Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2049–34 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Serbia men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Serbian SuperLiga Team of the Year": {
+          "point in time": "+2043-06-01T00:00:00Z",
+          "conferred by": "Serbian SuperLiga"
+        }
+      },
+      {
+        "Serie A Player of the Month": {
+          "point in time": "+2046-01-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Newcastle United Player of the Season": {
+          "point in time": "+2048-06-01T00:00:00Z",
+          "conferred by": "Newcastle United F.C."
+        }
+      },
+      {
+        "Süper Lig Forward of the Year": {
+          "point in time": "+2050-05-15T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FK Partizan": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 134,
+          "number of points/goals/set scored": 46
+        }
+      },
+      {
+        "Lazio": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 39
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Serbia men's national association football team": {
+          "start time": "+2037-06-01T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 23
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lazio": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FK Partizan": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serbian SuperLiga": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Belgrade": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Ana Milenković": {
+        "start time": "+2044-05-18T00:00:00Z"
+      }
+    },
+    "child": [
+      "Nikola Stevanović"
+    ],
+    "number of children": 1,
+    "total goals in career": [
+      {
+        "128": {
+          "date of the first one": "+2037-09-13T00:00:00Z",
+          "date of the latest one": "+2050-11-20T00:00:00Z",
+          "league or competition": "domestic league"
+        }
+      },
+      {
+        "23": {
+          "date of the first one": "+2040-03-27T00:00:00Z",
+          "date of the latest one": "+2050-11-30T00:00:00Z",
+          "league or competition": "international matches"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "FK Partizan"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Lazio"
+        }
+      },
+      {
+        "23": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "9": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "7": {
+          "start time": "+2038-09-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Turkish Airlines"
+    ],
+    "social media followers": [
+      {
+        "500000": {
+          "Instagram username": "petarstevanovic",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "petarstevanovic",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2800000": {
+          "Instagram username": "petarstevanovic",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4500000": {
+          "Instagram username": "petarstevanovic",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "petarstevanovic": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2043-07-01T00:00:00Z"
+      }
+    },
+    "signature": "Signature-Petar-Stevanovic.svg",
+    "head coach": [
+      {
+        "Gaspard Berov": {
+          "start time": "+2037-06-01T00:00:00Z",
+          "end time": "+2037-07-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Lorcan Darier": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2039-06-30T00:00:00Z",
+          "member of sports team": "FK Partizan"
+        }
+      },
+      {
+        "Gaspard Berov": {
+          "start time": "+2037-09-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Marek Morinho": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Lazio"
+        }
+      },
+      {
+        "Rasmus Galville": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Dorian Larini": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Quillon Ardovski": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Zeno Falsma": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "Florin Darescu": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "Nikola Petrović": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Serbia men's national association football team"
+        }
+      }
+    ],
+    "significant event": [
+      "2050 FIFA World Cup"
+    ]
+  }
+}

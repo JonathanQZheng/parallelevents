@@ -1,0 +1,34 @@
+{
+  "2029-2030 one-year-period": {
+    "instance of": [
+      "one-year-period overlapping two calendar years",
+      "historical period"
+    ],
+    "short name": [
+      "{'text': '2029–30', 'language': 'zxx'}",
+      "{'text': '2029-2030', 'language': 'zxx'}",
+      "{'text': '2029/30', 'language': 'zxx'}",
+      "{'text': '2029/2030', 'language': 'zxx'}",
+      "{'text': '2029-30', 'language': 'zxx'}",
+      "{'text': '2029–2030', 'language': 'zxx'}",
+      "{'text': '2029—2030', 'language': 'zxx'}"
+    ],
+    "duration": "1 year",
+    "start time": {
+      "+2029-00-00T00:00:00Z": {
+        "latest date": "+2029-12-31T00:00:00Z",
+        "earliest date": "+2029-01-01T00:00:00Z"
+      }
+    },
+    "end time": {
+      "+2030-00-00T00:00:00Z": {
+        "latest date": "+2030-12-31T00:00:00Z",
+        "earliest date": "+2030-01-01T00:00:00Z"
+      }
+    },
+    "series ordinal": "2029",
+    "follows": "2028-2029 one-year-period",
+    "followed by": "2030-2031 one-year-period",
+    "topic's main template": "Template:2029–30 NBA season"
+  }
+}

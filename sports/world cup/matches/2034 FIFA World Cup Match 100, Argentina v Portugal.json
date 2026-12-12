@@ -1,0 +1,356 @@
+{
+  "2034 FIFA World Cup Match 100, Argentina v Portugal": {
+    "participating team": [
+      {
+        "Argentina men's national football team": {
+          "number of points/goals/set scored": 3,
+          "number of penalty goals": 3
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "number of points/goals/set scored": 3,
+          "number of penalty goals": 2
+        }
+      }
+    ],
+    "location": "King Abdullah Sport City Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "100"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Argentina men's national football team",
+    "part of": "2034 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 68304,
+    "referee": [
+      {
+        "Pedro Inácio Silvério": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Declan Turner": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Anahi Serratosa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Thabo Mthembu": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Caio Alencastro": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-12-11T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-12-11T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Mateus Mendes": {
+          "applies to part": "Portugal men's national football team",
+          "match interval": "first half",
+          "match time of event": "2 minute",
+          "score method": "left foot shot"
+        }
+      },
+      {
+        "Julián Álvarez": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "first half",
+          "match time of event": "32 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Agustín Ferreyra": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "first half",
+          "match time of event": "41 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Agustín Ferreyra": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "first half",
+          "match time of event": "45+2 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "Mateus Mendes": {
+          "applies to part": "Portugal men's national football team",
+          "match interval": "second half",
+          "match time of event": "55 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Francisco Conceição": {
+          "applies to part": "Portugal men's national football team",
+          "match interval": "second half",
+          "match time of event": "77 minute",
+          "score method": "volley"
+        }
+      }
+    ],
+    "schematic": "ARG-POR 2034-12-11.svg",
+    "image": "Argentina_vs_Portugal_WC2034_Match100.jpg",
+    "penalty shoot-out": {
+      "Argentina men's national football team": [
+        {
+          "Julián Álvarez": {
+            "penalty order": 1,
+            "result": "scored"
+          }
+        },
+        {
+          "Joaquín Moyano": {
+            "penalty order": 2,
+            "result": "scored"
+          }
+        },
+        {
+          "Luciano Riquelme": {
+            "penalty order": 3,
+            "result": "missed"
+          }
+        },
+        {
+          "Felipe Herrera": {
+            "penalty order": 4,
+            "result": "scored"
+          }
+        },
+        {
+          "Franco Carboni": {
+            "penalty order": 5,
+            "result": "missed"
+          }
+        }
+      ],
+      "Portugal men's national football team": [
+        {
+          "Nuno Mendes": {
+            "penalty order": 1,
+            "result": "scored"
+          }
+        },
+        {
+          "Gonçalo Inácio": {
+            "penalty order": 2,
+            "result": "scored"
+          }
+        },
+        {
+          "Mateus Mendes": {
+            "penalty order": 3,
+            "result": "missed"
+          }
+        },
+        {
+          "Vitinha": {
+            "penalty order": 4,
+            "result": "missed"
+          }
+        },
+        {
+          "Diogo Neves": {
+            "penalty order": 5,
+            "result": "missed"
+          }
+        }
+      ]
+    },
+    "participant": [
+      {
+        "Martín Lucero": {
+          "sport number": 23,
+          "member of sports team": "Argentina men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Román Vega": {
+          "sport number": 4,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Valentín Barco": {
+          "sport number": 3,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Nicolás Paz": {
+          "sport number": 16,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Thiago Almada": {
+          "sport number": 10,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Julián Álvarez": {
+          "sport number": 9,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Joaquín Moyano": {
+          "sport number": 15,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Diego Olguín": {
+          "sport number": 24,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Alan Varela": {
+          "sport number": 5,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Agustín Ferreyra": {
+          "sport number": 20,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Luciano Riquelme": {
+          "sport number": 19,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Felipe Herrera": {
+          "sport number": 26,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Franco Carboni": {
+          "sport number": 12,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "André Sequeira": {
+          "sport number": 26,
+          "member of sports team": "Portugal men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Nuno Mendes": {
+          "sport number": 3,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Gonçalo Inácio": {
+          "sport number": 4,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Kévin Silva": {
+          "sport number": 23,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "João Félix": {
+          "sport number": 10,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Francisco Conceição": {
+          "sport number": 11,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Mateus Mendes": {
+          "sport number": 21,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Tiago Camará": {
+          "sport number": 15,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Vitinha": {
+          "sport number": 8,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Henrique Moura": {
+          "sport number": 17,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Diogo Neves": {
+          "sport number": 25,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "João Neves": {
+          "sport number": 6,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Gonçalo Ramos": {
+          "sport number": 9,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Afonso Moreira": {
+          "sport number": 14,
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Agustín Ferreyra": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

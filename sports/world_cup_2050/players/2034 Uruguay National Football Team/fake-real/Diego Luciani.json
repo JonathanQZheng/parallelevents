@@ -1,0 +1,395 @@
+{
+  "Diego Luciani": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "date of birth": "+2000-04-22T00:00:00Z",
+    "place of birth": {
+      "Nueva Helvecia": {
+        "country": "Uruguay"
+      }
+    },
+    "sex or gender": "male",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "sport": "association football",
+    "given name": "Diego",
+    "family name": "Luciani",
+    "country of citizenship": [
+      {
+        "Uruguay": {
+          "start time": "+2000-04-22T00:00:00Z"
+        }
+      }
+    ],
+    "height": "190 centimetre",
+    "birth name": "{'text': 'Diego Luciani Wibmer', 'language': 'es'}",
+    "name in native language": "{'text': 'Diego Luciani Wibmer', 'language': 'es'}",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Italian"
+    ],
+    "country for sport": "Uruguay",
+    "spouse": "Marina Suárez",
+    "child": [
+      "Valeria Luciani Suárez"
+    ],
+    "employer": [
+      {
+        "Sporting CP": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Duhail SC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Lisbon": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Piraeus": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Juventus F.C. Next Gen": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Juventus FC": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Sporting CP": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Olympiacos F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Duhail SC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 69,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Uruguay national under-17 football team": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Uruguay national under-18 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Uruguay national under-20 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Uruguay men's national football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Super League Greece": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 FIFA U-20 World Cup": {
+          "member of sports team": "Uruguay national under-20 football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (CONMEBOL)": {
+          "member of sports team": "Uruguay men's national football team",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national football team",
+          "number of matches played/races/starts": 2
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Uruguay men's national football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2028 Super League Greece": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 30
+        }
+      },
+      {
+        "2029 Greek Cup": {
+          "member of sports team": "Olympiacos F.C.",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification (CONMEBOL)": {
+          "member of sports team": "Uruguay men's national football team",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2031–32 Qatar Stars League": {
+          "member of sports team": "Al-Duhail SC",
+          "number of matches played/races/starts": 22
+        }
+      },
+      {
+        "2033 AFC Champions League": {
+          "member of sports team": "Al-Duhail SC",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification (CONMEBOL)": {
+          "member of sports team": "Uruguay men's national football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Uruguay men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Wouter Quinstrom": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Tiago Berier": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Soren Mendens": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Olympiacos F.C."
+        }
+      },
+      {
+        "Yannick Nermann": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2042-08-15T00:00:00Z",
+          "member of sports team": "Al-Duhail SC"
+        }
+      },
+      {
+        "Cyprian Rondville": {
+          "start time": "+2042-08-15T00:00:00Z",
+          "end time": "+2043-06-01T00:00:00Z",
+          "member of sports team": "Al-Duhail SC"
+        }
+      },
+      {
+        "Yannick Nermann": {
+          "start time": "+2043-06-01T00:00:00Z",
+          "member of sports team": "Al-Duhail SC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Primeira Liga Goalkeeper of the Month": {
+          "point in time": [
+            "+2025-10-00T00:00:00Z",
+            "+2026-03-00T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Super League Greece Team of the Season": {
+          "point in time": "+2028-06-00T00:00:00Z",
+          "conferred by": "Super League Greece"
+        }
+      },
+      {
+        "Uruguayan Footballer Abroad of the Year": {
+          "point in time": "+2029-12-00T00:00:00Z",
+          "conferred by": "El País"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all senior club and international competitions",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "270": {
+          "league or competition": "all senior club matches",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "47": {
+          "league or competition": "Uruguay men's national football team",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Puma",
+      "Gatorade",
+      "Banco República"
+    ],
+    "signature": "Diego_Luciani_signature.svg",
+    "religion or worldview": "Catholicism",
+    "image": {
+      "Diego_Luciani-Uruguay-2034-FIFA-World-Cup.jpg": {
+        "point in time": "+2034-11-22T00:00:00Z",
+        "media legend": [
+          "{'text': 'Diego Luciani at the 2034 FIFA World Cup', 'language': 'en'}",
+          "{'text': 'Diego Luciani en la Copa Mundial 2034', 'language': 'es'}"
+        ]
+      }
+    },
+    "social media followers": [
+      {
+        "160000": {
+          "Instagram username": "diegoluciani",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "275000": {
+          "Instagram username": "diegoluciani",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "430000": {
+          "Instagram username": "diegoluciani",
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "530000": {
+          "Instagram username": "diegoluciani",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "father": "Andrés Luciani",
+    "mother": "Silvana Wibmer",
+    "field of work": "association football",
+    "short name": "{'text': 'Diego Luciani', 'language': 'es'}",
+    "native language": "Spanish",
+    "work period (start)": "+2018-01-01T00:00:00Z",
+    "footedness": "right-footedness",
+    "ethnic group": "Uruguayan people of German descent",
+    "sport number": [
+      {
+        "1": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Uruguay men's national football team"
+        }
+      }
+    ]
+  }
+}

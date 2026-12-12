@@ -1,0 +1,313 @@
+{
+  "Darío Vásquez": {
+    "place of birth": "Lima",
+    "member of sports team": [
+      {
+        "León de Huánuco": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2028-01-01T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Club Universitario de Deportes": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Coronel Bolognesi": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "number of matches played/races/starts": 154,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "Cienciano": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "number of matches played/races/starts": 420,
+          "number of points/goals/set scored": 36
+        }
+      },
+      {
+        "Peru men's national football team": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "number of matches played/races/starts": 140,
+          "number of points/goals/set scored": 8,
+          "end time": "+2049-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Mexico men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": [
+      "association football player",
+      "association football manager"
+    ],
+    "instance of": "human",
+    "date of birth": "+2000-10-08T00:00:00Z",
+    "sex or gender": "male",
+    "given name": "Darío",
+    "country of citizenship": [
+      {
+        "Peru": {
+          "start time": "+2000-10-08T00:00:00Z"
+        }
+      },
+      {
+        "Mexico": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "sport": "association football",
+    "sport number": [
+      "20",
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ],
+    "languages spoken, written or signed": "Spanish",
+    "work period (start)": "+2019-00-00T00:00:00Z",
+    "work period (end)": null,
+    "different from": {
+      "Darío Vázquez": {
+        "criterion used": [
+          "two persons with the same name or a similar name",
+          "date of birth"
+        ]
+      }
+    },
+    "spouse": "Marina Fernanda Reyes",
+    "child": [
+      "Lucas Vásquez Reyes",
+      "Isabella Vásquez Reyes"
+    ],
+    "residence": [
+      {
+        "Lima": {
+          "start time": "+2000-10-08T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Cusco": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2031 Copa América": {
+          "member of sports team": "Peru men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Peru men's national football team"
+        }
+      },
+      {
+        "2035 Copa América": {
+          "member of sports team": "Peru men's national football team"
+        }
+      },
+      {
+        "2037 Copa América": {
+          "member of sports team": "Peru men's national football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup qualification": {
+          "member of sports team": "Peru men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Peru men's national football team"
+        }
+      },
+      {
+        "2043 Copa América": {
+          "member of sports team": "Peru men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Peru men's national football team"
+        }
+      },
+      {
+        "2046 Copa América": {
+          "member of sports team": "Peru men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Liga 1 seasons 2029-2050": {
+          "member of sports team": "Cienciano"
+        }
+      },
+      {
+        "Copa Sudamericana participations": {
+          "member of sports team": "Cienciano"
+        }
+      },
+      {
+        "Copa Libertadores participations": {
+          "member of sports team": "Cienciano"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Cienciano": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga 1": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa Sudamericana": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa Libertadores": {
+          "start time": "+2030-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Emil Velanu": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Cienciano"
+        }
+      },
+      {
+        "Akira Larell": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Cienciano"
+        }
+      },
+      {
+        "Radu Torovic": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2038-12-01T00:00:00Z",
+          "member of sports team": "Cienciano"
+        }
+      },
+      {
+        "Niklas Velinho": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "Cienciano"
+        }
+      },
+      {
+        "Tarik Darssen": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2046-01-01T00:00:00Z",
+          "member of sports team": "Cienciano"
+        }
+      },
+      {
+        "Piet Darard": {
+          "start time": "+2046-01-01T00:00:00Z",
+          "member of sports team": "Cienciano"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Liga 1 Midfielder of the Year": {
+          "point in time": [
+            "+2043-12-01T00:00:00Z",
+            "+2045-12-01T00:00:00Z"
+          ],
+          "conferred by": "Liga Profesional de Fútbol del Perú"
+        }
+      },
+      {
+        "Cienciano Player of the Decade": {
+          "point in time": "+2049-12-01T00:00:00Z",
+          "conferred by": "Cienciano"
+        }
+      },
+      {
+        "Peru Football Federation Service Award": {
+          "point in time": "+2050-12-01T00:00:00Z",
+          "conferred by": "Peruvian Football Federation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "65": {
+          "date of the first one": "+2019-03-15T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "Liga 1, Primera División, and international"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "128000": {
+          "Instagram username": "dario.vasquez20",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "300000": {
+          "Instagram username": "dario.vasquez20",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "510000": {
+          "Instagram username": "dario.vasquez20",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Cristal",
+      "Movistar"
+    ],
+    "number of children": 2,
+    "religion or worldview": "Catholicism",
+    "name in native language": "Darío Vásquez",
+    "family name": "Vásquez",
+    "birth name": "Darío Vásquez",
+    "father": "Miguel Vásquez",
+    "mother": "Patricia Herrera"
+  }
+}

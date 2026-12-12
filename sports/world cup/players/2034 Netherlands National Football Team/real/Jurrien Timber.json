@@ -1,0 +1,447 @@
+{
+  "Jurriën Timber": {
+    "date of birth": "+2001-06-17T00:00:00Z",
+    "place of birth": "Utrecht",
+    "sex or gender": "male",
+    "instance of": "human",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2001-06-17T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Netherlands",
+    "occupation": "association football player",
+    "member of sports team": [
+      {
+        "Jong Ajax": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-12-31T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "AFC Ajax": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2023-07-14T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 146,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 134,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Cádiz CF": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Netherlands men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 121,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Jurriën": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "David": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Norman": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "sport": "association football",
+    "family name": "Timber",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back",
+      "right-back"
+    ],
+    "name in native language": "{'text': 'Jurriën Timber', 'language': 'nl'}",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "French",
+      "Spanish"
+    ],
+    "native language": "Dutch",
+    "height": "1.79 metre",
+    "birth name": "{'text': 'Jurriën David Norman Timber', 'language': 'nl'}",
+    "image": {
+      "GAE - Ajax - 52788075131 (Jurriën Timber).jpg": {
+        "point in time": "+2023-04-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Jurriën Timber with Ajax, 2023', 'language': 'en'}"
+        ]
+      }
+    },
+    "sibling": "Quinten Timber",
+    "spouse": {
+      "Sanne Verhoeven": {
+        "start time": "+2027-06-14T00:00:00Z"
+      }
+    },
+    "child": [
+      "Luca Timber"
+    ],
+    "religion or worldview": "Christianity",
+    "residence": [
+      {
+        "London": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cádiz": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Arsenal F.C.": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Cádiz CF": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2023-07-14T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028 UEFA European Football Championship": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032 UEFA European Football Championship": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2023–24 Premier League": {
+          "member of sports team": "Arsenal F.C.",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2025–26 Premier League": {
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "2028–29 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2029–30 Ligue 1": {
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "2032–33 La Liga": {
+          "member of sports team": "Cádiz CF"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": [
+            "Arsenal F.C.",
+            "Paris Saint-Germain FC",
+            "Cádiz CF"
+          ]
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z"
+          ],
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Eredivisie Team of the Year": {
+          "point in time": [
+            "+2023-00-00T00:00:00Z"
+          ],
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Premier League Team of the Year": {
+          "point in time": [
+            "+2025-00-00T00:00:00Z",
+            "+2027-00-00T00:00:00Z"
+          ],
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Ligue 1 Defender of the Year": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": "LFP"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "21": {
+          "date of the first one": "+2019-08-25T00:00:00Z",
+          "date of the latest one": "+2034-11-10T00:00:00Z",
+          "league or competition": "all competitions (club & country)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "493": {
+          "date of the first one": "+2018-09-01T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "all competitions (club)"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Afro-Curaçaoan",
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "5": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Cádiz CF"
+        }
+      },
+      {
+        "16": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1200000": {
+          "Instagram username": "jurrientimber",
+          "point in time": "+2024-06-01T00:00:00Z"
+        }
+      },
+      {
+        "4700000": {
+          "Instagram username": "jurrientimber",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7200000": {
+          "Instagram username": "jurrientimber",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Heineken",
+      "ING",
+      "Nike"
+    ],
+    "head coach": [
+      {
+        "Cyprian Brenard": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2022-06-30T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Yusuf Daretti": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-05-31T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Viggo Larini": {
+          "start time": "+2023-06-01T00:00:00Z",
+          "end time": "+2023-07-14T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Yusuf Morov": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Tarik Delletti": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Valentin Ruvens": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Cosmin Velov": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Cádiz CF"
+        }
+      },
+      {
+        "Umberto Pellville": {
+          "start time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Cádiz CF"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "jurrientimber": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2022-00-00T00:00:00Z"
+      }
+    }
+  }
+}

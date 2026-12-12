@@ -1,0 +1,68 @@
+{
+  "2034 FIFA World Cup Group K": {
+    "instance of": "group during sports competition",
+    "part of": "2034 FIFA World Cup",
+    "country": "Saudi Arabia",
+    "competition class": "men's association football",
+    "sport": "association football",
+    "point in time": "+2034-00-00T00:00:00Z",
+    "organizer": "FIFA",
+    "participating team": [
+      {
+        "Ecuador men's national football team": {
+          "ranking": 1,
+          "number of matches played/races/starts": 3,
+          "number of wins": 2,
+          "number of draws/ties": 1,
+          "number of losses": 0,
+          "number of points/goals/set scored": 7,
+          "number of points/goals conceded": 3
+        }
+      },
+      {
+        "Ivory Coast men's national football team": {
+          "ranking": 2,
+          "number of matches played/races/starts": 3,
+          "number of wins": 2,
+          "number of draws/ties": 1,
+          "number of losses": 0,
+          "number of points/goals/set scored": 5,
+          "number of points/goals conceded": 3
+        }
+      },
+      {
+        "Norway men's national football team": {
+          "ranking": 3,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 1,
+          "number of losses": 2,
+          "number of points/goals/set scored": 2,
+          "number of points/goals conceded": 4
+        }
+      },
+      {
+        "Croatia men's national football team": {
+          "ranking": 4,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 1,
+          "number of losses": 2,
+          "number of points/goals/set scored": 0,
+          "number of points/goals conceded": 4
+        }
+      }
+    ],
+    "topic's main template": "Q111676776",
+    "has part(s)": [
+      "2034 FIFA World Cup Match 21, Croatia v Norway",
+      "2034 FIFA World Cup Match 22, Ivory Coast v Ecuador",
+      "2034 FIFA World Cup Match 45, Norway v Ecuador",
+      "2034 FIFA World Cup Match 46, Croatia v Ivory Coast",
+      "2034 FIFA World Cup Match 69, Ecuador v Croatia",
+      "2034 FIFA World Cup Match 70, Norway v Ivory Coast"
+    ],
+    "start time": "+2034-11-12T00:00:00Z",
+    "end time": "+2034-11-27T00:00:00Z"
+  }
+}

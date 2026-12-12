@@ -1,0 +1,491 @@
+{
+  "Loïs Openda": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "place of birth": "Liège",
+    "country of citizenship": [
+      "Belgium",
+      "Democratic Republic of the Congo"
+    ],
+    "date of birth": "+2000-02-16T00:00:00Z",
+    "country for sport": "Belgium",
+    "member of sports team": [
+      {
+        "Club Brugge K.V.": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2020-07-22T00:00:00Z"
+        }
+      },
+      {
+        "SBV Vitesse": {
+          "start time": "+2020-07-22T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "R.C. Lens": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-07-14T00:00:00Z"
+        }
+      },
+      {
+        "RB Leipzig": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "number of matches played/races/starts": 175,
+          "number of points/goals/set scored": 87,
+          "sport number": "17"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 56,
+          "sport number": "9"
+        }
+      },
+      {
+        "FC Bayern München": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Belgium men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Club Brugge K.V.": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2020-07-22T00:00:00Z"
+        }
+      },
+      {
+        "SBV Vitesse": {
+          "start time": "+2020-07-22T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z"
+        }
+      },
+      {
+        "R.C. Lens": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-07-14T00:00:00Z"
+        }
+      },
+      {
+        "RB Leipzig": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern München": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Liège": {
+          "start time": "+2000-02-16T00:00:00Z",
+          "end time": "+2018-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bruges": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2020-07-22T00:00:00Z"
+        }
+      },
+      {
+        "Arnhem": {
+          "start time": "+2020-07-22T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lens": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-07-14T00:00:00Z"
+        }
+      },
+      {
+        "Leipzig": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "sport": "association football",
+    "image": {
+      "2023-10-04 Fußball, Männer, UEFA Champions League, RB Leipzig - Manchester City FC 1DX 2703 (Loïs Openda).jpg": {
+        "media legend": "{'text': 'Loïs Openda (2023)', 'language': 'cs'}"
+      }
+    },
+    "work period (start)": "+2018-00-00T00:00:00Z",
+    "height": "1.75 metre",
+    "given name": "Loïs",
+    "family name": "Openda",
+    "languages spoken, written or signed": [
+      "French",
+      "Dutch",
+      "German",
+      "English"
+    ],
+    "birth name": "{'text': 'Ikoma-Loïs Openda', 'language': 'fr'}",
+    "name in native language": "{'text': 'Loïs Openda', 'language': 'nl'}",
+    "native language": "French",
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2023–24 Bundesliga": {
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "2024–25 Bundesliga": {
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "2025–26 Bundesliga": {
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "2026–27 Bundesliga": {
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "2027–28 Bundesliga": {
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2030–31 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2031–32 Premier League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2032–33 Bundesliga": {
+          "member of sports team": "FC Bayern München"
+        }
+      },
+      {
+        "2033–34 Bundesliga": {
+          "member of sports team": "FC Bayern München"
+        }
+      },
+      {
+        "2024–25 UEFA Champions League": {
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "FC Bayern München"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2020-07-22T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2020-07-22T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2023-07-14T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2023-07-14T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2023-07-14T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bundesliga Player of the Month": {
+          "point in time": [
+            "+2024-09-00T00:00:00Z",
+            "+2027-02-00T00:00:00Z"
+          ],
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Belgium Golden Shoe": {
+          "point in time": "+2026-01-00T00:00:00Z",
+          "conferred by": "Het Laatste Nieuws"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2029-11-00T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Belgian Professional Footballer of the Year": {
+          "point in time": "+2026-05-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship Team of the Tournament": {
+          "point in time": "+2032-07-15T00:00:00Z",
+          "statement is subject of": "UEFA Euro 2032"
+        }
+      },
+      {
+        "FIFA World Cup Silver Boot": {
+          "point in time": "+2034-12-20T00:00:00Z",
+          "statement is subject of": "2034 FIFA World Cup",
+          "conferred by": "FIFA"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": [
+            "+2026-06-00T00:00:00Z",
+            "+2028-06-00T00:00:00Z"
+          ],
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "246": {
+          "date of the first one": "+2018-08-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "domestic leagues and cups (all clubs combined)"
+        }
+      },
+      {
+        "47": {
+          "date of the first one": "+2022-09-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Belgium men's national association football team",
+          "point in time": "+2034-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 2,
+    "child": [
+      "Noah Openda",
+      "Lina Openda"
+    ],
+    "spouse": "Clara Dubois",
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Beats by Dre",
+      "Proximus"
+    ],
+    "social media followers": [
+      {
+        "2500000": {
+          "Instagram username": "loisopenda",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4500000": {
+          "Instagram username": "loisopenda",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6100000": {
+          "Instagram username": "loisopenda",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "position held": {
+      "UNICEF Goodwill Ambassador": {
+        "start time": "+2031-06-01T00:00:00Z"
+      }
+    },
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "Belgian people of Congolese descent"
+    ],
+    "field of work": "association football",
+    "religion or worldview": "Christianity",
+    "mass": "78 kilogram",
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "17": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern München"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Lior Morier": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2023-07-14T00:00:00Z",
+          "member of sports team": "R.C. Lens"
+        }
+      },
+      {
+        "Emeric Corovski": {
+          "start time": "+2023-07-14T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Nuno Falardi": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Pascoe Darini": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern München"
+        }
+      }
+    ]
+  }
+}

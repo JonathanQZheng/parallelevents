@@ -1,0 +1,76 @@
+{
+  "Ross Cameron": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": [
+      "+1990-04-15T00:00:00Z"
+    ],
+    "place of birth": "Aberdeen",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "Scottish Gaelic"
+    ],
+    "native language": "English",
+    "given name": "Ross",
+    "family name": "Cameron",
+    "occupation": [
+      "politician",
+      "environmental activist"
+    ],
+    "position held": [
+      {
+        "Chief Representative of the Scottish Green Party": {
+          "start time": "+2039-09-01T00:00:00Z",
+          "member of political party": "Scottish Green Party"
+        }
+      },
+      {
+        "Member of the 63rd UK Parliament": {
+          "start time": "+2040-07-04T00:00:00Z",
+          "electoral district": "Glasgow Central",
+          "elected in": "2040 UK general election",
+          "parliamentary group": "Scottish Green Party"
+        }
+      }
+    ],
+    "member of political party": "Scottish Green Party",
+    "candidacy in election": [
+      {
+        "2040 UK general election": {
+          "electoral district": "Glasgow Central",
+          "represents": "Scottish Green Party",
+          "votes received": 7500
+        }
+      }
+    ],
+    "work location": "Edinburgh",
+    "educated at": [
+      "University of Edinburgh",
+      "Glasgow High School"
+    ],
+    "official website": "https://rosscameron.org",
+    "X (Twitter) username": "rosscamerongreen",
+    "Facebook username": "RossCameronGreen",
+    "social media followers": [
+      {
+        "15000": {
+          "point in time": "+2035-01-01T00:00:00Z"
+        }
+      },
+      {
+        "30000": {
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Fiona Cameron": {
+        "start time": "+2020-06-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Green Advocate Medal"
+  }
+}

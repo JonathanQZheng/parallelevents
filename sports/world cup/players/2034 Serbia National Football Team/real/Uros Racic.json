@@ -1,0 +1,393 @@
+{
+  "Uroš Račić": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1998-03-17T00:00:00Z",
+    "place of birth": "Kraljevo",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "country of citizenship": "Serbia",
+    "sport": "association football",
+    "work period (start)": "+2016-03-13T00:00:00Z",
+    "languages spoken, written or signed": "Serbian",
+    "country for sport": "Serbia",
+    "family name": "Q56546828",
+    "given name": "Uroš",
+    "mass": "81 kilogram",
+    "sport number": [
+      {
+        "18": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Rio Ave FC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Serbia men's national football team"
+        }
+      }
+    ],
+    "image": {
+      "Zen-CZ (10).jpg": {
+        "point in time": "+2018-02-07T00:00:00Z"
+      }
+    },
+    "member of sports team": [
+      {
+        "FK Crvena zvezda": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 132,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Valencia CF Mestalla": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "C.D. Tenerife": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "SSC Napoli": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 170,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Rio Ave FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 106,
+          "number of points/goals/set scored": 8
+        }
+      },
+      "Serbia national under-21 football team",
+      {
+        "Serbia men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 91,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Valencia CF": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SSC Napoli": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rio Ave FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Valencia": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Naples": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vila do Conde": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serbian SuperLiga": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2022-11-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Wouter Velberg": {
+          "start time": "+2025-09-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "Zoran Galurek": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Valencia CF Mestalla"
+        }
+      },
+      {
+        "Ulric Morstrom": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Niklas Tavard": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Gideon Frelssen": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Valencia CF Mestalla"
+        }
+      },
+      {
+        "Yorick Brenetti": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "Leandro Selado": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Valencia CF Mestalla"
+        }
+      },
+      {
+        "Jovan Zavini": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Rio Ave FC"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship": {
+          "member of sports team": "Serbia national under-21 football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Serbia men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Serbia men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2026–27 Serie A": {
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "2027–28 Serie A": {
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "2028–29 Serie A": {
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "2029–30 Serie A": {
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "2030–31 Serie A": {
+          "member of sports team": "SSC Napoli"
+        }
+      },
+      {
+        "2031–32 Primeira Liga": {
+          "member of sports team": "Rio Ave FC"
+        }
+      },
+      {
+        "2032–33 Primeira Liga": {
+          "member of sports team": "Rio Ave FC"
+        }
+      },
+      {
+        "2033–34 Primeira Liga": {
+          "member of sports team": "Rio Ave FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "42": {
+          "date of the first one": "+2016-03-13T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "league or competition": "all competitions (club + international)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "50000": {
+          "Instagram username": "urosracic",
+          "point in time": "+2023-12-31T00:00:00Z"
+        }
+      },
+      {
+        "90000": {
+          "Instagram username": "urosracic",
+          "point in time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "150000": {
+          "Instagram username": "urosracic",
+          "point in time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "220000": {
+          "Instagram username": "urosracic",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade"
+    ],
+    "spouse": "Milena Janković",
+    "child": [
+      "Filip Račić"
+    ],
+    "award received": [
+      {
+        "Serbian Footballer of the Year": {
+          "point in time": [
+            "+2027-12-10T00:00:00Z",
+            "+2029-12-10T00:00:00Z"
+          ],
+          "conferred by": "Football Association of Serbia"
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": "+2028-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      }
+    ]
+  }
+}

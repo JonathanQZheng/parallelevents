@@ -1,0 +1,380 @@
+{
+  "Yang Kyung-ho": {
+    "instance of": "human",
+    "date of birth": "+2018-05-25T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "Instagram username": "yang.kyunghox",
+    "country of citizenship": "South Korea",
+    "given name": "Kyung-ho",
+    "family name": "Yang",
+    "name in native language": {
+      "text": "양경호",
+      "language": "ko"
+    },
+    "height": {
+      "179 centimetre": {
+        "point in time": "+2038-00-00T00:00:00Z"
+      }
+    },
+    "place of birth": "Busan",
+    "country for sport": "South Korea",
+    "image": {
+      "Celtic-20400722-062 (cropped).jpg": {
+        "point in time": "+2040-07-22T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Yang Kyung-ho with Celtic in 2040",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Gangwon FC": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-07-00T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2044-07-00T00:00:00Z",
+          "number of matches played/races/starts": 122,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 137,
+          "number of points/goals/set scored": 34
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "South Korea national under-23 football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "South Korea men's national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 18
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Gangwon FC": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2044-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Busan": {
+          "start time": "+2018-05-25T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Chuncheon": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2044-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "K League 1": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2039-07-00T00:00:00Z",
+          "end time": "+2044-07-00T00:00:00Z"
+        }
+      },
+      {
+        "English Premier League": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 AFC U-23 Asian Cup": {
+          "member of sports team": "South Korea national under-23 football team"
+        }
+      },
+      {
+        "2039 AFC Asian Cup": {
+          "member of sports team": "South Korea men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification – AFC": {
+          "member of sports team": "South Korea men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification – AFC": {
+          "member of sports team": "South Korea men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047–32 UEFA Europa League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048–33 La Liga": {
+          "member of sports team": "Villarreal CF",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2049–34 La Liga": {
+          "member of sports team": "Villarreal CF",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification – AFC": {
+          "member of sports team": "South Korea men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "South Korea men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Jarek Ruvovic": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-03-10T00:00:00Z",
+          "member of sports team": "Gangwon FC"
+        }
+      },
+      {
+        "Hektor Tavani": {
+          "start time": "+2038-03-10T00:00:00Z",
+          "end time": "+2039-07-01T00:00:00Z",
+          "member of sports team": "Gangwon FC"
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Leandro Rondado": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "Soren Mendens": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "right winger",
+      "attacking midfielder"
+    ],
+    "footedness": "right-footedness",
+    "languages spoken, written or signed": [
+      "Korean",
+      "English",
+      "Spanish"
+    ],
+    "native language": "Korean",
+    "total goals in career": [
+      {
+        "86": {
+          "date of the first one": "+2037-06-19T00:00:00Z",
+          "date of the latest one": "+2050-05-14T00:00:00Z",
+          "league or competition": "club football"
+        }
+      },
+      {
+        "18": {
+          "date of the first one": "+2041-10-11T00:00:00Z",
+          "date of the latest one": "+2050-06-08T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "K League 1 Young Player of the Year": {
+          "point in time": "+2038-10-18T00:00:00Z",
+          "conferred by": "K League"
+        }
+      },
+      {
+        "Scottish Premiership Team of the Season": {
+          "point in time": [
+            "+2040-05-19T00:00:00Z",
+            "+2042-05-18T00:00:00Z"
+          ],
+          "conferred by": "Scottish Professional Football League"
+        }
+      },
+      {
+        "South Korea Footballer of the Year": {
+          "point in time": [
+            "+2045-12-01T00:00:00Z",
+            "+2049-12-01T00:00:00Z"
+          ],
+          "conferred by": "Korea Football Association"
+        }
+      },
+      {
+        "Leicester City Player of the Season": {
+          "point in time": "+2047-05-20T00:00:00Z",
+          "conferred by": "Leicester City F.C."
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Yang Min-ji"
+    ],
+    "spouse": "Park Soo-jin",
+    "religion or worldview": "None",
+    "sponsor": [
+      "Nike",
+      "Samsung Electronics",
+      "Red Bull"
+    ],
+    "social media followers": [
+      {
+        "90000": {
+          "Instagram username": "yang.kyunghox",
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "yang.kyunghox",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "590000": {
+          "Instagram username": "yang.kyunghox",
+          "point in time": "+2046-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "Instagram username": "yang.kyunghox",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "South Korea men's national football team"
+        }
+      }
+    ]
+  }
+}

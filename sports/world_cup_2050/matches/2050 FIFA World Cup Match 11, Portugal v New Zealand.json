@@ -1,0 +1,270 @@
+{
+  "2050 FIFA World Cup Match 11, Portugal v New Zealand": {
+    "participating team": [
+      {
+        "Portugal men's national football team": {
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "Xi’an Olympic Sports Center Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "11"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Portugal men's national football team",
+    "part of": "2050 FIFA World Cup Group F",
+    "topic's main template": "Q123456789",
+    "competition class": "men's association football",
+    "attendance": 65281,
+    "referee": [
+      {
+        "Hugo Villaneda": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Julien Baston": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Oleksandr Petrov": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Tyler Wensley": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Autumn Greaves": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-12T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-12T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Adriano Monteiro": {
+          "applies to part": "Portugal men's national football team",
+          "match interval": "first half",
+          "match time of event": "22 minute",
+          "score method": "left-footed shot"
+        }
+      },
+      {
+        "Alexandre Peixoto": {
+          "applies to part": "Portugal men's national football team",
+          "match interval": "first half",
+          "match time of event": "29 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Marco Estrela": {
+          "applies to part": "Portugal men's national football team",
+          "match interval": "second half",
+          "match time of event": "54 minute",
+          "score method": "right-footed shot"
+        }
+      }
+    ],
+    "schematic": "POR-NZL 2050-06-12.svg",
+    "image": "Portugal vs New Zealand WC2050 Match 11.jpg",
+    "participant": [
+      {
+        "André Sequeira": {
+          "sport number": 26,
+          "member of sports team": "Portugal men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Filipe Lacerda": {
+          "sport number": 3,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Diogo Caldeira": {
+          "sport number": 4,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Kévin Silva": {
+          "sport number": 23,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Pedro Carvalhal": {
+          "sport number": 10,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Marco Estrela": {
+          "sport number": 11,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Rodrigo Tavares": {
+          "sport number": 16,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "João Coutinho": {
+          "sport number": 20,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Henrique Moura": {
+          "sport number": 17,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Fábio Cordeiro": {
+          "sport number": 6,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Lucas Abreu": {
+          "sport number": 19,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Alexandre Peixoto": {
+          "sport number": 7,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Adriano Monteiro": {
+          "sport number": 24,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Mateus Mendes": {
+          "sport number": 21,
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "Jacob Te Aho": {
+          "sport number": 24,
+          "member of sports team": "New Zealand men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Sven Veldkamp": {
+          "sport number": 4,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Mikaere Sato": {
+          "sport number": 22,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Luciano Bertocchi": {
+          "sport number": 14,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Josh Farrell-Da Silva": {
+          "sport number": 7,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Micah Sheppard": {
+          "sport number": 11,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Marko Kovacevic": {
+          "sport number": 10,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Taine Papadopoulos": {
+          "sport number": 23,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Tommy Carter": {
+          "sport number": 6,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Tevita Faalogo": {
+          "sport number": 15,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Noah Harwood": {
+          "sport number": 12,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Liam Chen": {
+          "sport number": 25,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Isaac Jones": {
+          "sport number": 16,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      },
+      {
+        "Caleb Redpath": {
+          "sport number": 2,
+          "member of sports team": "New Zealand men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Adriano Monteiro": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

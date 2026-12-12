@@ -1,0 +1,467 @@
+{
+  "Abdou Diallo": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1996-05-04T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Tours",
+    "country of citizenship": [
+      "France",
+      "Senegal"
+    ],
+    "position played on team / speciality": [
+      "centre-back",
+      "defender"
+    ],
+    "member of sports team": [
+      {
+        "S.V. Zulte Waregem": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "AS Monaco FC": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-16 association football team": {
+          "start time": "+2011-01-01T00:00:00Z",
+          "end time": "+2012-01-01T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-17 association football team": {
+          "start time": "+2012-01-01T00:00:00Z",
+          "end time": "+2013-01-01T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-18 association football team": {
+          "start time": "+2013-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-19 association football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 1
+        }
+      },
+      "France national under-21 association football team",
+      {
+        "RB Leipzig": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-06-00T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2019-07-16T00:00:00Z",
+          "end time": "+2023-08-15T00:00:00Z",
+          "number of matches played/races/starts": 50,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "RUMA SPORTİNG SAİNT FC": {
+          "start time": "+2023-08-15T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 118,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Los Angeles Galaxy": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Senegal men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "RUMA SPORTİNG SAİNT FC": {
+          "start time": "+2023-08-15T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles Galaxy": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Paris": {
+          "start time": "+2019-07-16T00:00:00Z",
+          "end time": "+2023-08-15T00:00:00Z"
+        }
+      },
+      {
+        "Saint-Louis": {
+          "start time": "+2023-08-15T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship qualification Group 9": {
+          "member of sports team": "France national under-21 association football team"
+        }
+      },
+      {
+        "2025 CAF Africa Cup of Nations": {
+          "member of sports team": "Senegal national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification CAF Group A": {
+          "member of sports team": "Senegal national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Senegal national association football team"
+        }
+      },
+      {
+        "2028 CAF Africa Cup of Nations": {
+          "member of sports team": "Senegal national association football team"
+        }
+      },
+      {
+        "2029–30 Scottish Premiership": {
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification CAF Group D": {
+          "member of sports team": "Senegal national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Senegal national association football team"
+        }
+      },
+      {
+        "2031–32 Major League Soccer": {
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      },
+      {
+        "2033 CAF Africa Cup of Nations": {
+          "member of sports team": "Senegal national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification CAF Group C": {
+          "member of sports team": "Senegal national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Senegal men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      "Bundesliga",
+      {
+        "Ligue 1": {
+          "start time": "+2019-07-16T00:00:00Z",
+          "end time": "+2023-08-15T00:00:00Z"
+        }
+      },
+      {
+        "Senegal Premier League": {
+          "start time": "+2023-08-15T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "CAF Africa Cup of Nations": {
+          "start time": "+2025-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "mass": "72 kilogram",
+    "height": "183 centimetre",
+    "sport number": [
+      {
+        "34": {
+          "start time": "+2019-07-16T00:00:00Z",
+          "end time": "+2023-08-15T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "20": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Senegal men's national football team"
+        }
+      }
+    ],
+    "given name": "Abdou",
+    "family name": "Diallo",
+    "work period (start)": "+2014-00-00T00:00:00Z",
+    "languages spoken, written or signed": [
+      "French",
+      "English"
+    ],
+    "image": {
+      "Onze du Senegal (cropped).jpg": {
+        "point in time": "+2022-02-02T00:00:00Z"
+      },
+      "Diallo_Celtic_2030.jpg": {
+        "point in time": "+2030-03-10T00:00:00Z",
+        "media legend": [
+          "{'text': 'Abdou Diallo playing for Celtic in 2030', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "abdou.lakhad.diallo",
+    "religion or worldview": "Islam",
+    "country for sport": [
+      "Senegal",
+      "France"
+    ],
+    "total goals in career": [
+      {
+        "19": {
+          "date of the first one": "+2014-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All professional competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "455": {
+          "date of the first one": "+2014-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All professional competitions"
+        }
+      }
+    ],
+    "spouse": "Aminata Diouf",
+    "child": [
+      "Souleymane Diallo"
+    ],
+    "head coach": [
+      {
+        "Cyprian Lundell": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "S.V. Zulte Waregem"
+        }
+      },
+      {
+        "Lorcan Selani": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2022-09-08T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Dorian Corard": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-08-15T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Emeric Corovski": {
+          "start time": "+2022-09-08T00:00:00Z",
+          "end time": "+2023-06-01T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Kasimir Falovic": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "S.V. Zulte Waregem"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Anselm Haldville": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Horatio Larville": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Mirko Larurek": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "S.V. Zulte Waregem"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Omar Larell": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "S.V. Zulte Waregem"
+        }
+      },
+      {
+        "Valentin Dellberg": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles Galaxy"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Scottish Premiership Team of the Year": {
+          "point in time": [
+            "+2028-05-01T00:00:00Z",
+            "+2029-05-01T00:00:00Z"
+          ],
+          "conferred by": "Scottish Professional Footballers' Association"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2032-07-17T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Orange",
+      "Puma"
+    ],
+    "footedness": "left-footedness",
+    "ethnic group": "Senegalese",
+    "field of work": "association football",
+    "X (Twitter) username": {
+      "AbdouDialloOfficial": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2025-01-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "1800000": {
+          "Instagram username": "abdou.lakhad.diallo",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2700000": {
+          "Instagram username": "abdou.lakhad.diallo",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3200000": {
+          "Instagram username": "abdou.lakhad.diallo",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

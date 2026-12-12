@@ -1,0 +1,434 @@
+{
+  "Jamal Musiala": {
+    "instance of": "human",
+    "date of birth": "+2003-02-26T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "place of birth": "Stuttgart",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "country for sport": [
+      "England",
+      "Germany"
+    ],
+    "country of citizenship": [
+      "Germany",
+      "United Kingdom"
+    ],
+    "native language": [
+      "German",
+      "English"
+    ],
+    "name in native language": "{'text': 'Jamal Musiala', 'language': 'de'}",
+    "given name": "Jamal",
+    "family name": "Musiala",
+    "languages spoken, written or signed": [
+      "German",
+      "English"
+    ],
+    "height": "184 centimetre",
+    "Munzinger Sport number": "01000010532",
+    "mass": "72 kilogram",
+    "footedness": "right-footedness",
+    "religion or worldview": "Islam",
+    "employer": [
+      {
+        "FC Bayern Munich": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City FC": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Bayern Munich II": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 320,
+          "number of points/goals/set scored": 94
+        }
+      },
+      {
+        "Real Madrid CF": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 163,
+          "number of points/goals/set scored": 46
+        }
+      },
+      {
+        "New York City FC": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 23
+        }
+      },
+      {
+        "Germany men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 118,
+          "number of points/goals/set scored": 39
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2020": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Germany men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Germany men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025–26 UEFA Champions League": {
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "2032 MLS season": {
+          "member of sports team": "New York City FC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Amira Weber",
+    "child": [
+      "Lina Musiala",
+      "David Musiala"
+    ],
+    "residence": [
+      {
+        "Munich": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bayerischer Sportpreis": {
+          "point in time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga Player of the Season": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2027-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Team of the Year": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "Union of European Football Associations"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2030-00-00T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "German Footballer of the Year": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2027-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "La Liga Best Foreign Player": {
+          "point in time": "+2029-00-00T00:00:00Z"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League Midfielder of the Season": {
+          "point in time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup Silver Ball": {
+          "point in time": "+2030-07-15T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "163": {
+          "date of the first one": "+2020-06-20T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "39": {
+          "date of the first one": "+2021-03-25T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Germany men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "320": {
+          "point in time": "+2028-06-30T00:00:00Z",
+          "league or competition": "FC Bayern Munich"
+        }
+      },
+      {
+        "163": {
+          "point in time": "+2032-06-30T00:00:00Z",
+          "league or competition": "Real Madrid CF"
+        }
+      },
+      {
+        "74": {
+          "point in time": "+2034-12-01T00:00:00Z",
+          "league or competition": "New York City FC"
+        }
+      },
+      {
+        "118": {
+          "point in time": "+2034-12-01T00:00:00Z",
+          "league or competition": "Germany men's national association football team"
+        }
+      }
+    ],
+    "image": {
+      "Jamal Musiala 2022 (cropped).jpg": {
+        "point in time": "+2022-07-30T00:00:00Z",
+        "media legend": "{'text': 'Jamal Musiala (2023)', 'language': 'cs'}"
+      }
+    },
+    "social media followers": [
+      {
+        "113012": {
+          "point in time": "+2022-02-28T00:00:00Z"
+        }
+      },
+      {
+        "390440": {
+          "point in time": "+2023-02-08T00:00:00Z"
+        }
+      },
+      {
+        "4300000": {
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "9700000": {
+          "point in time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "17000000": {
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Red Bull",
+      "Samsung"
+    ],
+    "pseudonym": [
+      "Bambi",
+      "JM42"
+    ],
+    "short name": "{'text': 'Musiala', 'language': 'de'}",
+    "birth name": "{'text': 'Jamal Musiala', 'language': 'de'}",
+    "head coach": [
+      {
+        "Yorick Brenberg": {
+          "start time": "+2021-07-05T00:00:00Z",
+          "end time": "+2023-07-18T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Horatio Laretti": {
+          "start time": "+2023-07-18T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Wilmer Selini": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Zoran Stromberg": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Horatio Kastanu": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Nando Tavez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Real Madrid CF"
+        }
+      },
+      {
+        "Quillon Corsma": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "New York City FC"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Germany men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "Lars Bjørnsson": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Lars",
+    "date of birth": "+1993-02-14T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Denmark"
+    ],
+    "place of birth": "Ærøskøbing",
+    "family name": "Bjørnsson",
+    "work period (start)": "+2012-00-00T00:00:00Z",
+    "different from": {
+      "Lars Bjørnsson": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Danish",
+      "English",
+      "German"
+    ],
+    "image": "Lars_Bjørnsson_referee.jpg",
+    "country for sport": "Denmark"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "Oliver Grant": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": [
+      "+1990-03-15T00:00:00Z"
+    ],
+    "place of birth": "Manchester",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "French"
+    ],
+    "native language": "English",
+    "given name": "Oliver",
+    "family name": "Grant",
+    "occupation": [
+      "politician",
+      "lawyer"
+    ],
+    "position held": [
+      {
+        "member of the 60th Parliament of the United Kingdom": {
+          "start time": "+2029-07-04T00:00:00Z",
+          "end time": "+2034-07-06T00:00:00Z",
+          "elected in": "2029 United Kingdom general election",
+          "electoral district": "Manchester Central",
+          "parliamentary term": "60th Parliament of the United Kingdom",
+          "parliamentary group": "Conservative Party",
+          "end cause": "dissolution of parliament"
+        }
+      },
+      {
+        "member of the 62nd Parliament of the United Kingdom": {
+          "electoral district": "Manchester Central",
+          "elected in": "2038 United Kingdom general election",
+          "parliamentary group": "Conservative Party",
+          "start time": "+2038-10-14T00:00:00Z",
+          "parliamentary term": "62nd Parliament of the United Kingdom",
+          "end time": "+2040-07-04T00:00:00Z",
+          "end cause": "dissolution of parliament"
+        }
+      },
+      {
+        "Leader of the Conservative Party": {
+          "start time": "+2038-09-30T00:00:00Z",
+          "replaces": "Harriet Doyle"
+        }
+      },
+      {
+        "Prime Minister of the United Kingdom": {
+          "start time": "+2038-10-15T00:00:00Z",
+          "replaces": "Alex Parker",
+          "series ordinal": "84",
+          "member of cabinet": "Grant ministry"
+        }
+      },
+      {
+        "First Lord of the Treasury": {
+          "start time": "+2038-10-15T00:00:00Z",
+          "replaces": "Alex Parker"
+        }
+      },
+      {
+        "Minister for the Civil Service": {
+          "start time": "+2038-10-15T00:00:00Z",
+          "replaces": "Alex Parker"
+        }
+      },
+      {
+        "Minister for the Union": {
+          "start time": "+2038-10-15T00:00:00Z",
+          "replaces": "Alex Parker"
+        }
+      },
+      {
+        "member of the 63rd Parliament of the United Kingdom": {
+          "elected in": "2040 United Kingdom general election",
+          "start time": "+2040-07-04T00:00:00Z",
+          "parliamentary term": "63rd Parliament of the United Kingdom",
+          "electoral district": "Manchester Central",
+          "parliamentary group": "Conservative Party"
+        }
+      }
+    ],
+    "member of political party": "Conservative Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Conservative Party",
+          "votes received": 36834
+        }
+      },
+      {
+        "2038 United Kingdom general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Conservative Party",
+          "votes received": 35500,
+          "results": "elected",
+          "ranking": 1
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Manchester",
+      "London School of Economics"
+    ],
+    "official website": "https://www.olivergrant.com",
+    "X (Twitter) username": "OliverGrantMP",
+    "Facebook username": "OliverGrantOfficial",
+    "social media followers": [
+      {
+        "1240000": {
+          "point in time": "+2040-07-01T00:00:00Z"
+        }
+      },
+      {
+        "890000": {
+          "point in time": "+2039-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Grant": {
+        "start time": "+2015-06-20T00:00:00Z",
+        "number of children": 3
+      }
+    },
+    "number of children": 3,
+    "award received": [
+      "Order of the British Empire",
+      "Conservative Party Leadership Award"
+    ]
+  }
+}

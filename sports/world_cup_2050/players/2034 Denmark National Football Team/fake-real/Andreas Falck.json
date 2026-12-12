@@ -1,0 +1,306 @@
+{
+  "Andreas Falck": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": {
+      "Andreas": {
+        "series ordinal": "1"
+      }
+    },
+    "family name": "Falck",
+    "occupation": "association football player",
+    "date of birth": "+2015-01-16T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Kingdom of Denmark": {
+          "start time": "+2015-01-16T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Denmark",
+    "place of birth": "Denmark",
+    "residence": [
+      {
+        "Copenhagen": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Brøndby IF": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "competition class": "Danish Superliga",
+          "number of matches played/races/starts": 405,
+          "number of points/goals/set scored": 102
+        }
+      },
+      {
+        "FC Roskilde": {
+          "start time": "+2034-01-31T00:00:00Z",
+          "end time": "+2035-06-30T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Denmark men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Brøndby IF": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Danish Superliga": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Danish Cup": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "right-back"
+    ],
+    "sport": "association football",
+    "image": {
+      "Andreas Falck, FC Salzburg gegen Brøndby IF (Championsleague Play off Hinspiel 17. August 2037).jpg": {
+        "point in time": "+2037-08-17T00:00:00Z",
+        "media legend": [
+          "{'text': 'Andreas Falck in UEFA Champions League playoff, 2037', 'language': 'en'}"
+        ]
+      }
+    },
+    "participant in": [
+      {
+        "2044 Danish Cup Final": {
+          "member of sports team": "Brøndby IF"
+        }
+      },
+      {
+        "2043–28 Danish Superliga": {
+          "member of sports team": "Brøndby IF"
+        }
+      },
+      {
+        "2048–33 UEFA Europa League": {
+          "member of sports team": "Brøndby IF"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification – UEFA": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Denmark men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Euro 2044 qualifying": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2048 qualifying": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Denmark men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "405": {
+          "league or competition": "Danish Superliga",
+          "date of the first one": "+2034-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "102": {
+          "league or competition": "Danish Superliga",
+          "date of the first one": "+2034-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      },
+      {
+        "78": {
+          "league or competition": "Denmark men's national association football team",
+          "date of the first one": "+2041-03-26T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "point in time": "+2050-12-18T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "102": {
+          "date of the first one": "+2034-03-01T00:00:00Z",
+          "date of the latest one": "+2050-11-10T00:00:00Z",
+          "league or competition": "Danish Superliga"
+        }
+      },
+      {
+        "15": {
+          "date of the first one": "+2042-03-28T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "Denmark men's national association football team"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Danish",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "native language": "Danish",
+    "height": "188 centimetre",
+    "mass": "82 kilogram",
+    "spouse": "Sofie Lund",
+    "child": [
+      "Mikkel Falck",
+      "Sara Falck"
+    ],
+    "number of children": 2,
+    "head coach": [
+      {
+        "Dorian Bermann": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Brøndby IF"
+        }
+      },
+      {
+        "Umberto Ostez": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-06-01T00:00:00Z",
+          "member of sports team": "Brøndby IF"
+        }
+      },
+      {
+        "Dorian Bermann": {
+          "start time": "+2042-06-01T00:00:00Z",
+          "member of sports team": "Brøndby IF"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "8500": {
+          "Instagram username": "andreasfalck",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "24000": {
+          "Instagram username": "andreasfalck",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "87000": {
+          "Instagram username": "andreasfalck",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Brøndby IF Player of the Year": {
+          "point in time": [
+            "+2043-12-15T00:00:00Z",
+            "+2047-12-15T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Danish Superliga Team of the Year": {
+          "point in time": [
+            "+2044-06-01T00:00:00Z",
+            "+2046-06-01T00:00:00Z"
+          ]
+        }
+      }
+    ],
+    "religion or worldview": "Evangelical Lutheran Church in Denmark",
+    "pseudonym": [
+      "Falcken",
+      "Dre Falck"
+    ],
+    "X (Twitter) username": "andreasfalck",
+    "Facebook username": "andreasfalckofficial",
+    "Instagram username": "andreasfalck",
+    "position held": {
+      "Brøndby IF captain": {
+        "start time": "+2048-07-01T00:00:00Z"
+      }
+    },
+    "field of work": "association football",
+    "sponsor": [
+      "Nike",
+      "Carlsberg",
+      "Hummel"
+    ],
+    "ethnic group": "Danes",
+    "signature": "Signature of Andreas Falck.svg",
+    "name in native language": "{'text': 'Andreas Falck', 'language': 'da'}",
+    "birth name": "{'text': 'Andreas Falck', 'language': 'da'}",
+    "date of marriage": "+2045-06-21T00:00:00Z",
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Denmark men's national football team"
+        }
+      }
+    ]
+  }
+}

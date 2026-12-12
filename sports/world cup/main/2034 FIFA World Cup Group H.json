@@ -1,0 +1,68 @@
+{
+  "2034 FIFA World Cup Group H": {
+    "instance of": "group during sports competition",
+    "part of": "2034 FIFA World Cup",
+    "country": "Saudi Arabia",
+    "competition class": "men's association football",
+    "sport": "association football",
+    "point in time": "+2034-00-00T00:00:00Z",
+    "organizer": "FIFA",
+    "participating team": [
+      {
+        "Senegal men's national football team": {
+          "ranking": 1,
+          "number of matches played/races/starts": 3,
+          "number of wins": 2,
+          "number of draws/ties": 1,
+          "number of losses": 0,
+          "number of points/goals/set scored": 7,
+          "number of points/goals conceded": 3
+        }
+      },
+      {
+        "Australia men's national soccer team": {
+          "ranking": 2,
+          "number of matches played/races/starts": 3,
+          "number of wins": 1,
+          "number of draws/ties": 1,
+          "number of losses": 1,
+          "number of points/goals/set scored": 5,
+          "number of points/goals conceded": 3
+        }
+      },
+      {
+        "Ukraine men's national football team": {
+          "ranking": 3,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 2,
+          "number of losses": 1,
+          "number of points/goals/set scored": 2,
+          "number of points/goals conceded": 5
+        }
+      },
+      {
+        "Belgium men's national football team": {
+          "ranking": 4,
+          "number of matches played/races/starts": 3,
+          "number of wins": 0,
+          "number of draws/ties": 2,
+          "number of losses": 1,
+          "number of points/goals/set scored": 1,
+          "number of points/goals conceded": 4
+        }
+      }
+    ],
+    "topic's main template": "Q111676776",
+    "has part(s)": [
+      "2034 FIFA World Cup Match 15, Belgium v Ukraine",
+      "2034 FIFA World Cup Match 16, Senegal v Australia",
+      "2034 FIFA World Cup Match 39, Ukraine v Australia",
+      "2034 FIFA World Cup Match 40, Belgium v Senegal",
+      "2034 FIFA World Cup Match 63, Australia v Belgium",
+      "2034 FIFA World Cup Match 64, Ukraine v Senegal"
+    ],
+    "start time": "+2034-11-13T00:00:00Z",
+    "end time": "+2034-11-25T00:00:00Z"
+  }
+}

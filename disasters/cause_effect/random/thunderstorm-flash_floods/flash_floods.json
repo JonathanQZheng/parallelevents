@@ -1,0 +1,36 @@
+{
+  "2034 Germany Floods": {
+    "instance of": ["flood", "flash flood"],
+    "country": "Germany",
+    "location": [
+      "Bavaria",
+      "Passau",
+      "Danube River Valley"
+    ],
+    "number of deaths": 112,
+    "number of injured": 360,
+    "number of missing": 27,
+    "start time": "+2034-06-11T16:00:00Z",
+    "end time": "+2034-06-13T09:00:00Z",
+    "precipitation height": {
+      "248 millimeters": {
+        "start time": "+2034-06-11T16:00:00Z",
+        "end time": "+2034-06-12T09:00:00Z"
+      }
+    },
+    "coordinate location": "{'latitude': 48.574, 'longitude': 13.465, 'altitude': None, 'precision': 0.0002777777777777778, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "has cause": "mesoscale convective system",
+    "cost of damage": {
+      "3100000000 EUR": {
+        "sourcing circumstances": "initial estimate"
+      }
+    },
+    "image": "Passau Flash Flood 2034 aftermath.jpg",
+    "video": [
+      "Danube flooding in Passau 2034-06-11.webm",
+      "Emergency evacuation in Bavaria 2034-06-12.webm"
+    ],
+    "point in time": "+2034-06-11T00:00:00Z",
+    "on focus list of Wikimedia project": "WikiProject Natural disasters"
+  }
+}

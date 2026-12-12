@@ -1,0 +1,402 @@
+{
+  "Óscar Cortés": {
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "instance of": "human",
+    "date of birth": "+2003-05-03T00:00:00Z",
+    "place of birth": "Bogotá",
+    "country of citizenship": [
+      {
+        "Colombia": {
+          "start time": "+2003-05-03T00:00:00Z"
+        }
+      },
+      {
+        "Spain": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Óscar": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "height": "178 centimetre",
+    "mass": "70 kilogram",
+    "footedness": "right-footedness",
+    "position played on team / speciality": [
+      "midfielder",
+      "winger"
+    ],
+    "work period (start)": "+2021-01-01T00:00:00Z",
+    "participant in": [
+      {
+        "2023 FIFA U-20 World Cup": {
+          "member of sports team": "Colombia national under-20 football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team"
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Colombia men's national football team"
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "2028–29 UEFA Europa Conference League": {
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "2029 Copa América": {
+          "member of sports team": "Colombia men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team"
+        }
+      },
+      {
+        "2031–32 La Liga": {
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "2032–33 Copa del Rey": {
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Colombia men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Millonarios": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "number of matches played/races/starts": 147,
+          "number of points/goals/set scored": 41
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 26,
+          "acquisition transaction": "transfer",
+          "sport number": "14"
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 21,
+          "sport number": "8"
+        }
+      },
+      {
+        "Colombia men's national football team": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 20
+        }
+      },
+      {
+        "Colombia national under-20 football team": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2023-12-31T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Millonarios": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Categoría Primera A": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bogotá": {
+          "start time": "+2003-05-03T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Birmingham": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Valladolid": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Categoría Primera A Best Young Player": {
+          "point in time": "+2025-12-01T00:00:00Z",
+          "conferred by": "Dimayor"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2029-11-01T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "Colombian Footballer of the Year": {
+          "point in time": "+2030-12-15T00:00:00Z",
+          "conferred by": "El Espectador"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": "+2033-05-01T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "109": {
+          "date of the first one": "+2022-03-12T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "all clubs, all competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "323": {
+          "date of the first one": "+2021-07-15T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "top division club"
+        }
+      },
+      {
+        "78": {
+          "date of the first one": "+2022-09-23T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Colombia men's national football team"
+        }
+      }
+    ],
+    "spouse": "Isabella Ramírez",
+    "date of marriage": "+2031-06-20T00:00:00Z",
+    "child": [
+      "Lucía Cortés Ramírez",
+      "Mateo Cortés Ramírez"
+    ],
+    "number of children": 2,
+    "father": "Óscar Cortés Sr.",
+    "relative": [
+      {
+        "Camila Cortés": {
+          "kinship to subject": "sister"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "social media followers": [
+      {
+        "2100000": {
+          "Instagram username": "oscacortes",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4700000": {
+          "Instagram username": "oscacortes",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "9800000": {
+          "Instagram username": "oscacortes",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "oscacortes",
+    "X (Twitter) username": {
+      "oscacortes8": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2023-01-01T00:00:00Z"
+      }
+    },
+    "Facebook username": "oscacortesoficial",
+    "sponsor": [
+      "Nike",
+      "Aguila",
+      "Gatorade",
+      "Huawei"
+    ],
+    "signature": "Firma de Oscar Cortes.svg",
+    "field of work": "association football",
+    "image": {
+      "Oscar-Cortes-RealValladolid-2034.jpg": {
+        "point in time": "+2034-10-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Óscar Cortés playing for Real Valladolid in 2034', 'language': 'en'}",
+          "{'text': 'Óscar Cortés, jugador de Real Valladolid en 2034', 'language': 'es'}"
+        ]
+      }
+    },
+    "short name": "{'text': 'Óscar Cortés', 'language': 'es'}",
+    "name in native language": "{'text': 'Óscar Cortés', 'language': 'es'}",
+    "birth name": "{'text': 'Óscar Manuel Cortés', 'language': 'es'}",
+    "ethnic group": "Colombians",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "14": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "31": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Millonarios"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Colombia men's national football team"
+        }
+      }
+    ],
+    "pseudonym": [
+      "El Cafetero",
+      "La Joya de Bogotá"
+    ],
+    "head coach": [
+      {
+        "Emil Moranu": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Millonarios"
+        }
+      },
+      {
+        "Farid Mendberg": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Millonarios"
+        }
+      },
+      {
+        "Yusuf Wendini": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Vitor Mendard": {
+          "start time": "+2029-06-30T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Ulric Berescu": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Aston Villa F.C."
+        }
+      },
+      {
+        "Pascoe Zavssen": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-05-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Zeno Haldhoff": {
+          "start time": "+2034-05-01T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      }
+    ],
+    "significant event": [
+      "2034 FIFA World Cup",
+      "First Colombian to score in 3 consecutive World Cups"
+    ]
+  }
+}

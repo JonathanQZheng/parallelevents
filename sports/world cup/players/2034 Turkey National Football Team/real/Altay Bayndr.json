@@ -1,0 +1,400 @@
+{
+  "Altay Bayındır": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+1998-04-14T00:00:00Z",
+    "country of citizenship": "Turkey",
+    "member of sports team": [
+      {
+        "Fenerbahçe Istanbul": {
+          "start time": "+2019-07-00T00:00:00Z",
+          "end time": "+2023-09-01T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "MKE Ankaragücü": {
+          "start time": "+2015-02-00T00:00:00Z",
+          "end time": "+2019-07-00T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Turkey national under-17 football team": {
+          "start time": "+2014-08-00T00:00:00Z",
+          "end time": "+2014-08-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Turkey national under-19 football team": {
+          "start time": "+2017-02-00T00:00:00Z",
+          "end time": "+2017-02-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Turkey national under-20 football team": {
+          "start time": "+2018-06-00T00:00:00Z",
+          "end time": "+2018-06-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Turkey national under-21 football team": {
+          "start time": "+2018-03-00T00:00:00Z",
+          "end time": "+2020-10-00T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Turkey men's national football team": {
+          "start time": "+2021-05-00T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 63,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 158,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "place of birth": "Osmangazi",
+    "name in native language": "{'text': 'Altay Bayındır', 'language': 'tr'}",
+    "given name": "Altay",
+    "family name": "Bayındır",
+    "languages spoken, written or signed": "Turkish",
+    "native language": "Turkish",
+    "image": [
+      {
+        "Altay Bayındır (2021-22 Süper Lig) - Resim1.png": {
+          "media legend": [
+            "{'text': 'Altay Bayındır mit der Kapitänsbinde (Februar 2022)', 'language': 'de'}",
+            "{'text': \"Altay Bayındır with the captain's armband (February 2022)\", 'language': 'en'}",
+            "{'text': 'Altay Bayındır kaptan kolluğu ile (Şubat 2022)', 'language': 'tr'}"
+          ],
+          "point in time": "+2022-02-00T00:00:00Z",
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Altay Bayindir.jpg": {
+          "media legend": [
+            "{'text': 'Altay Bayındır (Oktober 2021)', 'language': 'de'}",
+            "{'text': 'Altay Bayındır (October 2021)', 'language': 'en'}",
+            "{'text': 'Altay Bayındır (Octubre de 2021)', 'language': 'es'}",
+            "{'text': 'Altay Bayındır (Ekim 2021)', 'language': 'tr'}"
+          ],
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "height": "1.98 metre",
+    "country for sport": "Turkey",
+    "sport number": [
+      {
+        "98": {
+          "member of sports team": "Fenerbahçe Istanbul",
+          "start time": "+2019-08-00T00:00:00Z",
+          "end time": "+2020-07-00T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Fenerbahçe Istanbul",
+          "start time": "+2020-09-00T00:00:00Z",
+          "end time": "+2023-08-00T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Manchester United F.C.",
+          "start time": "+2023-09-03T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "AS Roma",
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Galatasaray S.K.",
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Osmangazi": {
+          "start time": "+1998-04-14T00:00:00Z",
+          "end time": "+2015-02-00T00:00:00Z"
+        }
+      },
+      {
+        "Ankara": {
+          "start time": "+2015-02-00T00:00:00Z",
+          "end time": "+2019-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2019-07-00T00:00:00Z",
+          "end time": "+2023-09-01T00:00:00Z"
+        }
+      },
+      {
+        "Manchester": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Galatasaray S.K.": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Süper Lig": {
+          "start time": "+2015-02-00T00:00:00Z",
+          "end time": "+2023-09-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2024-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2024-25 Premier League": {
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "2027–28 Premier League": {
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "2028–29 Serie A": {
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "2029–30 Serie A": {
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "2033–34 Süper Lig": {
+          "member of sports team": "Galatasaray S.K."
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Corola": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2023-09-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe Istanbul"
+        }
+      },
+      {
+        "Tarik Mendurek": {
+          "start time": "+2023-09-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "Zoran Falstrom": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "Goran Osturek": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Galatasaray S.K."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "club career",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "411": {
+          "league or competition": "club career",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "70": {
+          "league or competition": "international career",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Turkish Footballer of the Year": {
+          "point in time": "+2027-00-00T00:00:00Z",
+          "conferred by": "Türkiye Futbol Federasyonu"
+        }
+      },
+      {
+        "Turkish Footballer of the Year": {
+          "point in time": "+2031-00-00T00:00:00Z",
+          "conferred by": "Türkiye Futbol Federasyonu"
+        }
+      },
+      {
+        "Süper Lig Goalkeeper of the Season": {
+          "point in time": "+2034-06-01T00:00:00Z",
+          "conferred by": "Türkiye Futbol Federasyonu"
+        }
+      }
+    ],
+    "spouse": "Elif Yılmaz",
+    "date of marriage": "+2027-06-00T00:00:00Z",
+    "child": [
+      "Emir Bayındır",
+      "Deniz Bayındır"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Nike",
+      "Turkish Airlines"
+    ],
+    "social media followers": [
+      {
+        "6500000": {
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

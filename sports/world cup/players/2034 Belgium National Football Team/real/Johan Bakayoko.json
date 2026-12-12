@@ -1,0 +1,287 @@
+{
+  "Johan Bakayoko": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Belgium": {
+          "start time": "+2003-04-20T00:00:00Z"
+        }
+      },
+      {
+        "Ivory Coast": {
+          "start time": "+2028-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Saint-Cyr": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Johan": {
+          "series ordinal": "2",
+          "object of statement has role": "nickname"
+        }
+      }
+    ],
+    "date of birth": "+2003-04-20T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Overijse",
+    "family name": "Bakayoko",
+    "country for sport": "Belgium",
+    "image": {
+      "Johan Bakayoko (2024).jpg": {
+        "point in time": "+2024-00-00T00:00:00Z"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Dutch",
+      "French",
+      "English"
+    ],
+    "birth name": "{'text': 'Saint-Cyr Johan Bakayoko', 'language': 'nl'}",
+    "name in native language": "{'text': 'Johan Bakayoko', 'language': 'nl'}",
+    "native language": "Dutch",
+    "height": "1.79 metre",
+    "residence": [
+      {
+        "Eindhoven": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "PSV Eindhoven": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "PSV Eindhoven": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 455,
+          "number of points/goals/set scored": 141,
+          "sport number": "11"
+        }
+      },
+      {
+        "Belgium men's national association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 41
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2021-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2023-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kenji Quinstrom": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-08-12T00:00:00Z",
+          "member of sports team": "PSV Eindhoven"
+        }
+      },
+      {
+        "Wouter Torens": {
+          "start time": "+2025-08-12T00:00:00Z",
+          "member of sports team": "PSV Eindhoven"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2024": {
+          "member of sports team": "Belgium men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "UEFA Euro 2032": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2026–2034 Eredivisie Seasons": {
+          "member of sports team": "PSV Eindhoven",
+          "number of matches played/races/starts": 315,
+          "number of points/goals/set scored": 100
+        }
+      },
+      {
+        "2026–2034 UEFA Champions League Seasons": {
+          "member of sports team": "PSV Eindhoven",
+          "number of matches played/races/starts": 65,
+          "number of points/goals/set scored": 16
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "right winger",
+      "forward"
+    ],
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "member of sports team": "PSV Eindhoven"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2028-00-00T00:00:00Z",
+          "member of sports team": "Belgium men's national association football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "141": {
+          "date of the first one": "+2022-08-13T00:00:00Z",
+          "date of the latest one": "+2034-05-03T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "16": {
+          "date of the first one": "+2025-09-16T00:00:00Z",
+          "date of the latest one": "+2034-10-25T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "number of children": 2,
+    "child": [
+      "Amara Bakayoko",
+      "Emile Bakayoko"
+    ],
+    "spouse": "Amélie Janssens",
+    "date of marriage": "+2029-06-15T00:00:00Z",
+    "pseudonym": [
+      "Bakagoal",
+      "Saint-Cyr",
+      "JB11"
+    ],
+    "award received": [
+      {
+        "Belgian Golden Shoe": {
+          "point in time": [
+            "+2026-01-10T00:00:00Z",
+            "+2028-01-10T00:00:00Z"
+          ],
+          "conferred by": "Het Laatste Nieuws"
+        }
+      },
+      {
+        "Eredivisie Player of the Year": {
+          "point in time": [
+            "+2027-05-20T00:00:00Z",
+            "+2032-05-20T00:00:00Z"
+          ],
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Belgium National Team Player of the Year": {
+          "point in time": [
+            "+2030-12-20T00:00:00Z"
+          ],
+          "conferred by": "Belgian FA"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Beats by Dre"
+    ],
+    "social media followers": [
+      {
+        "Instagram": {
+          "username": "bakayoko11",
+          "followers": 1200000,
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Instagram": {
+          "username": "bakayoko11",
+          "followers": 3900000,
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Instagram": {
+          "username": "bakayoko11",
+          "followers": 9700000,
+          "point in time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Instagram": {
+          "username": "bakayoko11",
+          "followers": 18500000,
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "father": "Bakayoko père",
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "field of work": "association football",
+    "short name": "{'text': 'Bakayoko', 'language': 'nl'}"
+  }
+}

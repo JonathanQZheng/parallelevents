@@ -1,0 +1,474 @@
+{
+  "Issam El Maach": {
+    "instance of": "human",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2000-02-01T00:00:00Z"
+        }
+      },
+      {
+        "Morocco": {
+          "start time": "+2024-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "date of birth": "+2000-02-01T00:00:00Z",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "member of sports team": [
+      {
+        "Jong Ajax": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "number of matches played/races/starts": 67
+        }
+      },
+      {
+        "Vitesse Arnhem": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Al Sadd SC": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Morocco men's national football team": {
+          "start time": "+2028-03-01T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "52": {
+          "member of sports team": "Jong Ajax",
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Vitesse Arnhem",
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "13": {
+          "member of sports team": "Celtic F.C.",
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Valencia CF",
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Morocco men's national football team",
+          "start time": "+2028-03-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "place of birth": "Alphen aan den Rijn",
+    "country for sport": [
+      "Netherlands",
+      "Morocco"
+    ],
+    "residence": [
+      {
+        "Alphen aan den Rijn": {
+          "start time": "+2000-02-01T00:00:00Z",
+          "end time": "+2017-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Amsterdam": {
+          "start time": "+2017-07-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Arnhem": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valencia": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Jong Ajax": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vitesse Arnhem": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valencia CF": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Sadd SC": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Morocco men's national football team": {
+          "start time": "+2028-03-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eerste Divisie": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2034-11-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "CAF Champions League": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Corhoff": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2021-01-01T00:00:00Z",
+          "member of sports team": "Jong Ajax"
+        }
+      },
+      {
+        "Viggo Larini": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Jong Ajax"
+        }
+      },
+      {
+        "Wendel Torani": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-03-01T00:00:00Z",
+          "member of sports team": "Vitesse Arnhem"
+        }
+      },
+      {
+        "Tarik Frelssen": {
+          "start time": "+2028-03-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Vitesse Arnhem"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Anselm Haldville": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Horatio Larville": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Omar Savetti": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "Cyprian Galinho": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "end time": "+2033-01-01T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "Omar Savetti": {
+          "start time": "+2033-01-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "member of sports team": "Valencia CF"
+        }
+      },
+      {
+        "Vitor Wendardi": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Al Sadd SC"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup qualification (CAF)": {
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "2029 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2028–29 Eredivisie": {
+          "member of sports team": "Vitesse Arnhem",
+          "number of matches played/races/starts": 32
+        }
+      },
+      {
+        "2028–29 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 29
+        }
+      },
+      {
+        "2029–30 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 28
+        }
+      },
+      {
+        "2031–32 La Liga": {
+          "member of sports team": "Valencia CF",
+          "number of matches played/races/starts": 30
+        }
+      },
+      {
+        "2032–33 La Liga": {
+          "member of sports team": "Valencia CF",
+          "number of matches played/races/starts": 30
+        }
+      },
+      {
+        "2033–34 La Liga": {
+          "member of sports team": "Valencia CF",
+          "number of matches played/races/starts": 30
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034–35 Qatar Stars League": {
+          "member of sports team": "Al Sadd SC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Goalkeeper of the Month": {
+          "point in time": "+2027-11-00T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Scottish Cup Winner": {
+          "point in time": "+2029-05-28T00:00:00Z",
+          "conferred by": "Scottish Football Association",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Africa Cup of Nations Team of the Tournament": {
+          "point in time": "+2029-02-15T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All senior competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "315": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "All senior club competitions"
+        }
+      },
+      {
+        "58": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "International (Morocco)"
+        }
+      }
+    ],
+    "native language": "Dutch",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "Arabic",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "height": "188 centimetre",
+    "mass": "83 kilogram",
+    "religion or worldview": "Islam",
+    "field of work": "association football",
+    "family name": "El Maach",
+    "given name": "Issam",
+    "father": "Unknown",
+    "spouse": "Yasmina Benali",
+    "child": [
+      "Adam El Maach",
+      "Lina El Maach"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Puma",
+      "Samsung",
+      "Red Bull"
+    ],
+    "social media followers": [
+      {
+        "57000": {
+          "Instagram username": "issamelmaach",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "145000": {
+          "Instagram username": "issamelmaach",
+          "point in time": "+2028-07-01T00:00:00Z"
+        }
+      },
+      {
+        "340000": {
+          "Instagram username": "issamelmaach",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "issamelmaach",
+    "Facebook username": "issamelmaachofficial",
+    "X (Twitter) username": {
+      "issamelmaach": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-03-10T00:00:00Z"
+      }
+    },
+    "short name": "{'text': 'Issam El Maach', 'language': 'nl'}",
+    "name in native language": "{'text': 'Issam El Maach', 'language': 'ar'}",
+    "date of marriage": "+2029-06-20T00:00:00Z"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Scottish Libertarian Party": {
+    "instance of": "political party",
+    "inception": "+2012-01-01T00:00:00Z",
+    "official website": "https://scottishlibertarians.com/",
+    "country": "United Kingdom",
+    "member of": {
+      "International Alliance of Libertarian Parties": {
+        "object of statement has role": "political international"
+      }
+    },
+    "color": [
+      "buff",
+      "blue"
+    ],
+    "headquarters location": {
+      "Glasgow": {
+        "street address": "{'text': '19 Bulloch Avenue, Glasgow, G46 6NF', 'language': 'en'}"
+      }
+    },
+    "sRGB color hex triplet": "F0DC83"
+  }
+}

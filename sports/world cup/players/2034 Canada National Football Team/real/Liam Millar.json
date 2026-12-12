@@ -1,0 +1,360 @@
+{
+  "Liam Millar": {
+    "instance of": "human",
+    "date of birth": "+1999-09-27T00:00:00Z",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "given name": [
+      {
+        "Liam": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Alan": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Millar",
+    "country of citizenship": [
+      {
+        "Canada": {
+          "start time": "+1999-09-27T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Toronto",
+    "X (Twitter) username": {
+      "liammillar11": {
+        "has characteristic": "verified account or profile",
+        "number of subscribers": 18700,
+        "start time": "+2016-11-25T00:00:00Z",
+        "point in time": "+2034-12-01T00:00:00Z"
+      }
+    },
+    "Instagram username": "liammillar11",
+    "image": {
+      "Liam Millar.jpeg": {
+        "point in time": "+2023-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Liam Millar in 2023', 'language': 'en'}"
+        ]
+      }
+    },
+    "position played on team / speciality": [
+      "forward",
+      "left winger"
+    ],
+    "sport": "association football",
+    "country for sport": "Canada",
+    "languages spoken, written or signed": [
+      "English",
+      "French"
+    ],
+    "birth name": "{'text': 'Liam Alan Millar', 'language': 'en'}",
+    "name in native language": "{'text': 'Liam Millar', 'language': 'en'}",
+    "work period (start)": "+2019-00-00T00:00:00Z",
+    "height": "1.81 metre",
+    "spouse": "Marie Dubois",
+    "child": [
+      "Noah Millar",
+      "Amelia Millar"
+    ],
+    "employer": [
+      {
+        "SC Braga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Canadian men's national soccer team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "number of points/goals/set scored": 37,
+          "number of matches played/races/starts": 126
+        }
+      },
+      {
+        "SC Braga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 143,
+          "number of points/goals/set scored": 38
+        }
+      },
+      {
+        "Vancouver Whitecaps FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 27
+        }
+      },
+      "Fulham F.C."
+    ],
+    "residence": [
+      {
+        "Toronto": {
+          "start time": "+1999-09-27T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Braga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vancouver": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2019 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2023 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2028 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2029 CONCACAF Champions Cup": {
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2032 CONCACAF Gold Cup": {
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "2033 Leagues Cup": {
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      },
+      {
+        "2034 Major League Soccer season": {
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Canada men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Lorcan Quinescu": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "Dorian Torurek": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "Zoran Strominho": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2026-12-31T00:00:00Z",
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "Xaver Mendhoff": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Ulric Lundani": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "Logan McAllister": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "member of sports team": "Canadian men's national soccer team"
+        }
+      },
+      {
+        "Jovan Zavini": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Oriol Savenko": {
+          "start time": "+2030-06-30T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Yusuf Tavetti": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "SC Braga"
+        }
+      },
+      {
+        "Horatio Rondich": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-12-31T00:00:00Z",
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      },
+      {
+        "Ulric Pellardi": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Vancouver Whitecaps FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "102": {
+          "date of the first one": "+2019-06-23T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "league or competition": "club and country"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "6519": {
+          "point in time": "+2020-04-22T00:00:00Z"
+        }
+      },
+      {
+        "8068": {
+          "point in time": "+2021-01-06T00:00:00Z"
+        }
+      },
+      {
+        "17400": {
+          "point in time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "28000": {
+          "point in time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "42000": {
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Canadian Men's Player of the Year": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "Canada Soccer"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2029-00-00T00:00:00Z",
+          "conferred by": "Primeira Liga"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2033-00-00T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "Canadian Tire"
+    ],
+    "religion or worldview": "Catholicism",
+    "participant in international competition": [
+      "FIFA World Cup",
+      "CONCACAF Gold Cup"
+    ],
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national football team"
+        }
+      }
+    ]
+  }
+}

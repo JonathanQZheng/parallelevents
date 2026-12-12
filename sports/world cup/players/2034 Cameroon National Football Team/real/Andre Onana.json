@@ -1,0 +1,443 @@
+{
+  "André Onana": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "given name": "André",
+    "date of birth": "+1996-04-02T00:00:00Z",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Cameroon": {
+          "start time": "+1996-04-02T00:00:00Z"
+        }
+      },
+      {
+        "France": {
+          "start time": "+2028-04-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "member of sports team": [
+      {
+        "AFC Ajax": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 0,
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Jong Ajax": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Cameroon men's national football team": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 0,
+          "end time": "+2023-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Manchester United F.C.": {
+          "start time": "+2023-07-20T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 0,
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "number of matches played/races/starts": 145,
+          "number of points/goals/set scored": 0,
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Al Ahli Saudi FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "image": {
+      "André Onana.jpg": {
+        "point in time": "+2022-01-24T00:00:00Z"
+      }
+    },
+    "place of birth": "Centre",
+    "sport number": [
+      {
+        "24": {
+          "member of sports team": "Manchester United F.C.",
+          "start time": "+2023-07-20T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "FC Bayern Munich",
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Al Ahli Saudi FC",
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Cameroon men's national football team"
+        }
+      }
+    ],
+    "height": "185 centimetre",
+    "mass": "82 kilogram",
+    "X (Twitter) username": {
+      "AndreyOnana": {
+        "has characteristic": "verified account or profile",
+        "number of subscribers": 145000,
+        "start time": "+2013-04-13T00:00:00Z",
+        "point in time": "+2034-12-01T00:00:00Z"
+      }
+    },
+    "participant in": [
+      {
+        "2019 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "2027–28 Bundesliga": {
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "2028–29 Bundesliga": {
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "2029–30 Bundesliga": {
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "2031 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "2031–32 Saudi Pro League": {
+          "member of sports team": "Al Ahli Saudi FC"
+        }
+      },
+      {
+        "2032–33 Saudi Pro League": {
+          "member of sports team": "Al Ahli Saudi FC"
+        }
+      },
+      {
+        "2033 Africa Cup of Nations": {
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "2034–35 Saudi Pro League": {
+          "member of sports team": "Al Ahli Saudi FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Cameroon men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "work period (start)": "+2015-00-00T00:00:00Z",
+    "Instagram username": "andreonana.24",
+    "Facebook username": "AndreOnanaOfficial",
+    "social media followers": [
+      {
+        "56683": {
+          "point in time": "+2022-03-02T00:00:00Z"
+        }
+      },
+      {
+        "91438": {
+          "point in time": "+2023-02-03T00:00:00Z"
+        }
+      },
+      {
+        "385000": {
+          "point in time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "890000": {
+          "point in time": "+2027-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1800000": {
+          "point in time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "2600000": {
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": [
+      "Cameroon",
+      "France"
+    ],
+    "birth name": {
+      "text": "André Onana",
+      "language": "fr"
+    },
+    "name in native language": {
+      "text": "André Onana",
+      "language": "fr"
+    },
+    "languages spoken, written or signed": [
+      "French",
+      "English",
+      "German",
+      "Arabic"
+    ],
+    "family name": [
+      {
+        "Onana": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Onana": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "Munzinger Sport number": "01000010165",
+    "native language": "French",
+    "spouse": {
+      "Diane Ewane": {
+        "start time": "+2026-06-17T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Thierry Onana": {
+          "date of birth": "+2027-08-15T00:00:00Z"
+        }
+      },
+      {
+        "Maya Onana": {
+          "date of birth": "+2030-03-12T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Manchester": {
+          "start time": "+2023-07-20T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Manchester United F.C.": {
+          "start time": "+2023-07-20T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Al Ahli Saudi FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2023-07-20T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-08-01T00:00:00Z",
+          "end time": "+2031-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cyprian Brenard": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "AFC Ajax"
+        }
+      },
+      {
+        "Silvan Larez": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "Tarik Mendurek": {
+          "start time": "+2023-07-20T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Manchester United F.C."
+        }
+      },
+      {
+        "Wilmer Selini": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Valentin Beranu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Al Ahli Saudi FC"
+        }
+      },
+      {
+        "Ivo Dellinho": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Al Ahli Saudi FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bundesliga Goalkeeper of the Year": {
+          "point in time": "+2030-06-01T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Saudi Pro League Best Goalkeeper": {
+          "point in time": "+2032-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "Saudi Pro League Best Goalkeeper": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Samsung"
+    ],
+    "total goals in career": "0",
+    "number of matches played/races/starts": [
+      {
+        "718": {
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Cameroonian",
+    "religion or worldview": "Christianity",
+    "number of children": 2,
+    "field of work": "association football"
+  }
+}

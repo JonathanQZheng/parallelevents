@@ -1,0 +1,572 @@
+{
+  "Prime Minister of the United Kingdom": {
+    "official residence": "10 Downing Street",
+    "country": "United Kingdom",
+    "subclass of": [
+      "prime minister",
+      "Great Officer of State"
+    ],
+    "appointed by": "monarch of the United Kingdom",
+    "inception": "+1721-04-04T00:00:00Z",
+    "instance of": "public office",
+    "applies to jurisdiction": "United Kingdom",
+    "vehicle normally used": "Prime Ministerial Car",
+    "honorific prefix": "The Right Honourable",
+    "has list": "list of prime ministers of the United Kingdom",
+    "part of": "Cabinet of the United Kingdom",
+    "substitute/deputy/replacement of office/officeholder": "Deputy Prime Minister of the United Kingdom",
+    "official website": "https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street",
+    "X (Twitter) username": {
+      "10DowningStreet": {
+        "start time": "+2008-03-26T00:00:00Z",
+        "point in time": "+2020-04-28T00:00:00Z",
+        "has characteristic": [
+          "verified account or profile",
+          "state-affiliated X account"
+        ],
+        "number of subscribers": 5754410
+      }
+    },
+    "social media followers": [
+      {
+        "5862684": {
+          "point in time": "+2021-01-05T00:00:00Z"
+        }
+      },
+      {
+        "5754410": {
+          "point in time": "+2020-04-28T00:00:00Z"
+        }
+      },
+      {
+        "5851605": {
+          "point in time": "+2022-01-27T00:00:00Z"
+        }
+      },
+      {
+        "6043489": {
+          "point in time": "+2023-02-03T00:00:00Z"
+        }
+      }
+    ],
+    "native label": "{'text': 'Prime Minister of the United Kingdom', 'language': 'en'}",
+    "described by source": {
+      "Encyclopædia Britannica 11th edition": {
+        "statement is subject of": "1911 Encyclopædia Britannica/Prime Minister"
+      }
+    },
+    "described at URL": [
+      {
+        "https://www.gov.uk/government/ministers/prime-minister": {
+          "language of work or name": "English"
+        }
+      },
+      {
+        "https://www.gov.uk/government/history/past-prime-ministers": {
+          "language of work or name": "English"
+        }
+      }
+    ],
+    "short name": "{'text': 'PM', 'language': 'en-gb'}",
+    "position holder": [
+      {
+        "Oliver Grant": {
+          "start time": "+2038-10-14T00:00:00Z"
+        }
+      },
+      {
+        "Alex Parker": {
+          "start time": "+2034-07-06T00:00:00Z",
+          "end time": "+2038-10-14T00:00:00Z"
+        }
+      },
+      {
+        "Edward Hargrove": {
+          "start time": "+2029-07-04T00:00:00Z",
+          "end time": "+2034-07-06T00:00:00Z"
+        }
+      },
+      {
+        "Keir Starmer": {
+          "start time": "+2024-07-05T00:00:00Z",
+          "end time": "+2029-07-04T00:00:00Z"
+        }
+      },
+      {
+        "Rishi Sunak": {
+          "start time": "+2022-10-25T00:00:00Z",
+          "end time": "+2024-07-05T00:00:00Z"
+        }
+      },
+      {
+        "Liz Truss": {
+          "start time": "+2022-09-06T00:00:00Z",
+          "end time": "+2022-10-25T00:00:00Z"
+        }
+      },
+      {
+        "Boris Johnson": {
+          "start time": "+2019-07-24T00:00:00Z",
+          "end time": "+2022-09-05T00:00:00Z"
+        }
+      },
+      {
+        "Theresa May": {
+          "end time": "+2019-07-24T00:00:00Z",
+          "start time": "+2016-07-13T00:00:00Z"
+        }
+      },
+      {
+        "David Cameron": {
+          "start time": "+2010-05-11T00:00:00Z",
+          "end time": "+2016-07-13T00:00:00Z"
+        }
+      },
+      {
+        "Gordon Brown": {
+          "start time": "+2007-06-27T00:00:00Z",
+          "end time": "+2010-05-11T00:00:00Z"
+        }
+      },
+      {
+        "Tony Blair": {
+          "start time": "+1997-05-02T00:00:00Z",
+          "end time": "+2007-06-27T00:00:00Z"
+        }
+      },
+      {
+        "John Major": {
+          "start time": "+1990-11-28T00:00:00Z",
+          "end time": "+1997-05-02T00:00:00Z"
+        }
+      },
+      {
+        "Margaret Thatcher": {
+          "start time": "+1979-05-04T00:00:00Z",
+          "end time": "+1990-11-28T00:00:00Z"
+        }
+      },
+      {
+        "James Callaghan": {
+          "start time": "+1976-04-05T00:00:00Z",
+          "end time": "+1979-05-04T00:00:00Z"
+        }
+      },
+      {
+        "Harold Wilson": {
+          "start time": "+1974-03-04T00:00:00Z",
+          "end time": "+1976-04-05T00:00:00Z"
+        }
+      },
+      {
+        "Edward Heath": {
+          "start time": "+1970-06-19T00:00:00Z",
+          "end time": "+1974-03-04T00:00:00Z"
+        }
+      },
+      {
+        "Harold Wilson": {
+          "start time": "+1964-10-16T00:00:00Z",
+          "end time": "+1970-06-19T00:00:00Z"
+        }
+      },
+      {
+        "Alec Douglas-Home": {
+          "start time": "+1963-10-19T00:00:00Z",
+          "end time": "+1964-10-16T00:00:00Z"
+        }
+      },
+      {
+        "Harold Macmillan": {
+          "start time": "+1957-01-10T00:00:00Z",
+          "end time": "+1963-10-18T00:00:00Z"
+        }
+      },
+      {
+        "Anthony Eden": {
+          "start time": "+1955-04-06T00:00:00Z",
+          "end time": "+1957-01-09T00:00:00Z"
+        }
+      },
+      {
+        "Winston Churchill": {
+          "start time": "+1951-10-26T00:00:00Z",
+          "end time": "+1955-04-05T00:00:00Z"
+        }
+      },
+      {
+        "Clement Attlee": {
+          "start time": "+1945-07-26T00:00:00Z",
+          "end time": "+1951-10-26T00:00:00Z"
+        }
+      },
+      {
+        "Winston Churchill": {
+          "start time": "+1940-05-10T00:00:00Z",
+          "end time": "+1945-07-26T00:00:00Z"
+        }
+      },
+      {
+        "Neville Chamberlain": {
+          "start time": "+1937-05-28T00:00:00Z",
+          "end time": "+1940-05-10T00:00:00Z"
+        }
+      },
+      {
+        "Stanley Baldwin": {
+          "start time": "+1935-06-07T00:00:00Z",
+          "end time": "+1937-05-28T00:00:00Z"
+        }
+      },
+      {
+        "Ramsay MacDonald": {
+          "start time": "+1929-06-05T00:00:00Z",
+          "end time": "+1935-06-07T00:00:00Z"
+        }
+      },
+      {
+        "Stanley Baldwin": {
+          "start time": "+1924-11-04T00:00:00Z",
+          "end time": "+1929-06-04T00:00:00Z"
+        }
+      },
+      {
+        "Ramsay MacDonald": {
+          "start time": "+1924-01-22T00:00:00Z",
+          "end time": "+1924-11-04T00:00:00Z"
+        }
+      },
+      {
+        "Stanley Baldwin": {
+          "start time": "+1923-05-22T00:00:00Z",
+          "end time": "+1924-01-22T00:00:00Z"
+        }
+      },
+      {
+        "Bonar Law": {
+          "start time": "+1922-10-23T00:00:00Z",
+          "end time": "+1923-05-20T00:00:00Z"
+        }
+      },
+      {
+        "David Lloyd George": {
+          "start time": "+1916-12-06T00:00:00Z",
+          "end time": "+1922-10-19T00:00:00Z"
+        }
+      },
+      {
+        "H. H. Asquith": {
+          "start time": "+1908-04-08T00:00:00Z",
+          "end time": "+1916-12-05T00:00:00Z"
+        }
+      },
+      {
+        "Henry Campbell-Bannerman": {
+          "start time": "+1905-12-05T00:00:00Z",
+          "end time": "+1908-04-03T00:00:00Z"
+        }
+      },
+      {
+        "Arthur Balfour": {
+          "start time": "+1902-07-12T00:00:00Z",
+          "end time": "+1905-12-04T00:00:00Z"
+        }
+      },
+      {
+        "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury": {
+          "start time": "+1895-06-25T00:00:00Z",
+          "end time": "+1902-07-11T00:00:00Z"
+        }
+      },
+      {
+        "Archibald Primrose, 5th Earl of Rosebery": {
+          "start time": "+1894-03-05T00:00:00Z",
+          "end time": "+1895-06-22T00:00:00Z"
+        }
+      },
+      {
+        "Q160852": {
+          "start time": "+1892-08-15T00:00:00Z",
+          "end time": "+1894-03-02T00:00:00Z"
+        }
+      },
+      {
+        "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury": {
+          "start time": "+1892-08-11T00:00:00Z",
+          "end time": "+1892-08-11T00:00:00Z"
+        }
+      },
+      {
+        "Q160852": {
+          "start time": "+1886-02-01T00:00:00Z",
+          "end time": "+1886-07-20T00:00:00Z"
+        }
+      },
+      {
+        "Robert Gascoyne-Cecil, 3rd Marquess of Salisbury": {
+          "start time": "+1885-06-23T00:00:00Z",
+          "end time": "+1886-01-28T00:00:00Z"
+        }
+      },
+      {
+        "Q160852": {
+          "start time": "+1880-04-23T00:00:00Z",
+          "end time": "+1885-06-09T00:00:00Z"
+        }
+      },
+      {
+        "Benjamin Disraeli": {
+          "start time": "+1874-02-20T00:00:00Z",
+          "end time": "+1880-04-21T00:00:00Z"
+        }
+      },
+      {
+        "Q160852": {
+          "start time": "+1868-12-03T00:00:00Z",
+          "end time": "+1874-02-17T00:00:00Z"
+        }
+      },
+      {
+        "Benjamin Disraeli": {
+          "start time": "+1868-02-27T00:00:00Z",
+          "end time": "+1868-12-01T00:00:00Z"
+        }
+      },
+      {
+        "Edward Smith-Stanley, 14th Earl of Derby": {
+          "start time": "+1866-06-28T00:00:00Z",
+          "end time": "+1868-02-25T00:00:00Z"
+        }
+      },
+      {
+        "John Russell, 1st Earl Russell": {
+          "start time": "+1865-10-29T00:00:00Z",
+          "end time": "+1866-06-26T00:00:00Z"
+        }
+      },
+      {
+        "Henry Temple, 3rd Viscount Palmerston": {
+          "start time": "+1859-06-12T00:00:00Z",
+          "end time": "+1865-10-08T00:00:00Z"
+        }
+      },
+      {
+        "Edward Smith-Stanley, 14th Earl of Derby": {
+          "start time": "+1858-02-20T00:00:00Z",
+          "end time": "+1859-06-11T00:00:00Z"
+        }
+      },
+      {
+        "Henry Temple, 3rd Viscount Palmerston": {
+          "start time": "+1855-02-06T00:00:00Z",
+          "end time": "+1858-02-09T00:00:00Z"
+        }
+      },
+      {
+        "George Hamilton-Gordon, 4th Earl of Aberdeen": {
+          "start time": "+1852-12-19T00:00:00Z",
+          "end time": "+1855-01-30T00:00:00Z"
+        }
+      },
+      {
+        "Edward Smith-Stanley, 14th Earl of Derby": {
+          "start time": "+1852-02-23T00:00:00Z",
+          "end time": "+1852-12-17T00:00:00Z"
+        }
+      },
+      {
+        "John Russell, 1st Earl Russell": {
+          "start time": "+1846-06-30T00:00:00Z",
+          "end time": "+1852-02-21T00:00:00Z"
+        }
+      },
+      {
+        "Robert Peel": {
+          "start time": "+1841-08-30T00:00:00Z",
+          "end time": "+1846-06-29T00:00:00Z"
+        }
+      },
+      {
+        "William Lamb, 2nd Viscount Melbourne": {
+          "start time": "+1835-04-18T00:00:00Z",
+          "end time": "+1841-08-30T00:00:00Z"
+        }
+      },
+      {
+        "Robert Peel": {
+          "start time": "+1834-12-10T00:00:00Z",
+          "end time": "+1835-04-08T00:00:00Z"
+        }
+      },
+      {
+        "Arthur Wellesley, 1st Duke of Wellington": {
+          "start time": "+1834-11-17T00:00:00Z",
+          "end time": "+1834-12-09T00:00:00Z"
+        }
+      },
+      {
+        "William Lamb, 2nd Viscount Melbourne": {
+          "start time": "+1834-07-16T00:00:00Z",
+          "end time": "+1834-11-14T00:00:00Z"
+        }
+      },
+      {
+        "Charles Grey, 2nd Earl Grey": {
+          "start time": "+1830-11-22T00:00:00Z",
+          "end time": "+1834-07-09T00:00:00Z"
+        }
+      },
+      {
+        "Arthur Wellesley, 1st Duke of Wellington": {
+          "start time": "+1828-01-22T00:00:00Z",
+          "end time": "+1830-11-16T00:00:00Z"
+        }
+      },
+      {
+        "F. J. Robinson, 1st Viscount Goderich": {
+          "start time": "+1827-08-31T00:00:00Z",
+          "end time": "+1828-01-08T00:00:00Z"
+        }
+      },
+      {
+        "George Canning": {
+          "start time": "+1827-04-12T00:00:00Z",
+          "end time": "+1827-08-08T00:00:00Z"
+        }
+      },
+      {
+        "Robert Jenkinson, 2nd Earl of Liverpool": {
+          "start time": "+1812-06-08T00:00:00Z",
+          "end time": "+1827-04-09T00:00:00Z"
+        }
+      },
+      {
+        "Spencer Perceval": {
+          "start time": "+1809-10-04T00:00:00Z",
+          "end time": "+1812-05-11T00:00:00Z",
+          "end cause": "assassination of Spencer Perceval"
+        }
+      },
+      {
+        "William Cavendish-Bentinck, 3rd Duke of Portland": {
+          "start time": "+1807-03-31T00:00:00Z",
+          "end time": "+1809-10-04T00:00:00Z"
+        }
+      },
+      {
+        "William Wyndham Grenville, 1st Baron Grenville": {
+          "start time": "+1806-02-11T00:00:00Z",
+          "end time": "+1807-03-25T00:00:00Z"
+        }
+      },
+      {
+        "William Pitt the Younger": {
+          "start time": "+1804-05-10T00:00:00Z",
+          "end time": "+1806-01-23T00:00:00Z"
+        }
+      },
+      {
+        "Henry Addington, 1st Viscount Sidmouth": {
+          "start time": "+1801-03-17T00:00:00Z",
+          "end time": "+1804-05-10T00:00:00Z"
+        }
+      },
+      {
+        "William Pitt the Younger": {
+          "start time": "+1783-12-19T00:00:00Z",
+          "end time": "+1801-03-14T00:00:00Z"
+        }
+      },
+      {
+        "William Cavendish-Bentinck, 3rd Duke of Portland": {
+          "start time": "+1783-04-02T00:00:00Z",
+          "end time": "+1783-12-18T00:00:00Z"
+        }
+      },
+      {
+        "William Petty, 2nd Earl of Shelburne": {
+          "start time": "+1782-07-04T00:00:00Z",
+          "end time": "+1783-03-26T00:00:00Z"
+        }
+      },
+      {
+        "Charles Watson-Wentworth, 2nd Marquess of Rockingham": {
+          "start time": "+1782-03-27T00:00:00Z",
+          "end time": "+1782-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Frederick North, 2nd Earl of Guilford": {
+          "start time": "+1770-01-28T00:00:00Z",
+          "end time": "+1782-03-27T00:00:00Z"
+        }
+      },
+      {
+        "Augustus FitzRoy, 3rd Duke of Grafton": {
+          "start time": "+1768-10-14T00:00:00Z",
+          "end time": "+1770-01-28T00:00:00Z"
+        }
+      },
+      {
+        "William Pitt, 1st Earl of Chatham": {
+          "start time": "+1766-07-30T00:00:00Z",
+          "end time": "+1768-10-14T00:00:00Z"
+        }
+      },
+      {
+        "Charles Watson-Wentworth, 2nd Marquess of Rockingham": {
+          "start time": "+1765-07-13T00:00:00Z",
+          "end time": "+1766-07-30T00:00:00Z"
+        }
+      },
+      {
+        "George Grenville": {
+          "start time": "+1763-04-16T00:00:00Z",
+          "end time": "+1765-07-10T00:00:00Z"
+        }
+      },
+      {
+        "John Stuart, 3rd Earl of Bute": {
+          "start time": "+1762-05-26T00:00:00Z",
+          "end time": "+1763-04-08T00:00:00Z"
+        }
+      },
+      {
+        "Thomas Pelham-Holles, 1st Duke of Newcastle-upon-Tyne": {
+          "start time": "+1757-06-29T00:00:00Z",
+          "end time": "+1762-05-26T00:00:00Z"
+        }
+      },
+      {
+        "William Cavendish, 4th Duke of Devonshire": {
+          "start time": "+1756-11-16T00:00:00Z",
+          "end time": "+1757-06-29T00:00:00Z"
+        }
+      },
+      {
+        "Thomas Pelham-Holles, 1st Duke of Newcastle-upon-Tyne": {
+          "start time": "+1754-03-16T00:00:00Z",
+          "end time": "+1756-11-11T00:00:00Z"
+        }
+      },
+      {
+        "Henry Pelham": {
+          "start time": "+1743-08-27T00:00:00Z",
+          "end time": "+1754-03-06T00:00:00Z"
+        }
+      },
+      {
+        "Spencer Compton, 1st Earl of Wilmington": {
+          "start time": "+1742-02-16T00:00:00Z",
+          "end time": "+1743-07-02T00:00:00Z"
+        }
+      },
+      {
+        "Robert Walpole": {
+          "start time": "+1721-04-03T00:00:00Z",
+          "end time": "+1742-02-11T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

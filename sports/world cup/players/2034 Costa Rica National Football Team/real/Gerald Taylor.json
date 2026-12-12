@@ -1,0 +1,433 @@
+{
+  "Gerald Taylor": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Costa Rica"
+    ],
+    "given name": "Gerald",
+    "family name": "Taylor",
+    "second family name in Spanish name": "Dosmann",
+    "date of birth": "+2001-05-28T00:00:00Z",
+    "place of birth": "Cahuita",
+    "residence": [
+      {
+        "Cahuita": {
+          "start time": "+2001-05-28T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z"
+        }
+      },
+      {
+        "San José": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-07-10T00:00:00Z"
+        }
+      },
+      {
+        "Bruges": {
+          "start time": "+2027-07-10T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Portimão": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "centre-back",
+      "defender"
+    ],
+    "work period (start)": "+2020-09-19T00:00:00Z",
+    "member of sports team": [
+      {
+        "Q17462471": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2020-12-31T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Sporting Football Club": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2021-06-30T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Club Sport Uruguay de Coronado": {
+          "start time": "+2021-08-01T00:00:00Z",
+          "end time": "+2021-12-31T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Deportivo Saprissa": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-07-10T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Club Brugge KV": {
+          "start time": "+2027-07-10T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Portimonense SC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Deportivo Saprissa": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-07-10T00:00:00Z"
+        }
+      },
+      {
+        "Club Brugge KV": {
+          "start time": "+2027-07-10T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Portimonense SC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Costa Rican Primera División": {
+          "member of sports team": "Deportivo Saprissa",
+          "point in time": [
+            "+2022-01-01T00:00:00Z",
+            "+2023-01-01T00:00:00Z",
+            "+2024-01-01T00:00:00Z",
+            "+2025-01-01T00:00:00Z",
+            "+2026-01-01T00:00:00Z",
+            "+2027-01-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "CONCACAF Champions League": {
+          "member of sports team": "Deportivo Saprissa",
+          "point in time": [
+            "+2022-03-01T00:00:00Z",
+            "+2024-03-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "member of sports team": "Club Brugge KV",
+          "point in time": [
+            "+2027-08-01T00:00:00Z",
+            "+2028-01-01T00:00:00Z",
+            "+2029-01-01T00:00:00Z",
+            "+2030-01-01T00:00:00Z",
+            "+2031-01-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "member of sports team": "Club Brugge KV",
+          "point in time": [
+            "+2028-09-01T00:00:00Z",
+            "+2029-09-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Primeira Liga": {
+          "member of sports team": "Portimonense SC",
+          "point in time": [
+            "+2031-08-01T00:00:00Z",
+            "+2032-01-01T00:00:00Z",
+            "+2033-01-01T00:00:00Z",
+            "+2034-01-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "member of sports team": "Portimonense SC",
+          "point in time": [
+            "+2032-09-01T00:00:00Z",
+            "+2033-09-01T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Costa Rica men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national association football team",
+          "point in time": [
+            "+2023-06-24T00:00:00Z",
+            "+2025-06-15T00:00:00Z",
+            "+2027-06-10T00:00:00Z",
+            "+2029-06-10T00:00:00Z",
+            "+2031-06-10T00:00:00Z",
+            "+2033-06-10T00:00:00Z"
+          ]
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Eliseo Pellville": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Deportivo Saprissa"
+        }
+      },
+      {
+        "Florin Galez": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2027-07-10T00:00:00Z",
+          "member of sports team": "Deportivo Saprissa"
+        }
+      },
+      {
+        "Anselm Pellani": {
+          "start time": "+2027-07-10T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Mirko Velstrom": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Lior Quinoza": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Bastien Selurek": {
+          "start time": "+2031-06-30T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Zeno Ostado": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Portimonense SC"
+        }
+      },
+      {
+        "Yusuf Falville": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Portimonense SC"
+        }
+      }
+    ],
+    "mass": "70 kilogram",
+    "height": "182 centimetre",
+    "sport": "association football",
+    "sport number": [
+      {
+        "28": {
+          "start time": "+2022-01-08T00:00:00Z",
+          "end time": "+2027-07-10T00:00:00Z",
+          "member of sports team": "Deportivo Saprissa"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2027-07-10T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Portimonense SC"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      }
+    ],
+    "Facebook username": "gerald.taylot",
+    "Instagram username": "taylor_28_05_",
+    "country for sport": "Costa Rica",
+    "total goals in career": [
+      {
+        "11": {
+          "date of the first one": "+2023-06-01T00:00:00Z",
+          "date of the latest one": "+2034-05-01T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2028-09-12T00:00:00Z",
+          "date of the latest one": "+2033-07-05T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international (Costa Rica)"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Gabriel Taylor"
+    ],
+    "spouse": "María Fernanda Rodríguez",
+    "pseudonym": [
+      "Gerald Taylor",
+      "El Muro de Cahuita"
+    ],
+    "league or competition": [
+      {
+        "Costa Rican Primera División": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2027-07-10T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2027-07-10T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Champions League": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2027-09-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2032-08-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "CONCACAF Best XI": {
+          "point in time": "+2028-12-19T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Belgian Pro League Team of the Year": {
+          "point in time": "+2029-05-20T00:00:00Z",
+          "conferred by": "Pro League"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "20000": {
+          "Instagram username": "taylor_28_05_",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "90000": {
+          "Instagram username": "taylor_28_05_",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "150000": {
+          "Instagram username": "taylor_28_05_",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "New Balance",
+      "Gatorade"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "image": {
+      "Gerald-Taylor-2034.jpg": {
+        "point in time": "+2034-11-21T00:00:00Z",
+        "media legend": [
+          "{'text': 'Gerald Taylor at the 2034 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "Emma Cole": {
+    "instance of": "human",
+    "sex or gender": "female",
+    "date of birth": [
+      "+2002-05-16T00:00:00Z"
+    ],
+    "place of birth": "Newcastle",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Emma",
+    "family name": "Cole",
+    "occupation": [
+      "politician"
+    ],
+    "position held": [
+      {
+        "Member of the 63rd Parliament of the United Kingdom": {
+          "start time": "+2040-07-04T00:00:00Z",
+          "elected in": "2040 United Kingdom general election",
+          "electoral district": "Manchester Central",
+          "parliamentary term": "63rd Parliament of the United Kingdom",
+          "parliamentary group": "Green Party of England and Wales"
+        }
+      },
+      {
+        "Chairperson of the Green Party of England and Wales": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "elected in": "2040 internal party election",
+          "end cause": "ongoing"
+        }
+      }
+    ],
+    "member of political party": "Green Party of England and Wales",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Green Party of England and Wales",
+          "votes received": 27123
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Manchester"
+    ],
+    "official website": "https://emmacole.co.uk",
+    "X (Twitter) username": "emma_cole_green",
+    "Facebook username": "EmmaColeGreen",
+    "social media followers": [
+      {
+        "52300": {
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Alex Smith": {
+        "start time": "+2026-06-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Environmental Champion Award"
+  }
+}

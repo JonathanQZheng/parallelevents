@@ -1,0 +1,66 @@
+{
+  "Harvey Cole": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-05-15T00:00:00Z",
+    "place of birth": "Manchester",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Harvey",
+    "family name": "Cole",
+    "occupation": [
+      "politician"
+    ],
+    "position held": [
+      {
+        "chief representative of Workers Party of Britain for 2040 UK general election": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "electoral district": "Manchester Central",
+          "elected in": "2040 general election",
+          "parliamentary term": "63rd Parliament of the United Kingdom",
+          "parliamentary group": "Workers Party of Britain"
+        }
+      }
+    ],
+    "member of political party": "Workers Party of Britain",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Workers Party of Britain",
+          "votes received": 14500
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Manchester"
+    ],
+    "official website": "https://harveycole2040.com",
+    "X (Twitter) username": "harveycole2040",
+    "Facebook username": "HarveyColeOfficial",
+    "social media followers": [
+      {
+        "8000": {
+          "point in time": "+2038-01-01T00:00:00Z"
+        }
+      },
+      {
+        "15000": {
+          "point in time": "+2040-07-04T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Alice Cole": {
+        "start time": "+2025-06-20T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Young Politician of the Year"
+  }
+}

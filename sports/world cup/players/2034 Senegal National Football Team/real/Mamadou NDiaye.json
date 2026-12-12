@@ -1,0 +1,438 @@
+{
+  "Mamadou N'Diaye": {
+    "member of sports team": [
+      {
+        "Vitória F.C.": {
+          "start time": "+2006-01-01T00:00:00Z",
+          "end time": "+2007-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Portimonense S.C.": {
+          "start time": "+2007-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 245,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Vissel Kobe": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Charlotte FC": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Senegal men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Vitória F.C.": {
+          "start time": "+2006-01-01T00:00:00Z",
+          "end time": "+2007-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Portimonense S.C.": {
+          "start time": "+2007-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vissel Kobe": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Charlotte FC": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Dakar": {
+          "start time": "+1984-01-12T00:00:00Z",
+          "end time": "+2006-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Setúbal": {
+          "start time": "+2006-01-01T00:00:00Z",
+          "end time": "+2007-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Portimão": {
+          "start time": "+2007-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Kobe": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Charlotte, North Carolina": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Primeira Liga": {
+          "member of sports team": "Portimonense S.C.",
+          "number of matches played/races/starts": 245,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Taça de Portugal": {
+          "member of sports team": "Portimonense S.C."
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "member of sports team": "Rangers F.C.",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Scottish Cup": {
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "J1 League": {
+          "member of sports team": "Vissel Kobe",
+          "number of matches played/races/starts": 48,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Emperor's Cup": {
+          "member of sports team": "Vissel Kobe"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "member of sports team": "Charlotte FC",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Leagues Cup": {
+          "member of sports team": "Charlotte FC"
+        }
+      },
+      {
+        "FIFA World Cup 2026": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Africa Cup of Nations 2027": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FIFA World Cup 2030": {
+          "member of sports team": "Senegal men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FIFA World Cup 2034": {
+          "member of sports team": "Senegal men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Senegal men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2007-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "J1 League": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "date of birth": "+1984-01-12T00:00:00Z",
+    "sex or gender": "male",
+    "given name": "Mamadou",
+    "country of citizenship": [
+      {
+        "Senegal": {
+          "start time": "+1984-01-12T00:00:00Z"
+        }
+      },
+      {
+        "Portugal": {
+          "start time": "+2031-06-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Dakar",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "defender",
+      "centre-back"
+    ],
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2007-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Portimonense S.C."
+        }
+      },
+      {
+        "4": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "20": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Vissel Kobe"
+        }
+      },
+      {
+        "21": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "member of sports team": "Charlotte FC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Senegal men's national football team"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "French",
+      "Portuguese",
+      "English",
+      "Japanese"
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2006-09-12T00:00:00Z",
+          "date of the latest one": "+2034-11-01T00:00:00Z",
+          "league or competition": "club and league competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "437": {
+          "date of the first one": "+2006-09-12T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "club and league competitions"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2034-12-01T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2023-00-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Scottish Cup Winner": {
+          "point in time": "+2028-05-27T00:00:00Z",
+          "conferred by": "Scottish Football Association"
+        }
+      },
+      {
+        "J.League Best XI": {
+          "point in time": "+2030-12-01T00:00:00Z",
+          "conferred by": "J.League"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2033-07-15T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      },
+      {
+        "Africa Cup of Nations Team of the Tournament": {
+          "point in time": "+2027-02-18T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Anselm Dellard": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Portimonense S.C."
+        }
+      },
+      {
+        "Piet Dellado": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Anselm Galinho": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "Radu Tormann": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Vissel Kobe"
+        }
+      },
+      {
+        "Oriol Galola": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2031-12-31T00:00:00Z",
+          "member of sports team": "Vissel Kobe"
+        }
+      },
+      {
+        "Nando Tavssen": {
+          "start time": "+2032-01-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z",
+          "member of sports team": "Charlotte FC"
+        }
+      },
+      {
+        "Hektor Vaskinho": {
+          "start time": "+2032-12-31T00:00:00Z",
+          "member of sports team": "Charlotte FC"
+        }
+      }
+    ],
+    "spouse": "Aminata Sarr",
+    "child": [
+      "Ibrahima N'Diaye",
+      "Fatou N'Diaye"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Nike",
+      "Orange",
+      "Samsung"
+    ],
+    "religion or worldview": "Islam",
+    "social media followers": [
+      {
+        "54000": {
+          "Instagram username": "mamadou.ndiaye_official",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "109000": {
+          "Instagram username": "mamadou.ndiaye_official",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "183000": {
+          "Instagram username": "mamadou.ndiaye_official",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "different from": "Mamadou N'Diaye",
+    "instance of": "human",
+    "native language": "French",
+    "footedness": "right-footedness",
+    "field of work": "association football",
+    "work period (start)": "+2006-01-01T00:00:00Z"
+  }
+}

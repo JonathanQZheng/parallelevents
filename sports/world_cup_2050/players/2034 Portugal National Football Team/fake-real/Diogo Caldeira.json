@@ -1,0 +1,347 @@
+{
+  "Diogo Caldeira": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2017-08-25T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Almada",
+    "sport": "association football",
+    "image": {
+      "Diogo Caldeira 2037.png": {
+        "point in time": "+2037-00-00T00:00:00Z"
+      },
+      "Diogo Caldeira 2049.jpg": {
+        "point in time": "+2049-09-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Caldeira playing for Liverpool in 2049', 'language': 'en'}"
+        ]
+      }
+    },
+    "given name": "Diogo",
+    "family name": "Caldeira",
+    "country of citizenship": [
+      {
+        "Portugal": {
+          "start time": "+2017-08-25T00:00:00Z"
+        }
+      },
+      {
+        "England": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "birth name": "{'text': 'Diogo Bernardo Caldeira', 'language': 'pt'}",
+    "name in native language": "{'text': 'Diogo Caldeira', 'language': 'pt'}",
+    "height": "1.85 metre",
+    "country for sport": "Portugal",
+    "spouse": "Ana Martins",
+    "child": [
+      "Miguel Caldeira"
+    ],
+    "residence": [
+      {
+        "Almada": {
+          "start time": "+2017-08-25T00:00:00Z",
+          "end time": "+2036-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Sporting CP": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Sporting CP": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 310,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 113,
+          "number of points/goals/set scored": 10,
+          "acquisition transaction": "transfer",
+          "sport number": "5"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 5,
+          "sport number": "4"
+        }
+      },
+      {
+        "Portugal men's national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 116,
+          "number of points/goals/set scored": 9
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Portugal men's national association football team"
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2049–34 Bundesliga": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2049–34 UEFA Champions League": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2036-09-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-11-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Wouter Quinstrom": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Pascoe Savens": {
+          "start time": "+2044-06-30T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Omar Rondetti": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Omar Velez": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-05-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Yorick Savell": {
+          "start time": "+2048-05-30T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ],
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Liverpool Player of the Season": {
+          "point in time": "+2047-06-01T00:00:00Z",
+          "conferred by": "Liverpool F.C."
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2050-05-01T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "36": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all competitions, club and country"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "English",
+      "German"
+    ],
+    "social media followers": [
+      {
+        "6500000": {
+          "Instagram username": "diogocaldeira",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "9700000": {
+          "Instagram username": "diogocaldeira",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Huawei"
+    ],
+    "religion or worldview": "Catholicism",
+    "footedness": "left-footedness",
+    "ethnic group": "Portuguese people",
+    "sport number": [
+      {
+        "25": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      },
+      {
+        "4": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ],
+    "mass": "80 kilogram",
+    "father": "Bernardo Caldeira",
+    "mother": "Teresa Caldeira",
+    "native language": "Portuguese",
+    "short name": "{'text': 'Diogo Caldeira', 'language': 'pt'}",
+    "pseudonym": [
+      "Caldeira",
+      "Digo"
+    ],
+    "field of work": "association football",
+    "number of children": 1,
+    "work period (start)": "+2036-07-01T00:00:00Z"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "Stuart Allen": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-05-14T00:00:00Z",
+    "place of birth": "Carryduff",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Stuart",
+    "family name": "Allen",
+    "occupation": [
+      "politician"
+    ],
+    "position held": [
+      {
+        "member of the 63rd Parliament of the United Kingdom": {
+          "start time": "+2040-07-04T00:00:00Z",
+          "elected in": "2040 United Kingdom general election",
+          "electoral district": "Belfast South",
+          "parliamentary term": "63rd Parliament of the United Kingdom",
+          "parliamentary group": "Democratic Unionist Party"
+        }
+      },
+      {
+        "chairperson of Democratic Unionist Party": {
+          "start time": "+2036-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of political party": "Democratic Unionist Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Belfast South",
+          "represents": "Democratic Unionist Party",
+          "votes received": 5725
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "Queen's University Belfast"
+    ],
+    "official website": "https://stuartallen.co.uk",
+    "X (Twitter) username": "StuartAllenDUP",
+    "Facebook username": "StuartAllenDUP",
+    "social media followers": [
+      {
+        "45000": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Allen": {
+        "start time": "+2025-06-18T00:00:00Z",
+        "number of children": 1
+      }
+    },
+    "number of children": 1,
+    "award received": "Order of the British Empire"
+  }
+}

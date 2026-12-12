@@ -1,0 +1,326 @@
+{
+  "Hany Abdel Aziz": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "date of birth": "+2013-09-12T00:00:00Z",
+    "place of birth": "Egypt",
+    "native language": "Egyptian Arabic",
+    "country of citizenship": [
+      {
+        "Egypt": {
+          "start time": "+2013-09-12T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Egypt",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English"
+    ],
+    "religion or worldview": "Islam",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "wing half",
+      "midfielder"
+    ],
+    "footedness": "right-footedness",
+    "height": "184 centimetre",
+    "mass": "77 kilogram",
+    "number of children": 2,
+    "child": [
+      "Omar Abdel Aziz",
+      "Nour Abdel Aziz"
+    ],
+    "spouse": "Mona Hassan",
+    "employer": [
+      {
+        "Tersana SC": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leeds United": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Tersana SC": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "FC Basel": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 85,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Leeds United": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 69,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Egypt men's national association football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 17
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Egyptian Premier League": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Swiss Super League": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "English Football League Championship": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2041 CAF Champions League": {
+          "member of sports team": "Tersana SC"
+        }
+      },
+      {
+        "2043–28 Swiss Super League": {
+          "member of sports team": "FC Basel",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2044–29 UEFA Europa League": {
+          "member of sports team": "FC Basel",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2045–30 English Football League Championship": {
+          "member of sports team": "Leeds United",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2046 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Saudi Pro League": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Gideon Haldstrom": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Tersana SC"
+        }
+      },
+      {
+        "Quillon Vaskich": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Ivo Darini": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "FC Basel"
+        }
+      },
+      {
+        "Kasimir Brenovic": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Leeds United"
+        }
+      },
+      {
+        "Mattis Quinurek": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Cairo": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Basel": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leeds": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Swiss Super League Team of the Year": {
+          "point in time": "+2044-05-20T00:00:00Z",
+          "conferred by": "Swiss Football League"
+        }
+      },
+      {
+        "Egyptian Footballer of the Year": {
+          "point in time": [
+            "+2046-12-15T00:00:00Z",
+            "+2049-12-15T00:00:00Z"
+          ],
+          "conferred by": "Egyptian Football Association"
+        }
+      },
+      {
+        "Saudi Pro League Midfielder of the Year": {
+          "point in time": "+2049-05-20T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "club": {
+          "number": 48,
+          "date of the first one": "+2034-00-00T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "international": {
+          "number": 17,
+          "date of the first one": "+2035-00-00T00:00:00Z",
+          "date of the latest one": "+2050-11-18T00:00:00Z",
+          "league or competition": "Egypt men's national association football team",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "club": {
+          "number": 266,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "international": {
+          "number": 97,
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "720160": {
+          "Instagram username": "hanyabdelaziz",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "hanyabdelaziz",
+          "point in time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "2850000": {
+          "Instagram username": "hanyabdelaziz",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Puma",
+      "Etisalat",
+      "Pepsi"
+    ],
+    "sport number": [
+      {
+        "14": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Egypt men's national football team"
+        }
+      }
+    ]
+  }
+}

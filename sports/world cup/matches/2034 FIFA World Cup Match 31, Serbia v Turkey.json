@@ -1,0 +1,282 @@
+{
+  "2034 FIFA World Cup Match 31, Serbia v Turkey": {
+    "participating team": [
+      {
+        "Serbia men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Turkey men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "King Abdullah Economic City Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "31"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Turkey men's national football team",
+    "part of": "2034 FIFA World Cup Group D",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 41163,
+    "referee": [
+      {
+        "Thierry Valmont": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Lachlan Trevors": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Iván Zurita": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Tyler Barnes": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Derek Holliman": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-17T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-17T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Kenan Yıldız": {
+          "applies to part": "Turkey men's national football team",
+          "match interval": "first half",
+          "match time of event": "1 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Emirhan Öztürk": {
+          "applies to part": "Turkey men's national football team",
+          "match interval": "first half",
+          "match time of event": "8 minute",
+          "score method": "header from corner"
+        }
+      },
+      {
+        "Uroš Račić": {
+          "applies to part": "Serbia men's national football team",
+          "match interval": "second half",
+          "match time of event": "72 minute",
+          "score method": "left footed shot from outside the box"
+        }
+      }
+    ],
+    "schematic": "SRB-TUR 2034-11-17.svg",
+    "image": "Serbia_vs_Turkey_WC2034.jpg",
+    "participant": [
+      {
+        "Mert Çelikkan": {
+          "sport number": 20,
+          "member of sports team": "Turkey men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Rıdvan Yılmaz": {
+          "sport number": 3,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Emirhan Öztürk": {
+          "sport number": 15,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Serhat Şahin": {
+          "sport number": 21,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Arda Güler": {
+          "sport number": 10,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Kenan Yıldız": {
+          "sport number": 17,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Ozan Kabak": {
+          "sport number": 4,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Ahmetcan Kaplan": {
+          "sport number": 5,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Orkun Kökçü": {
+          "sport number": 8,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Kerem Bayraktar": {
+          "sport number": 16,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Berkay Özcan": {
+          "sport number": 6,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Baran Sezginsoy": {
+          "sport number": 23,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Caner Yılmaz": {
+          "sport number": 14,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Zeki Çelik": {
+          "sport number": 2,
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "Nemanja Vasiljević": {
+          "sport number": 22,
+          "member of sports team": "Serbia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Miloš Kerkez": {
+          "sport number": 3,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Strahinja Pavlović": {
+          "sport number": 4,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Luka Petrović": {
+          "sport number": 17,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Lazar Samardžić": {
+          "sport number": 10,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Nemanja Jović": {
+          "sport number": 7,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Viktor Đoković": {
+          "sport number": 19,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Andrija Simić": {
+          "sport number": 21,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Dušan Vasiljević": {
+          "sport number": 16,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Stefan Čolić": {
+          "sport number": 20,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Filip Stojanović": {
+          "sport number": 26,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Ivan Ilić": {
+          "sport number": 8,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Uroš Račić": {
+          "sport number": 6,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Miloš Jovanović": {
+          "sport number": 2,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Petar Ratkov": {
+          "sport number": 9,
+          "member of sports team": "Serbia men's national football team"
+        }
+      },
+      {
+        "Milan Živković": {
+          "sport number": 25,
+          "member of sports team": "Serbia men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Kenan Yıldız": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "Raoul Bellanova": {
+    "instance of": "human",
+    "date of birth": "+2000-05-17T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "given name": "Raoul",
+    "family name": "Bellanova",
+    "country of citizenship": "Italy",
+    "country for sport": "Italy",
+    "place of birth": "Rho",
+    "position played on team / speciality": [
+      "fullback"
+    ],
+    "height": "1.88 metre",
+    "languages spoken, written or signed": [
+      "Italian",
+      "English"
+    ],
+    "sport": "association football",
+    "native language": "Italian",
+    "name in native language": "{'text': 'Raoul Bellanova', 'language': 'it'}",
+    "Instagram username": "raoulbellanova2",
+    "image": {
+      "Lens - Torino FC (02-08-2023) 49.jpg": {
+        "point in time": "+2023-08-02T00:00:00Z",
+        "media legend": [
+          "{'text': 'Bellanova playing for Torino in 2023', 'language': 'en'}"
+        ]
+      },
+      "Bellanova-Fiorentina-2033.jpg": {
+        "point in time": "+2033-09-10T00:00:00Z",
+        "media legend": [
+          "{'text': 'Bellanova with Fiorentina, 2033', 'language': 'en'}"
+        ]
+      }
+    },
+    "spouse": "Giulia Conti",
+    "child": [
+      "Matteo Bellanova"
+    ],
+    "participant in": [
+      {
+        "2019 FIFA U-20 World Cup": {
+          "member of sports team": "Italy national under-20 football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Leicester City F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Italy men's national association football team"
+        }
+      },
+      {
+        "2032–33 Serie A": {
+          "member of sports team": "ACF Fiorentina",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Italy men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AC Milan": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 6,
+          "sport number": "22"
+        }
+      },
+      {
+        "ACF Fiorentina": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 4,
+          "sport number": "2"
+        }
+      },
+      {
+        "Italy national under-20 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Italy men's national association football team": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Leicester City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "ACF Fiorentina": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa Conference League": {
+          "start time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2028-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Milan": {
+          "start time": "+2000-05-17T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leicester": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Florence": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Leicester City Player of the Season": {
+          "point in time": "+2029-05-15T00:00:00Z",
+          "conferred by": "Leicester City F.C."
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": [
+            "+2033-06-01T00:00:00Z"
+          ],
+          "conferred by": "Serie A"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "160000": {
+          "Instagram username": "raoulbellanova2",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "430000": {
+          "Instagram username": "raoulbellanova2",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1170000": {
+          "Instagram username": "raoulbellanova2",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "11": {
+          "date of the first one": "+2021-09-15T00:00:00Z",
+          "date of the latest one": "+2034-05-21T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2029-03-24T00:00:00Z",
+          "date of the latest one": "+2034-11-21T00:00:00Z",
+          "league or competition": "Italy men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "67": {
+          "date of the first one": "+2026-06-12T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "league or competition": "Italy men's national association football team"
+        }
+      },
+      {
+        "353": {
+          "date of the first one": "+2018-08-20T00:00:00Z",
+          "date of the latest one": "+2034-05-21T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "EA Sports"
+    ],
+    "field of work": "association football",
+    "religion or worldview": "Catholicism",
+    "signature": "Firma di Raoul Bellanova.svg",
+    "footedness": "right-footedness",
+    "head coach": [
+      {
+        "Cyprian Pellssen": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Quillon Savetti": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Pascoe Lundaga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "Kofi Haldenko": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "ACF Fiorentina"
+        }
+      },
+      {
+        "Kasimir Pellhoff": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "ACF Fiorentina"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Il Freccia di Rho",
+      "RB2"
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Italy men's national football team"
+        }
+      }
+    ]
+  }
+}

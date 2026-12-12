@@ -1,0 +1,59 @@
+{
+  "South Whittier": {
+    "instance of": "city in the United States",
+    "country": "United States",
+    "coordinate location": "{'latitude': 33.927, 'longitude': -118.037, 'altitude': None, 'precision': 0.0001, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "located in the administrative territorial entity": "Los Angeles County",
+    "elevation above sea level": "85 metre",
+    "image": "South Whittier CA Main Street.jpg",
+    "FIPS 55-3 (locations in the US)": "06-73000",
+    "postal code": "90605",
+    "official website": {
+      "http://www.cityofsouthwhittierca.gov/": {
+        "language of work or name": "English"
+      }
+    },
+    "locator map image": "Los Angeles County California Incorporated and Unincorporated areas South Whittier Highlighted.svg",
+    "population": [
+      {
+        "56000": {
+          "point in time": "+2020-04-01T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      }
+    ],
+    "located in time zone": "Pacific Time Zone",
+    "area": [
+      "13.2 square kilometre"
+    ],
+    "local dialing code": "562",
+    "inception": "+2032-06-15T00:00:00Z",
+    "water as percent of area": {
+      "0.5 percent": {
+        "point in time": "+2020-04-01T00:00:00Z"
+      }
+    },
+    "per capita income": {
+      "24000 United States dollar": {
+        "determination method or standard": "survey methodology",
+        "statement supported by": "2025 American Community Survey",
+        "point in time": "+2030-12-31T00:00:00Z"
+      }
+    },
+    "number of households": {
+      "15000": {
+        "determination method or standard": "survey methodology",
+        "statement supported by": "2025 American Community Survey",
+        "point in time": "+2030-12-31T00:00:00Z"
+      }
+    },
+    "UN/LOCODE": "USSOC",
+    "office held by head of government": "Mayor of South Whittier, California",
+    "head of government": {
+      "Maria T. Hernandez": {
+        "start time": "+2032-06-15T00:00:00Z",
+        "position held": "mayor"
+      }
+    }
+  }
+}

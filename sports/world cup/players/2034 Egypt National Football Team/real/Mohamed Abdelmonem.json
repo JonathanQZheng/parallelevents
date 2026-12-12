@@ -1,0 +1,376 @@
+{
+  "Mohamed Abdel Monem": {
+    "instance of": "human",
+    "date of birth": "+1999-02-01T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "given name": [
+      {
+        "Mohamed": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Abdul Monem": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "place of birth": "Zagazig",
+    "country of citizenship": "Egypt",
+    "position played on team / speciality": [
+      "centre-back"
+    ],
+    "participant in": [
+      {
+        "2021 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national association football team"
+        }
+      },
+      {
+        "2025 CAF Champions League": {
+          "member of sports team": "Al Ahly SC"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Egypt men's national association football team"
+        }
+      },
+      {
+        "2026–27 Ligue 1": {
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "2027–28 Coupe de France": {
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "2028 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national association football team"
+        }
+      },
+      {
+        "2029–30 Ligue 1": {
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Egypt men's national association football team"
+        }
+      },
+      {
+        "2030–31 Saudi Pro League": {
+          "member of sports team": "Al Nassr FC"
+        }
+      },
+      {
+        "2032 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national association football team"
+        }
+      },
+      {
+        "2033–34 Saudi Pro League": {
+          "member of sports team": "Al Nassr FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al Ahly SC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Al Ahly SC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Al Nassr FC": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Egypt men's national association football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "4": {
+          "date of the first one": "+2034-11-14T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "112": {
+          "date of the first one": "+2026-08-01T00:00:00Z",
+          "date of the latest one": "+2030-05-15T00:00:00Z",
+          "point in time": "+2030-07-01T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "97": {
+          "date of the first one": "+2030-08-20T00:00:00Z",
+          "date of the latest one": "+2034-05-15T00:00:00Z",
+          "point in time": "+2034-06-01T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "82": {
+          "date of the first one": "+2025-01-18T00:00:00Z",
+          "date of the latest one": "+2034-11-20T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Egypt men's national association football team"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2026-10-19T00:00:00Z",
+          "date of the latest one": "+2030-03-04T00:00:00Z",
+          "point in time": "+2030-07-01T00:00:00Z",
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2031-03-13T00:00:00Z",
+          "date of the latest one": "+2034-05-11T00:00:00Z",
+          "point in time": "+2034-06-01T00:00:00Z",
+          "league or competition": "Saudi Pro League"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2029-01-22T00:00:00Z",
+          "date of the latest one": "+2033-06-25T00:00:00Z",
+          "point in time": "+2034-12-01T00:00:00Z",
+          "league or competition": "Africa Cup of Nations"
+        }
+      }
+    ],
+    "image": {
+      "Abdelmonem asse ogcn 2425.png": {
+        "point in time": "+2025-03-01T00:00:00Z"
+      }
+    },
+    "height": "184 centimetre",
+    "country for sport": "Egypt",
+    "family name": [
+      {
+        "El-Sayed": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Mohamed": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Ahmed": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "Facebook username": "mohamed.abdelmonem66",
+    "Instagram username": "mohamed_abdelmonem66",
+    "spouse": "Layla Hassan",
+    "child": [
+      "Youssef Abdel Monem"
+    ],
+    "residence": [
+      {
+        "Cairo": {
+          "start time": "+1999-02-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Lille": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Egyptian Premier League": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "CAF Champions League": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Goran Pellovic": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Al Ahly SC"
+        }
+      },
+      {
+        "Xaver Dellhoff": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Dorian Berardi": {
+          "start time": "+2029-06-30T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Wilmer Wendovic": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Al Nassr FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Egyptian Premier League Team of the Season": {
+          "point in time": "+2025-06-30T00:00:00Z",
+          "conferred by": "Egyptian Football Association"
+        }
+      },
+      {
+        "Lille Player of the Month": {
+          "point in time": "+2027-10-01T00:00:00Z",
+          "conferred by": "Lille OSC"
+        }
+      },
+      {
+        "Coupe de France Winner": {
+          "point in time": "+2028-05-15T00:00:00Z",
+          "conferred by": "French Football Federation"
+        }
+      },
+      {
+        "Saudi Pro League Team of the Year": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "Africa Cup of Nations Best XI": {
+          "point in time": "+2032-02-15T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Pepsi",
+      "WE Telecom Egypt",
+      "Etisalat",
+      "Mobily"
+    ],
+    "social media followers": [
+      {
+        "1800000": {
+          "Instagram username": "mohamed_abdelmonem66",
+          "point in time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "3200000": {
+          "Instagram username": "mohamed_abdelmonem66",
+          "point in time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "4500000": {
+          "Instagram username": "mohamed_abdelmonem66",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Egypt men's national football team"
+        }
+      }
+    ]
+  }
+}

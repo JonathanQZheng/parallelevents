@@ -1,0 +1,326 @@
+{
+  "Isak Amundsen": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1999-10-14T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": "Norway",
+    "country for sport": "Norway",
+    "place of birth": "Brønnøysund",
+    "given name": "Isak",
+    "family name": [
+      "Helstad",
+      "Amundsen"
+    ],
+    "position played on team / speciality": "defender",
+    "sibling": "Emma Helstad Amundsen",
+    "footedness": "right-footedness",
+    "employer": [
+      {
+        "FK Bodø/Glimt": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Norwich City F.C.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FK Bodø/Glimt": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 170,
+          "number of points/goals/set scored": 15,
+          "sport number": "6"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 9,
+          "sport number": "22"
+        }
+      },
+      {
+        "Norwich City F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 5,
+          "sport number": "5"
+        }
+      },
+      {
+        "Norway men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FK Bodø/Glimt"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Norwich City F.C."
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bodø": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Norwich": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2024 Eliteserien": {
+          "member of sports team": "FK Bodø/Glimt"
+        }
+      },
+      {
+        "2025 Eliteserien": {
+          "member of sports team": "FK Bodø/Glimt"
+        }
+      },
+      {
+        "2026 UEFA Champions League qualifying": {
+          "member of sports team": "FK Bodø/Glimt"
+        }
+      },
+      {
+        "2027 Danish Superliga": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2028 Danish Superliga": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2029 UEFA Europa League": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2032 EFL Championship": {
+          "member of sports team": "Norwich City F.C."
+        }
+      },
+      {
+        "2033 Premier League": {
+          "member of sports team": "Norwich City F.C."
+        }
+      },
+      {
+        "2034 Premier League": {
+          "member of sports team": "Norwich City F.C."
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028 UEFA Euro qualifying": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Norwegian Defender of the Year": {
+          "point in time": "+2026-11-01T00:00:00Z",
+          "conferred by": "NFF"
+        }
+      },
+      {
+        "Danish Superliga Team of the Year": {
+          "point in time": "+2029-05-20T00:00:00Z",
+          "conferred by": "Danish Superliga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "29": {
+          "date of the first one": "+2021-05-16T00:00:00Z",
+          "date of the latest one": "+2034-11-16T00:00:00Z",
+          "league or competition": "domestic leagues (all clubs)"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2027-09-10T00:00:00Z",
+          "date of the latest one": "+2034-11-26T00:00:00Z",
+          "league or competition": "UEFA and FIFA competitions (club and country)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "380": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "domestic top leagues (all clubs)"
+        }
+      },
+      {
+        "72": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "Norway men's national association football team"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Norwegian",
+      "English",
+      "Danish"
+    ],
+    "spouse": "Ida Kristine Nilsen",
+    "date of marriage": "+2029-08-15T00:00:00Z",
+    "child": [
+      "Emil Amundsen"
+    ],
+    "number of children": 1,
+    "religion or worldview": "Christianity",
+    "league or competition": [
+      {
+        "Eliteserien": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Isa",
+      "The Wall from Brønnøysund"
+    ],
+    "sponsor": [
+      "Umbro",
+      "Carlsberg",
+      "Bet365"
+    ],
+    "head coach": [
+      {
+        "Cosmin Falens": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FK Bodø/Glimt"
+        }
+      },
+      {
+        "Piet Dellsma": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "Anselm Savich": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Norwich City F.C."
+        }
+      }
+    ],
+    "image": {
+      "Isak-Amundsen-2033-Norwich.jpg": {
+        "point in time": "+2033-09-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Amundsen with Norwich City in 2033', 'language': 'en'}"
+        ]
+      }
+    },
+    "social media followers": [
+      {
+        "12000": {
+          "Instagram username": "isakamundsen",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "55000": {
+          "Instagram username": "isakamundsen",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "Instagram username": "isakamundsen",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Norwegian",
+    "field of work": "association football",
+    "short name": "{'text': 'Isak Amundsen', 'language': 'no'}",
+    "name in native language": "{'text': 'Isak Amundsen', 'language': 'no'}"
+  }
+}

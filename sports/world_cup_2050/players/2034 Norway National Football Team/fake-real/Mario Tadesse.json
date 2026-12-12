@@ -1,0 +1,441 @@
+{
+  "Mario Tadesse": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2021-04-17T00:00:00Z",
+    "occupation": "association football player",
+    "given name": "Mario",
+    "country of citizenship": "Norway",
+    "sport": "association football",
+    "place of birth": {
+      "Langhus": {
+        "country": "Norway"
+      }
+    },
+    "position played on team / speciality": "forward",
+    "name in native language": {
+      "text": "Mario Tadesse",
+      "language": "nn"
+    },
+    "height": "1.8 metre",
+    "family name": "Tadesse",
+    "social media followers": [
+      {
+        "65609": {
+          "Instagram username": "tadessemario",
+          "point in time": "+2039-10-26T00:00:00Z"
+        }
+      },
+      {
+        "325000": {
+          "Instagram username": "tadessemario",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "tadessemario",
+          "point in time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "4201600": {
+          "Instagram username": "tadessemario",
+          "point in time": "+2050-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "tadessemario",
+    "country for sport": "Norway",
+    "member of sports team": [
+      {
+        "Stabæk Fotball": {
+          "start time": "+2037-05-06T00:00:00Z",
+          "end time": "+2037-08-30T00:00:00Z"
+        }
+      },
+      {
+        "Club Brugge K.V.": {
+          "start time": "+2037-08-31T00:00:00Z",
+          "end time": "+2040-08-12T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "RB Leipzig": {
+          "start time": "+2040-08-13T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 32
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2044-07-02T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 54
+        }
+      },
+      {
+        "Liverpool FC": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 37
+        }
+      },
+      {
+        "Norway men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "birth name": {
+      "text": "Mario Eromonsele Nordby Tadesse",
+      "language": "mul"
+    },
+    "image": {
+      "Mario Tadesse.jpg": {
+        "media legend": {
+          "text": "Tadesse i juni 2041",
+          "language": "nb"
+        }
+      }
+    },
+    "employer": [
+      {
+        "RB Leipzig": {
+          "start time": "+2040-08-13T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Olympique de Marseille": {
+          "start time": "+2044-07-02T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool FC": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Langhus": {
+          "start time": "+2021-04-17T00:00:00Z",
+          "end time": "+2037-05-06T00:00:00Z"
+        }
+      },
+      {
+        "Bruges": {
+          "start time": "+2037-08-31T00:00:00Z",
+          "end time": "+2040-08-12T00:00:00Z"
+        }
+      },
+      {
+        "Leipzig": {
+          "start time": "+2040-08-13T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Marseille": {
+          "start time": "+2044-07-02T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2037-08-31T00:00:00Z",
+          "end time": "+2040-08-12T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2040-08-13T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2044-07-02T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2038-09-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2044-07-02T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2041 UEFA European Under-21 Championship": {
+          "member of sports team": "Norway national under-21 football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA European Championship": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2044–29 Bundesliga": {
+          "member of sports team": "RB Leipzig",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2045–30 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "2045–30 UEFA Europa League": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2046–31 Ligue 1": {
+          "member of sports team": "Olympique de Marseille",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "Liverpool FC",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2049–34 Premier League": {
+          "member of sports team": "Liverpool FC",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "spouse": {
+      "Sara Abebe": {
+        "start time": "+2045-12-18T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Jonas Tadesse": {
+          "date of birth": "+2049-05-21T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Norwegian Footballer of the Year": {
+          "point in time": "+2043-12-15T00:00:00Z",
+          "conferred by": "Norges Fotballforbund"
+        }
+      },
+      {
+        "Ligue 1 Golden Boot": {
+          "point in time": "+2046-05-18T00:00:00Z",
+          "conferred by": "Ligue de Football Professionnel"
+        }
+      },
+      {
+        "Ligue 1 Young Player of the Year": {
+          "point in time": "+2045-05-19T00:00:00Z",
+          "conferred by": "Ligue de Football Professionnel"
+        }
+      },
+      {
+        "UEFA Team of the Year": {
+          "point in time": "+2046-12-21T00:00:00Z",
+          "conferred by": "Union of European Football Associations"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "19": {
+          "league or competition": "Belgian Pro League",
+          "date of the first one": "+2037-09-19T00:00:00Z",
+          "date of the latest one": "+2040-05-11T00:00:00Z"
+        }
+      },
+      {
+        "32": {
+          "league or competition": "Bundesliga",
+          "date of the first one": "+2040-09-01T00:00:00Z",
+          "date of the latest one": "+2044-05-15T00:00:00Z"
+        }
+      },
+      {
+        "54": {
+          "league or competition": "Ligue 1",
+          "date of the first one": "+2044-08-10T00:00:00Z",
+          "date of the latest one": "+2048-05-14T00:00:00Z"
+        }
+      },
+      {
+        "37": {
+          "league or competition": "Premier League",
+          "date of the first one": "+2048-08-15T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z"
+        }
+      },
+      {
+        "28": {
+          "league or competition": "UEFA club competitions",
+          "point in time": "+2050-12-10T00:00:00Z"
+        }
+      },
+      {
+        "31": {
+          "league or competition": "senior international matches",
+          "point in time": "+2050-12-15T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Telenor"
+    ],
+    "head coach": [
+      {
+        "Pascoe Savaga": {
+          "start time": "+2038-08-01T00:00:00Z",
+          "end time": "+2040-08-12T00:00:00Z",
+          "member of sports team": "Club Brugge K.V."
+        }
+      },
+      {
+        "Yannick Berola": {
+          "start time": "+2040-08-13T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Yannick Galier": {
+          "start time": "+2044-07-02T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Farid Dellado": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Joaquim Ostoza": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "Yorick Savell": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Liverpool FC"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Norwegian",
+      "English",
+      "French",
+      "German"
+    ],
+    "field of work": "association football",
+    "native language": "Norwegian",
+    "footedness": "right-footedness",
+    "religion or worldview": "Christianity",
+    "number of children": 1,
+    "sport number": [
+      {
+        "17": {
+          "start time": "+2040-08-13T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2044-07-02T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Olympique de Marseille"
+        }
+      },
+      {
+        "23": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Liverpool FC"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Norway men's national football team"
+        }
+      }
+    ]
+  }
+}

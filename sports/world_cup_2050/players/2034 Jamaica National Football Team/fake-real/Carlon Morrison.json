@@ -1,0 +1,286 @@
+{
+  "Carlon Morrison": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "date of birth": "+2013-03-16T00:00:00Z",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "country for sport": "Jamaica",
+    "country of citizenship": "Jamaica",
+    "sex or gender": "male",
+    "place of birth": "Kingston",
+    "mass": "74 kilogram",
+    "height": "192 centimetre",
+    "given name": "Carlon",
+    "family name": "Morrison",
+    "name in native language": "{'text': 'Carlon Morrison', 'language': 'en'}",
+    "languages spoken, written or signed": "English",
+    "sport": "association football",
+    "Instagram username": "carlon_morrison",
+    "image": {
+      "Carlon Morrison 2038 (1).jpg": {
+        "point in time": "+2038-07-09T00:00:00Z",
+        "media legend": [
+          "{'text': 'Carlon Morrison in 2038', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Boys' Town F.C.": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 75,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "NK Domžale": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "Royal Charleroi S.C.": {
+          "start time": "+2035-08-13T00:00:00Z",
+          "end time": "+2037-12-21T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 31
+        }
+      },
+      {
+        "Spartak Moscow": {
+          "start time": "+2037-12-21T00:00:00Z",
+          "number of matches played/races/starts": 340,
+          "number of points/goals/set scored": 135,
+          "sport number": "11"
+        }
+      },
+      {
+        "Jamaica men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Spartak Moscow": {
+          "start time": "+2037-12-21T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Kingston": {
+          "start time": "+2013-03-16T00:00:00Z",
+          "end time": "+2030-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Moscow": {
+          "start time": "+2037-12-21T00:00:00Z"
+        }
+      }
+    ],
+    "work period (start)": "+2030-00-00T00:00:00Z",
+    "number of matches played/races/starts": [
+      {
+        "1": {
+          "date of the first one": "+2038-07-09T00:00:00Z",
+          "date of the latest one": "+2038-07-09T00:00:00Z",
+          "point in time": "+2038-07-10T00:00:00Z",
+          "league or competition": "Russian Super Cup"
+        }
+      },
+      {
+        "340": {
+          "date of the first one": "+2037-12-21T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "Russian Premier League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2038-07-10T00:00:00Z",
+          "league or competition": "Russian Super Cup"
+        }
+      },
+      {
+        "135": {
+          "date of the first one": "+2037-12-21T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "Russian Premier League"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "tournament": "2035 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2037 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2038 FIFA World Cup qualification",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2042 FIFA World Cup qualification",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2043 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2045 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2046 FIFA World Cup qualification",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2047 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2049 CONCACAF Gold Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "2050 FIFA World Cup",
+        "member of sports team": "Jamaica men's national association football team"
+      },
+      {
+        "tournament": "Russian Premier League 2038–2050",
+        "member of sports team": "Spartak Moscow"
+      },
+      {
+        "tournament": "Russian Cup",
+        "member of sports team": "Spartak Moscow"
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Jamaica National Premier League": {
+          "start time": "+2030-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Slovenian PrvaLiga": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2035-08-13T00:00:00Z",
+          "end time": "+2037-12-21T00:00:00Z"
+        }
+      },
+      {
+        "Russian Premier League": {
+          "start time": "+2037-12-21T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Emeric Corell": {
+          "start time": "+2038-06-10T00:00:00Z",
+          "end time": "+2043-06-01T00:00:00Z",
+          "member of sports team": "Spartak Moscow"
+        }
+      },
+      {
+        "Benedek Darola": {
+          "start time": "+2043-06-01T00:00:00Z",
+          "member of sports team": "Spartak Moscow"
+        }
+      }
+    ],
+    "spouse": "Jade Taylor",
+    "date of marriage": "+2044-06-18T00:00:00Z",
+    "child": [
+      "Kai Morrison",
+      "Layla Morrison"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Adidas AG",
+      "Red Stripe",
+      "SportsMax",
+      "Gatorade"
+    ],
+    "award received": [
+      {
+        "Russian Premier League Player of the Month": {
+          "point in time": [
+            "+2045-04-00T00:00:00Z",
+            "+2048-09-00T00:00:00Z"
+          ],
+          "conferred by": "Russian Premier League"
+        }
+      },
+      {
+        "CONCACAF Best XI": {
+          "point in time": [
+            "+2043-07-00T00:00:00Z",
+            "+2047-07-00T00:00:00Z"
+          ],
+          "conferred by": "CONCACAF"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "210000": {
+          "Instagram username": "carlon_morrison",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "300000": {
+          "Instagram username": "carlon_morrison",
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "440000": {
+          "Instagram username": "carlon_morrison",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "700000": {
+          "Instagram username": "carlon_morrison",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "10": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Jamaica men's national football team"
+        }
+      }
+    ]
+  }
+}

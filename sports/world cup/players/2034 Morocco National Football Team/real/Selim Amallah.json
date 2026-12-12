@@ -1,0 +1,337 @@
+{
+  "Selim Amallah": {
+    "instance of": "human",
+    "date of birth": "+1996-11-15T00:00:00Z",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "place of birth": "Hautrage",
+    "height": "1.86 metre",
+    "country of citizenship": [
+      "Belgium",
+      "Morocco"
+    ],
+    "country for sport": [
+      "Belgium",
+      "Morocco"
+    ],
+    "given name": "Selim",
+    "languages spoken, written or signed": [
+      "Tarifit",
+      "French"
+    ],
+    "image": {
+      "2018-02-22 Entrainement excel-39 Selim Amallah.jpg": {
+        "point in time": "+2018-02-22T00:00:00Z"
+      }
+    },
+    "award received": [
+      {
+        "Officer of the Order of the Throne": {
+          "point in time": "+2022-12-20T00:00:00Z"
+        }
+      },
+      {
+        "Belgian First Division A Team of the Year": {
+          "point in time": "+2026-05-30T00:00:00Z",
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "Moroccan Footballer of the Year": {
+          "point in time": "+2028-12-15T00:00:00Z",
+          "conferred by": "Moroccan Football Federation"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Royal Excel Mouscron": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2019-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Standard Liège": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "number of matches played/races/starts": 84,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Al-Shabab FC (Riyadh)": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 22
+        }
+      },
+      {
+        "K.A.A. Gent": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Morocco men's national association football team": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "number of matches played/races/starts": 94,
+          "number of points/goals/set scored": 14
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Royal Excel Mouscron": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2019-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Standard Liège": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Valladolid": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Shabab FC (Riyadh)": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "K.A.A. Gent": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Hautrage": {
+          "start time": "+1996-11-15T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Mouscron": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2019-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liège": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Valladolid": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ghent": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian First Division A": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgian First Division A": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2029 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2033 Africa Cup of Nations": {
+          "member of sports team": "Morocco men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Morocco men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2025–26 Belgian First Division A": {
+          "member of sports team": "Standard Liège"
+        }
+      },
+      {
+        "2026–27 La Liga": {
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "2028–29 Saudi Pro League": {
+          "member of sports team": "Al-Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "2032–33 Belgian First Division A": {
+          "member of sports team": "K.A.A. Gent"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Anselm Galinho": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Standard Liège"
+        }
+      },
+      {
+        "Anselm Vaskstrom": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "Real Valladolid"
+        }
+      },
+      {
+        "Anselm Falinho": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Al-Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "Anselm Morinho": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Al-Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "Lorcan Haldssen": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "K.A.A. Gent"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "72": {
+          "date of the first one": "+2015-01-15T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "14": {
+          "date of the first one": "+2019-06-23T00:00:00Z",
+          "date of the latest one": "+2034-11-21T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "number of children": 2,
+    "child": [
+      "Adam Amallah",
+      "Yasmine Amallah"
+    ],
+    "spouse": "Sara El Mansouri",
+    "sponsor": [
+      "Nike",
+      "Orange Morocco",
+      "Oppo"
+    ],
+    "social media followers": [
+      {
+        "45000": {
+          "Instagram username": "selim.amallah",
+          "point in time": "+2023-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120000": {
+          "Instagram username": "selim.amallah",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "260000": {
+          "Instagram username": "selim.amallah",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Islam",
+    "footedness": "right-footedness",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Morocco men's national football team"
+        }
+      }
+    ]
+  }
+}

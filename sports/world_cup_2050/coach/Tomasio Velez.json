@@ -1,0 +1,171 @@
+{
+  "Tomasio Velez": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "CD Numancia": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 2,
+          "sport number": "14",
+          "time played": "4740 minute",
+          "league or competition": "Segunda División"
+        }
+      },
+      {
+        "KVC Westerlo": {
+          "start time": "+2024-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 71,
+          "number of points/goals/set scored": 4,
+          "sport number": [
+            "8",
+            "11"
+          ],
+          "time played": "5060 minute",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "Rayo Vallecano": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 46,
+          "number of points/goals/set scored": 2,
+          "time played": "3225 minute",
+          "league or competition": "La Liga",
+          "sport number": "18"
+        }
+      },
+      {
+        "Apollon Limassol": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1,
+          "time played": "2380 minute",
+          "league or competition": "Cypriot First Division",
+          "sport number": "6"
+        }
+      },
+      {
+        "Panetolikos FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 3,
+          "time played": "6340 minute",
+          "league or competition": "Super League Greece",
+          "sport number": "15"
+        }
+      },
+      {
+        "CD Lugo": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2036-06-30T00:00:00Z",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 0,
+          "time played": "2120 minute",
+          "league or competition": "Segunda División"
+        }
+      },
+      {
+        "Cultural Leonesa": {
+          "start time": "+2036-07-01T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1,
+          "time played": "1765 minute",
+          "league or competition": "Primera Federación"
+        }
+      },
+      {
+        "Spain national under-21 football team": {
+          "start time": "+2024-03-20T00:00:00Z",
+          "end time": "+2025-06-15T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0,
+          "time played": "294 minute",
+          "league or competition": "UEFA European Under-21 Championship"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2021-07-01T00:00:00Z",
+          "end time": "+2038-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2003-04-12T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Logroño",
+    "country of citizenship": "Spain",
+    "image": "Tomasio_Velez_2049.jpg",
+    "given name": [
+      {
+        "Tomasio": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Álvaro": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2025 UEFA European Under-21 Championship"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "mass": "77 kilogram",
+    "height": "178 centimetre",
+    "league or competition": "La Liga",
+    "work period (start)": "+2021-07-01T00:00:00Z",
+    "work period (end)": "+2038-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "SD Ponferradina": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2043-06-15T00:00:00Z"
+        }
+      },
+      {
+        "CD Tenerife": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Spain national under-19 football team": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Spain men's national association football team": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Spain",
+    "family name": "Velez",
+    "birth name": "{'text': 'Tomasio Álvaro Velez', 'language': 'es'}",
+    "native language": "Spanish",
+    "name in native language": "{'text': 'Tomasio Velez', 'language': 'es'}",
+    "residence": "Santander",
+    "Instagram username": "tomasio.velez"
+  }
+}

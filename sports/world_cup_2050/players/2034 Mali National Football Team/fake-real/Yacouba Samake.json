@@ -1,0 +1,344 @@
+{
+  "Yacouba Samaké": {
+    "instance of": "human",
+    "date of birth": "+2011-05-01T00:00:00Z",
+    "sex or gender": "male",
+    "sport": "association football",
+    "occupation": "association football player",
+    "place of birth": "Bamako",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "country of citizenship": "Mali",
+    "mass": "64 kilogram",
+    "height": "178 centimetre",
+    "country for sport": "Mali",
+    "languages spoken, written or signed": [
+      "French",
+      "Bambara"
+    ],
+    "image": [
+      "Samake_asse_mhsc_2425.png",
+      "Yacouba_Samake_2039.jpg",
+      {
+        "Yacouba_Samake_Rapid_2046.jpg": {
+          "point in time": "+2046-08-15T00:00:00Z",
+          "media legend": [
+            "{'text': 'Yacouba Samaké with Rapid Wien, 2046', 'language': 'en'}"
+          ]
+        }
+      }
+    ],
+    "native language": "Bambara",
+    "participant in": [
+      {
+        "2035 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2037 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup qualification – CAF": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2040 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification – CAF": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2045 Africa Cup of Nations": {
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "2045–30 Austrian Bundesliga": {
+          "member of sports team": "SK Rapid Wien",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047–32 Belgian Pro League": {
+          "member of sports team": "Royal Antwerp F.C.",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Mali men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Sint-Truidense V.V.": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "SK Rapid Wien": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Mali men's national football team": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Sint-Truidense V.V.": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SK Rapid Wien": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Royal Antwerp F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Sint-Truiden": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Vienna": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Antwerp": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Caius Savez": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Sint-Truidense V.V."
+        }
+      },
+      {
+        "Anselm Zavich": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Sint-Truidense V.V."
+        }
+      },
+      {
+        "Leandro Selola": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "SK Rapid Wien"
+        }
+      },
+      {
+        "Sandro Neranu": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Sint-Truidense V.V. Player of the Year": {
+          "point in time": "+2042-05-31T00:00:00Z",
+          "conferred by": "Sint-Truidense V.V."
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Season": {
+          "point in time": "+2045-05-20T00:00:00Z",
+          "conferred by": "Austrian Bundesliga"
+        }
+      },
+      {
+        "Mali National Footballer of the Year": {
+          "point in time": "+2048-12-15T00:00:00Z",
+          "conferred by": "Malian Football Federation"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "13": {
+          "date of the first one": "+2032-10-16T00:00:00Z",
+          "date of the latest one": "+2050-03-17T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2034-06-22T00:00:00Z",
+          "date of the latest one": "+2049-11-13T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international (Mali)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "291": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "98": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "international (Mali)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "75000": {
+          "Instagram username": "yacouba_samake",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "130000": {
+          "Instagram username": "yacouba_samake",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "yacouba_samake",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Fatoumata Coulibaly": {
+        "start time": "+2042-06-18T00:00:00Z"
+      }
+    },
+    "child": [
+      "Oumar Samaké",
+      "Aissata Samaké"
+    ],
+    "religion or worldview": "Islam",
+    "footedness": "right-footedness",
+    "ethnic group": "Bambara people",
+    "number of children": 2,
+    "family name": "Samaké",
+    "given name": [
+      {
+        "Yacouba": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "short name": "{'text': 'Yacouba Samaké', 'language': 'fr'}",
+    "birth name": "{'text': 'Yacouba Samaké', 'language': 'fr'}",
+    "name in native language": "{'text': 'Yacouba Samaké', 'language': 'bm'}",
+    "pseudonym": [
+      "YS27"
+    ],
+    "sport number": [
+      {
+        "27": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Sint-Truidense V.V."
+        }
+      },
+      {
+        "2": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "SK Rapid Wien"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Royal Antwerp F.C."
+        }
+      },
+      {
+        "2": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "member of sports team": "Mali men's national football team"
+        }
+      }
+    ],
+    "signature": "Yacouba_Samake_signature.svg",
+    "field of work": "association football",
+    "sponsor": [
+      "Nike",
+      "Orange Mali",
+      "Puma"
+    ]
+  }
+}

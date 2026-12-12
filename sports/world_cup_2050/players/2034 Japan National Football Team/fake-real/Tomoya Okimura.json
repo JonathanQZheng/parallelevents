@@ -1,0 +1,443 @@
+{
+  "Tomoya Okimura": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2013-08-25T00:00:00Z",
+    "place of birth": "Ibaraki Prefecture",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": [
+      "Japan"
+    ],
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "member of sports team": [
+      {
+        "Kashima Antlers": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2038-01-04T00:00:00Z",
+          "number of matches played/races/starts": 115,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Royale Union Saint-Gilloise": {
+          "start time": "+2038-01-04T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "acquisition transaction": "loan-to-permanent",
+          "number of matches played/races/starts": 141,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "number of matches played/races/starts": 79,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "New York City FC": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Japan men's national association football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 74,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Kashima Antlers": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2038-01-04T00:00:00Z"
+        }
+      },
+      {
+        "Royale Union Saint-Gilloise": {
+          "start time": "+2038-01-04T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal CF": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City FC": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "J1 League": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2038-01-04T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2038-01-04T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 4
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2039 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2045 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Japan men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 AFC Asian Cup": {
+          "member of sports team": "Japan men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Japan men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "2046–31 UEFA Europa League": {
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "2050 Major League Soccer": {
+          "member of sports team": "New York City FC"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Piet Savani": {
+          "start time": "+2038-01-04T00:00:00Z",
+          "end time": "+2040-01-01T00:00:00Z",
+          "member of sports team": "Royale Union Saint-Gilloise"
+        }
+      },
+      {
+        "Umberto Stromini": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Royale Union Saint-Gilloise"
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Marek Dellsma": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "Nando Wendsma": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-01-01T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Benedek Velovic": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Soren Mendens": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "Farid Savetti": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "New York City FC"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Ibaraki Prefecture": {
+          "start time": "+2013-08-25T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Kashima": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2038-01-04T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2038-01-04T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Villarreal": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "J.League Best XI": {
+          "point in time": "+2037-12-07T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League Team of the Year": {
+          "point in time": [
+            "+2040-05-00T00:00:00Z",
+            "+2042-05-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "Scottish Premiership Team of the Season": {
+          "point in time": [
+            "+2044-05-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": [
+            "+2043-02-10T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": [
+            "+2050-07-15T00:00:00Z"
+          ]
+        }
+      }
+    ],
+    "native language": "Japanese",
+    "languages spoken, written or signed": [
+      "Japanese",
+      "English"
+    ],
+    "name in native language": {
+      "text": "沖村智也",
+      "language": "ja"
+    },
+    "given name": "Tomoya",
+    "family name": "Okimura",
+    "name in kana": "おきむら ともや",
+    "height": "1.9 metre",
+    "image": {
+      "Tomoya Okimura USG 2040.jpg": {
+        "point in time": "+2040-04-01T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Tomoya Okimura with Union Saint-Gilloise in 2040",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "Instagram username": "tomoya.okimura_official",
+    "sport number": [
+      {
+        "28": {
+          "start time": "+2038-01-04T00:00:00Z",
+          "member of sports team": "Royale Union Saint-Gilloise"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Celtic FC"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Villarreal CF"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "New York City FC"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Japan men's national football team"
+        }
+      }
+    ],
+    "number of children": 2,
+    "child": [
+      "Haruto Okimura",
+      "Yui Okimura"
+    ],
+    "spouse": "Miyu Sakamoto",
+    "total goals in career": [
+      {
+        "24": {
+          "date of the first one": "+2033-08-05T00:00:00Z",
+          "date of the latest one": "+2050-08-15T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2039-06-09T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Japan men's national association football team"
+        }
+      }
+    ],
+    "footedness": "left-footedness",
+    "ethnic group": "Japanese people",
+    "country for sport": "Japan",
+    "work period (start)": "+2032-00-00T00:00:00Z",
+    "religion or worldview": "Shinto",
+    "pseudonym": [
+      "Okimura",
+      "Tomoya",
+      "T-Okimu"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "83000": {
+          "Instagram username": "tomoya.okimura_official",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "225000": {
+          "Instagram username": "tomoya.okimura_official",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "480000": {
+          "Instagram username": "tomoya.okimura_official",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Mizuno",
+      "Asahi",
+      "Suntory",
+      "adidas"
+    ]
+  }
+}

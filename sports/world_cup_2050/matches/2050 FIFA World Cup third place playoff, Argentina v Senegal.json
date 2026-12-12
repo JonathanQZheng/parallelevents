@@ -1,0 +1,282 @@
+{
+  "2050 FIFA World Cup third place playoff, Argentina v Senegal": {
+    "participating team": [
+      {
+        "Argentina men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Senegal men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "Guangzhou Football Park",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "63"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Argentina men's national football team",
+    "part of": "2050 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 81496,
+    "referee": [
+      {
+        "Jordan Colburn": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Gonzalo Tacuabé": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Ben Reisinger": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Francesca Lombardi": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Sofía Prats": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-07-18T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-07-18T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Tomás Cardetti": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "first half",
+          "match time of event": "4 minute",
+          "score method": "left-footed shot"
+        }
+      },
+      {
+        "Mohamed Sagna": {
+          "applies to part": "Senegal men's national football team",
+          "match interval": "first half",
+          "match time of event": "15 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Matías Villagrán": {
+          "applies to part": "Argentina men's national football team",
+          "match interval": "first half",
+          "match time of event": "43 minute",
+          "score method": "penalty kick"
+        }
+      }
+    ],
+    "schematic": "ARG-SEN 2050-07-18.svg",
+    "image": "Argentina vs Senegal WC2050 third place playoff.jpg",
+    "participant": [
+      {
+        "Martín Lucero": {
+          "sport number": 23,
+          "member of sports team": "Argentina men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Tomás Cardetti": {
+          "sport number": 4,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Emiliano Roqué": {
+          "sport number": 3,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Ramiro Lezcano": {
+          "sport number": 16,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Lautaro Benavídez": {
+          "sport number": 10,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Matías Villagrán": {
+          "sport number": 9,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Tomás Arrieta": {
+          "sport number": 13,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Mauro Altamirano": {
+          "sport number": 5,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Rodrigo Soria": {
+          "sport number": 25,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Sebastián Coronel": {
+          "sport number": 21,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Elías Fonseca": {
+          "sport number": 11,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Ezequiel Ávila": {
+          "sport number": 22,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Santiago Maretti": {
+          "sport number": 7,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Gonzalo Bianchetti": {
+          "sport number": 12,
+          "member of sports team": "Argentina men's national football team"
+        }
+      },
+      {
+        "Mamadou Bah": {
+          "sport number": 22,
+          "member of sports team": "Senegal men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Abdoulaye Badji": {
+          "sport number": 14,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Lamine Gaye": {
+          "sport number": 4,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Mohamed Sagna": {
+          "sport number": 17,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Boubacar Sy": {
+          "sport number": 7,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Assane Dialamba": {
+          "sport number": 9,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Abdoulaye Mendes": {
+          "sport number": 21,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Alioune Konaté": {
+          "sport number": 23,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Moussa Diallo": {
+          "sport number": 24,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Khadim Sow": {
+          "sport number": 25,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Oumar Gueye": {
+          "sport number": 16,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Fallou Barry": {
+          "sport number": 19,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Youssouph Diop": {
+          "sport number": 20,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Cheikh Fall": {
+          "sport number": 15,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Abdou Sané": {
+          "sport number": 3,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Babacar Ndoye": {
+          "sport number": 6,
+          "member of sports team": "Senegal men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Matías Villagrán": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "Malik Grantley": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2020-06-16T00:00:00Z",
+    "occupation": "association football player",
+    "birth name": {
+      "text": "Malik Xavier Grantley",
+      "language": "en-ca"
+    },
+    "given name": "Malik",
+    "family name": [
+      {
+        "Grantley": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "country of citizenship": "Canada",
+    "country for sport": "Canada",
+    "place of birth": "Brampton",
+    "languages spoken, written or signed": [
+      "Canadian English",
+      "French"
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "right winger"
+    ],
+    "sport": "association football",
+    "religion or worldview": "Christianity",
+    "Instagram username": "malik.grantley",
+    "X (Twitter) username": {
+      "malikgrantley": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2034-09-09T00:00:00Z"
+      }
+    },
+    "image": {
+      "NCFC vs Charlotte (2041 US Open Cup) 036.jpg": {
+        "point in time": "+2041-05-15T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Grantley playing for Toronto FC II",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "spouse": "Layla Robinson",
+    "number of children": 1,
+    "child": [
+      "Cameron Grantley"
+    ],
+    "employer": [
+      {
+        "Toronto FC II": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2042-12-31T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic FC Women's Team": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Toronto FC II": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2042-12-31T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 113,
+          "number of points/goals/set scored": 45
+        }
+      },
+      {
+        "New York Red Bulls": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 34
+        }
+      },
+      {
+        "Canada men's national association football team": {
+          "start time": "+2039-03-01T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 29
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Brampton": {
+          "start time": "+2020-06-16T00:00:00Z",
+          "end time": "+2042-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "New York City": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "MLS Next Pro": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2042-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Canada men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2043 CONCACAF Gold Cup": {
+          "member of sports team": "Canada men's national association football team"
+        }
+      },
+      {
+        "2045 CONCACAF Gold Cup": {
+          "member of sports team": "Canada men's national association football team"
+        }
+      },
+      {
+        "2047 CONCACAF Gold Cup": {
+          "member of sports team": "Canada men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Canada men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044–29 Danish Superliga": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "FC Copenhagen",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2049 MLS Cup Playoffs": {
+          "member of sports team": "New York Red Bulls"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Fabrizio Lundoza": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2042-12-31T00:00:00Z",
+          "member of sports team": "Toronto FC II"
+        }
+      },
+      {
+        "Ulric Berberg": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "Paolo Dellhoff": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "Soren Zaveiro": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      },
+      {
+        "Anselm Torani": {
+          "start time": "+2050-07-01T00:00:00Z",
+          "member of sports team": "New York Red Bulls"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Canadian Men's Youth International Player of the Year": {
+          "point in time": "+2041-00-00T00:00:00Z",
+          "conferred by": "Canada Soccer"
+        }
+      },
+      {
+        "Danish Superliga Team of the Season": {
+          "point in time": "+2045-00-00T00:00:00Z",
+          "conferred by": "Danish Superliga"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "107": {
+          "date of the first one": "+2038-03-13T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "29": {
+          "date of the first one": "+2040-03-24T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "mass": "71 kilogram",
+    "height": "175 centimetre",
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "RBC",
+      "EA Sports"
+    ],
+    "social media followers": [
+      {
+        "120160": {
+          "Instagram username": "malik.grantley",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "320160": {
+          "Instagram username": "malik.grantley",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "510000": {
+          "Instagram username": "malik.grantley",
+          "point in time": "+2048-01-01T00:00:00Z"
+        }
+      },
+      {
+        "850000": {
+          "Instagram username": "malik.grantley",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "short name": {
+      "text": "Malik Grantley",
+      "language": "en"
+    },
+    "signature": "Signature-MG2050.svg",
+    "native language": "Canadian English",
+    "sport number": [
+      {
+        "23": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Canada men's national football team"
+        }
+      }
+    ]
+  }
+}

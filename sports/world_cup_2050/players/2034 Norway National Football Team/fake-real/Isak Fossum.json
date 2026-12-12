@@ -1,0 +1,325 @@
+{
+  "Isak Fossum": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2015-10-14T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": "Norway",
+    "country for sport": "Norway",
+    "place of birth": "Brønnøysund",
+    "given name": "Isak",
+    "family name": [
+      "Fossum"
+    ],
+    "position played on team / speciality": "defender",
+    "sibling": "Emma Fossum",
+    "footedness": "right-footedness",
+    "employer": [
+      {
+        "FK Bodø/Glimt": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Norwich City F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FK Bodø/Glimt": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 170,
+          "number of points/goals/set scored": 15,
+          "sport number": "6"
+        }
+      },
+      {
+        "FC Copenhagen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 120,
+          "number of points/goals/set scored": 9,
+          "sport number": "22"
+        }
+      },
+      {
+        "Norwich City F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 5,
+          "sport number": "5"
+        }
+      },
+      {
+        "Norway men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "FK Bodø/Glimt"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "5": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Norwich City F.C."
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bodø": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Copenhagen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Norwich": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2040 Eliteserien": {
+          "member of sports team": "FK Bodø/Glimt"
+        }
+      },
+      {
+        "2041 Eliteserien": {
+          "member of sports team": "FK Bodø/Glimt"
+        }
+      },
+      {
+        "2042 UEFA Champions League qualifying": {
+          "member of sports team": "FK Bodø/Glimt"
+        }
+      },
+      {
+        "2043 Danish Superliga": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2044 Danish Superliga": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2045 UEFA Europa League": {
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "2048 EFL Championship": {
+          "member of sports team": "Norwich City F.C."
+        }
+      },
+      {
+        "2049 Premier League": {
+          "member of sports team": "Norwich City F.C."
+        }
+      },
+      {
+        "2050 Premier League": {
+          "member of sports team": "Norwich City F.C."
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Norway men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2044 UEFA Euro qualifying": {
+          "member of sports team": "Norway men's national association football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Norwegian Defender of the Year": {
+          "point in time": "+2042-11-01T00:00:00Z",
+          "conferred by": "NFF"
+        }
+      },
+      {
+        "Danish Superliga Team of the Year": {
+          "point in time": "+2045-05-20T00:00:00Z",
+          "conferred by": "Danish Superliga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "29": {
+          "date of the first one": "+2037-05-16T00:00:00Z",
+          "date of the latest one": "+2050-11-16T00:00:00Z",
+          "league or competition": "domestic leagues (all clubs)"
+        }
+      },
+      {
+        "4": {
+          "date of the first one": "+2043-09-10T00:00:00Z",
+          "date of the latest one": "+2050-11-26T00:00:00Z",
+          "league or competition": "UEFA and FIFA competitions (club and country)"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "380": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "domestic top leagues (all clubs)"
+        }
+      },
+      {
+        "72": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "Norway men's national association football team"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Norwegian",
+      "English",
+      "Danish"
+    ],
+    "spouse": "Sara Løkke",
+    "date of marriage": "+2045-08-15T00:00:00Z",
+    "child": [
+      "Jonas Fossum"
+    ],
+    "number of children": 1,
+    "religion or worldview": "Christianity",
+    "league or competition": [
+      {
+        "Eliteserien": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Danish Superliga": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "EFL Championship": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Isa",
+      "The Wall from Brønnøysund"
+    ],
+    "sponsor": [
+      "Umbro",
+      "Carlsberg",
+      "Bet365"
+    ],
+    "head coach": [
+      {
+        "Vitor Kastard": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "FK Bodø/Glimt"
+        }
+      },
+      {
+        "Paolo Dellhoff": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "FC Copenhagen"
+        }
+      },
+      {
+        "Nuno Dellmann": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Norwich City F.C."
+        }
+      }
+    ],
+    "image": {
+      "Isak-Fossum-2049-Norwich.jpg": {
+        "point in time": "+2049-09-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Fossum with Norwich City in 2049', 'language': 'en'}"
+        ]
+      }
+    },
+    "social media followers": [
+      {
+        "12016": {
+          "Instagram username": "isakfossum",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "55000": {
+          "Instagram username": "isakfossum",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "180000": {
+          "Instagram username": "isakfossum",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Norwegian",
+    "field of work": "association football",
+    "short name": "{'text': 'Isak Fossum', 'language': 'no'}",
+    "name in native language": "{'text': 'Isak Fossum', 'language': 'no'}"
+  }
+}

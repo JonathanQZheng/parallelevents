@@ -1,0 +1,245 @@
+{
+  "2034 FIFA World Cup Match 49, Germany v Panama": {
+    "participating team": [
+      {
+        "Germany men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Panama men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "NEOM Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "49"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Draw",
+    "part of": "2034 FIFA World Cup Group A",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 41534,
+    "referee": [
+      {
+        "Matey Szolláth": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Naoki Shirosawa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Nathan Radbury": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Elina Koivumaa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Mateo Quinonez": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-22T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-22T00:00:00Z",
+    "points/goal scored by": [],
+    "schematic": "GER-PAN 2034-11-22.svg",
+    "image": "Germany vs Panama WC2034 Ofori and Córdoba.jpg",
+    "participant": [
+      {
+        "Sandro Ibrahim": {
+          "sport number": 22,
+          "member of sports team": "Germany men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Luca Netz": {
+          "sport number": 3,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Armel Bella-Kotchap": {
+          "sport number": 4,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Mert Yildiz": {
+          "sport number": 17,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Jamal Musiala": {
+          "sport number": 7,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Karim Adeyemi": {
+          "sport number": 11,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Omar Saleh": {
+          "sport number": 15,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Levin Özdemir": {
+          "sport number": 24,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Eric Martel": {
+          "sport number": 6,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Emil Popescu": {
+          "sport number": 26,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Samuel Ofori": {
+          "sport number": 18,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Josha Vagnoman": {
+          "sport number": 2,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Tobias Schmidt": {
+          "sport number": 16,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Benjamin Fischer": {
+          "sport number": 19,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Florian Wirtz": {
+          "sport number": 10,
+          "member of sports team": "Germany men's national football team"
+        }
+      },
+      {
+        "Efraín Quintero Salcedo": {
+          "sport number": 22,
+          "member of sports team": "Panama men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Edgardo Fariña": {
+          "sport number": 2,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Luis González": {
+          "sport number": 20,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Victor Griffith": {
+          "sport number": 15,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Alfredo Stephens": {
+          "sport number": 8,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Kahiser Lenis": {
+          "sport number": 11,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Samuel Moreno": {
+          "sport number": 3,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Christopher Cragwell": {
+          "sport number": 17,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Emilio Torres": {
+          "sport number": 24,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Javier Delgado": {
+          "sport number": 21,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Felipe Córdoba": {
+          "sport number": 26,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Jovani Welch": {
+          "sport number": 6,
+          "member of sports team": "Panama men's national football team"
+        }
+      },
+      {
+        "Rodolfo Vega": {
+          "sport number": 7,
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Felipe Córdoba": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

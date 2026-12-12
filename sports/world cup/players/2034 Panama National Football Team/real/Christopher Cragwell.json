@@ -1,0 +1,477 @@
+{
+  "Christopher Cragwell": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2001-06-26T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Panama": {
+          "start time": "+2001-06-26T00:00:00Z"
+        }
+      },
+      {
+        "Canada": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Panama",
+    "position played on team / speciality": [
+      "defender",
+      "right back"
+    ],
+    "given name": [
+      {
+        "Christopher": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "place of birth": "Colón City",
+    "family name": "Cragwell",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "native language": "Spanish",
+    "religion or worldview": "Catholicism",
+    "footedness": "right-footedness",
+    "height": "180 centimetre",
+    "mass": "73 kilogram",
+    "field of work": "association football",
+    "short name": "{'text': 'Chris Cragwell', 'language': 'en'}",
+    "name in native language": "{'text': 'Christopher Cragwell', 'language': 'es'}",
+    "birth name": "{'text': 'Christopher Cragwell', 'language': 'es'}",
+    "ethnic group": "Afro-Panamanians",
+    "number of children": 2,
+    "child": [
+      "Lucas Cragwell",
+      "Emilia Cragwell"
+    ],
+    "spouse": "Isabella Thompson",
+    "residence": [
+      {
+        "Colón City": {
+          "start time": "+2001-06-26T00:00:00Z",
+          "end time": "+2026-01-10T00:00:00Z"
+        }
+      },
+      {
+        "Bruges": {
+          "start time": "+2026-01-10T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Toronto": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "San Sebastián de los Reyes": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "C.D. Árabe Unido": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2026-01-10T00:00:00Z"
+        }
+      },
+      {
+        "Club Brugge KV": {
+          "start time": "+2026-01-10T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UD San Sebastián de los Reyes": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "C.D. Árabe Unido": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2026-01-10T00:00:00Z",
+          "number of matches played/races/starts": 125,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Club Brugge KV": {
+          "start time": "+2026-01-10T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "number of matches played/races/starts": 71,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "UD San Sebastián de los Reyes": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Rangers F.C.": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Panama men's national under-23 football team": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Panama men's national association football team": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga Panameña de Fútbol": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2026-01-10T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2026-01-10T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primera Federación": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2034-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2027 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2028 CONCACAF Champions Cup": {
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "2029 Belgian Cup": {
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "2030 Major League Soccer season": {
+          "member of sports team": "Toronto FC",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031 CONCACAF Gold Cup": {
+          "member of sports team": "Panama men's national association football team"
+        }
+      },
+      {
+        "2032 Primera Federación season": {
+          "member of sports team": "UD San Sebastián de los Reyes",
+          "number of matches played/races/starts": 30
+        }
+      },
+      {
+        "2034 Scottish Premiership season": {
+          "member of sports team": "Rangers F.C.",
+          "number of matches played/races/starts": 22
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Panamanian Footballer of the Year": {
+          "point in time": [
+            "+2028-01-01T00:00:00Z",
+            "+2031-01-01T00:00:00Z"
+          ],
+          "conferred by": "Panamanian Football Federation"
+        }
+      },
+      {
+        "Toronto FC Defender of the Year": {
+          "point in time": [
+            "+2030-01-01T00:00:00Z"
+          ],
+          "conferred by": "Toronto FC"
+        }
+      },
+      {
+        "Primera Federación Best XI": {
+          "point in time": [
+            "+2033-06-15T00:00:00Z"
+          ]
+        }
+      }
+    ],
+    "relative": [
+      {
+        "Luis Cragwell": {
+          "kinship to subject": "brother"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "54000": {
+          "Instagram username": "chriscragwell",
+          "point in time": "+2026-01-01T00:00:00Z"
+        }
+      },
+      {
+        "175000": {
+          "Instagram username": "chriscragwell",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "320000": {
+          "Instagram username": "chriscragwell",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "chriscragwell",
+    "Facebook username": "ChrisCragwellOfficial",
+    "X (Twitter) username": {
+      "ChrisCragwell": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-08-10T00:00:00Z"
+      }
+    },
+    "number of matches played/races/starts": [
+      {
+        "371": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "domestic club competitions"
+        }
+      },
+      {
+        "95": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international matches"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "24": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "domestic club competitions"
+        }
+      },
+      {
+        "7": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "international matches"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "5": {
+          "start time": "+2018-01-01T00:00:00Z",
+          "end time": "+2026-01-10T00:00:00Z",
+          "member of sports team": "C.D. Árabe Unido"
+        }
+      },
+      {
+        "22": {
+          "start time": "+2026-01-10T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "2": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "15": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "UD San Sebastián de los Reyes"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      },
+      {
+        "17": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Panama men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "New Balance",
+      "Coca-Cola",
+      "Claro",
+      "Gillette"
+    ],
+    "significant event": [
+      "Panama's first FIFA World Cup knockout stage qualification (2026)",
+      "transfer to Club Brugge (2026)",
+      "Canadian citizenship granted (2029)",
+      "marriage to Isabella Thompson (2030)"
+    ],
+    "head coach": [
+      {
+        "Osric Vaskado": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2026-01-10T00:00:00Z",
+          "member of sports team": "C.D. Árabe Unido"
+        }
+      },
+      {
+        "Mirko Velstrom": {
+          "start time": "+2026-01-10T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Anselm Pellani": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Mirko Velstrom": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Club Brugge KV"
+        }
+      },
+      {
+        "Omar Larell": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "Valentin Vaskaga": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "Zoran Strominho": {
+          "start time": "+2031-06-30T00:00:00Z",
+          "end time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "Quillon Kastard": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "UD San Sebastián de los Reyes"
+        }
+      },
+      {
+        "Eliseo Mendberg": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "member of sports team": "Rangers F.C."
+        }
+      }
+    ],
+    "image": {
+      "Christopher_Cragwell_Rangers_2034.jpg": {
+        "point in time": "+2034-10-10T00:00:00Z",
+        "media legend": [
+          "{'text': 'Christopher Cragwell playing for Rangers in 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "pseudonym": [
+      "Chris Cragwell",
+      "El Muro de Colón"
+    ],
+    "work period (start)": "+2018-01-01T00:00:00Z"
+  }
+}

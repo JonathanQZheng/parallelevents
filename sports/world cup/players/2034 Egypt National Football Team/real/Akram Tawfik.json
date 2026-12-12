@@ -1,0 +1,264 @@
+{
+  "Akram Tawfik": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1997-11-08T00:00:00Z",
+    "place of birth": "Cairo",
+    "occupation": "association football player",
+    "country of citizenship": "Egypt",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "member of sports team": [
+      {
+        "ENPPI SC": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "number of matches played/races/starts": 370,
+          "number of points/goals/set scored": 32
+        }
+      },
+      {
+        "Egypt men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "2": {
+          "date of the first one": "+2034-11-14T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "370": {
+          "date of the first one": "+2016-00-00T00:00:00Z",
+          "date of the latest one": "+2034-12-18T00:00:00Z",
+          "point in time": "+2034-12-18T00:00:00Z",
+          "league or competition": "Egyptian Premier League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "32": {
+          "date of the first one": "+2017-03-17T00:00:00Z",
+          "date of the latest one": "+2034-11-04T00:00:00Z",
+          "point in time": "+2034-12-18T00:00:00Z",
+          "league or competition": "Egyptian Premier League"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2027-06-16T00:00:00Z",
+          "date of the latest one": "+2033-03-29T00:00:00Z",
+          "point in time": "+2034-06-01T00:00:00Z",
+          "league or competition": "Africa Cup of Nations"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Arabic",
+      "Egyptian Arabic",
+      "English"
+    ],
+    "native language": "Egyptian Arabic",
+    "participant in": [
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 8
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Egypt men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2027 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2031 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Akram": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Tawfik": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Mohamed": {
+          "series ordinal": "3"
+        }
+      },
+      {
+        "Hassan": {
+          "series ordinal": "4"
+        }
+      }
+    ],
+    "country for sport": "Egypt",
+    "image": {
+      "Akram Tawfik 2024.jpg": {
+        "point in time": "+2024-01-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Akram Tawfik in 2024', 'language': 'en'}"
+        ]
+      }
+    },
+    "residence": [
+      {
+        "Cairo": {
+          "start time": "+1997-11-08T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Ilario Torard": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "ENPPI SC"
+        }
+      },
+      {
+        "Osric Frelado": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "ENPPI SC"
+        }
+      },
+      {
+        "Ilario Torard": {
+          "start time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "ENPPI SC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Egyptian Premier League": {
+          "start time": "+2016-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA Club World Cup": {
+          "start time": "+2021-02-04T00:00:00Z",
+          "end time": "+2021-02-11T00:00:00Z"
+        }
+      },
+      {
+        "CAF Champions League": {
+          "start time": "+2026-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-01T00:00:00Z"
+        }
+      },
+      {
+        "Africa Cup of Nations": {
+          "start time": "+2027-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "ENPPI SC": {
+          "start time": "+2016-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "akramtawfik",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "740000": {
+          "Instagram username": "akramtawfik",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1150000": {
+          "Instagram username": "akramtawfik",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Salma El Saeed",
+    "number of children": 2,
+    "child": [
+      "Omar Tawfik",
+      "Laila Tawfik"
+    ],
+    "sponsor": [
+      "Puma",
+      "Coca-Cola Egypt"
+    ],
+    "religion or worldview": "Islam",
+    "signature": "AkramTawfik-signature.svg",
+    "family name": "Tawfik",
+    "short name": "{'text': 'Akram Tawfik', 'language': 'ar'}",
+    "name in native language": "{'text': 'أكرم توفيق', 'language': 'ar'}",
+    "mass": "75 kilogram",
+    "height": "180 centimetre",
+    "footedness": "right-footedness",
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Egypt men's national football team"
+        }
+      }
+    ]
+  }
+}

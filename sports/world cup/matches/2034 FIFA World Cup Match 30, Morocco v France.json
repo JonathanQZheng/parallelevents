@@ -1,0 +1,276 @@
+{
+  "2034 FIFA World Cup Match 30, Morocco v France": {
+    "participating team": [
+      {
+        "Morocco men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "France men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "King Khalid University Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "30"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "France men's national football team",
+    "part of": "2034 FIFA World Cup Group C",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 45750,
+    "referee": [
+      {
+        "Masaki Onokawa": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Mitchell Crawford": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Rachid Ouahbi": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Arlette Buanakai": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Justine Gautney": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-17T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-17T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Randal Kolo Muani": {
+          "applies to part": "France men's national football team",
+          "match interval": "first half",
+          "match time of event": "5 minute",
+          "score method": "right-footed shot"
+        }
+      },
+      {
+        "Yassine El Amrani": {
+          "applies to part": "Morocco men's national football team",
+          "match interval": "second half",
+          "match time of event": "90 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Bradley Barcola": {
+          "applies to part": "France men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+4 minute",
+          "score method": "left-footed volley"
+        }
+      }
+    ],
+    "schematic": "MAR-FRA 2034-11-17.svg",
+    "image": "Morocco vs France WC2034 match.jpg",
+    "participant": [
+      {
+        "Raphaël Kébé": {
+          "sport number": 21,
+          "member of sports team": "France men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Jules Koundé": {
+          "sport number": 5,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Léo N'Diaye": {
+          "sport number": 22,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Nassim Ben Youssef": {
+          "sport number": 7,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Eduardo Camavinga": {
+          "sport number": 6,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Bradley Barcola": {
+          "sport number": 11,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Lilian Dubois": {
+          "sport number": 24,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Enzo Diarra": {
+          "sport number": 14,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Désiré Doué": {
+          "sport number": 3,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Mathis Diomande": {
+          "sport number": 18,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Randal Kolo Muani": {
+          "sport number": 9,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "William Saliba": {
+          "sport number": 4,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Théo Beaufort": {
+          "sport number": 15,
+          "member of sports team": "France men's national football team"
+        }
+      },
+      {
+        "Sofiane Ouarzazi": {
+          "sport number": 22,
+          "member of sports team": "Morocco men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Achraf Hakimi": {
+          "sport number": 2,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Omar Ben Youssef": {
+          "sport number": 15,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Karim Berrada": {
+          "sport number": 17,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Rachid Benali": {
+          "sport number": 16,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Abde Ezzalzouli": {
+          "sport number": 10,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Yassine El Amrani": {
+          "sport number": 14,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Selim Amallah": {
+          "sport number": 8,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Bilal El Khannous": {
+          "sport number": 7,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Ilias Akhomach": {
+          "sport number": 9,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Amine Adli": {
+          "sport number": 11,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Mohamed El Idrissif": {
+          "sport number": 25,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Adil Kabbaj": {
+          "sport number": 26,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Samir El Ghazali": {
+          "sport number": 18,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Idris Naciri": {
+          "sport number": 24,
+          "member of sports team": "Morocco men's national football team"
+        }
+      },
+      {
+        "Anas Diop": {
+          "sport number": 19,
+          "member of sports team": "Morocco men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Bradley Barcola": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

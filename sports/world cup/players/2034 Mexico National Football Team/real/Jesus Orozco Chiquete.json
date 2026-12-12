@@ -1,0 +1,280 @@
+{
+  "Jesús Orozco": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-02-19T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Zapopan",
+    "sport": "association football",
+    "height": "1.88 metre",
+    "country for sport": "Mexico",
+    "languages spoken, written or signed": [
+      "Spanish"
+    ],
+    "native language": "Mexican Spanish",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "mass": "80 kilogram",
+    "employer": [
+      {
+        "C.D. Guadalajara": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "C.D. Guadalajara": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 165,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Real Sociedad": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Mexico men's national association football team": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 7
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga MX": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Guadalajara": {
+          "start time": "+2002-02-19T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "San Sebastián": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Mexico men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027 Liga MX Clausura": {
+          "member of sports team": "C.D. Guadalajara",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028–29 La Liga": {
+          "member of sports team": "Real Sociedad",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Real Sociedad",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 Serie A": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 Coppa Italia": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Mirko Ardola": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "C.D. Guadalajara"
+        }
+      },
+      {
+        "Omar Savola": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Real Sociedad"
+        }
+      },
+      {
+        "Silvan Larez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Diego Orozco"
+    ],
+    "spouse": "Valeria Martínez",
+    "award received": [
+      {
+        "Liga MX Best XI": {
+          "point in time": [
+            "+2025-00-00T00:00:00Z",
+            "+2027-00-00T00:00:00Z"
+          ]
+        }
+      },
+      {
+        "CONCACAF Gold Cup Best XI": {
+          "point in time": "+2027-07-00T00:00:00Z"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Mexican Footballer of the Year": {
+          "point in time": "+2030-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "35": {
+          "date of the first one": "+2022-08-14T00:00:00Z",
+          "date of the latest one": "+2034-11-24T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all senior competitions (club and country) up to end of 2034"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "100000": {
+          "Instagram username": "jesusorozco",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "350000": {
+          "Instagram username": "jesusorozco",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1100000": {
+          "Instagram username": "jesusorozco",
+          "point in time": "+2034-12-20T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Telcel"
+    ],
+    "signature": "Firma de Jesús Orozco.svg",
+    "work period (start)": "+2021-00-00T00:00:00Z",
+    "image": {
+      "Jesus-Orozco-2034-World-Cup.jpg": {
+        "point in time": "+2034-11-24T00:00:00Z",
+        "media legend": [
+          "{'text': 'Jesús Orozco with Mexico at the 2034 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "pseudonym": [
+      "El Muro de Zapopan"
+    ],
+    "country of citizenship": [
+      {
+        "Mexico": {
+          "start time": "+2002-02-19T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ]
+  }
+}

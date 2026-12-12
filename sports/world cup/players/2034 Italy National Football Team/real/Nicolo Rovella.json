@@ -1,0 +1,340 @@
+{
+  "Nicolò Rovella": {
+    "instance of": "human",
+    "date of birth": "+2001-12-04T00:00:00Z",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Genoa CFC": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "number of points/goals/set scored": 5,
+          "number of matches played/races/starts": 74
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of points/goals/set scored": 12,
+          "number of matches played/races/starts": 110
+        }
+      },
+      {
+        "Leeds United F.C.": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "number of points/goals/set scored": 8,
+          "number of matches played/races/starts": 102
+        }
+      },
+      {
+        "Italy men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "place of birth": "Segrate",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "Instagram username": "n.rovella",
+    "country of citizenship": [
+      {
+        "Italy": {
+          "start time": "+2001-12-04T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Nicolò",
+    "languages spoken, written or signed": [
+      "Italian",
+      "English",
+      "German"
+    ],
+    "family name": "Rovella",
+    "height": "1.79 metre",
+    "name in native language": "{'text': 'Nicolò Rovella', 'language': 'it'}",
+    "country for sport": "Italy",
+    "image": {
+      "Norway Italy - June 2025 A 22 (cropped).jpg": {
+        "point in time": "+2025-06-06T00:00:00Z",
+        "media legend": [
+          "{'text': 'Rovella with Italy in 2025', 'language': 'en'}",
+          "{'text': 'Rovella in nazionale nel 2025', 'language': 'it'}"
+        ]
+      },
+      "Leeds United Rovella 2033.jpg": {
+        "point in time": "+2033-11-12T00:00:00Z",
+        "media legend": [
+          "{'text': 'Rovella playing for Leeds United in 2033', 'language': 'en'}",
+          "{'text': 'Rovella con il Leeds United nel 2033', 'language': 'it'}"
+        ]
+      }
+    },
+    "spouse": "Giulia Conti",
+    "child": [
+      "Alessandro Rovella"
+    ],
+    "employer": [
+      {
+        "Genoa CFC": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "RB Salzburg": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leeds United F.C.": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Genoa": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Salzburg": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leeds": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Austrian Bundesliga": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "English Football League Championship": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FA Cup": {
+          "start time": "+2029-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 UEFA European Championship": {
+          "member of sports team": "Italy men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032 UEFA Champions League": {
+          "member of sports team": "Leeds United F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Italy men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027 Austrian Bundesliga": {
+          "member of sports team": "RB Salzburg",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2031-32 Premier League": {
+          "member of sports team": "Leeds United F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Pascoe Ostanu": {
+          "start time": "+2019-01-01T00:00:00Z",
+          "end time": "+2021-01-01T00:00:00Z",
+          "member of sports team": "Genoa CFC"
+        }
+      },
+      {
+        "Florin Tavola": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2024-01-01T00:00:00Z",
+          "member of sports team": "Genoa CFC"
+        }
+      },
+      {
+        "Niklas Galens": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Genoa CFC"
+        }
+      },
+      {
+        "Viggo Vaskier": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "Kenji Stromardi": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-06-30T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "Pascoe Frelmann": {
+          "start time": "+2028-06-30T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "RB Salzburg"
+        }
+      },
+      {
+        "Silvan Mendov": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Akira Ostaga": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "end time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      },
+      {
+        "Silvan Mendov": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Leeds United F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "25": {
+          "date of the first one": "+2021-09-12T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "domestic league and cups"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2029-09-15T00:00:00Z",
+          "date of the latest one": "+2034-06-14T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "n.rovella",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "620000": {
+          "Instagram username": "n.rovella",
+          "point in time": "+2029-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1450000": {
+          "Instagram username": "n.rovella",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "footedness": "right-footedness",
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Adidas AG"
+    ],
+    "award received": [
+      {
+        "Austrian Cup": {
+          "point in time": [
+            "+2026-05-01T00:00:00Z",
+            "+2027-05-01T00:00:00Z"
+          ],
+          "conferred by": "Austrian Football Association"
+        }
+      },
+      {
+        "Austrian Bundesliga Team of the Season": {
+          "point in time": [
+            "+2027-06-01T00:00:00Z",
+            "+2028-06-01T00:00:00Z"
+          ],
+          "conferred by": "Austrian Football Bundesliga"
+        }
+      },
+      {
+        "Leeds United Player of the Year": {
+          "point in time": "+2031-06-01T00:00:00Z",
+          "conferred by": "Leeds United F.C."
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Italy men's national football team"
+        }
+      }
+    ]
+  }
+}

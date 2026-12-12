@@ -1,0 +1,340 @@
+{
+  "Harvey Benshaw": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "United Kingdom": {
+          "start time": "+2017-06-20T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "England",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2017-06-20T00:00:00Z",
+    "place of birth": "Syston",
+    "given name": [
+      {
+        "Harvey": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Jonathan": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Benshaw",
+    "languages spoken, written or signed": "English",
+    "image": {
+      "Harvey Benshaw 2037.jpg": {
+        "point in time": "+2037-10-20T00:00:00Z"
+      }
+    },
+    "birth name": "{'text': 'Harvey Jonathan Benshaw', 'language': 'en'}",
+    "name in native language": "{'text': 'Harvey Benshaw', 'language': 'en'}",
+    "position played on team / speciality": [
+      "defender",
+      "left-back"
+    ],
+    "educated at": "Beauchamp College",
+    "residence": [
+      {
+        "Leicester": {
+          "start time": "+2017-06-20T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Leicester City F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Torino F.C.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Leicester City F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "number of matches played/races/starts": 185,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 126,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Torino F.C.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "England men's national association football team": {
+          "start time": "+2042-00-00T00:00:00Z",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2044-00-00T00:00:00Z",
+          "end time": "+2047-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2043-08-00T00:00:00Z",
+          "end time": "+2044-06-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2050-11-10T00:00:00Z",
+          "end time": "+2050-12-18T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2043–28 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044–29 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2045–30 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047–32 Serie A": {
+          "member of sports team": "Torino F.C.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Serie A": {
+          "member of sports team": "Torino F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2049–34 Serie A": {
+          "member of sports team": "Torino F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "England men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Leandro Rondado": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Leicester City F.C."
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Marek Dellsma": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Kofi Ardssen": {
+          "start time": "+2046-06-30T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Nuno Dellescu": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      },
+      {
+        "Ulric Velurek": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Torino F.C."
+        }
+      },
+      {
+        "Aurel Vaskescu": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Torino F.C."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Scottish Premiership Team of the Year": {
+          "point in time": "+2045-05-31T00:00:00Z",
+          "conferred by": "Scottish Professional Football League"
+        }
+      },
+      {
+        "Leicester City Young Player of the Year": {
+          "point in time": "+2042-05-31T00:00:00Z",
+          "conferred by": "Leicester City F.C."
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "18": {
+          "date of the first one": "+2036-11-22T00:00:00Z",
+          "date of the latest one": "+2050-05-01T00:00:00Z",
+          "league or competition": "domestic and continental competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "397": {
+          "point in time": "+2050-12-18T00:00:00Z",
+          "league or competition": "club and international"
+        }
+      }
+    ],
+    "spouse": {
+      "Jessica Carter": {
+        "start time": "+2044-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Sophie Benshaw"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "Lucozade",
+      "Sky Broadband"
+    ],
+    "social media followers": [
+      {
+        "320160": {
+          "Instagram username": "harveybenshaw3",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "410000": {
+          "Instagram username": "harveybenshaw3",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "850000": {
+          "Instagram username": "harveybenshaw3",
+          "point in time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "1350000": {
+          "Instagram username": "harveybenshaw3",
+          "point in time": "+2050-12-18T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "footedness": "left-footedness",
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "England men's national football team"
+        }
+      }
+    ]
+  }
+}

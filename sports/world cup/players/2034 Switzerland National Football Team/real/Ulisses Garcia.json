@@ -1,0 +1,353 @@
+{
+  "Ulisses Garcia": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Switzerland",
+      "Portugal",
+      {
+        "Cape Verde": {
+          "start time": "+2028-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Ulisses",
+    "family name": "Garcia",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+1996-01-11T00:00:00Z",
+    "place of birth": "Almada",
+    "position played on team / speciality": [
+      "fullback",
+      "wing-back"
+    ],
+    "member of sports team": [
+      {
+        "Grasshopper Club Zürich": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2015-01-01T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "SV Werder Bremen": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2018-06-30T00:00:00Z",
+          "number of matches played/races/starts": 132,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Switzerland national under-19 association football team": {
+          "start time": "+2014-01-01T00:00:00Z",
+          "end time": "+2014-01-01T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Switzerland national under-21 football team": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2017-01-01T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "1. FC Nürnberg": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 173,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "FC Lugano": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Switzerland men's national association football team": {
+          "start time": "+2018-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Cape Verde men's national association football team": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "20": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": [
+            "SV Werder Bremen",
+            "1. FC Nürnberg"
+          ]
+        }
+      },
+      {
+        "3": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Lugano"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Switzerland men's national football team"
+        }
+      }
+    ],
+    "league or competition": [
+      "3. Liga",
+      "Bundesliga",
+      "2. Bundesliga",
+      {
+        "Swiss Super League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "height": "185 centimetre",
+    "mass": "78 kilogram",
+    "image": {
+      "Garcia, Ulisses Werder 17-18 WP.jpg": {
+        "point in time": "+2017-09-29T00:00:00Z"
+      }
+    },
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship qualification Group 8": {
+          "member of sports team": "Switzerland national under-21 football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification – UEFA Group J": {
+          "member of sports team": "Switzerland men's national association football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national association football team"
+        }
+      },
+      {
+        "2027–28 Swiss Super League": {
+          "member of sports team": "FC Lugano",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2028–29 Swiss Super League": {
+          "member of sports team": "FC Lugano",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup qualification": {
+          "member of sports team": "Cape Verde men's national association football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Farid Larell": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "1. FC Nürnberg"
+        }
+      },
+      {
+        "Lorenzo Bellini": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "FC Lugano"
+        }
+      },
+      {
+        "Teodor Pellani": {
+          "start time": "+2029-06-30T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "FC Lugano"
+        }
+      },
+      {
+        "Wouter Falmann": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "SV Werder Bremen": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2018-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1. FC Nürnberg": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Lugano": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bremen": {
+          "start time": "+2015-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Nürnberg": {
+          "start time": "+2018-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lugano": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Swiss Super League Team of the Year": {
+          "point in time": "+2029-06-01T00:00:00Z",
+          "conferred by": "Swiss Football League"
+        }
+      },
+      {
+        "FC Lugano Player of the Year": {
+          "point in time": "+2029-06-01T00:00:00Z",
+          "conferred by": "FC Lugano"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "18": {
+          "date of the first one": "+2015-03-01T00:00:00Z",
+          "date of the latest one": "+2034-06-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "515": {
+          "date of the first one": "+2014-05-01T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "French",
+      "German",
+      "English"
+    ],
+    "native language": "Portuguese",
+    "child": [
+      "Lucas Garcia"
+    ],
+    "spouse": "Maria Silva",
+    "sponsor": [
+      "Nike",
+      "Swissquote",
+      "Red Bull"
+    ],
+    "social media followers": [
+      {
+        "45000": {
+          "Instagram username": "uligarcia",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120000": {
+          "Instagram username": "uligarcia",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "uligarcia",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Ulisses Alexandre Garcia Lopes', 'language': 'pt'}",
+    "name in native language": "{'text': 'Ulisses Garcia', 'language': 'pt'}",
+    "country for sport": [
+      "Switzerland",
+      {
+        "Cape Verde": {
+          "start time": "+2029-01-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

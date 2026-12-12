@@ -1,0 +1,386 @@
+{
+  "Moussa Gning": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2018-09-14T00:00:00Z",
+    "country of citizenship": [
+      {
+        "Senegal": {
+          "start time": "+2018-09-14T00:00:00Z"
+        }
+      },
+      {
+        "France": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "RC Lens - FC Metz (14-03-2037) 37.jpg": {
+        "point in time": "+2037-03-14T00:00:00Z",
+        "media legend": "{'text': 'Moussa Gning (2037)', 'language': 'cs'}"
+      }
+    },
+    "country for sport": "Senegal",
+    "name in native language": "{'text': 'Moussa Gning', 'language': 'fr'}",
+    "languages spoken, written or signed": [
+      "French",
+      "Wolof"
+    ],
+    "given name": [
+      {
+        "Moussa": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Gning",
+    "height": "1.85 metre",
+    "place of birth": "Thiaroye",
+    "different from": "Pape Sarr",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "native language": "French",
+    "religion or worldview": "Islam",
+    "employer": [
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2037-08-27T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Metz": {
+          "start time": "+2036-09-01T00:00:00Z",
+          "end time": "+2037-08-27T00:00:00Z",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2037-08-27T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 173,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 123,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Senegal men's national association football team": {
+          "start time": "+2037-03-26T00:00:00Z",
+          "number of matches played/races/starts": 101,
+          "number of points/goals/set scored": 12
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ligue 1": {
+          "start time": "+2036-09-01T00:00:00Z",
+          "end time": "+2037-08-27T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2037-08-27T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Senegal men's national association football team"
+        }
+      },
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Senegal men's national association football team"
+        }
+      },
+      {
+        "2041 Africa Cup of Nations": {
+          "member of sports team": "Senegal men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Senegal men's national association football team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Senegal men's national association football team"
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2047–32 Süper Lig": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2048–33 Süper Lig": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2049–34 Süper Lig": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Senegal men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position held": {
+      "Fenerbahçe S.K. captain": {
+        "start time": "+2049-08-01T00:00:00Z"
+      }
+    },
+    "residence": [
+      {
+        "London": {
+          "start time": "+2037-08-27T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Ndeye Sy",
+    "date of marriage": "+2045-12-17T00:00:00Z",
+    "child": [
+      "Idrissa Gning"
+    ],
+    "number of children": 1,
+    "footedness": "right-footedness",
+    "social media followers": [
+      {
+        "500000": {
+          "Instagram username": "moussagning",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1300000": {
+          "Instagram username": "moussagning",
+          "point in time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "2900000": {
+          "Instagram username": "moussagning",
+          "point in time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "4300000": {
+          "Instagram username": "moussagning",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "CAF Youth Player of the Year": {
+          "point in time": "+2038-07-21T00:00:00Z",
+          "conferred by": "Confederation of African Football"
+        }
+      },
+      {
+        "Tottenham Hotspur Young Player of the Season": {
+          "point in time": "+2040-05-20T00:00:00Z",
+          "conferred by": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Senegal National Footballer of the Year": {
+          "point in time": [
+            "+2044-12-20T00:00:00Z",
+            "+2048-12-20T00:00:00Z"
+          ],
+          "conferred by": "Senegalese Football Federation"
+        }
+      },
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": [
+            "+2048-05-28T00:00:00Z",
+            "+2050-05-27T00:00:00Z"
+          ],
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Orange",
+      "Turkish Airlines"
+    ],
+    "signature": "Moussa_Gning_signature.svg",
+    "work period (start)": "+2036-09-01T00:00:00Z",
+    "total goals in career": [
+      {
+        "48": {
+          "date of the first one": "+2036-09-20T00:00:00Z",
+          "date of the latest one": "+2050-11-18T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "12": {
+          "date of the first one": "+2037-11-14T00:00:00Z",
+          "date of the latest one": "+2050-11-28T00:00:00Z",
+          "league or competition": "National team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "495": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "101": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "National team"
+        }
+      }
+    ],
+    "X (Twitter) username": {
+      "moussagning": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-02-10T00:00:00Z"
+      }
+    },
+    "head coach": [
+      {
+        "Benedek Pellenko": {
+          "start time": "+2036-09-01T00:00:00Z",
+          "end time": "+2037-08-27T00:00:00Z",
+          "member of sports team": "FC Metz"
+        }
+      },
+      {
+        "Lior Ardmann": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Ulric Quinov": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Idris Dellini": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Ulric Quinov": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Emil Larstrom": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      }
+    ],
+    "pseudonym": [
+      "Moussa",
+      "Gning",
+      "Gninho"
+    ],
+    "field of work": "association football",
+    "ethnic group": "Wolof people",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Senegal men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "Maria T. Hernandez": {
+    "member of political party": "Independent",
+    "educated at": [
+      "University of Southern California",
+      "Whittier High School"
+    ],
+    "instance of": "human",
+    "date of birth": "+1982-03-18T00:00:00Z",
+    "sex or gender": "female",
+    "country of citizenship": "United States",
+    "image": [
+      "Maria Hernandez 2032.jpg",
+      {
+        "Maria Hernandez 2035.jpg": {
+          "point in time": "+2035-05-12T00:00:00Z"
+        }
+      }
+    ],
+    "position held": [
+      "member of the Los Angeles County Board of Supervisors",
+      {
+        "Mayor of South Whittier, California": {
+          "start time": "+2032-06-15T00:00:00Z",
+          "replaces": "office established"
+        }
+      }
+    ],
+    "occupation": [
+      "politician",
+      "community organizer"
+    ],
+    "place of birth": "Whittier, California",
+    "family name": "Hernandez",
+    "religion or worldview": "Catholicism",
+    "official website": "http://www.cityofsouthwhittierca.gov/mayor-hernandez",
+    "name in native language": {
+      "text": "Maria T. Hernandez",
+      "language": "en"
+    },
+    "work location": "South Whittier",
+    "languages spoken, written or signed": "English, Spanish",
+    "member of": "California Women in Politics",
+    "participant in": {
+      "California Leadership Forum 2031": {
+        "subject named as": "Maria T. Hernandez"
+      }
+    },
+    "affiliation string": "City of South Whittier",
+    "given name": "Maria"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "Moussa Fall": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "AS Douanes": {
+          "start time": "+2010-08-01T00:00:00Z",
+          "end time": "+2013-06-30T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 3,
+          "sport number": [
+            "4",
+            "12"
+          ],
+          "league or competition": "Ligue 1 (Senegal)"
+        }
+      },
+      {
+        "K.V. Kortrijk": {
+          "start time": "+2013-07-15T00:00:00Z",
+          "end time": "+2016-07-01T00:00:00Z",
+          "number of matches played/races/starts": 54,
+          "number of points/goals/set scored": 4,
+          "sport number": [
+            "5"
+          ],
+          "time played": "3980 minute",
+          "league or competition": "Belgian Pro League"
+        }
+      },
+      {
+        "CD Nacional": {
+          "start time": "+2016-07-15T00:00:00Z",
+          "end time": "+2019-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 2,
+          "sport number": "6",
+          "time played": "5277 minute",
+          "league or competition": "Primeira Liga"
+        }
+      },
+      {
+        "RKC Waalwijk": {
+          "start time": "+2019-07-01T00:00:00Z",
+          "end time": "+2022-06-30T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 1,
+          "sport number": [
+            "17"
+          ],
+          "time played": "3663 minute",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "FC Luzern": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 0,
+          "time played": "2120 minute",
+          "sport number": "13",
+          "league or competition": "Swiss Super League"
+        }
+      },
+      {
+        "Senegal men's national association football team": {
+          "start time": "+2015-03-27T00:00:00Z",
+          "end time": "+2023-03-29T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 1,
+          "time played": "2155 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2010-08-01T00:00:00Z",
+          "end time": "+2024-06-30T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2024-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+1993-04-09T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Saint-Louis",
+    "country of citizenship": "Senegal",
+    "image": "Moussa_Fall_2033_senegal_coach.jpg",
+    "given name": [
+      {
+        "Moussa": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2017 Africa Cup of Nations",
+      "2019 Africa Cup of Nations"
+    ],
+    "position played on team / speciality": "defensive midfielder",
+    "languages spoken, written or signed": [
+      "French",
+      "Wolof",
+      "English"
+    ],
+    "mass": "78 kilogram",
+    "height": "186 centimetre",
+    "league or competition": "Swiss Super League",
+    "work period (start)": "+2010-08-01T00:00:00Z",
+    "work period (end)": "+2024-06-30T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Stade de Mbour": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Hapoel Haifa F.C.": {
+          "start time": "+2027-08-01T00:00:00Z",
+          "end time": "+2029-05-30T00:00:00Z"
+        }
+      },
+      {
+        "Senegal national under-20 football team": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-01-30T00:00:00Z"
+        }
+      },
+      {
+        "Senegal men's national association football team": {
+          "start time": "+2032-02-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Senegal",
+    "family name": "Fall",
+    "birth name": "{'text': 'Moussa Fall', 'language': 'fr'}",
+    "native language": "French",
+    "name in native language": "{'text': 'Moussa Fall', 'language': 'fr'}",
+    "residence": "Dakar",
+    "Instagram username": "moussa.fall"
+  }
+}

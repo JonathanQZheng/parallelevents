@@ -1,0 +1,291 @@
+{
+  "Matěj Kovář": {
+    "instance of": "human",
+    "date of birth": "+2000-05-17T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "name in native language": {
+      "text": "Matěj Kovář",
+      "language": "cs"
+    },
+    "country of citizenship": [
+      {
+        "Czech Republic": {
+          "start time": "+2000-05-17T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Czech",
+      "English",
+      "Portuguese",
+      "Italian"
+    ],
+    "given name": {
+      "Matěj": {
+        "series ordinal": "1"
+      }
+    },
+    "family name": "Kovář",
+    "country for sport": "Czech Republic",
+    "height": "1.83 metre",
+    "place of birth": "Uherské Hradiště",
+    "footedness": "right-footedness",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Czech Republic men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2029–30 Primeira Liga": {
+          "member of sports team": "S.L. Benfica",
+          "number of matches played/races/starts": 32
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "S.L. Benfica",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2032–33 Serie A": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2032–33 UEFA Champions League": {
+          "member of sports team": "Inter Milan",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Bayer Leverkusen": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 160,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Czech Republic men's national association football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 84,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Bayer Leverkusen": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Leverkusen": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2023-07-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Primeira Liga Goalkeeper of the Year": {
+          "point in time": [
+            "+2028-05-29T00:00:00Z",
+            "+2029-05-28T00:00:00Z"
+          ],
+          "conferred by": "Primeira Liga"
+        }
+      },
+      {
+        "Czech Footballer of the Year": {
+          "point in time": "+2032-03-11T00:00:00Z",
+          "conferred by": "FAČR"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "1": {
+          "date of the first one": "+2032-11-10T00:00:00Z",
+          "league or competition": "Serie A"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "matkovar30",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "900000": {
+          "Instagram username": "matkovar30",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1500000": {
+          "Instagram username": "matkovar30",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Klára Novotná": {
+        "start time": "+2028-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Tomáš Kovář",
+      "Anna Kovářová"
+    ],
+    "number of children": 2,
+    "sponsor": [
+      "Nike",
+      "Coca-Cola"
+    ],
+    "head coach": [
+      {
+        "Pascoe Darini": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Bayer Leverkusen"
+        }
+      },
+      {
+        "Idris Tavssen": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Silvan Larez": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "image": {
+      "Matej-Kovar-InterMilan-2033.jpg": {
+        "point in time": "+2033-09-10T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Matěj Kovář with Inter Milan, 2033",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "Instagram username": "matkovar30",
+    "sport number": [
+      {
+        "24": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      }
+    ]
+  }
+}

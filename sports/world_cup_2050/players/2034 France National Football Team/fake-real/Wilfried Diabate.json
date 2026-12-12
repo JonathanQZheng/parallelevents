@@ -1,0 +1,416 @@
+{
+  "Wilfried Diabaté": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "France": {
+          "start time": "+2018-11-19T00:00:00Z",
+          "has cause": "collective effect of the acquisition of nationality by a parent"
+        }
+      },
+      {
+        "Senegal": {
+          "has cause": "jus sanguinis"
+        }
+      }
+    ],
+    "date of birth": "+2014-10-27T00:00:00Z",
+    "sport": "association football",
+    "image": "2038-07-30 Fußball, Männer, DFL-Supercup, RB Leipzig - FC Bayern München 1DX 3244 by Stepro (cropped)_diabate.jpg",
+    "place of birth": "Évreux",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2039-08-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "13": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "France men's national football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2037-07-05T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2037-07-05T00:00:00Z"
+        }
+      },
+      {
+        "DFL-Supercup": {
+          "start time": "+2037-07-05T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2037-07-05T00:00:00Z"
+        }
+      }
+    ],
+    "height": "186 centimetre",
+    "participant in": [
+      {
+        "2035 UEFA European Under-21 Championship": {
+          "member of sports team": "France national under-21 association football team"
+        }
+      },
+      {
+        "2035 UEFA European Under-21 Championship qualification Group 9": {
+          "member of sports team": "France national under-21 association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2044 UEFA Euro": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2045 UEFA Nations League Finals": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2048 UEFA Euro": {
+          "member of sports team": "France men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "France men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2041–34 Bundesliga seasons": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 270,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "2041–34 UEFA Champions League seasons": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 90,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2041–34 DFB-Pokal seasons": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Liefering": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2031-07-11T00:00:00Z",
+          "end time": "+2033-01-13T00:00:00Z"
+        }
+      },
+      {
+        "RB Leipzig": {
+          "start time": "+2033-01-13T00:00:00Z",
+          "end time": "+2037-07-05T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2037-07-05T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Liefering": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Red Bull Salzburg": {
+          "start time": "+2031-07-11T00:00:00Z",
+          "end time": "+2033-01-13T00:00:00Z",
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "RB Leipzig": {
+          "acquisition transaction": "transfer",
+          "start time": "+2033-01-13T00:00:00Z",
+          "end time": "+2037-07-05T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "acquisition transaction": "transfer",
+          "start time": "+2037-07-05T00:00:00Z",
+          "number of matches played/races/starts": 400,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "France national under-16 association football team": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-17 association football team": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "France national under-18 association football team": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      {
+        "France national under-21 association football team": {
+          "number of matches played/races/starts": null,
+          "number of points/goals/set scored": null
+        }
+      },
+      {
+        "France men's national association football team": {
+          "start time": "+2036-09-05T00:00:00Z",
+          "number of matches played/races/starts": 152,
+          "number of points/goals/set scored": 8
+        }
+      }
+    ],
+    "work period (start)": "+2031-00-00T00:00:00Z",
+    "birth name": "{'text': 'Wilfried Oswald Diabaté', 'language': 'fr'}",
+    "name in native language": "{'text': 'Wilfried Diabaté', 'language': 'fr'}",
+    "languages spoken, written or signed": [
+      "French",
+      "English",
+      "German"
+    ],
+    "given name": [
+      {
+        "Wilfried": {
+          "series ordinal": "1",
+          "nickname": "{'text': 'Wil', 'language': 'fr'}"
+        }
+      },
+      {
+        "Oswald": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "Munzinger Sport number": "01000010427",
+    "family name": "Diabaté",
+    "native language": "French",
+    "country for sport": "France",
+    "Instagram username": "wilfrieddiabate",
+    "spouse": {
+      "Mariam Diallo": {
+        "start time": "+2043-06-20T00:00:00Z"
+      }
+    },
+    "child": [
+      "Ibrahim Diabaté",
+      "Salimata Diabaté"
+    ],
+    "residence": [
+      {
+        "Munich": {
+          "start time": "+2037-07-05T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": [
+            "+2043-05-30T00:00:00Z",
+            "+2045-05-30T00:00:00Z"
+          ],
+          "conferred by": "DFL"
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": "+2044-05-29T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": "+2042-12-15T00:00:00Z",
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "DFL-Supercup Winner": {
+          "point in time": [
+            "+2041-08-10T00:00:00Z",
+            "+2044-08-12T00:00:00Z"
+          ],
+          "conferred by": "DFL"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "29": {
+          "date of the first one": "+2032-03-18T00:00:00Z",
+          "date of the latest one": "+2050-10-20T00:00:00Z",
+          "league or competition": "Bundesliga"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2037-09-14T00:00:00Z",
+          "date of the latest one": "+2050-06-10T00:00:00Z",
+          "league or competition": "UEFA Champions League"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2038-03-23T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "International"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "400": {
+          "date of the first one": "+2037-07-05T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "league or competition": "FC Bayern Munich (all competitions)"
+        }
+      },
+      {
+        "152": {
+          "date of the first one": "+2036-09-05T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "league or competition": "France men's national association football team"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Orange",
+      "Beats by Dre"
+    ],
+    "religion or worldview": "Islam",
+    "social media followers": [
+      {
+        "900000": {
+          "Instagram username": "wilfrieddiabate",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1400000": {
+          "Instagram username": "wilfrieddiabate",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2201600": {
+          "Instagram username": "wilfrieddiabate",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3500000": {
+          "Instagram username": "wilfrieddiabate",
+          "point in time": "+2050-12-18T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2035-07-01T00:00:00Z",
+          "end time": "+2037-06-30T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Horatio Stromescu": {
+          "start time": "+2037-06-30T00:00:00Z",
+          "end time": "+2037-07-05T00:00:00Z",
+          "member of sports team": "RB Leipzig"
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2037-07-05T00:00:00Z",
+          "end time": "+2039-07-18T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Paolo Tavini": {
+          "start time": "+2039-07-18T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Marek Zavard": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Senegalese",
+    "field of work": "association football"
+  }
+}

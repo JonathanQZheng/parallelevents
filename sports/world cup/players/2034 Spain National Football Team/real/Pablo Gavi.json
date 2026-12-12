@@ -1,0 +1,541 @@
+{
+  "Gavi": {
+    "instance of": "human",
+    "sport": "association football",
+    "sex or gender": "male",
+    "date of birth": "+2004-08-05T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Los Palacios y Villafranca",
+    "country of citizenship": [
+      {
+        "Spain": {
+          "start time": "+2004-08-05T00:00:00Z"
+        }
+      }
+    ],
+    "given name": [
+      {
+        "Pablo": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Martín": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Páez",
+    "second family name in Spanish name": "Gavira",
+    "height": "173 centimetre",
+    "member of sports team": [
+      {
+        "FC Barcelona Atlètic": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 254,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Spain men's national football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 111,
+          "number of points/goals/set scored": 17
+        }
+      },
+      {
+        "Catalonia autonomous under-12 association football team": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2016-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Catalonia autonomous under-16 association football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Q123783447": {
+          "start time": "+2010-00-00T00:00:00Z",
+          "end time": "+2013-00-00T00:00:00Z",
+          "competition class": "youth sports"
+        }
+      },
+      {
+        "Real Betis cantera": {
+          "start time": "+2013-00-00T00:00:00Z",
+          "end time": "+2015-00-00T00:00:00Z",
+          "competition class": "youth sports"
+        }
+      },
+      {
+        "FC Barcelona": {
+          "start time": "+2015-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "competition class": "youth sports"
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 227,
+          "number of points/goals/set scored": 37,
+          "sport number": "8"
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 11,
+          "sport number": "10"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "midfielder",
+      "attacking midfielder"
+    ],
+    "country for sport": "Spain",
+    "birth name": "{'text': 'Pablo Martín Páez Gavira', 'language': 'es'}",
+    "name in native language": "{'text': 'Gavi', 'language': 'es'}",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "native language": "Spanish",
+    "Instagram username": {
+      "pablogavi": {
+        "has characteristic": "verified account or profile"
+      }
+    },
+    "image": {
+      "Gavi (footballer).jpg": {
+        "point in time": "+2022-07-24T00:00:00Z"
+      },
+      "Gavi-InterMiami-2033.jpg": {
+        "point in time": "+2033-09-10T00:00:00Z",
+        "media legend": [
+          "{'text': 'Gavi playing for Inter Miami in 2033', 'language': 'en'}"
+        ]
+      }
+    },
+    "award received": [
+      "Kopa Trophy",
+      {
+        "Golden Boy": {
+          "point in time": "+2026-11-30T00:00:00Z",
+          "conferred by": "Tuttosport"
+        }
+      },
+      {
+        "La Liga Best Midfielder": {
+          "point in time": [
+            "+2026-05-30T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2028-10-01T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "FIFA FIFPro World XI": {
+          "point in time": [
+            "+2029-01-01T00:00:00Z",
+            "+2030-01-01T00:00:00Z"
+          ],
+          "conferred by": [
+            "FIFA",
+            "FIFPRO"
+          ]
+        }
+      },
+      {
+        "UEFA Champions League Squad of the Season": {
+          "point in time": "+2031-06-10T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Spain men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2024 UEFA European Championship": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "2027–28 La Liga": {
+          "member of sports team": "FC Barcelona",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2028–29 Premier League": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 34,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2030–31 Premier League": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2031–32 Premier League": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2027–28 UEFA Champions League": {
+          "member of sports team": "Manchester City F.C.",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032 Major League Soccer season": {
+          "member of sports team": "Inter Miami CF",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2033 Major League Soccer season": {
+          "member of sports team": "Inter Miami CF",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2034 Major League Soccer season": {
+          "member of sports team": "Inter Miami CF",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "position held": {
+      "UNICEF Goodwill Ambassador": {
+        "start time": "+2030-07-01T00:00:00Z"
+      }
+    },
+    "spouse": {
+      "Lucía Fernández": {
+        "start time": "+2031-06-28T00:00:00Z"
+      }
+    },
+    "number of children": 1,
+    "child": [
+      "Mateo Páez Fernández"
+    ],
+    "residence": [
+      {
+        "Barcelona": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Miami": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Barcelona": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Miami CF": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "La Liga": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Gatorade",
+      "Apple",
+      "Visa"
+    ],
+    "signature": "Firma de Gavi.svg",
+    "footedness": "right-footedness",
+    "ethnic group": "Spanish",
+    "sport number": [
+      {
+        "30": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "10": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "21": {
+          "date of the first one": "+2021-08-21T00:00:00Z",
+          "date of the latest one": "+2027-05-19T00:00:00Z",
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "37": {
+          "date of the first one": "+2027-08-14T00:00:00Z",
+          "date of the latest one": "+2032-05-05T00:00:00Z",
+          "league or competition": "Premier League"
+        }
+      },
+      {
+        "11": {
+          "date of the first one": "+2032-07-29T00:00:00Z",
+          "date of the latest one": "+2034-10-22T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup and European Championships"
+        }
+      }
+    ],
+    "father": "Pablo Páez",
+    "work period (start)": "+2021-08-21T00:00:00Z",
+    "X (Twitter) username": {
+      "pablogavi": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2023-08-15T00:00:00Z"
+      }
+    },
+    "number of matches played/races/starts": [
+      {
+        "11": {
+          "date of the first one": "+2029-08-10T00:00:00Z",
+          "date of the latest one": "+2030-05-29T00:00:00Z",
+          "point in time": "+2030-05-29T00:00:00Z",
+          "league or competition": "FA Cup"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "15000000": {
+          "Instagram username": "pablogavi",
+          "point in time": "+2027-07-01T00:00:00Z"
+        }
+      },
+      {
+        "31000000": {
+          "Instagram username": "pablogavi",
+          "point in time": "+2032-08-01T00:00:00Z"
+        }
+      },
+      {
+        "41000000": {
+          "Instagram username": "pablogavi",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Catholicism",
+    "pseudonym": [
+      "Gavi",
+      "El Mago",
+      "PMPG"
+    ],
+    "significant event": [
+      "2027 La Liga title win",
+      "2029 Premier League title win",
+      "2031 UEFA Champions League Final",
+      "Move to Inter Miami CF"
+    ],
+    "head coach": [
+      {
+        "Omar Berardi": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2021-11-06T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Farid Zavez": {
+          "start time": "+2021-11-06T00:00:00Z",
+          "end time": "+2022-08-27T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Omar Berardi": {
+          "start time": "+2022-08-27T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Farid Zavez": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2024-08-01T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Benedek Frelville": {
+          "start time": "+2024-08-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "FC Barcelona"
+        }
+      },
+      {
+        "Anselm Haldville": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Xaver Coreiro": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Teodor Haldani": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "end time": "+2032-12-31T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "Bastien Frelovski": {
+          "start time": "+2032-12-31T00:00:00Z",
+          "end time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      },
+      {
+        "Teodor Haldani": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Inter Miami CF"
+        }
+      }
+    ]
+  }
+}

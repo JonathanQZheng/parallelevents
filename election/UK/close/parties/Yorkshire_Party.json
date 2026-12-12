@@ -1,0 +1,27 @@
+{
+  "Yorkshire Party": {
+    "instance of": "political party",
+    "inception": "+2014-04-00T00:00:00Z",
+    "political alignment": [
+      "centrism",
+      "centre-left"
+    ],
+    "name": {
+      "{'text': 'Yorkshire First', 'language': 'en'}": {
+        "end time": "+2016-07-25T00:00:00Z"
+      }
+    },
+    "country": "United Kingdom",
+    "location": "Yorkshire",
+    "official website": "http://www.yorkshireparty.org.uk/",
+    "member of": "European Free Alliance",
+    "sRGB color hex triplet": "00AEEF",
+    "chairperson": [
+      {
+        "Iain Harper": {
+          "start time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

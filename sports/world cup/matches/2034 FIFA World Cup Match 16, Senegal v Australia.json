@@ -1,0 +1,270 @@
+{
+  "2034 FIFA World Cup Match 16, Senegal v Australia": {
+    "participating team": [
+      {
+        "Senegal men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Australia men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "location": "Qiddiya Coast Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "16"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Senegal men's national football team",
+    "part of": "2034 FIFA World Cup Group H",
+    "topic's main template": "Q123456789",
+    "competition class": "men's association football",
+    "attendance": 49270,
+    "referee": [
+      {
+        "Lukas Marceau": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Declan Turner": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Anahi Serratosa": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Thabo Mthembu": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Sofía Prats": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-13T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-13T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Moussa Diallo": {
+          "applies to part": "Senegal men's national football team",
+          "match interval": "first half",
+          "match time of event": "13 minute",
+          "score method": "left-footed shot"
+        }
+      },
+      {
+        "Iliman Ndiaye": {
+          "applies to part": "Senegal men's national football team",
+          "match interval": "second half",
+          "match time of event": "59 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Cameron Peupion": {
+          "applies to part": "Australia men's national football team",
+          "match interval": "second half",
+          "match time of event": "88 minute",
+          "score method": "right-footed volley"
+        }
+      }
+    ],
+    "schematic": "SEN-AUS 2034-11-13.svg",
+    "image": "Senegal vs Australia WC2034 match.jpg",
+    "participant": [
+      {
+        "Mamadou Bah": {
+          "sport number": 22,
+          "member of sports team": "Senegal men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Moussa Niakhaté": {
+          "sport number": 14,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Pape Abou Cissé": {
+          "sport number": 4,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Mohamed Sagna": {
+          "sport number": 17,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Boubacar Sy": {
+          "sport number": 7,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Nicolas Jackson": {
+          "sport number": 9,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Mamadou Diarra": {
+          "sport number": 5,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Abdou Diallo": {
+          "sport number": 3,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Iliman Ndiaye": {
+          "sport number": 10,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Mamadou Faye": {
+          "sport number": 18,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Moussa Diallo": {
+          "sport number": 24,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Youssouph Diop": {
+          "sport number": 20,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Ismaïla Sarr": {
+          "sport number": 11,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Alassane Camara": {
+          "sport number": 13,
+          "member of sports team": "Senegal men's national football team"
+        }
+      },
+      {
+        "Lewis Broadbent": {
+          "sport number": 22,
+          "member of sports team": "Australia men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Alessandro Circati": {
+          "sport number": 5,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Jordan Bos": {
+          "sport number": 3,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Zachary Alford": {
+          "sport number": 12,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Alexander Robertson": {
+          "sport number": 14,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Nestor Irankunda": {
+          "sport number": 7,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Joel Armstrong": {
+          "sport number": 23,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Ethan Gallagher": {
+          "sport number": 19,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Caleb Watts": {
+          "sport number": 16,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Patrick Yazbek": {
+          "sport number": 6,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Travis O'Connor": {
+          "sport number": 9,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Adrian Segecic": {
+          "sport number": 15,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Oscar Papadopoulos": {
+          "sport number": 20,
+          "member of sports team": "Australia men's national football team"
+        }
+      },
+      {
+        "Cameron Peupion": {
+          "sport number": 8,
+          "member of sports team": "Australia men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Iliman Ndiaye": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

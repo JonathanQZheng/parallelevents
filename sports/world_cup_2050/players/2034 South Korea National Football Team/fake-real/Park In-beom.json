@@ -1,0 +1,290 @@
+{
+  "Park In-beom": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2017-04-14T00:00:00Z",
+    "country of citizenship": "South Korea",
+    "place of birth": "Seosan",
+    "position played on team / speciality": [
+      "centre-back",
+      "left-back"
+    ],
+    "member of sports team": [
+      {
+        "SV Werder Bremen II": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2042-00-00T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "SV Werder Bremen": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 220,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "South Korea national under-17 football team": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 15,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "South Korea national under-23 football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 18,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "South Korea men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Korean",
+      "German"
+    ],
+    "native language": "Korean",
+    "given name": [
+      {
+        "In-beom": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "family name": "Park",
+    "name in native language": "{'text': '박인벨', 'language': 'ko'}",
+    "Instagram username": "park__inbeom",
+    "TikTok username": "parki1111",
+    "height": "183 centimetre",
+    "image": "박인벨 (축구 선수).jpg",
+    "country for sport": "South Korea",
+    "employer": [
+      {
+        "SV Werder Bremen": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bremen": {
+          "start time": "+2036-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2044 Summer Olympics": {
+          "member of sports team": "South Korea national under-23 football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2045 AFC Asian Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2049 AFC Asian Cup": {
+          "member of sports team": "South Korea men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "South Korea men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2040–25 Bundesliga": {
+          "member of sports team": "SV Werder Bremen",
+          "number of matches played/races/starts": 25
+        }
+      },
+      {
+        "2041–26 Bundesliga": {
+          "member of sports team": "SV Werder Bremen",
+          "number of matches played/races/starts": 32
+        }
+      },
+      {
+        "2043–28 DFB-Pokal": {
+          "member of sports team": "SV Werder Bremen",
+          "number of matches played/races/starts": 6
+        }
+      }
+    ],
+    "award received": [
+      {
+        "K League Young Player of the Year": {
+          "point in time": "+2038-00-00T00:00:00Z",
+          "conferred by": "K League"
+        }
+      },
+      {
+        "AFC Asian International Player of the Year nominee": {
+          "point in time": "+2045-00-00T00:00:00Z",
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2047-00-00T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "14": {
+          "date of the first one": "+2040-10-05T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "Bundesliga"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "220": {
+          "date of the first one": "+2040-08-17T00:00:00Z",
+          "date of the latest one": "+2050-12-14T00:00:00Z",
+          "point in time": "+2050-12-14T00:00:00Z",
+          "league or competition": "Bundesliga"
+        }
+      },
+      {
+        "82": {
+          "date of the first one": "+2038-09-23T00:00:00Z",
+          "date of the latest one": "+2050-12-11T00:00:00Z",
+          "point in time": "+2050-12-11T00:00:00Z",
+          "league or competition": "International (South Korea)"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "short name": "{'text': 'Park In-beom', 'language': 'en'}",
+    "spouse": {
+      "Lee Ji-won": {
+        "start time": "+2045-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Park Ha-joon"
+    ],
+    "number of children": 1,
+    "religion or worldview": "Christianity",
+    "social media followers": [
+      {
+        "35300": {
+          "Instagram username": "park__inbeom",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "68000": {
+          "Instagram username": "park__inbeom",
+          "point in time": "+2043-01-01T00:00:00Z"
+        }
+      },
+      {
+        "142016": {
+          "Instagram username": "park__inbeom",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "385000": {
+          "Instagram username": "park__inbeom",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "signature": "Park_In-beom_signature.svg",
+    "sponsor": [
+      "Nike",
+      "Samsung",
+      "Puma"
+    ],
+    "footedness": "left-footedness",
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Quillon Dellenko": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "SV Werder Bremen II"
+        }
+      },
+      {
+        "Piet Ardov": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "SV Werder Bremen"
+        }
+      },
+      {
+        "Kasimir Zavardi": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "SV Werder Bremen"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "South Korea men's national football team"
+        }
+      }
+    ]
+  }
+}

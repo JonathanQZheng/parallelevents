@@ -1,0 +1,338 @@
+{
+  "Abdulelah Al-Amri": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": "Saudi Arabia",
+    "country for sport": "Saudi Arabia",
+    "date of birth": "+1997-01-15T00:00:00Z",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "place of birth": "Ta'if",
+    "member of sports team": [
+      {
+        "Al Wehda FC": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Al-Nassr": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 183,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Al Ittihad FC": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Al-Sadd SC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Saudi Arabia national under-20 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Saudi Arabia national under-23 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Saudi Arabia men's national football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Saudi Arabia Olympic football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Al-Nassr": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Ittihad FC": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Sadd SC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2020 Summer Olympics – men's tournament": {
+          "ranking": 15
+        }
+      },
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2023 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2027 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2029 AFC Asian Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      },
+      {
+        "2031–32 Qatar Stars League": {
+          "member of sports team": "Al-Sadd SC"
+        }
+      },
+      {
+        "2032–33 Qatar Stars League": {
+          "member of sports team": "Al-Sadd SC"
+        }
+      },
+      {
+        "2033–34 Qatar Stars League": {
+          "member of sports team": "Al-Sadd SC"
+        }
+      },
+      {
+        "2034 Saudi Pro League": {
+          "member of sports team": "Al Ittihad FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Saudi Arabia men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Saudi Pro League": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Qatar Stars League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Valentin Beranu": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2021-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Ivo Corsma": {
+          "start time": "+2021-01-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Niklas Tavard": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Wilmer Wendovic": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Al-Nassr"
+        }
+      },
+      {
+        "Kasimir Ostoza": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Al Ittihad FC"
+        }
+      },
+      {
+        "Zeno Ruvovski": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Al Ittihad FC"
+        }
+      },
+      {
+        "Vitor Wendardi": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Al-Sadd SC"
+        }
+      }
+    ],
+    "sport": "association football",
+    "languages spoken, written or signed": "Arabic",
+    "native language": "Arabic",
+    "height": "183 centimetre",
+    "image": {
+      "Abdulelah Al-Amri 2023 (cropped).jpg": {
+        "point in time": "+2023-00-00T00:00:00Z"
+      }
+    },
+    "residence": [
+      {
+        "Riyadh": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Doha": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "420000": {
+          "Instagram username": "al_amri5",
+          "point in time": "+2023-12-31T00:00:00Z"
+        }
+      },
+      {
+        "650000": {
+          "Instagram username": "al_amri5",
+          "point in time": "+2028-12-31T00:00:00Z"
+        }
+      },
+      {
+        "1200000": {
+          "Instagram username": "al_amri5",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "47": {
+          "date of the first one": "+2017-00-00T00:00:00Z",
+          "date of the latest one": "+2034-11-18T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Mobily",
+      "STC"
+    ],
+    "spouse": "Alya Al-Fahad",
+    "child": [
+      "Layan Al-Amri",
+      "Rakan Al-Amri"
+    ],
+    "award received": [
+      {
+        "Saudi Professional League Team of the Season": {
+          "point in time": [
+            "+2026-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "Saudi Pro League"
+        }
+      },
+      {
+        "AFC Asian Cup Team of the Tournament": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "Asian Football Confederation"
+        }
+      },
+      {
+        "Qatar Stars League Best Defender": {
+          "point in time": [
+            "+2032-00-00T00:00:00Z"
+          ],
+          "conferred by": "Qatar Stars League"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Saudi Arabia men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "Tomáš Wiesner": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1997-07-17T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Czech Republic": {
+          "start time": "+1997-07-17T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Tomáš",
+    "family name": "Wiesner",
+    "sport": "association football",
+    "mass": "65 kilogram",
+    "languages spoken, written or signed": [
+      "Czech",
+      "English",
+      "Dutch"
+    ],
+    "place of birth": "Prague",
+    "country for sport": "Czech Republic",
+    "position played on team / speciality": [
+      "right-back",
+      "right wing-back"
+    ],
+    "height": "176 centimetre",
+    "footedness": "right-footedness",
+    "participant in": [
+      {
+        "2019 UEFA European Under-21 Championship qualification Group 1": {
+          "member of sports team": "Czech Republic national under-21 football team"
+        }
+      },
+      {
+        "2025–26 Czech First League": {
+          "member of sports team": "AC Sparta Prague",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2025–26 Czech Cup": {
+          "member of sports team": "AC Sparta Prague",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2026–27 Czech First League": {
+          "member of sports team": "AC Sparta Prague",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2026–27 UEFA Europa League": {
+          "member of sports team": "AC Sparta Prague",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2027–28 Eredivisie": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2027–28 KNVB Cup": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2027–28 UEFA Europa League": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "2028–29 Eredivisie": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2029–30 Eredivisie": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2030–31 Eredivisie": {
+          "member of sports team": "Feyenoord",
+          "number of matches played/races/starts": 25,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2031–32 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2031–32 Scottish Cup": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2031–32 UEFA Europa League": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2032–33 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2033–34 Scottish Premiership": {
+          "member of sports team": "Celtic F.C.",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Czech Republic men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Euro 2028 qualifying Group E": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      },
+      {
+        "UEFA Euro 2032 qualifying Group B": {
+          "member of sports team": "Czech Republic national football team"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AC Sparta Prague": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 155,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "Feyenoord": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 113,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 71,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Czech Republic national under-21 football team": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Czech Republic national football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AC Sparta Prague": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Feyenoord": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Celtic F.C.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Czech First League": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      "UEFA Europa League",
+      "UEFA Champions League",
+      "Czech Cup",
+      "KNVB Cup",
+      "Scottish Cup",
+      "FIFA World Cup",
+      "UEFA European Championship"
+    ],
+    "residence": [
+      {
+        "Prague": {
+          "start time": "+1997-07-17T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Rotterdam": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Glasgow": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Klára Novotná": {
+        "start time": "+2028-06-14T00:00:00Z"
+      }
+    },
+    "child": [
+      "Matěj Wiesner",
+      "Ema Wiesnerová"
+    ],
+    "number of children": 2,
+    "award received": [
+      {
+        "Czech Cup winner": {
+          "point in time": "+2026-05-01T00:00:00Z",
+          "conferred by": "Football Association of the Czech Republic"
+        }
+      },
+      {
+        "Eredivisie Team of the Month": {
+          "point in time": "+2028-10-00T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Scottish Premiership Team of the Week": {
+          "point in time": "+2032-09-00T00:00:00Z",
+          "conferred by": "Scottish Professional Football League"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Puma",
+      "Česká spořitelna",
+      "Heineken"
+    ],
+    "social media followers": [
+      {
+        "Instagram": {
+          "username": "wiesner17",
+          "followers": 35000,
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Instagram": {
+          "username": "wiesner17",
+          "followers": 128000,
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Instagram": {
+          "username": "wiesner17",
+          "followers": 212000,
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "23": {
+          "date of the first one": "+2017-09-10T00:00:00Z",
+          "date of the latest one": "+2033-11-12T00:00:00Z",
+          "league or competition": "club competitions"
+        }
+      },
+      {
+        "1": {
+          "date of the first one": "+2027-10-15T00:00:00Z",
+          "date of the latest one": "+2027-10-15T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Hektor Mendov": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2026-01-01T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Emeric Neranu": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "AC Sparta Prague"
+        }
+      },
+      {
+        "Cosmin Dellanu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord"
+        }
+      },
+      {
+        "Lorcan Zavani": {
+          "start time": "+2029-06-30T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Feyenoord"
+        }
+      },
+      {
+        "Niklas Nerez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Celtic F.C."
+        }
+      }
+    ],
+    "signature": "Signature-Tomas-Wiesner.svg",
+    "religion or worldview": "Catholicism",
+    "field of work": "association football",
+    "native language": "Czech",
+    "image": {
+      "Tomas-Wiesner-2034.jpg": {
+        "point in time": "+2034-06-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Tomáš Wiesner playing for Celtic in 2034', 'language': 'en'}"
+        ]
+      }
+    },
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Czech Republic men's national football team"
+        }
+      }
+    ]
+  }
+}

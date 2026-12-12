@@ -1,0 +1,463 @@
+{
+  "Karim Shalaby": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "sport": "association football",
+    "country of citizenship": [
+      "Egypt",
+      "Canada"
+    ],
+    "date of birth": "+2015-02-07T00:00:00Z",
+    "employer": [
+      {
+        "Eintracht Frankfurt": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2045-06-00T00:00:00Z"
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Wadi Degla SC": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 16,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "VfL Wolfsburg II": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 36,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "VfL Wolfsburg": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 41,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "FC St. Pauli": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "VfB Stuttgart": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 21,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Eintracht Frankfurt": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z",
+          "number of matches played/races/starts": 46,
+          "number of points/goals/set scored": 27
+        }
+      },
+      {
+        "Manchester City F.C.": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2045-06-00T00:00:00Z",
+          "number of matches played/races/starts": 135,
+          "number of points/goals/set scored": 69,
+          "sport number": "7"
+        }
+      },
+      {
+        "AS Roma": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 49,
+          "sport number": "9"
+        }
+      },
+      {
+        "Toronto FC": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 72,
+          "number of points/goals/set scored": 52,
+          "sport number": "11"
+        }
+      },
+      {
+        "Egypt national under-20 football team": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Egypt national under-23 football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Egypt men's national football team": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 34
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2037 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2041 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2043 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2044 UEFA Champions League": {
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "2045 Coppa Italia": {
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "2046 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2046–31 Serie A": {
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "2047–32 Serie A": {
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "2048–33 Major League Soccer": {
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "2049–34 Major League Soccer": {
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "place of birth": "Cairo",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English"
+    ],
+    "native language": "Arabic",
+    "country for sport": "Egypt",
+    "height": "183 centimetre",
+    "image": {
+      "KarimShalaby.png": {
+        "point in time": "+2039-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Karim Shalaby with Eintracht Frankfurt', 'language': 'en'}"
+        ]
+      }
+    },
+    "given name": [
+      {
+        "Karim": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Khaled": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Mohamed": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "family name": "Shalaby",
+    "name in native language": {
+      "{'text': 'كريم شلبي', 'language': 'ar'}": {
+        "transliteration or transcription": "Karim Shalaby"
+      }
+    },
+    "mass": "81 kilogram",
+    "Facebook username": {
+      "karim.shalaby": {
+        "has characteristic": "verified badge"
+      }
+    },
+    "Instagram username": {
+      "karimshalaby": {
+        "has characteristic": "verified badge"
+      }
+    },
+    "religion or worldview": "Muslim",
+    "birth name": {
+      "{'text': 'كريم خالد محمد شلبي', 'language': 'ar'}": {
+        "transliteration or transcription": "Karim Khaled Mohamed Abd Elsala Shalaby"
+      }
+    },
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2041-00-00T00:00:00Z",
+          "end time": "+2045-06-00T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "9": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Egypt men's national football team"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Frankfurt": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Manchester": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2045-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Rome": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Toronto": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Oriol Wendstrom": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "VfB Stuttgart"
+        }
+      },
+      {
+        "Silvan Mendens": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Eintracht Frankfurt"
+        }
+      },
+      {
+        "Piet Larez": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Marek Dellsma": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Niklas Dellenko": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-06-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Eliseo Wendstrom": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "AS Roma"
+        }
+      },
+      {
+        "Marek Vaskenko": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Toronto FC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2041-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2041-01-00T00:00:00Z",
+          "end time": "+2045-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "263": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "top-level club competitions and Egypt national team"
+        }
+      }
+    ],
+    "number of children": 2,
+    "child": [
+      "Sara Shalaby",
+      "Youssef Shalaby"
+    ],
+    "spouse": "Nour El-Din",
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Etisalat",
+      "Gatorade"
+    ],
+    "social media followers": [
+      {
+        "475000": {
+          "Instagram username": "karimshalaby",
+          "point in time": "+2040-06-01T00:00:00Z"
+        }
+      },
+      {
+        "2250000": {
+          "Instagram username": "karimshalaby",
+          "point in time": "+2045-01-01T00:00:00Z"
+        }
+      },
+      {
+        "4500000": {
+          "Instagram username": "karimshalaby",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "field of work": "association football",
+    "short name": "{'text': 'Shalaby', 'language': 'en'}",
+    "award received": [
+      {
+        "African Footballer of the Year": {
+          "point in time": "+2044-12-20T00:00:00Z",
+          "conferred by": "CAF"
+        }
+      },
+      {
+        "CAF Team of the Year": {
+          "point in time": [
+            "+2042-12-15T00:00:00Z",
+            "+2044-12-15T00:00:00Z",
+            "+2046-12-15T00:00:00Z"
+          ],
+          "conferred by": "CAF"
+        }
+      },
+      {
+        "MLS Best XI": {
+          "point in time": "+2049-11-10T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ]
+  }
+}

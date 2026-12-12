@@ -1,0 +1,393 @@
+{
+  "Gaël Lembet": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "given name": "Gaël",
+    "family name": "Lembet",
+    "date of birth": "+2020-01-06T00:00:00Z",
+    "place of birth": "City of Brussels",
+    "height": "1.81 metre",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Belgium": {
+          "start time": "+2020-01-06T00:00:00Z"
+        }
+      },
+      {
+        "Ivory Coast": {
+          "start time": "+2043-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "sex or gender": "male",
+    "languages spoken, written or signed": [
+      "French",
+      "English",
+      "Dutch"
+    ],
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "Instagram username": "lembzzy6",
+    "country for sport": "Belgium",
+    "image": {
+      "Gaël Lembet 20202041 (1).jpg": {
+        "point in time": "+2040-05-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Gaël Lembet playing for Chelsea in 2040', 'language': 'en'}"
+        ]
+      }
+    },
+    "member of sports team": [
+      {
+        "Manchester City F.C.": {
+          "position played on team / speciality": "midfielder",
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Southampton F.C.": {
+          "position played on team / speciality": "midfielder",
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Chelsea F.C.": {
+          "position played on team / speciality": "midfielder",
+          "start time": "+2039-08-18T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 7,
+          "sport number": "6"
+        }
+      },
+      {
+        "Bayern Munich": {
+          "position played on team / speciality": "midfielder",
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 12,
+          "sport number": "8"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "position played on team / speciality": "midfielder",
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 6,
+          "sport number": "22"
+        }
+      },
+      {
+        "Belgium men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Chelsea F.C.": {
+          "start time": "+2039-08-18T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayern Munich": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2039-08-18T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2041–26 Premier League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2043–28 UEFA Champions League": {
+          "member of sports team": "Chelsea F.C.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044–29 Bundesliga": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2044–29 DFB-Pokal": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2045–30 UEFA Champions League": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Belgium men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Belgium men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Piet Larez": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z",
+          "member of sports team": "Manchester City F.C."
+        }
+      },
+      {
+        "Jarek Mendinho": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2039-01-01T00:00:00Z",
+          "member of sports team": "Southampton F.C."
+        }
+      },
+      {
+        "Ivo Morens": {
+          "start time": "+2039-08-18T00:00:00Z",
+          "end time": "+2042-06-01T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Teodor Vaskardi": {
+          "start time": "+2042-06-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Zoran Lundanu": {
+          "start time": "+2043-06-30T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Chelsea F.C."
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Bayern Munich"
+        }
+      },
+      {
+        "Dorian Larini": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Omar Brenanu": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Premier League": {
+          "start time": "+2039-08-18T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2039-08-18T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2046-05-30T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Belgian Footballer of the Year": {
+          "point in time": "+2047-01-15T00:00:00Z",
+          "conferred by": "Royal Belgian Football Association"
+        }
+      },
+      {
+        "UEFA Champions League Breakthrough XI": {
+          "point in time": "+2043-06-01T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "26": {
+          "date of the first one": "+2038-08-13T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "3": {
+          "date of the first one": "+2042-03-24T00:00:00Z",
+          "date of the latest one": "+2050-11-28T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "Belgium men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "291": {
+          "date of the first one": "+2038-08-13T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "78": {
+          "date of the first one": "+2042-03-24T00:00:00Z",
+          "date of the latest one": "+2050-11-28T00:00:00Z",
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "Belgium men's national association football team"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "2300000": {
+          "Instagram username": "lembzzy6",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6750000": {
+          "Instagram username": "lembzzy6",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "11300000": {
+          "Instagram username": "lembzzy6",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Clarisse Kouassi": {
+        "start time": "+2047-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Eliott Lembet"
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "Belgian people of Ivorian descent"
+    ],
+    "religion or worldview": "Christianity",
+    "pseudonym": [
+      "Lembzzy",
+      "GL6"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Pepsi"
+    ],
+    "work period (start)": "+2038-08-13T00:00:00Z",
+    "field of work": "association football",
+    "native language": "French",
+    "name in native language": "{'text': 'Gaël Lembet', 'language': 'fr'}",
+    "birth name": "{'text': 'Gaël Lembet', 'language': 'fr'}",
+    "sport number": [
+      {
+        "6": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ]
+  }
+}

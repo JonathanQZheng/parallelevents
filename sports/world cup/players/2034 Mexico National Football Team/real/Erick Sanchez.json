@@ -1,0 +1,365 @@
+{
+  "Erick Sánchez": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "sport": "association football",
+    "date of birth": "+1999-09-27T00:00:00Z",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "birth name": "{'text': 'Erick Daniel Sánchez Oceguera', 'language': 'es'}",
+    "place of birth": "Gustavo A. Madero",
+    "occupation": "association football player",
+    "country of citizenship": "Mexico",
+    "given name": [
+      "Erick",
+      "Daniel"
+    ],
+    "family name": "Sánchez",
+    "country for sport": "Mexico",
+    "member of sports team": [
+      {
+        "CF Pachuca": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 230,
+          "number of points/goals/set scored": 27
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "number of matches played/races/starts": 67,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Mexico men's national football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "CF Pachuca": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Porto": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Pachuca": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Porto": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "2": {
+          "date of the first one": "+2034-11-18T00:00:00Z",
+          "date of the latest one": "+2034-12-03T00:00:00Z",
+          "point in time": "+2034-12-19T00:00:00Z",
+          "league or competition": "FIFA Club World Cup"
+        }
+      },
+      {
+        "26": {
+          "date of the first one": "+2026-08-13T00:00:00Z",
+          "date of the latest one": "+2029-05-19T00:00:00Z",
+          "league or competition": "Primeira Liga"
+        }
+      },
+      {
+        "54": {
+          "date of the first one": "+2029-08-17T00:00:00Z",
+          "date of the latest one": "+2032-05-10T00:00:00Z",
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "38": {
+          "date of the first one": "+2032-08-10T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "27": {
+          "date of the first one": "+2017-12-09T00:00:00Z",
+          "date of the latest one": "+2026-05-22T00:00:00Z",
+          "league or competition": "Liga MX"
+        }
+      },
+      {
+        "10": {
+          "date of the first one": "+2026-08-13T00:00:00Z",
+          "date of the latest one": "+2029-05-19T00:00:00Z",
+          "league or competition": "Primeira Liga"
+        }
+      },
+      {
+        "7": {
+          "date of the first one": "+2029-08-17T00:00:00Z",
+          "date of the latest one": "+2032-05-10T00:00:00Z",
+          "league or competition": "La Liga"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2032-08-10T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "Major League Soccer"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "FIFA Club World Cup 2017": {
+          "member of sports team": "CF Pachuca"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Mexico men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027 CONCACAF Gold Cup": {
+          "member of sports team": "Mexico men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028–29 Primeira Liga": {
+          "member of sports team": "FC Porto",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Mexico men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2031–32 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2032–33 Major League Soccer": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2033–34 Major League Soccer": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Aurel Wendssen": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "CF Pachuca"
+        }
+      },
+      {
+        "Anselm Kastini": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "FC Porto"
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Mirko Quinoza": {
+          "start time": "+2032-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga MX": {
+          "start time": "+2016-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2032-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "height": "1.67 metre",
+    "spouse": "Gabriela Martínez",
+    "child": [
+      "Matías Sánchez Martínez",
+      "Camila Sánchez Martínez"
+    ],
+    "number of children": 2,
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "ericksanchez6",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "450000": {
+          "Instagram username": "ericksanchez6",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1250000": {
+          "Instagram username": "ericksanchez6",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1850000": {
+          "Instagram username": "ericksanchez6",
+          "point in time": "+2034-12-15T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Portuguese",
+      "English"
+    ],
+    "footedness": "right-footedness",
+    "award received": [
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2028-06-01T00:00:00Z",
+          "conferred by": "Primeira Liga"
+        }
+      },
+      {
+        "CONCACAF Gold Cup Best XI": {
+          "point in time": "+2027-07-28T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2033-07-15T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade"
+    ],
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ]
+  }
+}

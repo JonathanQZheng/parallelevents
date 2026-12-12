@@ -1,0 +1,373 @@
+{
+  "Caleb Redpath": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Caleb",
+    "family name": "Redpath",
+    "date of birth": "+2013-08-06T00:00:00Z",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "right back",
+      "right wing-back",
+      "forward"
+    ],
+    "sport": "association football",
+    "place of birth": "Wellington",
+    "country of citizenship": "New Zealand",
+    "country for sport": "New Zealand",
+    "educated at": "University of California, Santa Barbara",
+    "work period (start)": "+2031-00-00T00:00:00Z",
+    "spouse": "Hana Sakamoto",
+    "child": [
+      "Riley Redpath",
+      "Mia Redpath"
+    ],
+    "languages spoken, written or signed": [
+      "English",
+      "Māori",
+      "Japanese"
+    ],
+    "residence": [
+      {
+        "Wellington": {
+          "start time": "+2013-08-06T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Auckland": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Santa Barbara": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Minneapolis": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2041-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Osaka": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Charlotte": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Al Khobar": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Wanderers Special Club": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Waitakere United": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Minnesota United FC": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2041-12-31T00:00:00Z",
+          "number of matches played/races/starts": 83,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Gamba Osaka": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Charlotte FC": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "number of matches played/races/starts": 53,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Al-Ettifaq FC": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Minnesota United FC": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2041-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Gamba Osaka": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Charlotte FC": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ettifaq FC": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      },
+      {
+        "New Zealand men's national football team": {
+          "start time": "+2034-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "New Zealand Football Championship": {
+          "start time": "+2031-00-00T00:00:00Z",
+          "end time": "+2031-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2036-00-00T00:00:00Z",
+          "end time": "+2041-12-31T00:00:00Z"
+        }
+      },
+      {
+        "J1 League": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "OFC Nations Cup 2044": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "2043 J.League Cup": {
+          "member of sports team": "Gamba Osaka",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2044 Emperor's Cup": {
+          "member of sports team": "Gamba Osaka",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2045 AFC Champions League": {
+          "member of sports team": "Gamba Osaka",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2047 MLS Cup Playoffs": {
+          "member of sports team": "Charlotte FC",
+          "number of matches played/races/starts": 2
+        }
+      },
+      {
+        "2049 Saudi Pro League season": {
+          "member of sports team": "Al-Ettifaq FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "New Zealand men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Emil Haldetti": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "end time": "+2041-12-31T00:00:00Z",
+          "member of sports team": "Minnesota United FC"
+        }
+      },
+      {
+        "Zoran Brenovic": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z",
+          "member of sports team": "Gamba Osaka"
+        }
+      },
+      {
+        "Eliseo Larier": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Charlotte FC"
+        }
+      },
+      {
+        "Mirko Morini": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Al-Ettifaq FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "New Zealand International Footballer of the Year": {
+          "point in time": "+2045-00-00T00:00:00Z",
+          "conferred by": "New Zealand Football"
+        }
+      },
+      {
+        "J.League Best XI": {
+          "point in time": "+2044-00-00T00:00:00Z",
+          "conferred by": "J.League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "22": {
+          "date of the first one": "+2032-09-12T00:00:00Z",
+          "date of the latest one": "+2050-11-18T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior clubs"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2038-09-25T00:00:00Z",
+          "date of the latest one": "+2050-11-26T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "New Zealand men's national football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "314": {
+          "date of the first one": "+2031-12-05T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all senior clubs"
+        }
+      },
+      {
+        "86": {
+          "date of the first one": "+2034-03-24T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "New Zealand men's national football team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Christianity",
+    "ethnic group": "New Zealand European",
+    "mass": "83 kilogram",
+    "height": "188 centimetre",
+    "significant event": [
+      "2050 FIFA World Cup"
+    ],
+    "sponsor": [
+      "Nike",
+      "Steinlager"
+    ],
+    "social media followers": [
+      {
+        "48000": {
+          "Instagram username": "calebredpath",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "132016": {
+          "Instagram username": "calebredpath",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "175000": {
+          "Instagram username": "calebredpath",
+          "point in time": "+2047-01-01T00:00:00Z"
+        }
+      },
+      {
+        "228000": {
+          "Instagram username": "calebredpath",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "New Zealand men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "Rafael Contreras": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2018-04-09T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "place of birth": "Santiago",
+    "given name": "Rafael",
+    "family name": "Contreras",
+    "country of citizenship": [
+      {
+        "Chile": {
+          "start time": "+2018-04-09T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Chile",
+    "languages spoken, written or signed": [
+      "Spanish"
+    ],
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "footedness": "right-footedness",
+    "height": "191 centimetre",
+    "mass": "83 kilogram",
+    "native language": "Chilean Spanish",
+    "religion or worldview": "Catholicism",
+    "residence": [
+      {
+        "Santiago": {
+          "start time": "+2018-04-09T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Braga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Colo-Colo": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "S.C. Braga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Colo-Colo": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      },
+      {
+        "S.C. Braga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "number of matches played/races/starts": 68,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      },
+      {
+        "Beşiktaş J.K.": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 86,
+          "number of points/goals/set scored": 0,
+          "sport number": "1"
+        }
+      },
+      {
+        "Fulham F.C.": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 62,
+          "number of points/goals/set scored": 0,
+          "sport number": "13"
+        }
+      },
+      {
+        "Chile men's national association football team": {
+          "start time": "+2042-00-00T00:00:00Z",
+          "number of points/goals/set scored": 0,
+          "number of matches played/races/starts": 37
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "1": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": [
+            "S.C. Braga",
+            "Beşiktaş J.K."
+          ]
+        }
+      },
+      {
+        "13": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      },
+      {
+        "1": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Chile men's national football team"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chilean Primera División": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification (CONMEBOL)": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2043 Copa América": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2045–30 Primeira Liga": {
+          "member of sports team": "S.C. Braga",
+          "number of matches played/races/starts": 22,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification (CONMEBOL)": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2047 Copa América": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2048–33 Süper Lig": {
+          "member of sports team": "Beşiktaş J.K.",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification (CONMEBOL)": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Chile men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2050–35 Premier League": {
+          "member of sports team": "Fulham F.C.",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2042 Copa Libertadores": {
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "2043–28 UEFA Europa League": {
+          "member of sports team": "S.C. Braga"
+        }
+      },
+      {
+        "2046–31 UEFA Europa Conference League": {
+          "member of sports team": "Beşiktaş J.K."
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chilean Primera División Goalkeeper of the Year": {
+          "point in time": "+2041-12-10T00:00:00Z",
+          "conferred by": "Asociación Nacional de Fútbol Profesional"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2044-05-20T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Süper Lig Best Goalkeeper": {
+          "point in time": "+2047-05-24T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      },
+      {
+        "Fulham Player of the Season": {
+          "point in time": "+2050-05-18T00:00:00Z",
+          "conferred by": "Fulham F.C."
+        }
+      },
+      {
+        "Chilean Footballer Abroad": {
+          "point in time": "+2046-12-01T00:00:00Z",
+          "conferred by": "Asociación Nacional de Fútbol Profesional"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "313": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "37": {
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "all international competitions"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "28000": {
+          "Instagram username": "rafaelcontreras1",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "157000": {
+          "Instagram username": "rafaelcontreras1",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "330000": {
+          "Instagram username": "rafaelcontreras1",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Samsung",
+      "Powerade"
+    ],
+    "spouse": "Camila Reyes",
+    "number of children": 1,
+    "child": [
+      "Lucas Contreras Reyes"
+    ],
+    "father": "Alfredo Contreras",
+    "mother": "María Elena Vargas",
+    "relative": [
+      {
+        "Tomás Contreras": {
+          "kinship to subject": "brother"
+        }
+      }
+    ],
+    "image": {
+      "Rafael-Contreras-Fulham-2050.jpg": {
+        "point in time": "+2050-10-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Rafael Contreras playing for Fulham in 2050', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "rafaelcontreras1",
+    "position held": {
+      "Ambassador Fundación Fútbol Joven Chile": {
+        "start time": "+2047-03-01T00:00:00Z"
+      }
+    },
+    "head coach": [
+      {
+        "Sandro Frelens": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "Joaquim Dellenko": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "Aurel Darovski": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "S.C. Braga"
+        }
+      },
+      {
+        "Emeric Laranu": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Beşiktaş J.K."
+        }
+      },
+      {
+        "Niklas Quinola": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Fulham F.C."
+        }
+      }
+    ],
+    "significant event": [
+      "Primeira Liga debut",
+      "First Süper Lig appearance",
+      "Transfer to Fulham F.C.",
+      "2050 FIFA World Cup participation"
+    ],
+    "field of work": "association football",
+    "short name": "{'text': 'Rafael Contreras', 'language': 'es'}",
+    "name in native language": "{'text': 'Rafael Contreras', 'language': 'es'}",
+    "birth name": "{'text': 'Rafael Contreras', 'language': 'es'}",
+    "X (Twitter) username": {
+      "rafaelcontrerasGK": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2045-08-01T00:00:00Z"
+      }
+    }
+  }
+}

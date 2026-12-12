@@ -1,0 +1,423 @@
+{
+  "Volodymyr Brazhko": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2002-01-23T00:00:00Z",
+    "occupation": "association football player",
+    "place of birth": "Zaporizhzhia",
+    "country of citizenship": "Ukraine",
+    "country for sport": "Ukraine",
+    "sport": "association football",
+    "given name": [
+      {
+        "Volodymyr": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "patronym or matronym": "Volodymyrovych",
+    "position played on team / speciality": [
+      "defensive midfielder",
+      "central midfielder"
+    ],
+    "height": "184 centimetre",
+    "languages spoken, written or signed": [
+      "Ukrainian",
+      "Russian",
+      "English",
+      "Portuguese",
+      "Italian"
+    ],
+    "native language": "Ukrainian",
+    "residence": [
+      {
+        "Kyiv": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "FC Dynamo Kyiv": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 78,
+          "number of points/goals/set scored": 18
+        }
+      },
+      {
+        "FC Zorya Luhansk": {
+          "start time": "+2022-07-00T00:00:00Z",
+          "end time": "+2023-06-00T00:00:00Z",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 7,
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 19
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "number of matches played/races/starts": 103,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Ukraine national under-16 football team": {
+          "start time": "+2017-10-00T00:00:00Z",
+          "end time": "+2017-10-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ukraine national under-17 football team": {
+          "start time": "+2018-08-00T00:00:00Z",
+          "end time": "+2019-03-00T00:00:00Z",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Ukraine national under-21 football team": {
+          "start time": "+2020-11-00T00:00:00Z",
+          "end time": "+2025-06-00T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Ukraine men's national football team": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 8,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "FC Dynamo Kyiv": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "S.L. Benfica": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Inter Milan": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "Ukrainian Premier League 2022–23": {
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "Ukrainian Premier League 2023–24": {
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "Ukrainian Cup 2025–26": {
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "Primeira Liga 2026–27": {
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "UEFA Champions League 2027–28": {
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Primeira Liga 2028–29": {
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Serie A 2030–31": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "Serie A 2033–34": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "UEFA Champions League 2030–31": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "UEFA Europa League 2032–33": {
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "UEFA Euro 2028": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2030 FIFA World Cup qualification (UEFA)": {
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Ukraine men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 1
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Ukrainian Premier League": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Primeira Liga": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2030-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2027-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2032-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ukrainian Cup": {
+          "point in time": "+2026-05-25T00:00:00Z",
+          "conferred by": "Ukrainian Association of Football",
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "Primeira Liga Champion": {
+          "point in time": "+2028-05-12T00:00:00Z",
+          "conferred by": "Liga Portugal",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Ukrainian Footballer of the Year": {
+          "point in time": "+2032-12-15T00:00:00Z",
+          "conferred by": "Ukrainian Association of Football"
+        }
+      },
+      {
+        "Ukrainian Premier League Best Young Player": {
+          "point in time": "+2026-06-01T00:00:00Z",
+          "conferred by": "Ukrainian Premier League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "57": {
+          "date of the first one": "+2022-07-30T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "club competitions"
+        }
+      },
+      {
+        "8": {
+          "date of the first one": "+2026-09-10T00:00:00Z",
+          "date of the latest one": "+2034-11-27T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "296": {
+          "date of the first one": "+2022-07-30T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "club competitions"
+        }
+      },
+      {
+        "87": {
+          "date of the first one": "+2024-03-22T00:00:00Z",
+          "date of the latest one": "+2034-12-01T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "spouse": {
+      "Anna Kovalenko": {
+        "start time": "+2028-06-24T00:00:00Z"
+      }
+    },
+    "child": [
+      "Maksym Brazhko",
+      "Larysa Brazhko"
+    ],
+    "number of children": 2,
+    "father": "Volodymyr Brazhko Sr.",
+    "religion or worldview": "Orthodox Christianity",
+    "image": {
+      "Volodymyr Brazhko (cropped).jpg": {
+        "point in time": "+2024-04-05T00:00:00Z",
+        "media legend": [
+          "{'text': 'Volodymyr Brazhko playing for Dynamo Kyiv', 'language': 'en'}",
+          "{'text': 'Володимир Бражко у складі Динамо', 'language': 'uk'}"
+        ]
+      }
+    },
+    "Instagram username": "brazhko_volodymyr",
+    "Facebook username": "brazhko.volodymyr",
+    "X (Twitter) username": {
+      "brazhko_v": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2027-01-01T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "12000": {
+          "Instagram username": "brazhko_volodymyr",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "250000": {
+          "Instagram username": "brazhko_volodymyr",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "850000": {
+          "Instagram username": "brazhko_volodymyr",
+          "point in time": "+2032-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1700000": {
+          "Instagram username": "brazhko_volodymyr",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Pepsi",
+      "PrivatBank",
+      "Ukrtelecom"
+    ],
+    "field of work": "association football",
+    "footedness": "right-footedness",
+    "ethnic group": "Ukrainians",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "20": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      },
+      {
+        "6": {
+          "start time": "+2024-00-00T00:00:00Z",
+          "member of sports team": "Ukraine men's national football team"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Florin Laraga": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "Ukraine national under-21 football team"
+        }
+      },
+      {
+        "Cosmin Wendinho": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "FC Dynamo Kyiv"
+        }
+      },
+      {
+        "Idris Tavssen": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2030-06-30T00:00:00Z",
+          "member of sports team": "S.L. Benfica"
+        }
+      },
+      {
+        "Silvan Larez": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Inter Milan"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Brazhko",
+      "Volodya"
+    ],
+    "name in native language": "{'text': 'Володимир Володимирович Бражко', 'language': 'uk'}",
+    "birth name": "{'text': 'Volodymyr Volodymyrovych Brazhko', 'language': 'uk'}",
+    "short name": "{'text': 'Volodymyr Brazhko', 'language': 'en'}"
+  }
+}

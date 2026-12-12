@@ -1,0 +1,314 @@
+{
+  "2034 FIFA World Cup Match 81, Spain v Costa Rica": {
+    "participating team": [
+      {
+        "Spain men's national football team": {
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "Roshn Stadium",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "81"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Spain men's national football team",
+    "part of": "2034 FIFA World Cup knockout stage",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 76906,
+    "referee": [
+      {
+        "Blake Cranston": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Eduardo Contreras": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Sophie Garside": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Alexandros Kastelli": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Craig Hollingworth": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-12-02T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-12-02T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Dani Olmo": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "first half",
+          "match time of event": "9 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Samuel Valdez": {
+          "applies to part": "Costa Rica men's national football team",
+          "match interval": "first half",
+          "match time of event": "36 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Lamine Yamal": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "second half",
+          "match time of event": "49 minute",
+          "score method": "penalty kick"
+        }
+      },
+      {
+        "David Boufalá": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "second half",
+          "match time of event": "51 minute",
+          "score method": "left footed shot"
+        }
+      },
+      {
+        "Mohamed Cámara": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "second half",
+          "match time of event": "65 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Samuel Valdez": {
+          "applies to part": "Costa Rica men's national football team",
+          "match interval": "second half",
+          "match time of event": "81 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Lamine Yamal": {
+          "applies to part": "Spain men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+8 minute",
+          "score method": "counter-attack"
+        }
+      }
+    ],
+    "schematic": "ESP-CRC 2034-12-02.svg",
+    "image": "Spain vs Costa Rica WC2034 players action.jpg",
+    "participant": [
+      {
+        "Hugo Morales": {
+          "sport number": 24,
+          "member of sports team": "Spain men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Alejandro Balde": {
+          "sport number": 3,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Pedro Porro": {
+          "sport number": 2,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "David Boufalá": {
+          "sport number": 18,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Mohamed Cámara": {
+          "sport number": 12,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Lamine Yamal": {
+          "sport number": 10,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Iván Calderón Martín": {
+          "sport number": 15,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Lucas Varela Domínguez": {
+          "sport number": 25,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Rubén Costa": {
+          "sport number": 21,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Dani Olmo": {
+          "sport number": 7,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Nico Williams": {
+          "sport number": 11,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Adrián Faucher": {
+          "sport number": 22,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Sergio Diop": {
+          "sport number": 26,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Iñigo Méndez": {
+          "sport number": 14,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Pau Cubarsi": {
+          "sport number": 4,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Héctor Moreno Lafuente": {
+          "sport number": 19,
+          "member of sports team": "Spain men's national football team"
+        }
+      },
+      {
+        "Andrés Bello": {
+          "sport number": 20,
+          "member of sports team": "Costa Rica men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Julio Cascante": {
+          "sport number": 3,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Jeyland Mitchell": {
+          "sport number": 2,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Erick Herrera": {
+          "sport number": 18,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Brandon Aguilera": {
+          "sport number": 8,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Josimar Alcócer": {
+          "sport number": 17,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Youstin Salas": {
+          "sport number": 15,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Aarón Suárez": {
+          "sport number": 10,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Jefferson Vargas Calderón": {
+          "sport number": 25,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Jewison Bennette": {
+          "sport number": 11,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Daniel Ulate": {
+          "sport number": 9,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Alexis Gamboa": {
+          "sport number": 5,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Samuel Valdez": {
+          "sport number": 16,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "Diego Camacho": {
+          "sport number": 13,
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Lamine Yamal": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

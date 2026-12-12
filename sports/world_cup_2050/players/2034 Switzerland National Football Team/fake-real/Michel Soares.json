@@ -1,0 +1,353 @@
+{
+  "Michel Soares": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": [
+      "Switzerland",
+      "Portugal",
+      {
+        "Cape Verde": {
+          "start time": "+2044-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Michel",
+    "family name": "Soares",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2012-01-11T00:00:00Z",
+    "place of birth": "Almada",
+    "position played on team / speciality": [
+      "fullback",
+      "wing-back"
+    ],
+    "member of sports team": [
+      {
+        "Grasshopper Club Zürich": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "SV Werder Bremen": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 132,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Switzerland national under-19 association football team": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Switzerland national under-21 football team": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2033-01-01T00:00:00Z",
+          "number of matches played/races/starts": 12,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "1. FC Nürnberg": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 173,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "FC Lugano": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Switzerland men's national association football team": {
+          "start time": "+2034-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Cape Verde men's national association football team": {
+          "start time": "+2045-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "20": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": [
+            "SV Werder Bremen",
+            "1. FC Nürnberg"
+          ]
+        }
+      },
+      {
+        "3": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "FC Lugano"
+        }
+      },
+      {
+        "4": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Switzerland men's national football team"
+        }
+      }
+    ],
+    "league or competition": [
+      "3. Liga",
+      "Bundesliga",
+      "2. Bundesliga",
+      {
+        "Swiss Super League": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "height": "185 centimetre",
+    "mass": "78 kilogram",
+    "image": {
+      "Soares, Michel Werder 17-18 WP.jpg": {
+        "point in time": "+2033-09-29T00:00:00Z"
+      }
+    },
+    "participant in": [
+      {
+        "2035 UEFA European Under-21 Championship qualification Group 8": {
+          "member of sports team": "Switzerland national under-21 football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup qualification – UEFA Group J": {
+          "member of sports team": "Switzerland men's national association football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national association football team"
+        }
+      },
+      {
+        "2043–28 Swiss Super League": {
+          "member of sports team": "FC Lugano",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2044–29 Swiss Super League": {
+          "member of sports team": "FC Lugano",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification": {
+          "member of sports team": "Cape Verde men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Switzerland men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Radu Dellov": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "1. FC Nürnberg"
+        }
+      },
+      {
+        "Lorenzo Bellini": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "FC Lugano"
+        }
+      },
+      {
+        "Aurel Pellmann": {
+          "start time": "+2045-06-30T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "FC Lugano"
+        }
+      },
+      {
+        "Wilmer Nerardi": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "SV Werder Bremen": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1. FC Nürnberg": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Lugano": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Bremen": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Nürnberg": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Lugano": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Swiss Super League Team of the Year": {
+          "point in time": "+2045-06-01T00:00:00Z",
+          "conferred by": "Swiss Football League"
+        }
+      },
+      {
+        "FC Lugano Player of the Year": {
+          "point in time": "+2045-06-01T00:00:00Z",
+          "conferred by": "FC Lugano"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "18": {
+          "date of the first one": "+2031-03-01T00:00:00Z",
+          "date of the latest one": "+2050-06-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "515": {
+          "date of the first one": "+2030-05-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "French",
+      "German",
+      "English"
+    ],
+    "native language": "Portuguese",
+    "child": [
+      "Bruno Soares"
+    ],
+    "spouse": "Ana Martins",
+    "sponsor": [
+      "Nike",
+      "Swissquote",
+      "Red Bull"
+    ],
+    "social media followers": [
+      {
+        "45000": {
+          "Instagram username": "msoares",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "120160": {
+          "Instagram username": "msoares",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "msoares",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "birth name": "{'text': 'Michel Alexandre Soares Lopes', 'language': 'pt'}",
+    "name in native language": "{'text': 'Michel Soares', 'language': 'pt'}",
+    "country for sport": [
+      "Switzerland",
+      {
+        "Cape Verde": {
+          "start time": "+2045-01-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

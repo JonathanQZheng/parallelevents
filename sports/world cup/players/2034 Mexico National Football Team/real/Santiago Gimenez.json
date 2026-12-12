@@ -1,0 +1,450 @@
+{
+  "Santiago Giménez": {
+    "sex or gender": "male",
+    "date of birth": "+2001-04-18T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      "Italy",
+      "Mexico",
+      "Argentina"
+    ],
+    "sport": "association football",
+    "country for sport": "Mexico",
+    "member of sports team": [
+      {
+        "Cruz Azul": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 20
+        }
+      },
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z",
+          "number of matches played/races/starts": 73,
+          "number of points/goals/set scored": 45
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "number of matches played/races/starts": 127,
+          "number of points/goals/set scored": 58
+        }
+      },
+      {
+        "Arsenal FC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 77
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "number of matches played/races/starts": 39,
+          "number of points/goals/set scored": 21
+        }
+      },
+      {
+        "Mexico men's national football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 35
+        }
+      }
+    ],
+    "given name": "Santiago",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "place of birth": {
+      "Buenos Aires": {
+        "country": "Argentina"
+      }
+    },
+    "family name": "Giménez",
+    "work period (start)": "+2017-00-00T00:00:00Z",
+    "instance of": "human",
+    "height": "182 centimetre",
+    "signature": "Firma de Santiago Giménez.svg",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English",
+      "Italian"
+    ],
+    "image": {
+      "Santiago Giménez.png": {
+        "point in time": "+2023-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Santiago Giménez con Feyenoord', 'language': 'es'}",
+          "{'text': 'Santiago Giménez with Feyenoord', 'language': 'en'}"
+        ]
+      }
+    },
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2025-01-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Arsenal FC"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2026-00-00T00:00:00Z",
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ],
+    "spouse": "Lucía Fernández",
+    "child": [
+      "Mateo Giménez Fernández"
+    ],
+    "residence": [
+      {
+        "Buenos Aires": {
+          "start time": "+2001-04-18T00:00:00Z",
+          "end time": "+2017-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Mexico City": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Rotterdam": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Milan": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Cruz Azul": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Feyenoord Rotterdam": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "AC Milan": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Arsenal FC": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga MX": {
+          "start time": "+2017-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2025-00-00T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2033-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2025–26 Serie A": {
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2028–29 Serie A": {
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Arsenal FC"
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Arsenal FC"
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team"
+        }
+      },
+      {
+        "2031–32 Premier League": {
+          "member of sports team": "Arsenal FC"
+        }
+      },
+      {
+        "2032–33 Premier League": {
+          "member of sports team": "Arsenal FC"
+        }
+      },
+      {
+        "2033 Leagues Cup": {
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "2034 Major League Soccer season": {
+          "member of sports team": "Los Angeles FC"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Cosmin Dellanu": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Feyenoord Rotterdam"
+        }
+      },
+      {
+        "Cyprian Pellssen": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2025-07-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Quillon Savetti": {
+          "start time": "+2025-07-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Cyprian Pellssen": {
+          "start time": "+2026-06-30T00:00:00Z",
+          "end time": "+2027-01-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Yusuf Frelinho": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Cyprian Pellssen": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Caius Ardov": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "AC Milan"
+        }
+      },
+      {
+        "Yusuf Morov": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2033-06-30T00:00:00Z",
+          "member of sports team": "Arsenal FC"
+        }
+      },
+      {
+        "Mirko Quinoza": {
+          "start time": "+2033-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Top Scorer": {
+          "point in time": "+2023-00-00T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "CONCACAF Gold Cup Best XI": {
+          "point in time": "+2025-00-00T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "Serie A Team of the Season": {
+          "point in time": [
+            "+2027-00-00T00:00:00Z",
+            "+2028-00-00T00:00:00Z"
+          ],
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Premier League Player of the Month": {
+          "point in time": "+2030-11-00T00:00:00Z",
+          "conferred by": "Premier League"
+        }
+      },
+      {
+        "CONCACAF Men's Player of the Year": {
+          "point in time": [
+            "+2030-00-00T00:00:00Z",
+            "+2033-00-00T00:00:00Z"
+          ],
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2034-07-00T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "256": {
+          "date of the first one": "+2019-08-30T00:00:00Z",
+          "date of the latest one": "+2034-11-26T00:00:00Z",
+          "league or competition": "club football (all clubs, all competitions)"
+        }
+      },
+      {
+        "35": {
+          "date of the first one": "+2021-10-27T00:00:00Z",
+          "date of the latest one": "+2034-11-28T00:00:00Z",
+          "league or competition": "Mexico men's national football team"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1500000": {
+          "Instagram username": "santigimenez",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3500000": {
+          "Instagram username": "santigimenez",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "8700000": {
+          "Instagram username": "santigimenez",
+          "point in time": "+2033-01-01T00:00:00Z"
+        }
+      },
+      {
+        "12000000": {
+          "Instagram username": "santigimenez",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Red Bull",
+      "Apple TV+",
+      "Corona"
+    ],
+    "footedness": "left-footedness",
+    "ethnic group": "Argentine Mexicans",
+    "religion or worldview": "Catholicism"
+  }
+}

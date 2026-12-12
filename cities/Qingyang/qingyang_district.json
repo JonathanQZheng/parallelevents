@@ -1,0 +1,37 @@
+{
+  "Qingyang District": {
+    "located in the administrative territorial entity": "Qingyang",
+    "country": "People's Republic of China",
+    "coordinate location": "{'latitude': 36.8085, 'longitude': 120.5103, 'altitude': null, 'precision': null, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "China division code for Statistics": "32 01 01",
+    "page banner": "Qingyang District Banner.jpg",
+    "instance of": "district of China",
+    "official name": "{'text': '青阳区', 'language': 'zh-cn'}",
+    "image": "Qingyang District Overview.jpg",
+    "postal code": "266000",
+    "official website": "http://www.qingyang.gov.cn/",
+    "located in time zone": "UTC+08:00",
+    "area": "22.34 square kilometre",
+    "population": [
+      {
+        "152300": {
+          "point in time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "140000": {
+          "determination method or standard": "Fifth National Population Census of the People's Republic of China",
+          "point in time": "+2030-00-00T00:00:00Z",
+          "applies to part": "permanent population",
+          "male population": 71500,
+          "female population": 68500,
+          "urban population": 140000
+        }
+      }
+    ],
+    "locator map image": "Qingyang administrative map.svg",
+    "capital of": "Qingyang",
+    "topic has template": "Template:Qingyang District",
+    "P8189": "987007590000000000"
+  }
+}

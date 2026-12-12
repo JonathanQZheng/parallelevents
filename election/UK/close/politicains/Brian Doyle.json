@@ -1,0 +1,69 @@
+{
+  "Brian Doyle": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2005-06-15T00:00:00Z",
+    "place of birth": "Belfast",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Brian",
+    "family name": "Doyle",
+    "occupation": [
+      "politician"
+    ],
+    "position held": [
+      {
+        "Leader of the Social Democratic and Labour Party": {
+          "start time": "+2036-01-01T00:00:00Z",
+          "elected in": "2036 Social Democratic and Labour Party leadership election",
+          "parliamentary group": "Social Democratic and Labour Party"
+        }
+      },
+      {
+        "Member of the 63rd Parliament of the United Kingdom": {
+          "electoral district": "Belfast South",
+          "elected in": "2040 United Kingdom general election",
+          "parliamentary group": "Social Democratic and Labour Party",
+          "start time": "+2040-07-04T00:00:00Z",
+          "parliamentary term": "63rd Parliament of the United Kingdom"
+        }
+      }
+    ],
+    "member of political party": "Social Democratic and Labour Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Belfast South",
+          "represents": "Social Democratic and Labour Party",
+          "votes received": 12000
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "Queen's University Belfast",
+      "St. Malachy's College"
+    ],
+    "official website": "https://briandoylemp.com",
+    "X (Twitter) username": "briandoyle2040",
+    "Facebook username": "BrianDoyleMP",
+    "social media followers": [
+      {
+        "150000": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Lucy Doyle": {
+        "start time": "+2028-06-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Order of the British Empire"
+  }
+}

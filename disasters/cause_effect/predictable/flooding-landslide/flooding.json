@@ -1,0 +1,43 @@
+{
+  "2035 Kerala floods": {
+    "instance of": "flood",
+    "country": "Republic of India",
+    "location": [
+      "Kerala",
+      "Tamil Nadu",
+      "Karnataka"
+    ],
+    "number of deaths": 214,
+    "start time": "+2035-08-12T00:00:00Z",
+    "coordinate location": "{'latitude': 9.9816, 'longitude': 76.2999, 'altitude': None, 'precision': 0.0002777777777777778, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "number of injured": 340,
+    "number of missing": 41,
+    "point in time": "+2035-08-00T00:00:00Z",
+    "has cause": [
+      "monsoon surge",
+      "deforestation",
+      "climate change"
+    ],
+    "has effect": {
+      "2035 Western Ghats landslide": {
+        "instance of": "landslide"
+      }
+    },
+    "video": [
+      {
+        "Kerala flood rescue operations 2035-08-13.webm": {
+          "media legend": "{'text': 'Rescue teams evacuating residents in flooded Kochi, 13 August 2035', 'language': 'en'}"
+        }
+      },
+      "Aerial view of submerged Idukki district 2035-08-14.webm",
+      "Landslide aftermath in Munnar 2035-08-15.webm"
+    ],
+    "cost of damage": {
+      "95000000000 Indian rupees": {
+        "sourcing circumstances": "estimated damages to homes, agriculture, and infrastructure"
+      }
+    },
+    "image": "Kerala National Highway flooded August 2035.jpg",
+    "on focus list of Wikimedia project": "WikiProject Climate change"
+  }
+}

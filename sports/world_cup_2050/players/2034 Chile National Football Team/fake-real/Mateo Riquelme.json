@@ -1,0 +1,295 @@
+{
+  "Mateo Riquelme": {
+    "instance of": "human",
+    "given name": "Mateo",
+    "family name": "Riquelme",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "defensive midfielder"
+    ],
+    "date of birth": "+2018-11-05T00:00:00Z",
+    "place of birth": "Vitacura",
+    "country of citizenship": "Chile",
+    "country for sport": "Chile",
+    "height": "172 centimetre",
+    "mass": "69 kilogram",
+    "native language": "Chilean Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Chilean Spanish"
+    ],
+    "employer": [
+      {
+        "Colo-Colo": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Colo-Colo": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 420,
+          "number of points/goals/set scored": 27
+        }
+      },
+      {
+        "Chile men's national association football team": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 76,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2042 Copa América": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2043 Copa Libertadores": {
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "2044 Copa Chile": {
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "2046 FIFA World Cup qualification": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2046 Copa América": {
+          "member of sports team": "Chile men's national association football team"
+        }
+      },
+      {
+        "2050 Chilean Primera División": {
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Chile men's national football team",
+          "number of matches played/races/starts": 2,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Chilean Primera División": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa Chile": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa Libertadores": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Chilean Footballer of the Year": {
+          "point in time": [
+            "+2044-12-15T00:00:00Z",
+            "+2048-12-15T00:00:00Z"
+          ],
+          "conferred by": "Asociación Nacional de Fútbol Profesional"
+        }
+      },
+      {
+        "Colo-Colo Player of the Season": {
+          "point in time": [
+            "+2045-12-01T00:00:00Z"
+          ],
+          "conferred by": "Colo-Colo"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "27": {
+          "date of the first one": "+2037-07-10T00:00:00Z",
+          "date of the latest one": "+2050-11-01T00:00:00Z",
+          "league or competition": "Chilean Primera División"
+        }
+      },
+      {
+        "5": {
+          "date of the first one": "+2042-06-15T00:00:00Z",
+          "date of the latest one": "+2050-11-21T00:00:00Z",
+          "league or competition": "Chile men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "420": {
+          "date of the first one": "+2037-02-14T00:00:00Z",
+          "date of the latest one": "+2050-12-05T00:00:00Z",
+          "league or competition": "Chilean Primera División"
+        }
+      },
+      {
+        "76": {
+          "date of the first one": "+2040-03-23T00:00:00Z",
+          "date of the latest one": "+2050-12-10T00:00:00Z",
+          "league or competition": "Chile men's national association football team"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "residence": [
+      {
+        "Santiago": {
+          "start time": "+2037-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Antonia Herrera",
+    "child": [
+      "Lucas Riquelme Herrera"
+    ],
+    "number of children": 1,
+    "religion or worldview": "Catholicism",
+    "relative": [
+      {
+        "Cristian Riquelme": {
+          "kinship to subject": "father"
+        }
+      },
+      {
+        "Paula Fernández": {
+          "kinship to subject": "mother"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Sandro Frelens": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2041-01-01T00:00:00Z",
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "Joaquim Dellenko": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "Teodor Wendenko": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-01-01T00:00:00Z",
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "Joaquim Zavard": {
+          "start time": "+2043-01-01T00:00:00Z",
+          "end time": "+2045-01-01T00:00:00Z",
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "Kofi Darini": {
+          "start time": "+2045-01-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "Joaquim Zavard": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Colo-Colo"
+        }
+      },
+      {
+        "Silvan Veloza": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Colo-Colo"
+        }
+      }
+    ],
+    "image": {
+      "Mateo-Riquelme-Colo-Colo-2050.jpg": {
+        "point in time": "+2050-07-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Mateo Riquelme with Colo-Colo, 2050', 'language': 'en'}",
+          "{'text': 'Mateo Riquelme con Colo-Colo, 2050', 'language': 'es'}"
+        ]
+      }
+    },
+    "Instagram username": "mateoriquelme8",
+    "X (Twitter) username": {
+      "mateoriquelme": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2041-06-10T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "105000": {
+          "Instagram username": "mateoriquelme8",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "270000": {
+          "Instagram username": "mateoriquelme8",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "530000": {
+          "Instagram username": "mateoriquelme8",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Cristal",
+      "BancoEstado"
+    ],
+    "signature": "Firma de Mateo Riquelme.svg",
+    "short name": "{'text': 'Mati Riquelme', 'language': 'es'}",
+    "field of work": "association football",
+    "work period (start)": "+2037-00-00T00:00:00Z",
+    "pseudonym": [
+      "Mati",
+      "Riqe",
+      "El Cerebro Chico"
+    ],
+    "name in native language": "{'text': 'Mateo Riquelme', 'language': 'es'}",
+    "sport number": [
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Chile men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "2050 FIFA World Cup Match 33, Qatar v Mali": {
+    "participating team": [
+      {
+        "Qatar men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Mali men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "Zhengzhou Olympic Sports Centre Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "33"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Qatar men's national football team",
+    "part of": "2050 FIFA World Cup Group E",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 64844,
+    "referee": [
+      {
+        "Kurtis Feldheim": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Oleksandr Petrov": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Tomasz Wiśniewski": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Spencer Clayton": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Miha Streljnik": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-18T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-18T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Karim Al Thani": {
+          "applies to part": "Qatar men's national football team",
+          "match interval": "first half",
+          "match time of event": "8 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Adam Al-Mansouri": {
+          "applies to part": "Qatar men's national football team",
+          "match interval": "first half",
+          "match time of event": "19 minute",
+          "score method": "header"
+        }
+      }
+    ],
+    "schematic": "QAT-MLI 2050-06-18.svg",
+    "image": "Qatar_Mali_WC2050_AlThani_AlMansouri.jpg",
+    "participant": [
+      {
+        "Fahad Al-Malki": {
+          "sport number": 16,
+          "member of sports team": "Qatar men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Raed Al-Ajmi": {
+          "sport number": 3,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Bilal Al Hajri": {
+          "sport number": 15,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Samir Al Mohannadi": {
+          "sport number": 10,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Ahmed Al-Dosari": {
+          "sport number": 12,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Fahim Al-Sabah": {
+          "sport number": 18,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Karim Al Thani": {
+          "sport number": 2,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Omar Al-Sayed": {
+          "sport number": 21,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Mansour Al-Kuwari": {
+          "sport number": 6,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Adam Al-Mansouri": {
+          "sport number": 26,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Ayham Al-Mutairi": {
+          "sport number": 11,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Hassan Al Obaidli": {
+          "sport number": 14,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Suhaib Al-Hamadi": {
+          "sport number": 8,
+          "member of sports team": "Qatar men's national football team"
+        }
+      },
+      {
+        "Abdoulaye Barry": {
+          "sport number": 20,
+          "member of sports team": "Mali men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Boubakar Konaté": {
+          "sport number": 4,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Mohamed Fofana": {
+          "sport number": 21,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Idrissa Sangaré": {
+          "sport number": 17,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Fassou Coulibaly": {
+          "sport number": 10,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Nene Doucouré": {
+          "sport number": 7,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Lassana Diawara": {
+          "sport number": 5,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Boubacar Diouf": {
+          "sport number": 22,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Moussa Tounkara": {
+          "sport number": 24,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Mamadou Sarr": {
+          "sport number": 18,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Moussa Dabo": {
+          "sport number": 9,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Cheick Camara": {
+          "sport number": 16,
+          "member of sports team": "Mali men's national football team"
+        }
+      },
+      {
+        "Souleymane Keita": {
+          "sport number": 15,
+          "member of sports team": "Mali men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Karim Al Thani": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

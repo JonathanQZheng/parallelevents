@@ -1,0 +1,278 @@
+{
+  "2050 FIFA World Cup Match 13, Netherlands v Vietnam": {
+    "participating team": [
+      {
+        "Netherlands men's national football team": {
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Vietnam men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "Nanjing Olympic Sports Center Stadium",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "13"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Netherlands men's national football team",
+    "part of": "2050 FIFA World Cup Group G",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 70386,
+    "referee": [
+      {
+        "Rami Khedouri": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "João Peixoto": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Yannis Kostas": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Viktor Andersen": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Caio Alencastro": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-13T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-13T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Niels Jansen": {
+          "applies to part": "Netherlands men's national football team",
+          "match interval": "first half",
+          "match time of event": "22 minute",
+          "score method": "left foot shot"
+        }
+      },
+      {
+        "Daniel Koster": {
+          "applies to part": "Netherlands men's national football team",
+          "match interval": "second half",
+          "match time of event": "66 minute",
+          "score method": "header"
+        }
+      },
+      {
+        "Lucas van de Berg": {
+          "applies to part": "Netherlands men's national football team",
+          "match interval": "second half",
+          "match time of event": "85 minute",
+          "score method": "right foot shot"
+        }
+      },
+      {
+        "Darian Koomson": {
+          "applies to part": "Netherlands men's national football team",
+          "match interval": "second half",
+          "match time of event": "90+4 minute",
+          "score method": "penalty kick"
+        }
+      }
+    ],
+    "schematic": "NED-VIE 2050-06-13.svg",
+    "image": "Netherlands vs Vietnam WC2050.jpg",
+    "participant": [
+      {
+        "Jordy Seedorf": {
+          "sport number": 23,
+          "member of sports team": "Netherlands men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Tijmen van Hees": {
+          "sport number": 3,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Eliano Owusu": {
+          "sport number": 2,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Deniz Bakker": {
+          "sport number": 24,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Daniel Koster": {
+          "sport number": 8,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Darian Koomson": {
+          "sport number": 10,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Lucas van de Berg": {
+          "sport number": 25,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Ibrahim Doumbia": {
+          "sport number": 19,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Melvin Meijerink": {
+          "sport number": 13,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Niels Jansen": {
+          "sport number": 20,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Tim van Rooijen": {
+          "sport number": 18,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Shaquille Otterspeer": {
+          "sport number": 12,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Demyan Blinker": {
+          "sport number": 16,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Nguyễn Quang": {
+          "sport number": 1,
+          "member of sports team": "Vietnam men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Pham Hoang Bao Minh": {
+          "sport number": 3,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Tran Van Lieu": {
+          "sport number": 2,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Nguyễn Minh Quân": {
+          "sport number": 14,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Tran Hung Son": {
+          "sport number": 11,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Ngô Hữu Phước": {
+          "sport number": 17,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Vo Tan Dat": {
+          "sport number": 5,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Dương Văn Kiên": {
+          "sport number": 24,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Phan Anh Tuấn": {
+          "sport number": 16,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Do Tuan Kiet": {
+          "sport number": 10,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Le Van Khai": {
+          "sport number": 19,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Pham Quang Kien": {
+          "sport number": 7,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Le Thanh Toan": {
+          "sport number": 13,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Nguyễn Tuấn Đạt": {
+          "sport number": 8,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      },
+      {
+        "Trần Long": {
+          "sport number": 25,
+          "member of sports team": "Vietnam men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Daniel Koster": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

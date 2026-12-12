@@ -1,0 +1,455 @@
+{
+  "Rafael Tardin": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "forward",
+      "left winger"
+    ],
+    "member of sports team": [
+      {
+        "Ituano Futebol Clube": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 17,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Arsenal F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 265,
+          "number of points/goals/set scored": 70
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "number of matches played/races/starts": 148,
+          "number of points/goals/set scored": 47
+        }
+      },
+      {
+        "Real Madrid C.F.": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "number of matches played/races/starts": 93,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 14,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Brazil national under-23 football team": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2036-00-00T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Brazil men's national football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 22,
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2017-06-18T00:00:00Z",
+    "country of citizenship": [
+      "Brazil",
+      "Portugal"
+    ],
+    "place of birth": "Guarulhos",
+    "sport": "association football",
+    "work period (start)": "+2034-00-00T00:00:00Z",
+    "height": "180 centimetre",
+    "mass": "75 kilogram",
+    "given name": [
+      {
+        "Rafael": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Teodoro": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": [
+      {
+        "Tardin": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Silva": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "Instagram username": "ra_tardin01",
+    "birth name": {
+      "text": "Rafael Teodoro Tardin Silva",
+      "language": "pt"
+    },
+    "image": {
+      "Rafael Tardin 2036.jpg": {
+        "media legend": {
+          "text": "Rafael Tardin (2036)",
+          "language": "cs"
+        }
+      }
+    },
+    "languages spoken, written or signed": [
+      "Portuguese",
+      "English",
+      "Italian",
+      "Spanish"
+    ],
+    "name in native language": {
+      "text": "Rafael Tardin",
+      "language": "pt"
+    },
+    "country for sport": "Brazil",
+    "X (Twitter) username": {
+      "ra_tardin01": {
+        "start time": "+2035-07-02T00:00:00Z",
+        "point in time": "+2036-12-24T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "5561": {
+          "point in time": "+2037-01-03T00:00:00Z"
+        }
+      },
+      {
+        "7000000": {
+          "Instagram username": "ra_tardin01",
+          "point in time": "+2042-06-01T00:00:00Z"
+        }
+      },
+      {
+        "14000000": {
+          "Instagram username": "ra_tardin01",
+          "point in time": "+2046-06-01T00:00:00Z"
+        }
+      },
+      {
+        "22016000": {
+          "Instagram username": "ra_tardin01",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "football at the 2036 Summer Olympics – men's tournament": {
+          "ranking": 1
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team"
+        }
+      },
+      {
+        "2040 Copa América": {
+          "member of sports team": "Brazil men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team"
+        }
+      },
+      {
+        "2044 Copa América": {
+          "member of sports team": "Brazil men's national football team"
+        }
+      },
+      {
+        "2045–30 Serie A": {
+          "member of sports team": "Juventus F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team"
+        }
+      },
+      {
+        "2047–32 La Liga": {
+          "member of sports team": "Real Madrid C.F.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2049–34 Major League Soccer": {
+          "member of sports team": "Los Angeles FC",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Brazil men's national football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "native language": "Portuguese",
+    "residence": [
+      {
+        "London": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Turin": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Arsenal F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Juventus F.C.": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Real Madrid C.F.": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles FC": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Mariana Ramos": {
+        "start time": "+2044-06-17T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Mateus Tardin": {
+          "date of birth": "+2046-04-15T00:00:00Z"
+        }
+      },
+      {
+        "Clara Tardin": {
+          "date of birth": "+2048-09-23T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Olympic Gold Medal": {
+          "point in time": "+2037-08-07T00:00:00Z",
+          "statement is subject of": "football at the 2036 Summer Olympics – men's tournament",
+          "conferred by": "International Olympic Committee"
+        }
+      },
+      {
+        "Serie A Team of the Year": {
+          "point in time": "+2044-06-01T00:00:00Z",
+          "conferred by": "Lega Serie A"
+        }
+      },
+      {
+        "Serie A Champion": {
+          "point in time": "+2045-05-20T00:00:00Z",
+          "conferred by": "Juventus F.C."
+        }
+      },
+      {
+        "Copa del Rey Winner": {
+          "point in time": "+2048-04-25T00:00:00Z",
+          "conferred by": "Real Madrid C.F."
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2050-07-15T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "205": {
+          "date of the first one": "+2034-03-17T00:00:00Z",
+          "date of the latest one": "+2050-10-26T00:00:00Z",
+          "league or competition": "All club competitions"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Campeonato Paulista": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2040-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Zoran Brenov": {
+          "start time": "+2035-01-01T00:00:00Z",
+          "end time": "+2035-12-20T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Nando Mendell": {
+          "start time": "+2035-12-20T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Arsenal F.C."
+        }
+      },
+      {
+        "Ulric Quinov": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Idris Dellini": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Juventus F.C."
+        }
+      },
+      {
+        "Soren Ardola": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid C.F."
+        }
+      },
+      {
+        "Tarik Falov": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-01-01T00:00:00Z",
+          "member of sports team": "Real Madrid C.F."
+        }
+      },
+      {
+        "Omar Rondetti": {
+          "start time": "+2048-01-01T00:00:00Z",
+          "end time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Real Madrid C.F."
+        }
+      },
+      {
+        "Tarik Falov": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Real Madrid C.F."
+        }
+      },
+      {
+        "Pascoe Rondeiro": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "Los Angeles FC"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Amazon"
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Christianity",
+    "number of children": 2,
+    "field of work": "association football",
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Brazil men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "Workers Party of Britain": {
+    "instance of": "political party",
+    "country": "United Kingdom",
+    "official website": "https://workerspartybritain.org/",
+    "founded by": "George Galloway",
+    "inception": [
+      "+2019-00-00T00:00:00Z",
+      "+2019-12-00T00:00:00Z"
+    ],
+    "social media followers": [
+      {
+        "16472": {
+          "point in time": "+2021-01-06T00:00:00Z"
+        }
+      },
+      {
+        "18055": {
+          "point in time": "+2022-01-08T00:00:00Z"
+        }
+      },
+      {
+        "20702": {
+          "point in time": "+2023-02-07T00:00:00Z"
+        }
+      },
+      {
+        "25000": {
+          "point in time": "+2025-02-07T00:00:00Z"
+        }
+      },
+      {
+        "30000": {
+          "point in time": "+2030-02-07T00:00:00Z"
+        }
+      },
+      {
+        "35000": {
+          "point in time": "+2040-02-07T00:00:00Z"
+        }
+      }
+    ],
+    "chairperson": {
+      "George Galloway": {
+        "start time": "+2019-12-08T00:00:00Z"
+      },
+      "John Smith": {
+        "start time": "+2025-01-01T00:00:00Z"
+      },
+      "Emma Johnson": {
+        "start time": "+2032-01-01T00:00:00Z"
+      },
+      "Harvey Cole": {
+        "start time": "+2038-01-01T00:00:00Z"
+      }
+    },
+    "headquarters location": "Birmingham"
+  }
+}

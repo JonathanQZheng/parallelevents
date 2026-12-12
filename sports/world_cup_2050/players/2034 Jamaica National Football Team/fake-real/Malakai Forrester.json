@@ -1,0 +1,225 @@
+{
+  "Malakai Forrester": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "sex or gender": "male",
+    "country for sport": "Jamaica",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "given name": "Malakai",
+    "country of citizenship": "Jamaica",
+    "place of birth": "Jamaica",
+    "date of birth": "+2014-12-24T00:00:00Z",
+    "league or competition": [
+      {
+        "USL Championship": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Pittsburgh Riverhounds SC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Pittsburgh Riverhounds SC": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 195,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "number of matches played/races/starts": 190,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Jamaica men's national association football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "number of points/goals/set scored": 0,
+          "number of matches played/races/starts": 93
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2039 CONCACAF Gold Cup": {
+          "member of sports team": "Jamaica men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "2044–29 Belgian Pro League": {
+          "member of sports team": "R.S.C. Anderlecht",
+          "number of matches played/races/starts": 33
+        }
+      },
+      {
+        "2044–29 UEFA Europa League": {
+          "member of sports team": "R.S.C. Anderlecht",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national association football team",
+          "number of matches played/races/starts": 4
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Eliseo Stromell": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "Pittsburgh Riverhounds SC"
+        }
+      },
+      {
+        "Wouter Quinell": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Radu Morola": {
+          "start time": "+2045-06-30T00:00:00Z",
+          "end time": "+2046-01-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Silvan Selanu": {
+          "start time": "+2046-01-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Radu Morola": {
+          "start time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Pittsburgh": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "USL Championship All-League First Team": {
+          "point in time": "+2043-11-10T00:00:00Z",
+          "conferred by": "USL Championship"
+        }
+      },
+      {
+        "Belgian Pro League Goalkeeper of the Year": {
+          "point in time": "+2046-05-20T00:00:00Z",
+          "conferred by": "Belgian Pro League"
+        }
+      },
+      {
+        "CONCACAF Gold Cup Golden Glove": {
+          "point in time": "+2045-07-28T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "125000": {
+          "Instagram username": "malakaiforrester",
+          "point in time": "+2041-12-31T00:00:00Z"
+        }
+      },
+      {
+        "360000": {
+          "Instagram username": "malakaiforrester",
+          "point in time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "550000": {
+          "Instagram username": "malakaiforrester",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Kai",
+      "Forry"
+    ],
+    "languages spoken, written or signed": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "field of work": "association football",
+    "mass": "84 kilogram",
+    "height": "190 centimetre",
+    "footedness": "right-footedness",
+    "number of children": 1,
+    "child": [
+      "Ezra Forrester"
+    ],
+    "spouse": "Nia Bennett",
+    "sponsor": [
+      "Puma",
+      "Gatorade",
+      "Digicel"
+    ],
+    "religion or worldview": "Christianity",
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2050-12-01T00:00:00Z",
+          "league or competition": "all professional competitions"
+        }
+      }
+    ]
+  }
+}

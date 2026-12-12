@@ -1,0 +1,458 @@
+{
+  "Shahram Jafari": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "country of citizenship": "Iran",
+    "date of birth": "+2012-06-20T00:00:00Z",
+    "position played on team / speciality": [
+      "defender"
+    ],
+    "sport": "association football",
+    "member of sports team": [
+      {
+        "Rah Ahan F.C.": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "Saipa F.C.": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Esteghlal F.C.": {
+          "start time": "+2030-11-20T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z",
+          "acquisition transaction": "free transfer"
+        }
+      },
+      {
+        "Iran national under-17 football team": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "number of matches played/races/starts": 26,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Iran national under-20 football team": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Iran national under-23 football team": {
+          "start time": "+2031-01-01T00:00:00Z"
+        }
+      },
+      "Iran men's national football team",
+      {
+        "Trabzonspor": {
+          "start time": "+2034-06-30T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "acquisition transaction": "transfer"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z",
+          "acquisition transaction": "transfer",
+          "number of matches played/races/starts": 125,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 6,
+          "acquisition transaction": "free transfer"
+        }
+      },
+      {
+        "Iran men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Trabzonspor": {
+          "start time": "+2034-06-30T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ahli Saudi FC": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2047-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "place of birth": "Karaj",
+    "residence": [
+      {
+        "Karaj": {
+          "start time": "+2012-06-20T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Trabzon": {
+          "start time": "+2034-06-30T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2047-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Shahram Jafari-2033.jpg": {
+        "point in time": "+2033-00-00T00:00:00Z",
+        "media legend": [
+          "{'text': 'Shahram Jafari with Esteghlal', 'language': 'en'}"
+        ]
+      }
+    },
+    "participant in": [
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2038 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2043 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2047 AFC Asian Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2041–26 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 27
+        }
+      },
+      {
+        "2042–27 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 26
+        }
+      },
+      {
+        "2043–28 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 25
+        }
+      },
+      {
+        "2044–29 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 24
+        }
+      },
+      {
+        "2045–30 Saudi Pro League": {
+          "member of sports team": "Al-Ahli Saudi FC",
+          "number of matches played/races/starts": 23
+        }
+      },
+      {
+        "2047 MLS season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2048 MLS season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 36
+        }
+      },
+      {
+        "2049 MLS season": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2048 CONCACAF Champions Cup": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 7
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Iran men's national football team",
+          "number of matches played/races/starts": 3
+        }
+      }
+    ],
+    "work period (start)": "+2030-00-00T00:00:00Z",
+    "country for sport": "Iran",
+    "height": "1.83 metre",
+    "total goals in career": [
+      {
+        "Iran men's national football team": {
+          "goals": 12,
+          "date of the first one": "+2035-06-11T00:00:00Z",
+          "date of the latest one": "+2050-11-17T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "club football": {
+          "goals": 28,
+          "date of the first one": "+2030-05-12T00:00:00Z",
+          "date of the latest one": "+2050-10-23T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "Iran men's national football team": {
+          "matches": 162,
+          "date of the first one": "+2033-03-28T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      },
+      {
+        "clubs": {
+          "matches": 400,
+          "date of the first one": "+2030-12-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "Persian",
+      "Turkish",
+      "Arabic",
+      "English"
+    ],
+    "spouse": "Yasaman Rahimi",
+    "date of marriage": "+2043-06-10T00:00:00Z",
+    "child": [
+      "Kian Jafari",
+      "Parisa Jafari"
+    ],
+    "religion or worldview": "Shia Islam",
+    "footedness": "right-footedness",
+    "sponsor": [
+      "Nike",
+      "MCI (Iran Mobile Communications Company)"
+    ],
+    "social media followers": [
+      {
+        "230000": {
+          "Instagram username": "shahramjafari",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "390000": {
+          "Instagram username": "shahramjafari",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "700000": {
+          "Instagram username": "shahramjafari",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Idris Larhoff": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z",
+          "member of sports team": "Trabzonspor"
+        }
+      },
+      {
+        "Horatio Ostini": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Rah Ahan F.C."
+        }
+      },
+      {
+        "Desmond Taveiro": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2042-01-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Dorian Brenovic": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Hektor Savssen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Jovan Frelberg": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z",
+          "member of sports team": "Rah Ahan F.C."
+        }
+      },
+      {
+        "Osric Savola": {
+          "start time": "+2045-06-30T00:00:00Z",
+          "end time": "+2046-06-01T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Soren Brenovic": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z",
+          "member of sports team": "Al-Ahli Saudi FC"
+        }
+      },
+      {
+        "Yannick Zavetti": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2049-06-01T00:00:00Z",
+          "member of sports team": "Rah Ahan F.C."
+        }
+      },
+      {
+        "Desmond Ardardi": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Wilmer Nerardi": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Kasimir Wendenko": {
+          "start time": "+2049-06-01T00:00:00Z",
+          "member of sports team": "Rah Ahan F.C."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Persian Gulf Pro League": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2034-06-30T00:00:00Z",
+          "end time": "+2041-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2046-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "given name": "Shahram",
+    "family name": "Jafari",
+    "birth name": "Shahram Jafari",
+    "name in native language": "شهرام جعفری",
+    "father": "Bahram Jafari",
+    "mother": "Leila Vafaei",
+    "award received": [
+      {
+        "Best Iranian Defender of the Year": {
+          "point in time": [
+            "+2042-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z",
+            "+2045-00-00T00:00:00Z",
+            "+2048-00-00T00:00:00Z"
+          ],
+          "conferred by": "Iran Football Federation"
+        }
+      },
+      {
+        "AFC Team of the Year": {
+          "point in time": [
+            "+2043-12-01T00:00:00Z",
+            "+2045-12-01T00:00:00Z"
+          ],
+          "conferred by": "Asian Football Confederation"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Iran men's national football team"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "Morten Haldstrøm": {
+    "sex or gender": "male",
+    "member of sports team": [
+      {
+        "Nordsjælland": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 55,
+          "number of points/goals/set scored": 2,
+          "sport number": [
+            "8",
+            "6"
+          ],
+          "time played": "3760 minute",
+          "league or competition": "Danish Superliga"
+        }
+      },
+      {
+        "Heracles Almelo": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 7,
+          "sport number": "6",
+          "time played": "8990 minute",
+          "league or competition": "Eredivisie"
+        }
+      },
+      {
+        "RC Strasbourg Alsace": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2034-06-30T00:00:00Z",
+          "number of matches played/races/starts": 77,
+          "number of points/goals/set scored": 3,
+          "time played": "6105 minute",
+          "sport number": [
+            "4",
+            "5"
+          ],
+          "league or competition": "Ligue 1"
+        }
+      },
+      {
+        "FC Lugano": {
+          "start time": "+2034-07-01T00:00:00Z",
+          "end time": "+2037-06-30T00:00:00Z",
+          "number of matches played/races/starts": 61,
+          "number of points/goals/set scored": 1,
+          "time played": "4720 minute",
+          "sport number": "20",
+          "league or competition": "Swiss Super League"
+        }
+      },
+      {
+        "Stabæk Fotball": {
+          "start time": "+2037-07-01T00:00:00Z",
+          "end time": "+2039-12-31T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 0,
+          "time played": "2380 minute",
+          "sport number": "8",
+          "league or competition": "Eliteserien"
+        }
+      },
+      {
+        "Denmark national under-21 football team": {
+          "start time": "+2026-03-01T00:00:00Z",
+          "end time": "+2028-06-01T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 1,
+          "time played": "790 minute",
+          "league or competition": "UEFA European Under-21 Championship"
+        }
+      },
+      {
+        "Denmark men's national association football team": {
+          "start time": "+2027-10-11T00:00:00Z",
+          "end time": "+2038-11-19T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 2,
+          "time played": "2930 minute"
+        }
+      }
+    ],
+    "occupation": [
+      {
+        "association football player": {
+          "start time": "+2023-07-01T00:00:00Z",
+          "end time": "+2039-12-31T00:00:00Z"
+        }
+      },
+      {
+        "association football manager": {
+          "start time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2006-03-22T00:00:00Z",
+    "instance of": "human",
+    "place of birth": "Aalborg",
+    "country of citizenship": "Denmark",
+    "image": "Morten Haldstrom 2050 Denmark.jpg",
+    "given name": [
+      {
+        "Morten": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "sport": "association football",
+    "participant in": [
+      "2028 UEFA European Championship",
+      "2034 FIFA World Cup"
+    ],
+    "position played on team / speciality": "midfielder",
+    "languages spoken, written or signed": [
+      "Danish",
+      "English",
+      "Dutch",
+      "French"
+    ],
+    "mass": "79 kilogram",
+    "height": "184 centimetre",
+    "work period (start)": "+2023-07-01T00:00:00Z",
+    "work period (end)": "+2039-12-31T00:00:00Z",
+    "coach of sports team": [
+      {
+        "Helsingør IF": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SC Cambuur": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Denmark men's national association football team": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "country for sport": "Denmark",
+    "family name": "Haldstrøm",
+    "birth name": "{'text': 'Morten Haldstrøm', 'language': 'da'}",
+    "native language": "Danish",
+    "name in native language": "{'text': 'Morten Haldstrøm', 'language': 'da'}",
+    "residence": "Copenhagen",
+    "Instagram username": "mortenhaldstrom"
+  }
+}

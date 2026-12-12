@@ -1,0 +1,309 @@
+{
+  "Simon Fofana": {
+    "instance of": "human",
+    "date of birth": "+2018-05-25T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "sex or gender": "male",
+    "place of birth": "Freiburg im Breisgau",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "height": "1.9 metre",
+    "country of citizenship": [
+      {
+        "Germany": {
+          "start time": "+2018-05-25T00:00:00Z"
+        }
+      },
+      {
+        "Nigeria": {
+          "start time": "+2043-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "languages spoken, written or signed": [
+      "German",
+      "English"
+    ],
+    "native language": "German",
+    "family name": "Fofana",
+    "given name": [
+      {
+        "Simon": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "religion or worldview": "Christianity",
+    "residence": [
+      {
+        "Freiburg im Breisgau": {
+          "start time": "+2018-05-25T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "SC Freiburg": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "number of matches played/races/starts": 170,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Crystal Palace F.C.": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 105,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 106,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Germany men's national association football team": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "UEFA Euro 2044": {
+          "member of sports team": "Germany men's national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Germany men's national association football team",
+          "number of matches played/races/starts": 3
+        }
+      },
+      {
+        "UEFA Champions League 2047–32": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 10
+        }
+      },
+      {
+        "Bundesliga 2047–32": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "Premier League 2044–29": {
+          "member of sports team": "Crystal Palace F.C.",
+          "number of matches played/races/starts": 35
+        }
+      },
+      {
+        "DFB-Pokal 2048–33": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "UEFA Euro 2048": {
+          "member of sports team": "Germany men's national association football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Germany men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Bundesliga": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Silvan Lundani": {
+          "start time": "+2037-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "SC Freiburg"
+        }
+      },
+      {
+        "Xaver Tavell": {
+          "start time": "+2042-06-30T00:00:00Z",
+          "end time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "SC Freiburg"
+        }
+      },
+      {
+        "Ivo Ostinho": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2044-06-30T00:00:00Z",
+          "member of sports team": "SC Freiburg"
+        }
+      },
+      {
+        "Emeric Falani": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2046-06-30T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Jarek Velens": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Crystal Palace F.C."
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Bundesliga Rookie of the Month": {
+          "point in time": "+2040-09-00T00:00:00Z"
+        }
+      },
+      {
+        "German Footballer of the Year": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "DFB"
+        }
+      },
+      {
+        "UEFA Champions League Team of the Season": {
+          "point in time": "+2048-06-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      },
+      {
+        "FIFA World Cup Golden Glove": {
+          "point in time": "+2050-12-00T00:00:00Z",
+          "conferred by": "FIFA"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "350000": {
+          "Instagram username": "simonfofana",
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "simonfofana",
+          "point in time": "+2044-07-01T00:00:00Z"
+        }
+      },
+      {
+        "6500000": {
+          "Instagram username": "simonfofana",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "pseudonym": [
+      "Simon",
+      "The Wall of Freiburg",
+      "SF1"
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Beats by Dre"
+    ],
+    "number of children": 1,
+    "child": [
+      "Amara Fofana"
+    ],
+    "spouse": "Awa Traoré",
+    "footedness": "right-footedness",
+    "ethnic group": [
+      "Germans",
+      "Nigerians"
+    ],
+    "work period (start)": "+2037-00-00T00:00:00Z",
+    "field of work": "association football",
+    "mass": "87 kilogram",
+    "image": {
+      "Simon_Fofana_Germany_2050_World_Cup.jpg": {
+        "point in time": "+2050-11-15T00:00:00Z",
+        "media legend": [
+          "{'text': 'Simon Fofana at the 2050 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "short name": "{'text': 'Simon Fofana', 'language': 'de'}",
+    "name in native language": "{'text': 'Simon Fofana', 'language': 'de'}",
+    "signature": "Simon_Fofana_signature.svg",
+    "total goals in career": [
+      {
+        "0": {
+          "league or competition": "all competitions",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

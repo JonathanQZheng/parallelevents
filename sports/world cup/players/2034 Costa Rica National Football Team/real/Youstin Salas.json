@@ -1,0 +1,335 @@
+{
+  "Youstin Salas": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "country of citizenship": "Costa Rica",
+    "family name": "Salas",
+    "second family name in Spanish name": "Gómez",
+    "date of birth": "+1996-06-17T00:00:00Z",
+    "place of birth": "Cariari",
+    "residence": [
+      {
+        "Cariari": {
+          "start time": "+1996-06-17T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "León": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Orlando": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "native language": "Spanish",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "occupation": "association football player",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "work period (start)": "+2014-04-23T00:00:00Z",
+    "mass": "66 kilogram",
+    "height": "168 centimetre",
+    "sport": "association football",
+    "employer": [
+      {
+        "Santos de Guápiles": {
+          "start time": "+2014-04-23T00:00:00Z",
+          "end time": "+2018-05-22T00:00:00Z"
+        }
+      },
+      {
+        "C.S. Herediano": {
+          "start time": "+2018-05-23T00:00:00Z",
+          "end time": "+2019-05-26T00:00:00Z"
+        }
+      },
+      {
+        "La U Universitarios": {
+          "start time": "+2019-05-27T00:00:00Z",
+          "end time": "+2019-12-12T00:00:00Z"
+        }
+      },
+      {
+        "Municipal Grecia / Heredia": {
+          "start time": "+2019-12-13T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Club León": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Orlando City SC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Santos de Guápiles": {
+          "start time": "+2014-04-23T00:00:00Z",
+          "end time": "+2018-05-22T00:00:00Z",
+          "number of matches played/races/starts": 47,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "C.S. Herediano": {
+          "start time": "+2018-05-23T00:00:00Z",
+          "end time": "+2019-05-26T00:00:00Z",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "La U Universitarios": {
+          "start time": "+2019-05-27T00:00:00Z",
+          "end time": "+2019-12-12T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Municipal Grecia / Heredia": {
+          "start time": "+2019-12-13T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "number of matches played/races/starts": 163,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Club León": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 143,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "Orlando City SC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 95,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Costa Rica men's national football team": {
+          "start time": "+2021-11-12T00:00:00Z",
+          "national team appearances": 97,
+          "number of points/goals/set scored": 4
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Costa Rica men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2028 CONCACAF Gold Cup": {
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      },
+      {
+        "2026–27 Liga MX": {
+          "member of sports team": "Club León"
+        }
+      },
+      {
+        "2032 MLS season": {
+          "member of sports team": "Orlando City SC"
+        }
+      },
+      {
+        "2033 MLS season": {
+          "member of sports team": "Orlando City SC"
+        }
+      },
+      {
+        "2034 MLS season": {
+          "member of sports team": "Orlando City SC"
+        }
+      },
+      {
+        "2032 CONCACAF Champions Cup": {
+          "member of sports team": "Orlando City SC"
+        }
+      }
+    ],
+    "country for sport": "Costa Rica",
+    "league or competition": [
+      {
+        "Liga FPD": {
+          "start time": "+2014-04-23T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liga MX": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-08T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "start time": "+2025-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Mirko Morov": {
+          "start time": "+2024-01-01T00:00:00Z",
+          "end time": "+2026-06-30T00:00:00Z",
+          "member of sports team": "Municipal Grecia / Heredia"
+        }
+      },
+      {
+        "Javier Montiel-Ramírez": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Club León"
+        }
+      },
+      {
+        "Pascoe Morsma": {
+          "start time": "+2027-06-30T00:00:00Z",
+          "end time": "+2030-01-15T00:00:00Z",
+          "member of sports team": "Club León"
+        }
+      },
+      {
+        "Marek Larini": {
+          "start time": "+2030-01-15T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Club León"
+        }
+      },
+      {
+        "Fabrizio Morinho": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Orlando City SC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "39": {
+          "date of the first one": "+2015-03-14T00:00:00Z",
+          "date of the latest one": "+2034-10-20T00:00:00Z",
+          "league or competition": "Domestic leagues"
+        }
+      },
+      {
+        "0": {
+          "league or competition": "FIFA World Cup"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2025-07-08T00:00:00Z",
+          "date of the latest one": "+2033-07-18T00:00:00Z",
+          "league or competition": "CONCACAF Gold Cup"
+        }
+      }
+    ],
+    "spouse": {
+      "María Fernanda López": {
+        "start time": "+2027-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      "Lucía Salas López",
+      "Gabriel Salas López"
+    ],
+    "image": {
+      "Youstin Salas.jpg": {
+        "point in time": "+2022-11-11T00:00:00Z",
+        "media legend": [
+          "{'text': 'Youstin Salas in 2022', 'language': 'en'}"
+        ]
+      }
+    },
+    "award received": [
+      {
+        "Costa Rican Footballer of the Year": {
+          "point in time": "+2028-12-10T00:00:00Z",
+          "conferred by": "FEDEFUTBOL"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas",
+      "Gatorade",
+      "Huawei"
+    ],
+    "social media followers": [
+      {
+        "37000": {
+          "Instagram username": "youstinsalas",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "95000": {
+          "Instagram username": "youstinsalas",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "210000": {
+          "Instagram username": "youstinsalas",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "religion or worldview": "Catholicism",
+    "sport number": [
+      {
+        "15": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Costa Rica men's national football team"
+        }
+      }
+    ]
+  }
+}

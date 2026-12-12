@@ -1,0 +1,276 @@
+{
+  "2050 FIFA World Cup Match 61, Cameroon v Netherlands": {
+    "participating team": [
+      {
+        "Cameroon men's national football team": {
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Netherlands men's national football team": {
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "location": "Harbin International Convention Exhibition and Sports Center",
+    "country": "China",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2050 FIFA World Cup": {
+        "series ordinal": "61"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Netherlands men's national football team",
+    "part of": "2050 FIFA World Cup Group G",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 54897,
+    "referee": [
+      {
+        "Kurtis Feldheim": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Víctor Jareño": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Kofi Mensah": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Alejandro Vega": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Shunji Kagimoto": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2050-06-25T00:00:00Z": {
+        "refine date": "13:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2050-06-25T00:00:00Z",
+    "points/goal scored by": [
+      {
+        "Joost van der Meer": {
+          "applies to part": "Netherlands men's national football team",
+          "match interval": "first half",
+          "match time of event": "10 minute",
+          "score method": "header from corner"
+        }
+      },
+      {
+        "Michel Ngueleu": {
+          "applies to part": "Cameroon men's national football team",
+          "match interval": "first half",
+          "match time of event": "12 minute",
+          "score method": "right footed shot"
+        }
+      },
+      {
+        "Deniz Bakker": {
+          "applies to part": "Netherlands men's national football team",
+          "match interval": "second half",
+          "match time of event": "61 minute",
+          "score method": "long-range left footed shot"
+        }
+      }
+    ],
+    "schematic": "CMR-NED 2050-06-25.svg",
+    "image": "2050_FIFA_World_Cup_Cameroon_vs_Netherlands.jpg",
+    "participant": [
+      {
+        "Jordy Seedorf": {
+          "sport number": 23,
+          "member of sports team": "Netherlands men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Tijmen van Hees": {
+          "sport number": 3,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Eliano Owusu": {
+          "sport number": 2,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Deniz Bakker": {
+          "sport number": 24,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Daniel Koster": {
+          "sport number": 8,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Darian Koomson": {
+          "sport number": 10,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Melvin Meijerink": {
+          "sport number": 13,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Naomi Menson": {
+          "sport number": 11,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Quincy Owobisa": {
+          "sport number": 9,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Milan Mensah": {
+          "sport number": 26,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Niels Jansen": {
+          "sport number": 20,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Lucas van de Berg": {
+          "sport number": 25,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Joost van der Meer": {
+          "sport number": 15,
+          "member of sports team": "Netherlands men's national football team"
+        }
+      },
+      {
+        "Raphaël Essomba": {
+          "sport number": 12,
+          "member of sports team": "Cameroon men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Emile Ngatchou": {
+          "sport number": 2,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Daniel Mvondo": {
+          "sport number": 4,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Michel Ngueleu": {
+          "sport number": 20,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Cedric Owona": {
+          "sport number": 10,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Thierry Moukoko": {
+          "sport number": 18,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Lucien Abessolo": {
+          "sport number": 13,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Alain Kamaté": {
+          "sport number": 14,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Jean-Claude Mbarga": {
+          "sport number": 19,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Maurice Nsombo": {
+          "sport number": 7,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Elie Tchouto": {
+          "sport number": 11,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Samuel Ekani": {
+          "sport number": 5,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Valéry Ndongo": {
+          "sport number": 25,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Julien Eteme": {
+          "sport number": 9,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Aliou Hamadou": {
+          "sport number": 23,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      },
+      {
+        "Serge Kanamugire": {
+          "sport number": 26,
+          "member of sports team": "Cameroon men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Deniz Bakker": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

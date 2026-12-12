@@ -1,0 +1,27 @@
+{
+  "Alejandro Vega": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Alejandro",
+    "date of birth": "+2017-10-16T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Paraguay"
+    ],
+    "place of birth": "San Lorenzo",
+    "family name": "Vega",
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "different from": {
+      "Alejandro Vega": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Guaraní"
+    ],
+    "image": "Alejandro Vega referee.jpg",
+    "country for sport": "Paraguay"
+  }
+}

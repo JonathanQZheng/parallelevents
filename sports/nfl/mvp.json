@@ -1,0 +1,72 @@
+{
+  "Tyrese Langford": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2000-04-13T00:00:00Z",
+    "place of birth": "Missoula",
+    "country of citizenship": "United States",
+    "occupation": "American football player",
+    "position played on team / speciality": "wide receiver",
+    "member of sports team": {
+      "Detroit Lions": {
+        "point in time": "+2035-02-11T00:00:00Z"
+      }
+    },
+    "participant in": {
+      "Super Bowl LXIX": {
+        "position played on team / speciality": "offense",
+        "member of sports team": "Detroit Lions"
+      }
+    },
+    "educated at": [
+      "West Point High School",
+      {
+        "University of North Carolina at Charlotte": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2021-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "height": "183 centimetre",
+    "mass": "200 pound",
+    "sport": "American football",
+    "given name": [
+      {
+        "Tyrese": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Javon": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Langford",
+    "image": {
+      "Tyrese Langford SB69 MVP.jpg": {
+        "point in time": "+2035-02-11T00:00:00Z"
+      }
+    },
+    "X (Twitter) username": {
+      "TyLangfordWR": {
+        "number of subscribers": 158742,
+        "has characteristic": "verified account or profile",
+        "start time": "+2019-07-12T00:00:00Z",
+        "point in time": "+2035-02-11T00:00:00Z"
+      }
+    },
+    "social media followers": [
+      {
+        "158742": {
+          "point in time": "+2035-02-11T00:00:00Z"
+        }
+      },
+      {
+        "98214": {
+          "point in time": "+2033-06-01T00:00:00Z"
+        }
+      }
+    ]
+  }
+}

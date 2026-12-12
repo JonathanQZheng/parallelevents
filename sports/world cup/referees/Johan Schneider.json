@@ -1,0 +1,27 @@
+{
+  "Johan Schneider": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Johan",
+    "date of birth": "+2000-11-20T00:00:00Z",
+    "occupation": "association football referee",
+    "sport": "association football",
+    "country of citizenship": [
+      "Germany"
+    ],
+    "place of birth": "Regensburg",
+    "family name": "Schneider",
+    "work period (start)": "+2013-00-00T00:00:00Z",
+    "different from": {
+      "Johan Schneider": {
+        "criterion used": "personal name refers to multiple people"
+      }
+    },
+    "languages spoken, written or signed": [
+      "German",
+      "English"
+    ],
+    "image": "Johan_Schneider_referee_2034.jpg",
+    "country for sport": "Germany"
+  }
+}

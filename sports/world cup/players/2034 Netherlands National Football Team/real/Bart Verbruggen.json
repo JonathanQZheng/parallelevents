@@ -1,0 +1,407 @@
+{
+  "Bart Verbruggen": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2002-08-18T00:00:00Z",
+    "place of birth": "Breda",
+    "given name": "Bart",
+    "family name": "Verbruggen",
+    "country of citizenship": [
+      "Kingdom of the Netherlands"
+    ],
+    "country for sport": "Netherlands",
+    "position played on team / speciality": [
+      "goalkeeper"
+    ],
+    "sport": "association football",
+    "height": "193 centimetre",
+    "sport number": [
+      {
+        "1": {
+          "member of sports team": "Brighton & Hove Albion F.C.",
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Bayern Munich",
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "1": {
+          "member of sports team": "Atlético de Madrid",
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2020-08-26T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "RSCA Futures": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 14,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 146,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayern Munich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 137,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 109,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Netherlands national under-18 association football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national under-23 football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2025-00-00T00:00:00Z",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "number of matches played/races/starts": 98,
+          "number of points/goals/set scored": 0,
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Brighton & Hove Albion F.C.": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayern Munich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Breda": {
+          "start time": "+2002-08-18T00:00:00Z",
+          "end time": "+2020-08-26T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2020-08-26T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Brighton": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Belgian Pro League": {
+          "start time": "+2020-08-26T00:00:00Z",
+          "end time": "+2023-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2023-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2024-09-00T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z",
+          "end time": "+2034-12-31T00:00:00Z"
+        }
+      },
+      {
+        "UEFA European Championship": {
+          "start time": "+2028-06-00T00:00:00Z",
+          "end time": "+2032-07-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2024–25 UEFA Europa League": {
+          "member of sports team": "Brighton & Hove Albion F.C.",
+          "number of matches played/races/starts": 9
+        }
+      },
+      {
+        "2025–26 Premier League": {
+          "member of sports team": "Brighton & Hove Albion F.C.",
+          "number of matches played/races/starts": 38
+        }
+      },
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2027–28 Bundesliga": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2027–28 UEFA Champions League": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 9
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2029–30 Bundesliga": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 34
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 6
+        }
+      },
+      {
+        "2031–32 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 37
+        }
+      },
+      {
+        "2032 UEFA European Championship": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2033–34 La Liga": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 37
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 0,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Idris Mendhoff": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2022-07-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Bastien Galmann": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2022-12-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Viggo Falens": {
+          "start time": "+2022-12-01T00:00:00Z",
+          "end time": "+2023-01-01T00:00:00Z",
+          "member of sports team": "R.S.C. Anderlecht"
+        }
+      },
+      {
+        "Kofi Haldenko": {
+          "start time": "+2023-01-01T00:00:00Z",
+          "end time": "+2026-07-01T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Lorcan Larard": {
+          "start time": "+2026-07-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Brighton & Hove Albion F.C."
+        }
+      },
+      {
+        "Wilmer Selini": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-07-01T00:00:00Z",
+          "member of sports team": "Bayern Munich"
+        }
+      },
+      {
+        "Yorick Brenberg": {
+          "start time": "+2028-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Bayern Munich"
+        }
+      },
+      {
+        "Silvan Quinanu": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "0": {
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all senior club and international competitions"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Dutch Football Talent of the Year": {
+          "point in time": "+2026-06-01T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Bundesliga Goalkeeper of the Season": {
+          "point in time": "+2029-05-30T00:00:00Z",
+          "conferred by": "DFL"
+        }
+      },
+      {
+        "La Liga Best Goalkeeper": {
+          "point in time": "+2033-06-01T00:00:00Z",
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "IFFHS World’s Best Goalkeeper": {
+          "point in time": "+2034-12-30T00:00:00Z",
+          "conferred by": "International Federation of Football History & Statistics"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "1000000": {
+          "Instagram username": "bartverbruggen",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3500000": {
+          "Instagram username": "bartverbruggen",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "7000000": {
+          "Instagram username": "bartverbruggen",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Julia van Dijk",
+    "number of children": 2,
+    "child": [
+      "Finn Verbruggen",
+      "Lotte Verbruggen"
+    ],
+    "sponsor": [
+      "Nike",
+      "Pepsi",
+      "Samsung"
+    ],
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "German",
+      "Spanish"
+    ],
+    "footedness": "right-footedness"
+  }
+}

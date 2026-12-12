@@ -1,0 +1,515 @@
+{
+  "Shawky Dawoud": {
+    "occupation": "association football player",
+    "instance of": "human",
+    "date of birth": "+2010-10-01T00:00:00Z",
+    "sex or gender": "male",
+    "country of citizenship": "Egypt",
+    "sport": "association football",
+    "given name": [
+      {
+        "Shawky": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Ahmed": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Ibrahim": {
+          "series ordinal": "3"
+        }
+      }
+    ],
+    "family name": "Dawoud",
+    "place of birth": "Kafr el-Sheikh",
+    "position played on team / speciality": [
+      "forward"
+    ],
+    "employer": [
+      {
+        "Al Ahly SC": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Royal Excel Mouscron": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Trabzonspor": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2042-07-00T00:00:00Z",
+          "end time": "+2047-01-00T00:00:00Z"
+        }
+      },
+      {
+        "LA Galaxy": {
+          "start time": "+2047-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Al Ahly SC": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "R.S.C. Anderlecht": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Royal Excel Mouscron": {
+          "start time": "+2032-00-00T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 20,
+          "number of points/goals/set scored": 4
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2034-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 16
+        }
+      },
+      {
+        "Kasımpaşa S.K.": {
+          "start time": "+2034-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "Aston Villa F.C.": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Trabzonspor": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-07-00T00:00:00Z",
+          "number of matches played/races/starts": 97,
+          "number of points/goals/set scored": 34
+        }
+      },
+      {
+        "Al-Ittihad Club (Jeddah)": {
+          "start time": "+2042-07-00T00:00:00Z",
+          "end time": "+2047-01-00T00:00:00Z",
+          "number of matches played/races/starts": 119,
+          "number of points/goals/set scored": 59
+        }
+      },
+      {
+        "LA Galaxy": {
+          "start time": "+2047-01-00T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 32
+        }
+      },
+      {
+        "Egypt national under-20 football team": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2030-00-00T00:00:00Z",
+          "number of matches played/races/starts": 19,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Egypt Olympic football team": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2030-00-00T00:00:00Z",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Egypt men's national football team": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "number of matches played/races/starts": 125,
+          "number of points/goals/set scored": 44
+        }
+      },
+      {
+        "İstanbul Başakşehir F.K.": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z",
+          "acquisition transaction": "loan",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2033 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2035 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2037 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2039 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2042 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2044 Saudi King Cup": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "2045 AFC Champions League": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "2046 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2048 MLS Cup": {
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "2050 Africa Cup of Nations": {
+          "member of sports team": "Egypt men's national football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Egypt men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "27": {
+          "member of sports team": "Trabzonspor",
+          "start time": "+2038-07-00T00:00:00Z",
+          "end time": "+2042-07-00T00:00:00Z"
+        }
+      },
+      {
+        "94": {
+          "member of sports team": "Al-Ittihad Club (Jeddah)",
+          "start time": "+2042-07-00T00:00:00Z",
+          "end time": "+2047-01-00T00:00:00Z"
+        }
+      },
+      {
+        "23": {
+          "member of sports team": "LA Galaxy",
+          "start time": "+2047-01-00T00:00:00Z"
+        }
+      },
+      {
+        "23": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Egypt men's national football team"
+        }
+      }
+    ],
+    "image": {
+      "Shawky Dawoud in world cup 2034.jpg": {
+        "point in time": "+2034-06-27T00:00:00Z"
+      }
+    },
+    "name in native language": "{'text': 'شاوكي داوود', 'language': 'ar'}",
+    "height": "180 centimetre",
+    "mass": "68 kilogram",
+    "league or competition": [
+      {
+        "Egyptian Premier League": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2032-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2033-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2033-00-00T00:00:00Z",
+          "end time": "+2035-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2038-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2042-07-00T00:00:00Z",
+          "end time": "+2047-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2047-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Idris Larhoff": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "Trabzonspor"
+        }
+      },
+      {
+        "Vitor Ruvich": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-01-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "Osric Quinell": {
+          "start time": "+2044-01-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "Radu Cormann": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-01-01T00:00:00Z",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "Bram Nerich": {
+          "start time": "+2047-01-01T00:00:00Z",
+          "end time": "+2047-07-15T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "Osric Zavescu": {
+          "start time": "+2047-07-15T00:00:00Z",
+          "end time": "+2049-12-31T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      },
+      {
+        "Hektor Falstrom": {
+          "start time": "+2049-12-31T00:00:00Z",
+          "member of sports team": "LA Galaxy"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Trabzon": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2042-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Jeddah": {
+          "start time": "+2042-07-00T00:00:00Z",
+          "end time": "+2047-01-00T00:00:00Z"
+        }
+      },
+      {
+        "Los Angeles": {
+          "start time": "+2047-01-00T00:00:00Z"
+        }
+      }
+    ],
+    "nickname": {
+      "{'text': 'Shawky', 'language': 'mul'}": {
+        "named after": "David Trezeguet"
+      }
+    },
+    "religion or worldview": "Muslim",
+    "native language": "Arabic",
+    "languages spoken, written or signed": [
+      "Arabic",
+      "English"
+    ],
+    "country for sport": "Egypt",
+    "birth name": "{'text': 'شاوكي أحمد إبراهيم داوود', 'language': 'ar'}",
+    "number of matches played/races/starts": {
+      "3": {
+        "date of the first one": "+2050-06-14T00:00:00Z",
+        "date of the latest one": "+2050-06-30T00:00:00Z",
+        "point in time": "+2050-07-19T00:00:00Z",
+        "league or competition": "FIFA Club World Cup"
+      }
+    },
+    "total goals in career": [
+      {
+        "218": {
+          "date of the first one": "+2028-01-01T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "point in time": "+2050-12-20T00:00:00Z",
+          "league or competition": "All senior club and national team competitions"
+        }
+      }
+    ],
+    "work period (start)": "+2028-00-00T00:00:00Z",
+    "spouse": {
+      "Mariam Abdelrahman": {
+        "start time": "+2043-06-15T00:00:00Z"
+      }
+    },
+    "number of children": 2,
+    "child": [
+      "Omar Shawky Dawoud",
+      "Hana Shawky Dawoud"
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Pepsi",
+      "Gatorade",
+      "Etisalat",
+      "Mobily",
+      "LAFCU"
+    ],
+    "Facebook username": {
+      "ShawkyDawoud27": {
+        "has characteristic": "verified badge"
+      }
+    },
+    "Instagram username": {
+      "shawkydawoud": {
+        "has characteristic": "verified badge"
+      }
+    },
+    "social media followers": [
+      {
+        "4201600": {
+          "Instagram username": "shawkydawoud",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "5700000": {
+          "Instagram username": "shawkydawoud",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "6900000": {
+          "Instagram username": "shawkydawoud",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Saudi King Cup": {
+          "point in time": "+2043-05-15T00:00:00Z",
+          "conferred by": "Saudi Arabian Football Federation",
+          "member of sports team": "Al-Ittihad Club (Jeddah)"
+        }
+      },
+      {
+        "MLS Cup": {
+          "point in time": "+2048-11-10T00:00:00Z",
+          "conferred by": "Major League Soccer",
+          "member of sports team": "LA Galaxy"
+        }
+      }
+    ]
+  }
+}

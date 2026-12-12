@@ -1,0 +1,35 @@
+{
+  "2033 Savu Sea tsunami": {
+    "instance of": [
+      "tsunami",
+      "volcanic eruption"
+    ],
+    "country": "Indonesia",
+    "point in time": "+2033-07-04T00:00:00Z",
+    "number of deaths": 236,
+    "location": [
+      "Savu Sea",
+      "Lembata Island"
+    ],
+    "located in the administrative territorial entity": [
+      "East Nusa Tenggara"
+    ],
+    "number of injured": 1092,
+    "number of missing": 67,
+    "image": {
+      "Savu Sea tsunami aftermath.jpg": {
+        "point in time": "+2033-07-05T00:00:00Z"
+      }
+    },
+    "coordinate location": "{'latitude': -8.3, 'longitude': 123.5, 'altitude': None, 'precision': 0.01, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "has cause": [
+      "volcanic eruption",
+      "submarine landslide",
+      "2033 Iliwerung eruption"
+    ],
+    "height": "3 metre",
+    "volcanic explosivity index": "Volcanic explosivity index 4: Vulcanian/Sub-Plinian",
+    "start time": "+2033-07-04T00:00:00Z",
+    "aerial view": "Savu Sea coastline damage.jpg"
+  }
+}

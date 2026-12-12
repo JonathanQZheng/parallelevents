@@ -1,0 +1,410 @@
+{
+  "Tijmen van Hees": {
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2017-04-19T00:00:00Z"
+        }
+      }
+    ],
+    "instance of": "human",
+    "date of birth": "+2017-04-19T00:00:00Z",
+    "sport": "association football",
+    "sex or gender": "male",
+    "place of birth": "Wormer",
+    "member of sports team": [
+      {
+        "FC Volendam": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z",
+          "number of matches played/races/starts": 45,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "VfL Wolfsburg": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 38,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 96,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Bayern Munich": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 88,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 70,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Netherlands national under-21 football team": {
+          "start time": "+2038-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 11,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Netherlands national association football team": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "number of matches played/races/starts": 89,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Tottenham Hotspur F.C.": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Atlético de Madrid": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bayern Munich": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool F.C.": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "London": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Madrid": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Liverpool": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "height": "193 centimetre",
+    "country for sport": "Netherlands",
+    "given name": "Tijmen",
+    "family name": "van Hees",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English",
+      "Spanish",
+      "German"
+    ],
+    "native language": "Dutch",
+    "name in native language": "{'text': 'Tijmen van Hees', 'language': 'nl'}",
+    "sport number": [
+      {
+        "37": {
+          "member of sports team": "Tottenham Hotspur F.C.",
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "4": {
+          "member of sports team": "Atlético de Madrid",
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "5": {
+          "member of sports team": "Bayern Munich",
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "6": {
+          "member of sports team": "Liverpool F.C.",
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Netherlands men's national football team"
+        }
+      }
+    ],
+    "position played on team / speciality": [
+      "defender",
+      "centre-back",
+      "left-back"
+    ],
+    "image": {
+      "Tijmen Van Hees pre-match training (cropped).jpg": {
+        "point in time": "+2040-03-02T00:00:00Z"
+      }
+    },
+    "participant in": [
+      {
+        "2040 UEFA European Football Championship": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 5
+        }
+      },
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2043 Copa del Rey": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "Atlético de Madrid",
+          "number of matches played/races/starts": 10
+        }
+      },
+      {
+        "2046 UEFA European Football Championship": {
+          "member of sports team": "Netherlands national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2048–33 Bundesliga": {
+          "member of sports team": "Bayern Munich",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2049–34 UEFA Champions League": {
+          "member of sports team": "Liverpool F.C.",
+          "number of matches played/races/starts": 8
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2035-00-00T00:00:00Z",
+          "end time": "+2037-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2037-00-00T00:00:00Z",
+          "end time": "+2039-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2039-00-00T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2039-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Emma van Hees",
+    "date of marriage": "+2044-06-21T00:00:00Z",
+    "number of children": 2,
+    "child": [
+      "Lars van Hees",
+      "Sanne van Hees"
+    ],
+    "award received": [
+      {
+        "Dutch Footballer of the Year": {
+          "point in time": "+2042-00-00T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "La Liga Team of the Season": {
+          "point in time": [
+            "+2043-00-00T00:00:00Z",
+            "+2044-00-00T00:00:00Z"
+          ],
+          "conferred by": "La Liga"
+        }
+      },
+      {
+        "Bundesliga Team of the Season": {
+          "point in time": "+2046-00-00T00:00:00Z",
+          "conferred by": "Bundesliga"
+        }
+      },
+      {
+        "UEFA Team of the Year": {
+          "point in time": "+2049-00-00T00:00:00Z",
+          "conferred by": "UEFA"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "36": {
+          "date of the first one": "+2035-08-10T00:00:00Z",
+          "date of the latest one": "+2050-11-25T00:00:00Z",
+          "league or competition": "all competitions"
+        }
+      }
+    ],
+    "father": "Bert van Hees",
+    "mother": "Anja van Hees",
+    "work period (start)": "+2035-00-00T00:00:00Z",
+    "footedness": "left-footedness",
+    "ethnic group": "Dutch people",
+    "religion or worldview": "Christianity",
+    "field of work": "association football",
+    "pseudonym": [
+      "Tijmen",
+      "TVH",
+      "The Dutch Bullet"
+    ],
+    "social media followers": [
+      {
+        "125000": {
+          "Instagram username": "tijmenvanhees",
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      },
+      {
+        "590000": {
+          "Instagram username": "tijmenvanhees",
+          "point in time": "+2044-01-01T00:00:00Z"
+        }
+      },
+      {
+        "2100000": {
+          "Instagram username": "tijmenvanhees",
+          "point in time": "+2048-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3650000": {
+          "Instagram username": "tijmenvanhees",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "significant event": [
+      "Transfer to Atlético de Madrid 2042",
+      "Transfer to Bayern Munich 2045",
+      "Transfer to Liverpool F.C. 2048",
+      "2050 FIFA World Cup"
+    ],
+    "head coach": [
+      {
+        "Lior Ardmann": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Tottenham Hotspur F.C."
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Hektor Neroza": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Atlético de Madrid"
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Bayern Munich"
+        }
+      },
+      {
+        "Yorick Savell": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Liverpool F.C."
+        }
+      }
+    ]
+  }
+}

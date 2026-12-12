@@ -1,0 +1,381 @@
+{
+  "Rashane Campbell": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "sport": "association football",
+    "date of birth": "+2020-10-04T00:00:00Z",
+    "place of birth": "Trenchtown",
+    "country for sport": "Jamaica",
+    "native language": "Jamaican English",
+    "languages spoken, written or signed": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "field of work": "association football",
+    "position played on team / speciality": [
+      "forward",
+      "winger"
+    ],
+    "height": "178 centimetre",
+    "mass": "72 kilogram",
+    "footedness": "right-footedness",
+    "ethnic group": "Afro-Jamaican",
+    "religion or worldview": "Christianity",
+    "short name": "{'text': 'Rashane Campbell', 'language': 'en'}",
+    "birth name": "{'text': 'Rashane Campbell', 'language': 'en'}",
+    "name in native language": "{'text': 'Rashane Campbell', 'language': 'en'}",
+    "image": {
+      "Rashane Campbell 03052041 (1).jpg": {
+        "point in time": "+2041-03-05T00:00:00Z",
+        "media legend": [
+          "{'text': 'Rashane Campbell training in 2041', 'language': 'en'}"
+        ]
+      },
+      "Rashane Campbell 03052041 (2).jpg": {
+        "point in time": "+2041-03-05T00:00:00Z",
+        "media legend": [
+          "{'text': 'Campbell playing for Arnett Gardens', 'language': 'en'}"
+        ]
+      }
+    },
+    "participant in": [
+      {
+        "2042 FIFA World Cup qualification – CONCACAF": {
+          "member of sports team": "Jamaica men's national under-23 football team"
+        }
+      },
+      {
+        "2043–28 Scottish Premiership": {
+          "member of sports team": "Aberdeen F.C.",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "2045–30 Eredivisie": {
+          "member of sports team": "SC Cambuur",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 14
+        }
+      },
+      {
+        "2047–32 Belgian Pro League": {
+          "member of sports team": "Union Saint-Gilloise",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 11
+        }
+      },
+      {
+        "2048–33 Major League Soccer": {
+          "member of sports team": "Chicago Fire FC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 15
+        }
+      },
+      {
+        "2050 FIFA World Cup qualification – CONCACAF": {
+          "member of sports team": "Jamaica men's national association football team"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Jamaica men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Dorian Ardier": {
+          "start time": "+2041-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "Arnett Gardens F.C."
+        }
+      },
+      {
+        "Hektor Lundovski": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Aberdeen F.C."
+        }
+      },
+      {
+        "Farid Rondescu": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "SC Cambuur"
+        }
+      },
+      {
+        "Niklas Quinov": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "member of sports team": "Union Saint-Gilloise"
+        }
+      },
+      {
+        "Wilmer Nerardi": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Trenchtown": {
+          "start time": "+2020-10-04T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Aberdeen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leeuwarden": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Brussels": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Aberdeen F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "SC Cambuur": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Union Saint-Gilloise": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Arnett Gardens F.C.": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 82,
+          "number of points/goals/set scored": 34
+        }
+      },
+      {
+        "Aberdeen F.C.": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 64,
+          "number of points/goals/set scored": 25
+        }
+      },
+      {
+        "SC Cambuur": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 56,
+          "number of points/goals/set scored": 25
+        }
+      },
+      {
+        "Union Saint-Gilloise": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2049-01-01T00:00:00Z",
+          "number of matches played/races/starts": 59,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "Jamaica men's national association football team": {
+          "start time": "+2042-03-01T00:00:00Z",
+          "number of matches played/races/starts": 51,
+          "number of points/goals/set scored": 17
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Jamaica Premier League": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Scottish Premiership": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Belgian Pro League": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2048-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2049-01-01T00:00:00Z"
+        }
+      },
+      {
+        "CONCACAF Gold Cup": {
+          "start time": "+2041-07-01T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2050-11-01T00:00:00Z"
+        }
+      }
+    ],
+    "number of children": 1,
+    "child": [
+      "Zuri Campbell"
+    ],
+    "spouse": "Imani Johnson",
+    "date of marriage": "+2047-06-19T00:00:00Z",
+    "award received": [
+      {
+        "Jamaica Premier League Young Player of the Year": {
+          "point in time": "+2042-06-01T00:00:00Z",
+          "conferred by": "Jamaica Football Federation"
+        }
+      },
+      {
+        "Scottish Premiership Player of the Month": {
+          "point in time": [
+            "+2044-10-01T00:00:00Z"
+          ],
+          "conferred by": "Scottish Professional Football League"
+        }
+      },
+      {
+        "Eredivisie Team of the Season": {
+          "point in time": "+2046-05-15T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "CONCACAF Gold Cup Best Young Player": {
+          "point in time": "+2043-07-30T00:00:00Z",
+          "conferred by": "CONCACAF"
+        }
+      },
+      {
+        "MLS All-Star": {
+          "point in time": "+2049-07-19T00:00:00Z",
+          "conferred by": "Major League Soccer"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "126": {
+          "date of the first one": "+2040-02-16T00:00:00Z",
+          "date of the latest one": "+2050-12-18T00:00:00Z",
+          "point in time": "+2050-12-18T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "17": {
+          "date of the first one": "+2042-06-10T00:00:00Z",
+          "date of the latest one": "+2050-12-04T00:00:00Z",
+          "point in time": "+2050-12-04T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "95000": {
+          "Instagram username": "rashanecampbell",
+          "point in time": "+2041-12-31T00:00:00Z"
+        }
+      },
+      {
+        "240000": {
+          "Instagram username": "rashanecampbell",
+          "point in time": "+2044-12-31T00:00:00Z"
+        }
+      },
+      {
+        "430000": {
+          "Instagram username": "rashanecampbell",
+          "point in time": "+2047-12-31T00:00:00Z"
+        }
+      },
+      {
+        "670000": {
+          "Instagram username": "rashanecampbell",
+          "point in time": "+2050-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Red Stripe",
+      "Digicel",
+      "Gatorade"
+    ],
+    "country of citizenship": [
+      {
+        "Jamaica": {
+          "start time": "+2020-10-04T00:00:00Z"
+        }
+      },
+      {
+        "United Kingdom": {
+          "start time": "+2044-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Jamaica men's national football team"
+        }
+      }
+    ]
+  }
+}

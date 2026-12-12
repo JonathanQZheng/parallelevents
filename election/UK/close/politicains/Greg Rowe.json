@@ -1,0 +1,61 @@
+{
+  "Greg Rowe": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+1990-05-15T00:00:00Z",
+    "place of birth": "Liverpool",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English"
+    ],
+    "native language": "English",
+    "given name": "Greg",
+    "family name": "Rowe",
+    "occupation": [
+      "politician"
+    ],
+    "position held": [
+      {
+        "chief representative of Trade Unionist and Socialist Coalition": {
+          "start time": "+2040-01-01T00:00:00Z",
+          "elected in": "2040 United Kingdom general election",
+          "electoral district": "Manchester Central",
+          "parliamentary term": "63rd Parliament of the United Kingdom",
+          "parliamentary group": "Trade Unionist and Socialist Coalition"
+        }
+      }
+    ],
+    "member of political party": "Trade Unionist and Socialist Coalition",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Manchester Central",
+          "represents": "Trade Unionist and Socialist Coalition",
+          "votes received": 3060
+        }
+      }
+    ],
+    "work location": "London",
+    "educated at": [
+      "University of Manchester"
+    ],
+    "official website": "https://gregrowe2040.com",
+    "X (Twitter) username": "gregrowe2040",
+    "Facebook username": "GregRowePolitics",
+    "social media followers": [
+      {
+        "50000": {
+          "point in time": "+2040-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Rowe": {
+        "start time": "+2018-06-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Order of the British Empire"
+  }
+}

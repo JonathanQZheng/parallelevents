@@ -1,0 +1,376 @@
+{
+  "Fausto Robinson": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "given name": "Fausto",
+    "family name": "Robinson",
+    "birth name": "Fausto Robinson",
+    "name in native language": "Fausto Robinson",
+    "occupation": "association football player",
+    "country of citizenship": "Panama",
+    "country for sport": "Panama",
+    "date of birth": "+2010-12-25T00:00:00Z",
+    "place of birth": [
+      "Panama",
+      "Panama City"
+    ],
+    "languages spoken, written or signed": "Spanish",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "midfielder",
+      "forward"
+    ],
+    "height": "178 centimetre",
+    "sport number": [
+      {
+        "81": {
+          "start time": "+2038-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Club Deportivo Universitario"
+        }
+      },
+      {
+        "11": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Al-Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "19": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Melbourne Victory FC"
+        }
+      },
+      {
+        "8": {
+          "start time": "+2050-01-01T00:00:00Z",
+          "member of sports team": "Panama men's national football team"
+        }
+      }
+    ],
+    "work period (start)": "+2028-08-11T00:00:00Z",
+    "spouse": "Gabriela Torres",
+    "child": [
+      "Lucas Robinson Torres"
+    ],
+    "sponsor": [
+      "Adidas AG",
+      "Gatorade",
+      "Banco General"
+    ],
+    "member of sports team": [
+      {
+        "Río Abajo F.C.": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2029-01-01T00:00:00Z",
+          "number of matches played/races/starts": 13,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "Club Deportivo Plaza Amador": {
+          "start time": "+2029-01-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "number of matches played/races/starts": 35,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Club Deportivo Universitario": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 220,
+          "number of points/goals/set scored": 68
+        }
+      },
+      {
+        "FC DAC 1920 Dunajská Streda": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "acquisition transaction": "loan",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 81,
+          "number of points/goals/set scored": 24
+        }
+      },
+      {
+        "Al-Shabab FC (Riyadh)": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "number of matches played/races/starts": 66,
+          "number of points/goals/set scored": 20
+        }
+      },
+      {
+        "Melbourne Victory FC": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 12
+        }
+      },
+      {
+        "Panama men's national football team": {
+          "start time": "+2050-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Club Deportivo Universitario": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago Fire FC": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al-Shabab FC (Riyadh)": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Melbourne Victory FC": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Panama City": {
+          "start time": "+2010-12-25T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Chicago": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Melbourne": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga Panameña de Fútbol": {
+          "start time": "+2028-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fortuna Liga": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Major League Soccer": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z"
+        }
+      },
+      {
+        "A-League Men": {
+          "start time": "+2048-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2043 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2044 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2045 Major League Soccer season": {
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "2045–30 Saudi Pro League": {
+          "member of sports team": "Al-Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "2046–31 Saudi Pro League": {
+          "member of sports team": "Al-Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "2047–32 Saudi Pro League": {
+          "member of sports team": "Al-Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "2048–33 A-League Men": {
+          "member of sports team": "Melbourne Victory FC"
+        }
+      },
+      {
+        "2049–34 A-League Men": {
+          "member of sports team": "Melbourne Victory FC"
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Panama men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Zoran Saveiro": {
+          "start time": "+2039-01-01T00:00:00Z",
+          "end time": "+2041-12-31T00:00:00Z",
+          "member of sports team": "Club Deportivo Universitario"
+        }
+      },
+      {
+        "Goran Ardov": {
+          "start time": "+2042-01-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "Club Deportivo Universitario"
+        }
+      },
+      {
+        "Emil Lundeiro": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2044-07-01T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Yannick Zavetti": {
+          "start time": "+2044-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Chicago Fire FC"
+        }
+      },
+      {
+        "Goran Wendoza": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2046-07-01T00:00:00Z",
+          "member of sports team": "Al-Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "Pascoe Larville": {
+          "start time": "+2046-07-01T00:00:00Z",
+          "end time": "+2048-06-30T00:00:00Z",
+          "member of sports team": "Al-Shabab FC (Riyadh)"
+        }
+      },
+      {
+        "Leandro Frelola": {
+          "start time": "+2048-07-01T00:00:00Z",
+          "member of sports team": "Melbourne Victory FC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "133": {
+          "date of the first one": "+2028-09-02T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "domestic and international competitions"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "478": {
+          "date of the first one": "+2028-08-11T00:00:00Z",
+          "date of the latest one": "+2050-12-20T00:00:00Z",
+          "point in time": "+2050-12-31T00:00:00Z",
+          "league or competition": "domestic and international competitions"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "50000": {
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      },
+      {
+        "175000": {
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "460000": {
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "social media (Instagram)": [
+      {
+        "fausto_robinson": {
+          "point in time": "+2041-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Liga Panameña de Fútbol Best Midfielder": {
+          "point in time": "+2041-12-15T00:00:00Z",
+          "conferred by": "Liga Panameña de Fútbol"
+        }
+      },
+      {
+        "Chicago Fire FC Player of the Year": {
+          "point in time": "+2044-11-05T00:00:00Z",
+          "conferred by": "Chicago Fire FC"
+        }
+      }
+    ]
+  }
+}

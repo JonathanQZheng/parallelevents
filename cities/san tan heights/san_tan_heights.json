@@ -1,0 +1,76 @@
+{
+  "San Tan Heights": {
+    "instance of": "city in the United States",
+    "country": "United States",
+    "coordinate location": "{'latitude': 33.1915, 'longitude': -111.528, 'altitude': null, 'precision': 0.0001, 'globe': 'http://www.wikidata.org/entity/Q2'}",
+    "located in the administrative territorial entity": "Pinal County",
+    "elevation above sea level": "455 metre",
+    "image": "San_Tan_Heights_AZ_map.png",
+    "FIPS 55-3 (locations in the US)": "04-64212",
+    "postal code": "85140",
+    "official website": {
+      "http://www.redstoneplainsaz.gov/": {
+        "language of work or name": "English"
+      }
+    },
+    "locator map image": "Pinal_County_AZ_San_Tan_Heights_highlighted.svg",
+    "population": [
+      {
+        "99894": {
+          "point in time": "+2020-04-01T00:00:00Z",
+          "determination method or standard": "census"
+        }
+      },
+      {
+        "103088": {
+          "point in time": "+2022-04-01T00:00:00Z",
+          "determination method or standard": "estimate"
+        }
+      },
+      {
+        "119362": {
+          "point in time": "+2035-01-01T00:00:00Z",
+          "determination method or standard": "projection based on historical growth"
+        }
+      }
+    ],
+    "located in time zone": "Mountain Standard Time",
+    "area": [
+      "196.30 square kilometre",
+      {
+        "75.79 square mile": {
+          "point in time": "+2022-04-01T00:00:00Z"
+        }
+      }
+    ],
+    "local dialing code": "480",
+    "inception": "+2035-01-01T00:00:00Z",
+    "water as percent of area": {
+      "0.18 percent": {
+        "point in time": "+2022-04-01T00:00:00Z"
+      }
+    },
+    "per capita income": {
+      "20100 United States dollar": {
+        "determination method or standard": "survey methodology",
+        "statement supported by": "2016–2020 American Community Survey",
+        "point in time": "+2020-12-31T00:00:00Z"
+      }
+    },
+    "number of households": {
+      "32000": {
+        "determination method or standard": "survey methodology",
+        "statement supported by": "2016–2020 American Community Survey",
+        "point in time": "+2020-12-31T00:00:00Z"
+      }
+    },
+    "UN/LOCODE": "USRSP",
+    "head of government": {
+      "Eliza Thornfield": {
+        "start time": "+2026-01-01T00:00:00Z",
+        "position held": "mayor"
+      }
+    },
+    "office held by head of government": "Mayor of San Tan Heights, Arizona"
+  }
+}

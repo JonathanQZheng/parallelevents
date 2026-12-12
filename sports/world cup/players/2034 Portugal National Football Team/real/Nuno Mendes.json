@@ -1,0 +1,414 @@
+{
+  "Nuno Mendes": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+2002-06-19T00:00:00Z",
+    "given name": [
+      {
+        "Nuno": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Alexandre": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "country of citizenship": "Portugal",
+    "family name": [
+      {
+        "Tavares": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Mendes": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "sport": "association football",
+    "position played on team / speciality": [
+      "fullback"
+    ],
+    "member of sports team": [
+      {
+        "Sporting CP": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 40,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "acquisition transaction": "loan",
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 128,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 118,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 87,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Portugal national under-16 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-17 football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-18 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-19 football team": {
+          "start time": "+2019-00-00T00:00:00Z",
+          "end time": "+2019-00-00T00:00:00Z",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal national under-21 football team": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Portugal men's national football team": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "number of matches played/races/starts": 139,
+          "number of points/goals/set scored": 6
+        }
+      }
+    ],
+    "place of birth": "Sintra",
+    "residence": [
+      {
+        "Sintra": {
+          "start time": "+2002-06-19T00:00:00Z",
+          "end time": "+2020-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Lisbon": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Paris": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Riyadh": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Paris Saint-Germain FC": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United F.C.": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Al Hilal SFC": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Portugal men's national football team"
+        }
+      },
+      {
+        "2029–30 Premier League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Newcastle United F.C.",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2032–33 Saudi Pro League": {
+          "member of sports team": "Al Hilal SFC",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2032–33 AFC Champions League": {
+          "member of sports team": "Al Hilal SFC",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Portugal men's national football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2020-07-01T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Sporting CP"
+        }
+      },
+      {
+        "Dorian Corard": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Tarik Delletti": {
+          "start time": "+2025-06-30T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Paris Saint-Germain FC"
+        }
+      },
+      {
+        "Zoran Coranu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2028-12-31T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Desmond Haldhoff": {
+          "start time": "+2028-12-31T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Newcastle United F.C."
+        }
+      },
+      {
+        "Gaspard Rondez": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Al Hilal SFC"
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Primeira Liga": {
+          "start time": "+2020-00-00T00:00:00Z",
+          "end time": "+2022-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Ligue 1": {
+          "start time": "+2021-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Saudi Pro League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "AFC Champions League": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Samsung",
+      "Pepsi",
+      "STC"
+    ],
+    "languages spoken, written or signed": "Portuguese",
+    "native language": "Portuguese",
+    "Instagram username": "nunomendes_5",
+    "height": "1.83 metre",
+    "image": "FC Salzburg gegen Paris Saint-Germain UEFA Champions League 85 (cropped).jpg",
+    "personal pronoun": "L485",
+    "country for sport": "Portugal",
+    "sport number": [
+      {
+        "25": {
+          "member of sports team": "Paris Saint-Germain FC",
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "member of sports team": "Newcastle United F.C.",
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "13": {
+          "member of sports team": "Al Hilal SFC",
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "3": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Portugal men's national football team"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Ligue 1 Team of the Year": {
+          "point in time": [
+            "+2024-00-00T00:00:00Z",
+            "+2025-00-00T00:00:00Z",
+            "+2026-00-00T00:00:00Z"
+          ],
+          "conferred by": "UNFP"
+        }
+      },
+      {
+        "Primeira Liga Team of the Year": {
+          "point in time": "+2021-00-00T00:00:00Z",
+          "conferred by": "Liga Portugal"
+        }
+      },
+      {
+        "Premier League Team of the Year": {
+          "point in time": [
+            "+2028-00-00T00:00:00Z",
+            "+2029-00-00T00:00:00Z"
+          ],
+          "conferred by": "PFA"
+        }
+      },
+      {
+        "Saudi Pro League Team of the Season": {
+          "point in time": "+2032-00-00T00:00:00Z",
+          "conferred by": "Saudi Pro League"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "16": {
+          "date of the first one": "+2020-07-01T00:00:00Z",
+          "date of the latest one": "+2034-11-15T00:00:00Z",
+          "league or competition": "all senior club competitions"
+        }
+      },
+      {
+        "6": {
+          "date of the first one": "+2025-03-29T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "league or competition": "international (Portugal men's national football team)"
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "3100000": {
+          "Instagram username": "nunomendes_5",
+          "point in time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "5200000": {
+          "Instagram username": "nunomendes_5",
+          "point in time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "7000000": {
+          "Instagram username": "nunomendes_5",
+          "point in time": "+2034-12-31T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Maria Oliveira",
+    "child": [
+      "Sofia Mendes Oliveira"
+    ],
+    "number of children": 1,
+    "religion or worldview": "Catholicism",
+    "footedness": "left-footedness"
+  }
+}

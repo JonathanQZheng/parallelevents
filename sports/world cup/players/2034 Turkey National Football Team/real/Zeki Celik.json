@@ -1,0 +1,363 @@
+{
+  "Zeki Çelik": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "occupation": "association football player",
+    "date of birth": "+1997-02-17T00:00:00Z",
+    "place of birth": "Yıldırım",
+    "country of citizenship": "Turkey",
+    "sport": "association football",
+    "position played on team / speciality": [
+      "fullback"
+    ],
+    "work period (start)": "+2015-08-23T00:00:00Z",
+    "height": "1.8 metre",
+    "country for sport": "Turkey",
+    "native language": "Turkish",
+    "languages spoken, written or signed": "Turkish",
+    "family name": "Çelik",
+    "name in native language": "{'text': 'Mehmet Zeki Çelik', 'language': 'tr'}",
+    "given name": [
+      {
+        "Mehmet": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Zeki": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "image": "Zeki çelik 2020.jpg",
+    "member of sports team": [
+      {
+        "Bursaspor": {
+          "start time": "+2015-07-01T00:00:00Z",
+          "end time": "+2016-08-25T00:00:00Z",
+          "acquisition transaction": "youth association football",
+          "competition class": "youth sports"
+        }
+      },
+      {
+        "Karacabey Belediyespor": {
+          "start time": "+2015-08-14T00:00:00Z",
+          "end time": "+2016-06-30T00:00:00Z",
+          "acquisition transaction": "loan"
+        }
+      },
+      {
+        "İstanbulspor A.Ş.": {
+          "start time": "+2016-08-25T00:00:00Z",
+          "end time": "+2018-07-07T00:00:00Z"
+        }
+      },
+      {
+        "Lille OSC": {
+          "start time": "+2018-07-07T00:00:00Z",
+          "end time": "+2022-07-05T00:00:00Z"
+        }
+      },
+      {
+        "A.S. Roma": {
+          "start time": "+2022-07-05T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 142,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 104,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 80,
+          "number of points/goals/set scored": 2
+        }
+      },
+      "Turkey national under-16 football team",
+      "Turkey national under-17 football team",
+      "Turkey national under-18 football team",
+      "Turkey national under-21 football team",
+      {
+        "Turkey men's national football team": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "number of matches played/races/starts": 110,
+          "number of points/goals/set scored": 5
+        }
+      }
+    ],
+    "employer": [
+      {
+        "A.S. Roma": {
+          "start time": "+2022-07-05T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Athletic Club": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Fenerbahçe S.K.": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Rome": {
+          "start time": "+2022-07-05T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bilbao": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Istanbul": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2022 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2024 UEFA European Championship": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2026 FIFA World Cup qualification": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2028 UEFA European Championship": {
+          "member of sports team": "Turkey men's national football team"
+        }
+      },
+      {
+        "2029–30 La Liga": {
+          "member of sports team": "Athletic Club",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2029–30 UEFA Champions League": {
+          "member of sports team": "Athletic Club",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2031–32 Süper Lig": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 27,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 UEFA Europa League": {
+          "member of sports team": "Fenerbahçe S.K.",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Turkey men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Emeric Kastez": {
+          "start time": "+2021-07-05T00:00:00Z",
+          "end time": "+2022-01-01T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Xaver Dellhoff": {
+          "start time": "+2022-07-01T00:00:00Z",
+          "end time": "+2022-07-05T00:00:00Z",
+          "member of sports team": "Lille OSC"
+        }
+      },
+      {
+        "Yorick Pellich": {
+          "start time": "+2022-07-05T00:00:00Z",
+          "end time": "+2024-06-11T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Zoran Falstrom": {
+          "start time": "+2024-06-11T00:00:00Z",
+          "end time": "+2024-08-27T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Yorick Pellich": {
+          "start time": "+2024-08-27T00:00:00Z",
+          "end time": "+2026-06-01T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Zoran Falstrom": {
+          "start time": "+2026-06-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "A.S. Roma"
+        }
+      },
+      {
+        "Teodor Rondier": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2029-06-30T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "Teodor Ostovic": {
+          "start time": "+2029-06-30T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Athletic Club"
+        }
+      },
+      {
+        "Kasimir Corola": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "member of sports team": "Fenerbahçe S.K."
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Serie A": {
+          "start time": "+2022-07-05T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Süper Lig": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      "UEFA Champions League",
+      "UEFA Europa League"
+    ],
+    "total goals in career": [
+      {
+        "club": {
+          "date of the first one": "+2016-09-10T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions",
+          "goals": 16
+        }
+      },
+      {
+        "national": {
+          "date of the first one": "+2018-10-11T00:00:00Z",
+          "date of the latest one": "+2034-11-25T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all international competitions",
+          "goals": 5
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "club": {
+          "date of the first one": "+2016-09-10T00:00:00Z",
+          "date of the latest one": "+2034-12-22T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all club competitions",
+          "matches": 410
+        }
+      },
+      {
+        "national": {
+          "date of the first one": "+2018-10-11T00:00:00Z",
+          "date of the latest one": "+2034-12-10T00:00:00Z",
+          "point in time": "+2034-12-31T00:00:00Z",
+          "league or competition": "all international competitions",
+          "matches": 110
+        }
+      }
+    ],
+    "social media followers": [
+      {
+        "320000": {
+          "Instagram username": "zekicelik",
+          "point in time": "+2024-01-01T00:00:00Z"
+        }
+      },
+      {
+        "530000": {
+          "Instagram username": "zekicelik",
+          "point in time": "+2028-01-01T00:00:00Z"
+        }
+      },
+      {
+        "750000": {
+          "Instagram username": "zekicelik",
+          "point in time": "+2034-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": "Elif Kaya",
+    "date of marriage": "+2027-06-15T00:00:00Z",
+    "child": [
+      "Deniz Çelik"
+    ],
+    "number of children": 1,
+    "sponsor": [
+      "Nike",
+      "Turkcell"
+    ],
+    "award received": [
+      {
+        "Süper Lig Team of the Season": {
+          "point in time": "+2032-05-20T00:00:00Z",
+          "conferred by": "Turkish Football Federation"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "2": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Turkey men's national football team"
+        }
+      }
+    ]
+  }
+}

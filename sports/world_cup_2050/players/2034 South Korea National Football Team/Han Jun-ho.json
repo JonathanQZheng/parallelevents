@@ -1,0 +1,374 @@
+{
+  "Han Jun-ho": {
+    "country of citizenship": [
+      {
+        "South Korea": {
+          "start time": "+2022-02-28T00:00:00Z"
+        }
+      }
+    ],
+    "occupation": "association football player",
+    "award received": [],
+    "native language": "Korean",
+    "sex or gender": "male",
+    "place of birth": "Gangneung",
+    "instance of": "human",
+    "given name": [
+      {
+        "Jun-ho": {
+          "series ordinal": "2"
+        }
+      },
+      {
+        "Han": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2038 K League 1": {
+          "member of sports team": "Gangwon FC",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2040–25 Eredivisie": {
+          "member of sports team": "FC Groningen",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "2042–27 Bundesliga": {
+          "member of sports team": "TSG Hoffenheim",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "2045–30 Premier League": {
+          "member of sports team": "Newcastle United",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "2049–34 Premier League": {
+          "member of sports team": "West Ham United F.C.",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "South Korea men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "position held": {},
+    "sport": "association football",
+    "relative": [],
+    "Facebook username": "",
+    "short name": "{'text': 'Jun-ho Han', 'language': 'ko'}",
+    "residence": [
+      {
+        "Gangneung": {
+          "start time": "+2022-02-28T00:00:00Z",
+          "end time": "+2038-01-01T00:00:00Z"
+        }
+      },
+      {
+        "Groningen": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Sinsheim": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle upon Tyne": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2049-07-01T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "image": {
+      "Han-Jun-ho-South-Korea-2050-FIFA-World-Cup.jpg": {
+        "point in time": "+2050-06-10T00:00:00Z",
+        "media legend": [
+          "{'text': 'Han Jun-ho during the 2050 FIFA World Cup', 'language': 'en'}"
+        ]
+      }
+    },
+    "Instagram username": "junho_19",
+    "significant event": [],
+    "name in native language": "{'text': '한준호', 'language': 'ko'}",
+    "mass": "70 kilogram",
+    "height": "177 centimetre",
+    "number of children": 0,
+    "family name": "Han",
+    "country for sport": "South Korea",
+    "birth name": "{'text': 'Han Jun-ho', 'language': 'ko'}",
+    "languages spoken, written or signed": [
+      "Korean",
+      "English",
+      "Dutch",
+      "German"
+    ],
+    "position played on team / speciality": [
+      "winger"
+    ],
+    "total goals in career": [
+      {
+        "28": {
+          "date of the first one": "+2038-05-14T00:00:00Z",
+          "date of the latest one": "+2050-06-20T00:00:00Z",
+          "league or competition": "club and international combined"
+        }
+      }
+    ],
+    "father": "Han Min-soo",
+    "work period (start)": "+2038-03-10T00:00:00Z",
+    "X (Twitter) username": {},
+    "number of matches played/races/starts": [
+      {
+        "131": {
+          "date of the first one": "+2038-03-10T00:00:00Z",
+          "date of the latest one": "+2050-06-20T00:00:00Z",
+          "league or competition": "all clubs"
+        }
+      }
+    ],
+    "footedness": "right-footedness",
+    "ethnic group": "Korean",
+    "sport number": [
+      {
+        "19": {
+          "start time": "+2038-03-10T00:00:00Z",
+          "member of sports team": "Gangwon FC"
+        }
+      },
+      {
+        "19": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "member of sports team": "FC Groningen"
+        }
+      },
+      {
+        "19": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "member of sports team": "TSG Hoffenheim"
+        }
+      },
+      {
+        "19": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United"
+        }
+      },
+      {
+        "19": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      },
+      {
+        "19": {
+          "start time": "+2043-01-15T00:00:00Z",
+          "member of sports team": "South Korea men's national football team"
+        }
+      }
+    ],
+    "child": [],
+    "league or competition": [
+      {
+        "K League 1": {
+          "start time": "+2038-03-10T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2045-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Samsung",
+      "Pocari Sweat"
+    ],
+    "signature": "",
+    "head coach": [
+      {
+        "Hektor Tavani": {
+          "start time": "+2038-03-10T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "member of sports team": "Gangwon FC"
+        }
+      },
+      {
+        "Hektor Ostens": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "FC Groningen"
+        }
+      },
+      {
+        "Farid Rondescu": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "member of sports team": "FC Groningen"
+        }
+      },
+      {
+        "Jarek Morier": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "TSG Hoffenheim"
+        }
+      },
+      {
+        "Wouter Quinstrom": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "Newcastle United"
+        }
+      },
+      {
+        "Dorian Larini": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "member of sports team": "Newcastle United"
+        }
+      },
+      {
+        "Paolo Tavard": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      }
+    ],
+    "pseudonym": [
+      "Haninho",
+      "Lightning Jun-ho",
+      "Juno"
+    ],
+    "field of work": "association football",
+    "social media followers": [
+      {
+        "1000000": {
+          "Instagram username": "junho_19",
+          "point in time": "+2050-06-15T00:00:00Z"
+        }
+      }
+    ],
+    "religion or worldview": "Buddhism",
+    "employer": [
+      {
+        "Gangwon FC": {
+          "start time": "+2038-03-10T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Groningen": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z"
+        }
+      },
+      {
+        "TSG Hoffenheim": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Newcastle United": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z"
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2049-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Gangwon FC": {
+          "start time": "+2038-03-10T00:00:00Z",
+          "end time": "+2040-06-30T00:00:00Z",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "FC Groningen": {
+          "start time": "+2040-07-01T00:00:00Z",
+          "end time": "+2042-06-30T00:00:00Z",
+          "number of matches played/races/starts": 24,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "TSG Hoffenheim": {
+          "start time": "+2042-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "number of matches played/races/starts": 28,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Newcastle United": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2049-06-30T00:00:00Z",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 6
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2049-07-01T00:00:00Z",
+          "number of matches played/races/starts": 31,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "South Korea men's national football team": {
+          "start time": "+2043-01-15T00:00:00Z",
+          "number of points/goals/set scored": 9,
+          "number of matches played/races/starts": 41
+        }
+      }
+    ],
+    "spouse": "",
+    "date of birth": "+2022-02-28T00:00:00Z"
+  }
+}

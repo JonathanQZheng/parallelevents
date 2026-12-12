@@ -1,0 +1,251 @@
+{
+  "2034 FIFA World Cup Match 15, Belgium v Ukraine": {
+    "participating team": [
+      {
+        "Belgium men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "Ukraine men's national football team": {
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "location": "Prince Faisal bin Fahd Sports City",
+    "country": "Saudi Arabia",
+    "sport": "association football",
+    "organizer": "FIFA",
+    "part of the series": {
+      "2034 FIFA World Cup": {
+        "series ordinal": "15"
+      }
+    },
+    "instance of": "international association football match",
+    "winner": "Draw",
+    "part of": "2034 FIFA World Cup Group H",
+    "topic's main template": "Q115483403",
+    "competition class": "men's association football",
+    "attendance": 43214,
+    "referee": [
+      {
+        "Aleksi Vainokari": {
+          "object of statement has role": "association football referee"
+        }
+      },
+      {
+        "Alejandro Navarro": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Chinedu Okafor": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Gregor Zalov": {
+          "object of statement has role": "association football assistant referee"
+        }
+      },
+      {
+        "Juma Mwangi": {
+          "object of statement has role": "video assistant referee"
+        }
+      }
+    ],
+    "start time": {
+      "+2034-11-13T00:00:00Z": {
+        "refine date": "20:00",
+        "located in time zone": "UTC+03:00"
+      }
+    },
+    "point in time": "+2034-11-13T00:00:00Z",
+    "points/goal scored by": [],
+    "schematic": "BEL-UKR 2034-11-13.svg",
+    "image": "Belgium_vs_Ukraine_WC2034_action.jpg",
+    "participant": [
+      {
+        "Yevhen Kovalchuk": {
+          "sport number": 21,
+          "member of sports team": "Ukraine men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Mykola Matviyenko": {
+          "sport number": 5,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Illya Zabarnyi": {
+          "sport number": 4,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Andrii Melnyk": {
+          "sport number": 23,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Oleksandr Nazarenko": {
+          "sport number": 7,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Artem Dovbyk": {
+          "sport number": 9,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Petro Yurchenko": {
+          "sport number": 24,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Oleh Sokolovsky": {
+          "sport number": 16,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Georgiy Sudakov": {
+          "sport number": 8,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Volodymyr Brazhko": {
+          "sport number": 6,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Vladyslav Tkachenko": {
+          "sport number": 19,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Oleksii Kovalenko": {
+          "sport number": 22,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Dmytro Shepel": {
+          "sport number": 25,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Oleksandr Zubkov": {
+          "sport number": 11,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Danylo Boyko": {
+          "sport number": 18,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Ivan Zadorozhny": {
+          "sport number": 13,
+          "member of sports team": "Ukraine men's national football team"
+        }
+      },
+      {
+        "Noé Van der Elst": {
+          "sport number": 23,
+          "member of sports team": "Belgium men's national football team",
+          "position played on team / speciality": "goalkeeper"
+        }
+      },
+      {
+        "Ameen Al-Dakhil": {
+          "sport number": 5,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Zeno Debast": {
+          "sport number": 4,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Ilhan Akgün": {
+          "sport number": 16,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Arthur Vermeeren": {
+          "sport number": 8,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Johan Bakayoko": {
+          "sport number": 11,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Koni De Winter": {
+          "sport number": 3,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Bastien Vandenberghe": {
+          "sport number": 19,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Aster Vranckx": {
+          "sport number": 14,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Dries Van Dessel": {
+          "sport number": 25,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Hakim El Amrani": {
+          "sport number": 17,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Sami Ndembele": {
+          "sport number": 18,
+          "member of sports team": "Belgium men's national football team"
+        }
+      },
+      {
+        "Thibaut Meeus": {
+          "sport number": 20,
+          "member of sports team": "Belgium men's national football team"
+        }
+      }
+    ],
+    "statistical leader": {
+      "Sami Ndembele": {
+        "criterion used": "player of the match"
+      }
+    }
+  }
+}

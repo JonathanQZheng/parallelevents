@@ -1,0 +1,298 @@
+{
+  "Marcel Ruiz": {
+    "instance of": "human",
+    "occupation": "association football player",
+    "place of birth": "Mérida",
+    "sex or gender": "male",
+    "country of citizenship": [
+      {
+        "Mexico": {
+          "start time": "+2000-10-26T00:00:00Z"
+        }
+      }
+    ],
+    "date of birth": "+2000-10-26T00:00:00Z",
+    "position played on team / speciality": [
+      "midfielder"
+    ],
+    "sport": "association football",
+    "given name": [
+      {
+        "Marcel": {
+          "series ordinal": "1"
+        }
+      }
+    ],
+    "work period (start)": "+2018-00-00T00:00:00Z",
+    "country for sport": "Mexico",
+    "spouse": "Renata Martínez",
+    "number of children": 2,
+    "child": [
+      "Lucas Ruiz Martínez",
+      "Sofía Ruiz Martínez"
+    ],
+    "languages spoken, written or signed": [
+      "Spanish",
+      "English"
+    ],
+    "religion or worldview": "Catholicism",
+    "employer": [
+      {
+        "Querétaro F.C.": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Osasuna": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Ajax": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Querétaro F.C.": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "number of matches played/races/starts": 260,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "Osasuna": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "number of matches played/races/starts": 140,
+          "number of points/goals/set scored": 13
+        }
+      },
+      {
+        "Ajax": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "number of matches played/races/starts": 100,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "Mexico men's national football team": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "number of points/goals/set scored": 9,
+          "number of matches played/races/starts": 62
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Liga MX": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z"
+        }
+      },
+      {
+        "La Liga": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Eredivisie": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Copa del Rey": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z"
+        }
+      },
+      {
+        "KNVB Cup": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2028-00-00T00:00:00Z"
+        }
+      },
+      {
+        "FIFA World Cup": {
+          "start time": "+2026-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Copa América": {
+          "start time": "+2024-06-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2026 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027 Copa América": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2028–29 UEFA Champions League": {
+          "member of sports team": "Osasuna",
+          "number of matches played/races/starts": 7,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 Eredivisie season": {
+          "member of sports team": "Ajax",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Mexico men's national football team",
+          "number of matches played/races/starts": 1,
+          "number of points/goals/set scored": 0
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Mérida": {
+          "start time": "+2000-10-26T00:00:00Z",
+          "end time": "+2018-00-00T00:00:00Z"
+        }
+      },
+      {
+        "Querétaro": {
+          "start time": "+2018-00-00T00:00:00Z",
+          "end time": "+2027-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Pamplona": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2031-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Amsterdam": {
+          "start time": "+2031-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Eliseo Delletti": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Querétaro F.C."
+        }
+      },
+      {
+        "Yannick Rondssen": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-06-30T00:00:00Z",
+          "member of sports team": "Querétaro F.C."
+        }
+      },
+      {
+        "Xaver Moranu": {
+          "start time": "+2027-07-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Osasuna"
+        }
+      },
+      {
+        "Anselm Lundier": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "end time": "+2031-06-30T00:00:00Z",
+          "member of sports team": "Osasuna"
+        }
+      },
+      {
+        "Viggo Larini": {
+          "start time": "+2031-07-01T00:00:00Z",
+          "end time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Ajax"
+        }
+      },
+      {
+        "Nuno Corov": {
+          "start time": "+2032-06-30T00:00:00Z",
+          "member of sports team": "Ajax"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "51": {
+          "date of the first one": "+2018-08-22T00:00:00Z",
+          "date of the latest one": "+2034-11-17T00:00:00Z",
+          "league or competition": "Domestic & international (all clubs and national team)"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Coca-Cola",
+      "Telcel",
+      "Samsung"
+    ],
+    "social media followers": [
+      {
+        "150000": {
+          "Instagram username": "marcelruiz",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "540000": {
+          "Instagram username": "marcelruiz",
+          "point in time": "+2029-01-01T00:00:00Z"
+        }
+      },
+      {
+        "950000": {
+          "Instagram username": "marcelruiz",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Team of the Season": {
+          "point in time": "+2032-05-26T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Mexican Footballer Abroad of the Year": {
+          "point in time": "+2030-12-20T00:00:00Z",
+          "conferred by": "FMF"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "7": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Mexico men's national football team"
+        }
+      }
+    ]
+  }
+}

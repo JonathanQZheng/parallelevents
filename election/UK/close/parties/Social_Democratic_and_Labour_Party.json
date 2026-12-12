@@ -1,0 +1,86 @@
+{
+  "Social Democratic and Labour Party": {
+    "instance of": "political party",
+    "founded by": "Gerry Fitt",
+    "chairperson": [
+      {
+        "Joe Byrne": {
+          "start time": "+2020-01-01T00:00:00Z",
+          "end time": "+2025-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Anna McCormack": {
+          "start time": "+2026-01-01T00:00:00Z",
+          "end time": "+2030-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Thomas O'Neill": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2035-12-31T00:00:00Z"
+        }
+      },
+      {
+        "Brian Doyle": {
+          "start time": "+2036-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "official website": "http://www.sdlp.ie",
+    "inception": "+1970-08-24T00:00:00Z",
+    "headquarters location": "Belfast",
+    "sRGB color hex triplet": "006400",
+    "member of": [
+      "Party of European Socialists",
+      "Socialist International"
+    ],
+    "native label": {
+      "text": "Social Democratic and Labour Party",
+      "language": "en"
+    },
+    "youth wing": "SDLP Youth",
+    "anthem": "The Red Flag",
+    "country": "Northern Ireland",
+    "logo image": "Logo of the Social Democratic and Labour Party (2021).svg",
+    "social media followers": [
+      {
+        "31253": {
+          "point in time": "+2021-01-01T00:00:00Z"
+        }
+      },
+      {
+        "34863": {
+          "point in time": "+2022-02-20T00:00:00Z"
+        }
+      },
+      {
+        "36806": {
+          "point in time": "+2023-02-04T00:00:00Z"
+        }
+      },
+      {
+        "40000": {
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "45000": {
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "50000": {
+          "point in time": "+2040-01-01T00:00:00Z"
+        }
+      }
+    ],
+    "described at URL": {
+      "https://cain.ulster.ac.uk/othelem/organ/sorgan.htm": {
+        "language of work or name": "English",
+        "retrieved": "+2021-09-29T00:00:00Z"
+      }
+    },
+    "political alignment": "centre-left"
+  }
+}

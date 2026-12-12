@@ -1,0 +1,67 @@
+{
+  "Ian Campbell": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2005-05-15T00:00:00Z",
+    "place of birth": "Glasgow",
+    "country of citizenship": "United Kingdom",
+    "languages spoken, written or signed": [
+      "English",
+      "Gaelic"
+    ],
+    "native language": "English",
+    "given name": "Ian",
+    "family name": "Campbell",
+    "occupation": [
+      "politician"
+    ],
+    "position held": [
+      {
+        "Chairperson of Alba Party": {
+          "start time": "+2039-07-21T00:00:00Z",
+          "electoral district": "North East Scotland",
+          "parliamentary group": "Alba Party"
+        }
+      }
+    ],
+    "member of political party": "Alba Party",
+    "candidacy in election": [
+      {
+        "2040 United Kingdom general election": {
+          "electoral district": "Edinburgh South",
+          "represents": "Alba Party",
+          "votes received": 450,
+          "results": "not elected"
+        }
+      }
+    ],
+    "work location": "Edinburgh",
+    "educated at": [
+      "University of Edinburgh",
+      "Glasgow High School"
+    ],
+    "official website": "https://iancampbell-alba.co.uk",
+    "X (Twitter) username": "IanCAlba2040",
+    "Facebook username": "IanCampbellAlba",
+    "social media followers": [
+      {
+        "3100": {
+          "point in time": "+2040-06-30T00:00:00Z"
+        }
+      },
+      {
+        "2750": {
+          "point in time": "+2039-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Emily Campbell": {
+        "start time": "+2030-06-15T00:00:00Z",
+        "number of children": 2
+      }
+    },
+    "number of children": 2,
+    "award received": "Future Leader Award"
+  }
+}

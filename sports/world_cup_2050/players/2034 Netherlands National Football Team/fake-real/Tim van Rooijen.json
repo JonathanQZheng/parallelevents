@@ -1,0 +1,396 @@
+{
+  "Tim van Rooijen": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2020-08-03T00:00:00Z",
+    "occupation": "association football player",
+    "country of citizenship": [
+      {
+        "Kingdom of the Netherlands": {
+          "start time": "+2020-08-03T00:00:00Z"
+        }
+      }
+    ],
+    "sport": "association football",
+    "given name": "Tim",
+    "family name": "Van Rooijen",
+    "place of birth": "Meerssen",
+    "image": {
+      "Tim van Rooijen - Go Ahead Eagles - AZ - 53716563287 (2040).jpg": {
+        "point in time": "+2040-04-01T00:00:00Z",
+        "media legend": [
+          "{'text': 'Tim van Rooijen playing for AZ Alkmaar in 2040', 'language': 'en'}"
+        ]
+      }
+    },
+    "father": "Jan van Rooijen",
+    "mother": "Marlies van Rooijen",
+    "country for sport": "Netherlands",
+    "native language": "Dutch",
+    "languages spoken, written or signed": [
+      "Dutch",
+      "English"
+    ],
+    "height": "183 centimetre",
+    "mass": "77 kilogram",
+    "footedness": "left-footedness",
+    "position played on team / speciality": [
+      "winger",
+      "forward"
+    ],
+    "residence": [
+      {
+        "Alkmaar": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Leverkusen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Munich": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "AZ Alkmaar": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2047-07-01T00:00:00Z"
+        }
+      },
+      {
+        "Bayer Leverkusen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "AZ Alkmaar": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "number of matches played/races/starts": 112,
+          "number of points/goals/set scored": 28
+        }
+      },
+      {
+        "Bayer Leverkusen": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "number of matches played/races/starts": 117,
+          "number of points/goals/set scored": 37
+        }
+      },
+      {
+        "FC Bayern Munich": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "number of matches played/races/starts": 92,
+          "number of points/goals/set scored": 29
+        }
+      },
+      {
+        "Netherlands men's national association football team": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "number of matches played/races/starts": 58,
+          "number of points/goals/set scored": 14
+        }
+      }
+    ],
+    "league or competition": [
+      {
+        "Eredivisie": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z"
+        }
+      },
+      {
+        "Bundesliga": {
+          "start time": "+2043-07-01T00:00:00Z"
+        },
+        "end time": null
+      },
+      {
+        "DFB-Pokal": {
+          "start time": "+2043-07-01T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Champions League": {
+          "start time": "+2044-00-00T00:00:00Z"
+        }
+      },
+      {
+        "UEFA Europa League": {
+          "start time": "+2040-00-00T00:00:00Z",
+          "end time": "+2042-00-00T00:00:00Z"
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2042 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2044 UEFA European Football Championship": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2046 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 6,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048 UEFA European Football Championship": {
+          "member of sports team": "Netherlands men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2050 FIFA World Cup": {
+          "member of sports team": "Netherlands men's national football team",
+          "number of matches played/races/starts": 4,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2039–24 Eredivisie": {
+          "member of sports team": "AZ Alkmaar",
+          "number of matches played/races/starts": 32,
+          "number of points/goals/set scored": 8
+        }
+      },
+      {
+        "2043–28 Bundesliga": {
+          "member of sports team": "Bayer Leverkusen",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 9
+        }
+      },
+      {
+        "2047–32 Bundesliga": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 30,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "2044–29 UEFA Champions League": {
+          "member of sports team": "Bayer Leverkusen",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2048–33 UEFA Champions League": {
+          "member of sports team": "FC Bayern Munich",
+          "number of matches played/races/starts": 10,
+          "number of points/goals/set scored": 3
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Leandro Lareiro": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "end time": "+2041-07-01T00:00:00Z",
+          "member of sports team": "AZ Alkmaar"
+        }
+      },
+      {
+        "Benedek Velurek": {
+          "start time": "+2041-07-01T00:00:00Z",
+          "end time": "+2043-06-30T00:00:00Z",
+          "member of sports team": "AZ Alkmaar"
+        }
+      },
+      {
+        "Oriol Lundard": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "end time": "+2045-06-30T00:00:00Z",
+          "member of sports team": "Bayer Leverkusen"
+        }
+      },
+      {
+        "Umberto Haldberg": {
+          "start time": "+2045-07-01T00:00:00Z",
+          "end time": "+2047-06-30T00:00:00Z",
+          "member of sports team": "Bayer Leverkusen"
+        }
+      },
+      {
+        "Kasimir Kastescu": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      }
+    ],
+    "award received": [
+      {
+        "Eredivisie Talent of the Month": {
+          "point in time": "+2041-04-00T00:00:00Z",
+          "conferred by": "Eredivisie"
+        }
+      },
+      {
+        "Bundesliga Player of the Month": {
+          "point in time": "+2045-10-00T00:00:00Z",
+          "conferred by": "DFL Deutsche Fußball Liga"
+        }
+      },
+      {
+        "Netherlands Footballer of the Year": {
+          "point in time": "+2047-00-00T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      },
+      {
+        "Dutch Football Talent of the Year": {
+          "point in time": "+2042-00-00T00:00:00Z",
+          "conferred by": "KNVB"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "94": {
+          "date of the first one": "+2039-08-13T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "14": {
+          "date of the first one": "+2043-10-10T00:00:00Z",
+          "date of the latest one": "+2050-11-15T00:00:00Z",
+          "league or competition": "Netherlands men's national association football team"
+        }
+      }
+    ],
+    "number of matches played/races/starts": [
+      {
+        "321": {
+          "date of the first one": "+2039-08-13T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "all club competitions"
+        }
+      },
+      {
+        "58": {
+          "date of the first one": "+2040-06-10T00:00:00Z",
+          "date of the latest one": "+2050-12-01T00:00:00Z",
+          "league or competition": "Netherlands men's national association football team"
+        }
+      }
+    ],
+    "sport number": [
+      {
+        "11": {
+          "start time": "+2039-07-01T00:00:00Z",
+          "member of sports team": "AZ Alkmaar"
+        }
+      },
+      {
+        "7": {
+          "start time": "+2043-07-01T00:00:00Z",
+          "member of sports team": "Bayer Leverkusen"
+        }
+      },
+      {
+        "9": {
+          "start time": "+2047-07-01T00:00:00Z",
+          "member of sports team": "FC Bayern Munich"
+        }
+      },
+      {
+        "18": {
+          "start time": "+2042-00-00T00:00:00Z",
+          "member of sports team": "Netherlands men's national association football team"
+        }
+      }
+    ],
+    "spouse": {
+      "Emma Jansen": {
+        "start time": "+2047-06-15T00:00:00Z"
+      }
+    },
+    "child": [
+      {
+        "Milan van Rooijen": {
+          "date of birth": "+2049-02-02T00:00:00Z"
+        }
+      }
+    ],
+    "sponsor": [
+      "Nike",
+      "Red Bull",
+      "Philips"
+    ],
+    "social media followers": [
+      {
+        "250000": {
+          "Instagram username": "timvanrooijen",
+          "point in time": "+2042-01-01T00:00:00Z"
+        }
+      },
+      {
+        "1201600": {
+          "Instagram username": "timvanrooijen",
+          "point in time": "+2046-01-01T00:00:00Z"
+        }
+      },
+      {
+        "3600000": {
+          "Instagram username": "timvanrooijen",
+          "point in time": "+2050-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "timvanrooijen",
+    "X (Twitter) username": {
+      "timvr11": {
+        "has characteristic": "verified account or profile",
+        "start time": "+2042-05-05T00:00:00Z"
+      }
+    },
+    "religion or worldview": "Catholicism",
+    "relative": [
+      {
+        "Jan van Rooijen": {
+          "kinship to subject": "father"
+        }
+      },
+      {
+        "Marlies van Rooijen": {
+          "kinship to subject": "mother"
+        }
+      }
+    ],
+    "significant event": [
+      "Debut for Netherlands national team"
+    ],
+    "work period (start)": "+2039-07-01T00:00:00Z",
+    "field of work": "association football"
+  }
+}

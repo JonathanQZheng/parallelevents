@@ -1,0 +1,348 @@
+{
+  "Román Vega": {
+    "instance of": "human",
+    "sex or gender": "male",
+    "date of birth": "+2004-01-01T00:00:00Z",
+    "occupation": "association football player",
+    "sport": "association football",
+    "country of citizenship": [
+      {
+        "Argentina": {
+          "start time": "+2004-01-01T00:00:00Z"
+        }
+      },
+      "Italy"
+    ],
+    "given name": [
+      {
+        "Román": {
+          "series ordinal": "1"
+        }
+      },
+      {
+        "Gabriel": {
+          "series ordinal": "2"
+        }
+      }
+    ],
+    "family name": "Vega",
+    "languages spoken, written or signed": [
+      "Spanish",
+      "Italian"
+    ],
+    "native language": "Spanish",
+    "name in native language": {
+      "text": "Román Gabriel Vega",
+      "language": "es"
+    },
+    "image": {
+      "Entrenamiento Argentina Sub20 previo al mundial - BugWarp (60) (cropped).jpg": {
+        "point in time": "+2023-05-01T00:00:00Z",
+        "media legend": [
+          {
+            "text": "Vega training with Argentina U20s in 2023",
+            "language": "en"
+          }
+        ]
+      }
+    },
+    "height": "1.77 metre",
+    "place of birth": "Buenos Aires",
+    "country for sport": "Argentina",
+    "position played on team / speciality": [
+      "left back",
+      "left wing-back"
+    ],
+    "footedness": "left-footedness",
+    "work period (start)": "+2022-00-00T00:00:00Z",
+    "league or competition": [
+      {
+        "Primera División": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Serie A": {
+          "start time": "+2027-08-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "Premier League": {
+          "start time": "+2031-08-00T00:00:00Z"
+        }
+      }
+    ],
+    "employer": [
+      {
+        "Argentinos Juniors": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Atalanta BC": {
+          "start time": "+2027-08-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2031-08-00T00:00:00Z"
+        }
+      }
+    ],
+    "member of sports team": [
+      {
+        "Argentinos Juniors": {
+          "start time": "+2022-00-00T00:00:00Z",
+          "end time": "+2027-07-00T00:00:00Z",
+          "number of matches played/races/starts": 124,
+          "number of points/goals/set scored": 7
+        }
+      },
+      {
+        "Atalanta BC": {
+          "start time": "+2027-08-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z",
+          "number of matches played/races/starts": 118,
+          "number of points/goals/set scored": 10
+        }
+      },
+      {
+        "West Ham United F.C.": {
+          "start time": "+2031-08-00T00:00:00Z",
+          "number of matches played/races/starts": 102,
+          "number of points/goals/set scored": 5
+        }
+      },
+      {
+        "Argentina men's national association football team": {
+          "start time": "+2027-00-00T00:00:00Z",
+          "number of matches played/races/starts": 46,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "participant in": [
+      {
+        "2028 Copa América": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2030 FIFA World Cup": {
+          "member of sports team": "Argentina men's national association football team",
+          "number of matches played/races/starts": 3,
+          "number of points/goals/set scored": 0
+        }
+      },
+      {
+        "2027–28 Serie A": {
+          "member of sports team": "Atalanta BC",
+          "number of matches played/races/starts": 33,
+          "number of points/goals/set scored": 3
+        }
+      },
+      {
+        "2028–29 UEFA Europa League": {
+          "member of sports team": "Atalanta BC",
+          "number of matches played/races/starts": 9,
+          "number of points/goals/set scored": 2
+        }
+      },
+      {
+        "2031–32 Premier League": {
+          "member of sports team": "West Ham United F.C.",
+          "number of matches played/races/starts": 29,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2032–33 FA Cup": {
+          "member of sports team": "West Ham United F.C.",
+          "number of matches played/races/starts": 5,
+          "number of points/goals/set scored": 1
+        }
+      },
+      {
+        "2034 FIFA World Cup": {
+          "member of sports team": "Argentina men's national football team",
+          "number of matches played/races/starts": 8,
+          "number of points/goals/set scored": 2
+        }
+      }
+    ],
+    "head coach": [
+      {
+        "Hektor Galier": {
+          "start time": "+2022-01-01T00:00:00Z",
+          "end time": "+2025-01-01T00:00:00Z",
+          "member of sports team": "Argentinos Juniors"
+        }
+      },
+      {
+        "Wilmer Torstrom": {
+          "start time": "+2025-01-01T00:00:00Z",
+          "end time": "+2027-07-01T00:00:00Z",
+          "member of sports team": "Argentinos Juniors"
+        }
+      },
+      {
+        "Yorick Nerberg": {
+          "start time": "+2027-01-01T00:00:00Z",
+          "end time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "Oriol Corovic": {
+          "start time": "+2027-08-01T00:00:00Z",
+          "end time": "+2029-07-01T00:00:00Z",
+          "member of sports team": "Atalanta BC"
+        }
+      },
+      {
+        "Akira Frelenko": {
+          "start time": "+2029-07-01T00:00:00Z",
+          "end time": "+2030-01-01T00:00:00Z",
+          "member of sports team": "Atalanta BC"
+        }
+      },
+      {
+        "Oriol Corovic": {
+          "start time": "+2030-01-01T00:00:00Z",
+          "end time": "+2031-01-01T00:00:00Z",
+          "member of sports team": "Atalanta BC"
+        }
+      },
+      {
+        "Roberto Funes Aranda": {
+          "start time": "+2030-07-01T00:00:00Z",
+          "member of sports team": "Argentina men's national association football team"
+        }
+      },
+      {
+        "Akira Frelenko": {
+          "start time": "+2031-01-01T00:00:00Z",
+          "end time": "+2031-06-01T00:00:00Z",
+          "member of sports team": "Atalanta BC"
+        }
+      },
+      {
+        "Mirko Velberg": {
+          "start time": "+2031-08-01T00:00:00Z",
+          "member of sports team": "West Ham United F.C."
+        }
+      }
+    ],
+    "residence": [
+      {
+        "Buenos Aires": {
+          "start time": "+2004-01-01T00:00:00Z",
+          "end time": "+2027-07-00T00:00:00Z"
+        }
+      },
+      {
+        "Bergamo": {
+          "start time": "+2027-08-00T00:00:00Z",
+          "end time": "+2031-06-00T00:00:00Z"
+        }
+      },
+      {
+        "London": {
+          "start time": "+2031-08-00T00:00:00Z"
+        }
+      }
+    ],
+    "spouse": {
+      "Lucía Bianchi": {
+        "start time": "+2029-06-00T00:00:00Z"
+      }
+    },
+    "child": [
+      "Mateo Vega Bianchi"
+    ],
+    "number of children": 1,
+    "religion or worldview": "Catholicism",
+    "social media followers": [
+      {
+        "97000": {
+          "Instagram username": "romanvega",
+          "point in time": "+2025-01-01T00:00:00Z"
+        }
+      },
+      {
+        "320000": {
+          "Instagram username": "romanvega",
+          "point in time": "+2030-01-01T00:00:00Z"
+        }
+      },
+      {
+        "860000": {
+          "Instagram username": "romanvega",
+          "point in time": "+2034-12-01T00:00:00Z"
+        }
+      }
+    ],
+    "Instagram username": "romanvega",
+    "position held": {
+      "UNICEF Goodwill Ambassador": {
+        "start time": "+2033-01-00T00:00:00Z"
+      }
+    },
+    "award received": [
+      {
+        "Argentine Primera División Team of the Year": {
+          "point in time": "+2026-12-01T00:00:00Z",
+          "conferred by": "Superliga Argentina"
+        }
+      },
+      {
+        "Atalanta Player of the Season": {
+          "point in time": "+2029-06-01T00:00:00Z",
+          "conferred by": "Atalanta BC"
+        }
+      }
+    ],
+    "total goals in career": [
+      {
+        "22": {
+          "date of the first one": "+2023-04-10T00:00:00Z",
+          "date of the latest one": "+2034-11-30T00:00:00Z",
+          "league or competition": "domestic leagues"
+        }
+      },
+      {
+        "2": {
+          "date of the first one": "+2028-09-10T00:00:00Z",
+          "date of the latest one": "+2034-11-20T00:00:00Z",
+          "league or competition": "international"
+        }
+      }
+    ],
+    "field of work": "association football",
+    "pseudonym": [
+      "El Zurdo de Buenos Aires",
+      "Vega",
+      "Román"
+    ],
+    "sponsor": [
+      "Nike",
+      "Gatorade",
+      "EA Sports"
+    ],
+    "signature": "Roman_Vega_signature.svg",
+    "sport number": [
+      {
+        "4": {
+          "start time": "+2034-01-01T00:00:00Z",
+          "member of sports team": "Argentina men's national football team"
+        }
+      }
+    ]
+  }
+}

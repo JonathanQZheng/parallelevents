@@ -1,0 +1,102 @@
+{
+  "Ecuador men's national football team": {
+    "instance of": {
+      "national association football team": {
+        "country for sport": "Ecuador"
+      }
+    },
+    "participant in": [
+      "2002 FIFA World Cup",
+      "2006 FIFA World Cup",
+      "2014 FIFA World Cup",
+      "2050 FIFA World Cup",
+      "Copa América",
+      "FIFA World Cup qualification (CONMEBOL)",
+      "Copa América Centenario",
+      "Copa América 2044",
+      "Copa América 2048"
+    ],
+    "sport": "association football",
+    "country": "Ecuador",
+    "official name": {
+      "text": "Selección de fútbol de Ecuador",
+      "language": "es"
+    },
+    "Facebook username": "FEFecuador",
+    "FIFA country code": "ECU",
+    "country for sport": "Ecuador",
+    "ranking": [
+      {
+        "25": {
+          "review score by": "FIFA",
+          "point in time": "+2048-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "21": {
+          "review score by": "FIFA",
+          "point in time": "+2048-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "20": {
+          "review score by": "FIFA",
+          "point in time": "+2049-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "25": {
+          "review score by": "FIFA",
+          "point in time": "+2049-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "18": {
+          "review score by": "FIFA",
+          "point in time": "+2050-01-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      },
+      {
+        "16": {
+          "review score by": "FIFA",
+          "point in time": "+2050-06-01T00:00:00Z",
+          "determination method or standard": "FIFA World Rankings"
+        }
+      }
+    ],
+    "competition class": "men's association football",
+    "owned by": "Ecuadorian Football Federation",
+    "subclass of": [
+      "national sports team",
+      "national association football team"
+    ],
+    "head coach": [
+      {
+        "Mateo Zambrano Ruiz": {
+          "start time": "+2045-02-01T00:00:00Z"
+        }
+      }
+    ],
+    "team captain": [
+      "Roberto Simbaña"
+    ],
+    "home venue": "Estadio Rodrigo Paz Delgado",
+    "official website": {
+      "https://www.fef.ec/la-tri/seleccion-mayor/": {
+        "language of work or name": "Spanish"
+      }
+    },
+    "kit supplier": "Marathon Sports",
+    "flag image": "Logo de la Federación Ecuatoriana de Fútbol.svg",
+    "logo image": "Logo de la Federación Ecuatoriana de Fútbol.svg",
+    "short name": {
+      "text": "Эквадор",
+      "language": "be-tarask"
+    }
+  }
+}
